@@ -80,3 +80,23 @@ def test_summarize_counts():
     assert summary["total_calls"] == 8
     assert summary["total_cost_usd"] == 0.01
     assert summary["per_category"]["logo"]["pred"] == 2
+
+
+def test_summarize_counts_p2_separately_from_risk():
+    case = EvalCase("p2", "x.png", True, [{"category": "celebrity", "level": "P2"}])
+    results = [
+        {
+            "case": case,
+            "findings": [{"category": "celebrity", "level": "P2", "evidence": []}],
+            "latency_s": 0.1,
+            "cost_usd": 0.0,
+            "calls": 0,
+        }
+    ]
+
+    summary = metrics.summarize(results)
+
+    assert summary["truth_risk"] == 0
+    assert summary["predicted_risk"] == 0
+    assert summary["truth_p2"] == 1
+    assert summary["truth_p2_hit"] == 1

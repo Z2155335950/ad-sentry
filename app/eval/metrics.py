@@ -128,6 +128,8 @@ def summarize(results: list[dict]) -> dict:
     """results: [{case, findings, latency_s, cost_usd, calls}]"""
     truth_total = 0
     truth_hit = 0
+    truth_p2_total = 0
+    truth_p2_hit = 0
     pred_total = 0
     pred_hit = 0
     clean_cases = 0
@@ -143,6 +145,15 @@ def summarize(results: list[dict]) -> dict:
             clean_cases += 1
             if risky:
                 clean_fp += 1
+
+        p2_truths = [t for t in case.truth if t.get("level") == "P2"]
+        truth_p2_total += len(p2_truths)
+        for truth in p2_truths:
+            if any(
+                finding.get("level") == "P2" and matches(finding, truth)
+                for finding in findings
+            ):
+                truth_p2_hit += 1
 
         truths = [t for t in case.truth if t.get("level", "P1") in RISK_LEVELS]
         truth_total += len(truths)
@@ -179,6 +190,8 @@ def summarize(results: list[dict]) -> dict:
         "clean_false_positive_cases": clean_fp,
         "truth_risk": truth_total,
         "truth_hit": truth_hit,
+        "truth_p2": truth_p2_total,
+        "truth_p2_hit": truth_p2_hit,
         "predicted_risk": pred_total,
         "predicted_hit": pred_hit,
         "recall": truth_hit / truth_total if truth_total else 0.0,

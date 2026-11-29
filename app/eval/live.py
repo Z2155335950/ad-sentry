@@ -50,11 +50,14 @@ KNOWN_TOOLS = {
 }
 SETTING_KEYS = (
     "tools_mode",
+    "tools_enabled",
     "demo_mode",
     "extract_enabled",
     "asr_enabled",
     "ablation_verifier",
     "ablation_planner",
+    "celebrity_provider",
+    "image_search_provider",
 )
 
 
@@ -303,6 +306,21 @@ def build_report(
         if summary["predicted_risk"] == 0
         else f"{_pct(summary['precision'])}（{_interval(summary['precision_wilson'])}）"
     )
+    p2_rows: list[tuple[str, int, int, str]] = []
+    for result in results:
+        case = result["case"]
+        truths = [truth for truth in case.truth if truth.get("level") == "P2"]
+        if not truths:
+            continue
+        hit = sum(
+            1
+            for truth in truths
+            if any(
+                finding.get("level") == "P2" and matches(finding, truth)
+                for finding in result["findings"]
+            )
+        )
+        p2_rows.append((case.case_id, len(truths), hit, case.note.replace("|", "/")))
     lines = [
         "# AdSentry Live 评测报告",
         "",
@@ -313,7 +331,9 @@ def build_report(
         f"- 外部工具：{_credentials_line(creds)}",
     ]
     if offline_only:
-        lines.append("- 过滤：`--offline-only`（只跑 OCR / 商标词 / 政策）")
+        lines.append(
+            "- 过滤：`--offline-only`（只跑本地图库 / 本地人脸 / OCR / 商标词 / 政策）"
+        )
     lines += [
         "",
         "> 本报告只统计实际跑过的用例；跳过的用例不会以 0 分计入。",
@@ -341,6 +361,23 @@ def build_report(
             p50=summary["latency_p50_s"],
             p90=summary["latency_p90_s"],
         ),
+        "",
+        "### P2 提示观察（不计入 P0/P1 指标）",
+        "",
+        f"真值 {summary['truth_p2']} 条，命中 {summary['truth_p2_hit']} 条。"
+        "本地人脸只输出 P2，单独统计，不混入风险指标。",
+        "",
+        "| 用例 | 真值 P2 | P2 命中 | 备注 |",
+        "| --- | --- | --- | --- |",
+    ]
+    if p2_rows:
+        lines.extend(
+            f"| {case_id} | {total} | {hit} | {note} |"
+            for case_id, total, hit, note in p2_rows
+        )
+    else:
+        lines.append("| — | 0 | 0 | 本次没有 P2 真值用例 |")
+    lines += [
         "",
         "## 逐条结果",
         "",
@@ -467,44 +504,52 @@ def run(
     output_dir = Path(output_dir)
     cases = load_cases(manifest)
     validate_cases(cases)
-    selected = select_cases(
-        cases, split=split, case_id=case_id, offline_only=offline_only
-    )
-    if not selected:
-        raise SystemExit("没有匹配的 live 用例；检查 --split / --case / --offline-only")
-
-    creds = credentials()
-    if not offline_only and not any(creds.values()):
-        return _blocked(
-            output_dir,
-            "没有任何外部工具凭证（Google Vision / AWS Rekognition / ACRCloud）",
-            creds,
-            selected,
-            [],
-            write,
-        )
-
-    runnable: list[LiveCase] = []
-    skipped: list[dict] = []
-    for case in selected:
-        missing = _missing_credentials(case)
-        if missing:
-            skipped.append({"id": case.case_id, "missing": missing})
-        else:
-            runnable.append(case)
-    if not runnable:
-        return _blocked(
-            output_dir,
-            "所选用例都缺少对应凭证",
-            creds,
-            selected,
-            skipped,
-            write,
-        )
 
     previous = {key: getattr(settings, key) for key in SETTING_KEYS}
     try:
+        if offline_only:
+            # 离线评测固定走本地 provider，避免 .env 里切到 google/aws 后被当成缺凭证跳过
+            settings.celebrity_provider = "local"
+            settings.image_search_provider = "local_library"
+        selected = select_cases(
+            cases, split=split, case_id=case_id, offline_only=offline_only
+        )
+        if not selected:
+            raise SystemExit(
+                "没有匹配的 live 用例；检查 --split / --case / --offline-only"
+            )
+
+        creds = credentials()
+        if not offline_only and not any(creds.values()):
+            return _blocked(
+                output_dir,
+                "没有任何外部工具凭证（Google Vision / AWS Rekognition / ACRCloud）",
+                creds,
+                selected,
+                [],
+                write,
+            )
+
+        runnable: list[LiveCase] = []
+        skipped: list[dict] = []
+        for case in selected:
+            missing = _missing_credentials(case)
+            if missing:
+                skipped.append({"id": case.case_id, "missing": missing})
+            else:
+                runnable.append(case)
+        if not runnable:
+            return _blocked(
+                output_dir,
+                "所选用例都缺少对应凭证",
+                creds,
+                selected,
+                skipped,
+                write,
+            )
+
         settings.tools_mode = "live"
+        settings.tools_enabled = True
         settings.demo_mode = False
         settings.extract_enabled = True
         settings.asr_enabled = True
@@ -605,7 +650,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument(
         "--offline-only",
         action="store_true",
-        help="只跑不需要外部工具凭证的用例（OCR / 商标词 / 政策）",
+        help="只跑不需要外部凭证的用例（本地图库 / 本地人脸 / OCR / 商标词 / 政策）",
     )
     args = parser.parse_args(argv)
 

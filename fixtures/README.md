@@ -34,10 +34,11 @@ Phase 3 的 `logo.json` 由 `scripts/make_p3_fixtures.py` 生成（`make p3` 会
 
 ## live 评测素材（`fixtures/eval/live/`）
 
-由 `scripts/make_live_eval_set.py` 生成的合成文字卡（NIKE 文案、AI 标注），只用于
-`make eval-live`，不参与任何 mock 缓存。真实图库图、公众人物照和 BGM 片段涉及版权，
-脚本不生成也不下载；需要时按 `fixtures/eval/live_manifest.jsonl` 的字段手动追加，
-并填写 `source` / `license` / `truth_source`。
+由 `scripts/make_live_eval_set.py` 生成的合成文字卡（NIKE 文案、AI 标注）和
+`lib_001.jpg` 的 1/2 缩放副本（`live_lib_resized.jpg`），只用于 `make eval-live`，
+不参与任何 mock 缓存。真实图库图、公众人物照和 BGM 片段涉及版权，脚本不生成也不下载；
+需要时按 `fixtures/eval/live_manifest.jsonl` 的字段手动追加，并填写
+`source` / `license` / `truth_source`。
 
 ## 授权书样本（`fixtures/licenses/`）
 

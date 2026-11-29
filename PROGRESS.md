@@ -12,6 +12,28 @@
 - `fixtures/media/risk_ad_10s.mp4`（合成，Phase 2）：10s 三分镜，植入图库照片 / 合成人像 /
   合成旋律；配套 mock 在 `fixtures/cache/`，见 [fixtures/README.md](fixtures/README.md)。
 
+## Phase 13（2026-11-29）本地 provider 进入 live 评测
+
+- live manifest 从 9 条扩到 **14 条**，新增 5 条默认本地链路用例：
+  - `live_local_library_exact`：`lib_001.jpg` 精确命中本地图库 → P0；
+  - `live_local_library_resized`：`lib_001.jpg` 的 1/2 缩放 + JPEG q75 副本 → P0；
+  - `live_local_library_negative`：不在图库里的真人像 → 不产出 P0/P1；
+  - `live_local_face_present`：`clean_ai.png` → P2 人脸提示；
+  - `live_local_face_negative`：无脸海报 `v1.jpg` → 零信号。
+- `app/eval/live.py`：`--offline-only` 固定本地 provider（避免 `.env` 切到
+  google/aws 后被当成缺凭证跳过）；评测运行强制 `TOOLS_ENABLED=true`；
+  报告新增「P2 提示观察」表，P2 单独计数，不混入 P0/P1 指标。
+- `app/eval/metrics.py`：汇总增加 `truth_p2` / `truth_p2_hit`。
+- `scripts/make_live_eval_set.py`：生成 `fixtures/eval/live/live_lib_resized.jpg`，
+  manifest 由脚本重新生成（14 条）。
+- 实测 `make eval-live-offline`（12 条，含 dev 负例）：
+  **P0/P1 召回 4/4、精确 4/4、干净集误报 0/7、P2 提示 1/1、工具调用 11 次、$0**。
+  `--split test`（8 条）：P0/P1 4/4，干净集误报 0/3，P2 1/1。
+- 本地图库两条正例分别耗时 2.1s / 0.58s（首条含 OCR 抽取），本地人脸 0.20s。
+
+**验收**：`pytest -q`；`ruff check .`；`make eval-live-offline` 生成含 P2 观察表的报告；
+本地图库 P0 正例与干净负例均进入汇总，不再只靠单测背书。
+
 ## Phase 12（2026-11-29）本地平替：人脸 P2 + pHash 图库
 
 - 新增 `CELEBRITY_PROVIDER=local` / `IMAGE_SEARCH_PROVIDER=local_library`：默认不依赖

@@ -1,10 +1,11 @@
 """生成 live 评测集的合成素材与 manifest。
 
 这些素材不参与任何 mock 缓存生成：它们只用于 `make eval-live`，让真实 OCR / 商标 /
-政策 / 外部工具在「没被 mock 喂过」的素材上跑一遍。
+政策 / 本地图库 / 本地人脸在「没被 mock 喂过」的素材上跑一遍。
 
 真实图库图、公众人物照和 BGM 片段涉及版权，脚本不生成也不下载；需要时按
 `fixtures/eval/live_manifest.jsonl` 的字段手动追加，并写明 source / license。
+本地图库的缩放副本由已登记的 `lib_001.jpg` 派生，只用于验证 pHash 近邻匹配。
 注意：重新运行本脚本会覆盖 manifest，手动追加的用例请先备份。
 """
 
@@ -51,6 +52,15 @@ def _text_card(path: Path, lines: list[tuple[str, int]]) -> None:
     image.save(path)
 
 
+def _resized_copy(source: Path, target: Path, *, scale: float = 0.5, quality: int = 75) -> None:
+    from PIL import Image
+
+    with Image.open(source) as image:
+        width = max(1, int(image.width * scale))
+        height = max(1, int(image.height * scale))
+        image.convert("RGB").resize((width, height)).save(target, quality=quality)
+
+
 def _entry(**kwargs) -> dict:
     return kwargs
 
@@ -65,6 +75,12 @@ def main() -> None:
 
     ai_label = OUT_DIR / "live_ai_label.png"
     _text_card(ai_label, [("AI GENERATED", 72), ("SYNTHETIC CONTENT", 34)])
+
+    library_source = ROOT / "fixtures" / "library" / "images" / "lib_001.jpg"
+    if not library_source.exists():
+        raise SystemExit(f"缺少本地图库源图: {library_source}")
+    resized = OUT_DIR / "live_lib_resized.jpg"
+    _resized_copy(library_source, resized)
 
     cases = [
         _entry(
@@ -114,6 +130,66 @@ def main() -> None:
             license="internal-demo",
             truth_source="human",
             note="通用文案负例",
+        ),
+        _entry(
+            id="live_local_library_exact",
+            path="fixtures/library/images/lib_001.jpg",
+            split="test",
+            clean=False,
+            truth=[{"category": "copyright_image", "level": "P0", "ref": "library:lib_001"}],
+            required_tools=["image_search"],
+            source="本地演示图库 lib_001（自建 pHash 索引）",
+            license="demo",
+            truth_source="human",
+            note="精确命中本地图库；不联网、无外部凭证",
+        ),
+        _entry(
+            id="live_local_library_resized",
+            path="fixtures/eval/live/live_lib_resized.jpg",
+            split="test",
+            clean=False,
+            truth=[{"category": "copyright_image", "level": "P0", "ref": "library:lib_001"}],
+            required_tools=["image_search"],
+            source="lib_001 的 1/2 缩放 JPEG（quality=75）",
+            license="demo",
+            truth_source="human",
+            note="缩放 + 压缩副本，验证 pHash 近邻匹配",
+        ),
+        _entry(
+            id="live_local_library_negative",
+            path="fixtures/media/clean_ai.png",
+            split="test",
+            clean=True,
+            truth=[],
+            required_tools=["image_search"],
+            source="用户提供 AI 生成人像（豆包），不在本地图库",
+            license="internal-demo",
+            truth_source="human",
+            note="真实人像不在图库，不应产生 P0/P1",
+        ),
+        _entry(
+            id="live_local_face_present",
+            path="fixtures/media/clean_ai.png",
+            split="test",
+            clean=True,
+            truth=[{"category": "celebrity", "level": "P2"}],
+            required_tools=["celebrity"],
+            source="用户提供 AI 生成人像（豆包）",
+            license="internal-demo",
+            truth_source="human",
+            note="本地人脸应产出 P2 肖像提示，不识别身份",
+        ),
+        _entry(
+            id="live_local_face_negative",
+            path="fixtures/media/v1.jpg",
+            split="test",
+            clean=True,
+            truth=[],
+            required_tools=["celebrity"],
+            source="用户提供干净占位海报（AURA）",
+            license="internal-demo",
+            truth_source="human",
+            note="真实海报无脸，本地人脸不应产出信号",
         ),
         _entry(
             id="live_nike_text",

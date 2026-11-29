@@ -71,6 +71,11 @@ def test_offline_selection_excludes_external_cases():
         "live_clean_bike",
         "live_blank",
         "live_sample_image",
+        "live_local_library_exact",
+        "live_local_library_resized",
+        "live_local_library_negative",
+        "live_local_face_present",
+        "live_local_face_negative",
         "live_nike_text",
         "live_ai_label",
         "live_sample_15s",
@@ -120,4 +125,40 @@ def test_live_report_shows_external_tools_and_case_hits():
     assert "| case-1 | test | human | logo |" in report
     assert "100%（" in report
     assert "–100%）" in report
+
+
+def test_live_report_counts_p2_truths_separately():
+    case = live.LiveCase(
+        case_id="face-1",
+        path="fixtures/media/clean_ai.png",
+        split="test",
+        clean=True,
+        truth=[{"category": "celebrity", "level": "P2"}],
+        required_tools=["celebrity"],
+        source="synthetic",
+        license="internal-demo",
+        truth_source="human",
+        note="face",
+    )
+    results = [
+        {
+            "case": case,
+            "findings": [{"category": "celebrity", "level": "P2", "evidence": []}],
+            "latency_s": 0.1,
+            "calls": 0,
+            "cost_usd": 0.0,
+            "verifier": None,
+        }
+    ]
+
+    report = live.build_report(
+        results,
+        [],
+        {tool: False for tool in live.EXTERNAL_TOOLS},
+        split="test",
+    )
+
+    assert "P2 提示观察" in report
+    assert "真值 1 条，命中 1 条" in report
+    assert "| face-1 | 1 | 1 | face |" in report
 

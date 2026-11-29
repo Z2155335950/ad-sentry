@@ -108,11 +108,14 @@ Laplacian 清晰度优先）→ `ocr`（逐帧）。
   - `make eval` → `eval_report.md`（**fixture replay**，`TOOLS_MODE=mock`，只验接线）；
   - `make eval-live` → `eval_live_report.md`（**live**，真实外部工具或本地 provider；
     外部 provider 缺凭证时写 BLOCKED，退出码 2，不生成任何指标）；
-  - `make eval-live-offline` → 只跑不需要外部凭证的用例（OCR / 商标词 / 政策），
-    适合无凭证环境验证离线规则。
+  - `make eval-live-offline` → 只跑不需要外部凭证的用例（本地图库 / 本地人脸 / OCR /
+    商标词 / 政策），适合无凭证环境验证默认本地 provider 与离线规则。
 - **live manifest**：`fixtures/eval/live_manifest.jsonl`，每条含 `split` / `clean` / `truth` /
   `required_tools` / `source` / `license` / `truth_source`。`truth_source=fixture` 明示真值来自
-  mock 场景；新增的合成文字卡由 `scripts/make_live_eval_set.py` 生成，不参与 mock 缓存。
+  mock 场景；合成文字卡与本地图库缩放副本由 `scripts/make_live_eval_set.py` 生成，
+  不参与 mock 缓存。
+- **P2 观察**：本地人脸只输出 P2 肖像提示，报告单独统计 P2 真值命中，不混入 P0/P1
+  召回 / 精确率；这样既能验证本地人脸链路，又不把提示信号当成风险结论。
 - **匹配规则**：类别一致，且 ref 相同 / bbox IoU ≥ 0.3 / 时间重叠 ≥ 50% 之一。
 - **报告**：`make eval` 输出三组对照（无 Verifier / 完整 / 关闭 Planner），
   含召回、精确、干净集误报、调用次数、成本、p50/p90，以及 Wilson 区间与局限说明。
@@ -183,6 +186,8 @@ Windows 上 make 通过 winget 安装（`ezwinports.make` 4.4.1）；PATH 未刷
 - 卡片为 card 1.0 结构；多维表格未配置时静默跳过。
 - 复核链接指向 `PUBLIC_BASE_URL`，演示前需改成可访问的地址。
 - 评测集只有 11 条（冲刺约束），n<15，precision/recall 只作计数参考。
+- live 评测集 14 条，其中 5 条覆盖本地图库 / 本地人脸；样本仍小，只说明这些用例跑通，
+  不是稳定指标。本地图库只匹配已登记条目，本地人脸不识别身份。
 - Verifier 在 mock 下不会提升置信（同一分镜命中同一缓存），真实收益需 live 凭证。
 - ASR 首次运行需要网络下载模型；离线环境需提前准备 `ASR_MODEL_DIR`。
 - `Dockerfile` / `docker-compose.yml` 未在本机实际构建运行，只做了静态校验。

@@ -58,7 +58,7 @@ verify-6: eval
 eval-live:
 	$(PYTHON) -m app.eval.live --split all
 
-# 只跑不需要外部凭证的 live 用例（OCR / 商标词 / 政策）
+# 只跑不需要外部凭证的 live 用例（本地图库 / 本地人脸 / OCR / 商标词 / 政策）
 eval-live-offline:
 	$(PYTHON) -m app.eval.live --offline-only
 
