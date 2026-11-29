@@ -12,6 +12,23 @@
 - `fixtures/media/risk_ad_10s.mp4`（合成，Phase 2）：10s 三分镜，植入图库照片 / 合成人像 /
   合成旋律；配套 mock 在 `fixtures/cache/`，见 [fixtures/README.md](fixtures/README.md)。
 
+## Phase 12（2026-11-29）本地平替：人脸 P2 + pHash 图库
+
+- 新增 `CELEBRITY_PROVIDER=local` / `IMAGE_SEARCH_PROVIDER=local_library`：默认不依赖
+  Google Vision / AWS Rekognition，也不需要任何 API key。
+- 本地人脸：OpenCV 检测到人脸 → P2「画面出现人脸，请确认肖像授权 / AI 标注」，只存 bbox/时间戳，
+  不识别身份、不裁剪外发；`clean_ai.png` 可稳定检出。
+- 本地图库：`fixtures/library/index.json` + `app/tools/imagelib.py`，按 pHash 在自建索引里
+  匹配；`lib_001.jpg` 命中 P0，证据指向 `/evidence` 快照。
+- 新增 `make local-demo` / `scripts/local_demo_check.py`：实测 `lib_001.jpg` → P0，
+  `clean_ai.png` → P2（另有 P3 政策提示），无 P0/P1 误报。
+- OpenCV 5 移除了 `CascadeClassifier` 与自带 Haar 数据，`pyproject.toml` 固定
+  `opencv-python>=4.9,<5`；本机已降到 4.10.0.84。
+- 演示 `risk_video` 的 celebrity 从 P1 改为 P2；live manifest 同步；批量汇总变为
+  P0=2 / P1=1 / P2=3 / P3=1。
+
+**验收**：`pytest -q`（158 passed）；`ruff check .`；`make local-demo` 通过；`make demo` 通过。
+
 ## Phase 11（2026-11-29）评测拆分：fixture replay / live
 
 - `make eval` 报告明确标注 **fixture replay**（只验证管线接线），VLM 缓存基线移入附录；
@@ -28,7 +45,7 @@
   0 次外部调用、$0 成本。
 
 **验收**：`pytest -q`（151 passed）；`ruff check .`；`make eval` 生成 fixture replay 报告；
-`make eval-live` 在无凭证环境下输出 BLOCKED；ACRCloud BGM 单例与离线 live 用例已真实跑通。
+`make eval-live` 在外部 provider 缺凭证时输出 BLOCKED；ACRCloud BGM 单例与离线 live 用例已真实跑通。
 
 ## Phase 10（2026-11-29）演示证据链修复
 

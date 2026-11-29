@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "note": "本地 pHash 演示图库；图片来源、标题、许可由用户维护。新增图片后运行 scripts/make_local_library.py 重算 phash。",
+  "images": [
+    {
+      "id": "lib_001",
+      "path": "images/lib_001.jpg",
+      "phash": "e41b4db14679935c",
+      "source_url": "/evidence/demo-stock-page.html",
+      "title": "Demo Stock Poster",
+      "license": "demo",
+      "domain_kind": "stock"
+    }
+  ]
+}

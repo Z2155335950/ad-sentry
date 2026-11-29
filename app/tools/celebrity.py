@@ -75,6 +75,16 @@ def crop_face_bytes(image_path: Path, bbox: str, pad_ratio: float = 0.2) -> byte
     return buffer.getvalue()
 
 
+def local_detect(image_path: str | Path) -> dict:
+    """只做本地人脸检测：返回 bbox，不识别身份、不裁剪、不外发。"""
+    faces = detect_faces(image_path)
+    return {
+        "provider": "local_face",
+        "faces": [{"bbox": box, "confidence": None} for box in faces],
+        "celebrities": [],
+    }
+
+
 def _sign(key: bytes, message: str) -> bytes:
     return hmac.new(key, message.encode("utf-8"), hashlib.sha256).digest()
 
@@ -168,9 +178,11 @@ def recognize(
 ) -> base.ToolResult:
     path = Path(frame_path)
     mode = base.effective_mode("celebrity", asset_sha256, scene_index)
-    faces = detect_faces(path) if mode == "live" else []
+    faces = detect_faces(path) if mode in {"live", "local"} else []
 
     def run() -> dict | None:
+        if mode == "local":
+            return local_detect(path)
         if mode == "demo":
             return base.demo_entry("celebrity", asset_sha256, scene_index)
         if mode == "mock":
@@ -183,7 +195,7 @@ def recognize(
         tool="celebrity",
         input_hash=f"{asset_sha256}:{scene_index}:{timestamp:.2f}",
         fn=run,
-        cost_usd=COST_PER_IMAGE_USD,
+        cost_usd=0.0 if mode == "local" else COST_PER_IMAGE_USD,
         mode=mode,
         timeout=settings.timeout_celebrity + 2,
     )

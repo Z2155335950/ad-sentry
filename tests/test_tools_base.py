@@ -76,12 +76,28 @@ def test_auto_mode_uses_live_only_when_configured(monkeypatch):
     from app.config import settings
 
     monkeypatch.setattr(settings, "tools_mode", "auto")
+    monkeypatch.setattr(settings, "image_search_provider", "google")
     monkeypatch.setattr(settings, "google_vision_api_key", "")
     monkeypatch.setattr(settings, "google_application_credentials", "")
     assert base.resolve_mode("image_search") == "mock"
 
     monkeypatch.setattr(settings, "google_vision_api_key", "test-key")
     assert base.resolve_mode("image_search") == "live"
+
+
+def test_auto_mode_uses_local_providers_without_credentials(monkeypatch):
+    from app.config import settings
+
+    monkeypatch.setattr(settings, "tools_mode", "auto")
+    monkeypatch.setattr(settings, "celebrity_provider", "local")
+    monkeypatch.setattr(settings, "image_search_provider", "local_library")
+    monkeypatch.setattr(settings, "google_vision_api_key", "")
+    monkeypatch.setattr(settings, "google_application_credentials", "")
+
+    assert base.resolve_mode("celebrity") == "local"
+    assert base.resolve_mode("image_search") == "local"
+    assert base.credentials_available("celebrity")
+    assert base.credentials_available("image_search")
 
 
 def test_demo_cache_takes_priority_over_live(monkeypatch):
@@ -97,6 +113,7 @@ def test_demo_cache_takes_priority_over_live(monkeypatch):
 
     monkeypatch.setattr(settings, "demo_mode", True)
     monkeypatch.setattr(settings, "tools_mode", "live")
+    monkeypatch.setattr(settings, "image_search_provider", "google")
     assert base.effective_mode("image_search", sha256, 0) == "demo"
     assert base.demo_entry("image_search", sha256, 0) is not None
     # 缓存缺失的帧才回落真实调用

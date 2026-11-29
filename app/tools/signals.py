@@ -35,7 +35,7 @@ def websearch_signals(result: base.ToolResult, *, frame: dict) -> list[dict]:
         {
             "kind": "reference",
             "ref_url": match["url"],
-            "ref_record_id": f"web:{match['match_type']}",
+            "ref_record_id": match.get("ref_record_id") or f"web:{match['match_type']}",
             "note": " · ".join(
                 part
                 for part in (
@@ -106,6 +106,50 @@ def celebrity_signals(result: base.ToolResult, *, frame: dict) -> list[dict]:
             }
         )
     return signals
+
+
+def _bbox_area(value) -> float:
+    try:
+        x1, y1, x2, y2 = (float(part) for part in str(value).split(","))
+    except (TypeError, ValueError):
+        return 0.0
+    return max(0.0, x2 - x1) * max(0.0, y2 - y1)
+
+
+def face_present_signals(result: base.ToolResult, *, frame: dict) -> list[dict]:
+    """本地人脸检测：只提示“有人脸”，不识别身份，定级固定 P2。"""
+    if not result.usable or result.data.get("provider") != "local_face":
+        return []
+    faces = result.data.get("faces") or []
+    if not faces:
+        return []
+
+    largest = max(faces, key=lambda face: _bbox_area(face.get("bbox")))
+    evidence = [
+        {
+            "kind": "metadata",
+            "note": "本地人脸检测（不识别身份，不外传人脸）",
+        }
+    ]
+    if largest.get("bbox"):
+        evidence.append(
+            {"kind": "bbox", "bbox": largest["bbox"], "note": "人脸区域"}
+        )
+    evidence.append(_frame_evidence(frame))
+    return [
+        {
+            "tool": "celebrity",
+            "category": "celebrity",
+            "level": "P2",
+            "confidence": None,
+            "suggestion": (
+                "画面出现人脸，请确认肖像授权与使用范围；"
+                "若为 AI 生成人脸，按平台要求标注。"
+            ),
+            "dedupe_key": "celebrity:face_present",
+            "evidence": evidence,
+        }
+    ]
 
 
 def music_signals(windows: list[dict], results: list[base.ToolResult]) -> list[dict]:

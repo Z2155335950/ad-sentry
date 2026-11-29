@@ -35,7 +35,7 @@ def test_replay_is_idempotent_and_keeps_evidence(monkeypatch):
 
         assert first["job"]["id"] == second["job"]["id"]
         assert [f["id"] for f in first["findings"]] == [f["id"] for f in second["findings"]]
-        assert {f["level"] for f in first["findings"]} == {"P0", "P1", "P2"}
+        assert {f["level"] for f in first["findings"]} == {"P0", "P2"}
         assert "P0" in first["card"]["header"]["title"]["content"]
         assert first["review_urls"]
         assert first["findings"][0]["evidence"]
@@ -71,8 +71,8 @@ def test_batch_scan_totals(monkeypatch):
         batch = client.get("/demo/replay/batch_scan?format=json").json()["batch"]
 
         assert batch["assets"] == 4
-        assert batch["totals"] == {"P0": 2, "P1": 2, "P2": 2, "P3": 1}
-        assert batch["needs_action"] == 4
+        assert batch["totals"] == {"P0": 2, "P1": 1, "P2": 3, "P3": 1}
+        assert batch["needs_action"] == 3
 
 
 def test_csv_export_contains_required_columns_and_sources(monkeypatch):

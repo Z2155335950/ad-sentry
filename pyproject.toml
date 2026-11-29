@@ -19,7 +19,8 @@ dependencies = [
     "pillow>=10.4",
     # 抽取层（Phase 1）
     "numpy>=1.26",
-    "opencv-python>=4.9",
+    # OpenCV 5 移除了 CascadeClassifier 与自带 Haar 数据；本机人脸检测依赖 4.x
+    "opencv-python>=4.9,<5",
     "scenedetect>=0.6.4",
     "imagehash>=4.3",
     "scipy>=1.11",

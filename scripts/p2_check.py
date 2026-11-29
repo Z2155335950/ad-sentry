@@ -2,8 +2,9 @@
 
 启动临时 uvicorn（独立 SQLite + 独立 DATA_DIR，TOOLS_MODE=mock），上传
 `fixtures/media/risk_ad_10s.mp4`，断言植入素材命中三类预期信号：
-版权图像 P0（图库页面）、公众人物 P1、BGM P2；再上传干净 AI 人像，断言无 P0/P1、
-无公众人物误报。本机未安装 make 时直接运行：python scripts/p2_check.py
+版权图像 P0（图库页面）、mock fixture 的公众人物 P1、BGM P2；再上传干净 AI 人像，断言无 P0/P1、
+无公众人物误报。这是历史 mock 验收；本地人脸 P2 平替见 `make local-demo`。
+本机未安装 make 时直接运行：python scripts/p2_check.py
 """
 
 from __future__ import annotations

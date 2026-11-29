@@ -95,6 +95,11 @@ class Settings(BaseSettings):
     # auto 在凭证齐全时走 live，否则回 mock（PROMPT §18：先 mock 再接真）。
     tools_enabled: bool = True
     tools_mode: str = "mock"
+    # 本地平替：不依赖外部凭证/网络；auto/live 时优先走本地实现
+    celebrity_provider: str = "local"  # local | aws | off
+    image_search_provider: str = "local_library"  # local_library | google | off
+    local_library_index: Path = Path("./fixtures/library/index.json")
+    local_library_max_distance: int = 8
     tool_image_frames: int = 6
     tool_celebrity_frames: int = 3
     tool_music_windows: int = 3

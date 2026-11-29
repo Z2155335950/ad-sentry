@@ -84,6 +84,7 @@ def _run_celebrity(
             timestamp=float(frame.get("timestamp") or 0.0),
         )
         signals.extend(signal_builder.celebrity_signals(result, frame=frame))
+        signals.extend(signal_builder.face_present_signals(result, frame=frame))
     return signals
 
 

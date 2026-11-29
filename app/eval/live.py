@@ -6,7 +6,8 @@
 - `run_live` 是 **live**：`TOOLS_MODE=live`、`DEMO_MODE=false`，用真实
   Google Vision / AWS Rekognition / ACRCloud 跑 `fixtures/eval/live_manifest.jsonl`。
 
-没有凭证时不生成任何指标，只写一份 BLOCKED 报告，避免把 mock 结果冒充 live 结果。
+没有外部凭证且 provider 不是本地实现时，不生成任何指标，只写一份 BLOCKED 报告；
+本地 provider 不依赖凭证，可以离线跑。
 """
 
 from __future__ import annotations
@@ -229,7 +230,11 @@ def _case_hit(case: LiveCase, findings: list[dict]) -> int:
 
 
 def _external_tools(case: LiveCase) -> list[str]:
-    return [tool for tool in case.required_tools if tool in EXTERNAL_TOOLS]
+    return [
+        tool
+        for tool in case.required_tools
+        if tool in EXTERNAL_TOOLS and not base.is_local_provider(tool)
+    ]
 
 
 def select_cases(
@@ -261,9 +266,17 @@ def _interval(pair: tuple[float, float]) -> str:
 
 def _credentials_line(creds: dict[str, bool]) -> str:
     labels = {
-        "image_search": "Google Vision 图搜",
+        "image_search": (
+            "本地图库（无需凭证）"
+            if base.is_local_provider("image_search")
+            else "Google Vision 图搜"
+        ),
         "logo": "Google Vision logo",
-        "celebrity": "AWS Rekognition",
+        "celebrity": (
+            "本地人脸（无需凭证）"
+            if base.is_local_provider("celebrity")
+            else "AWS Rekognition"
+        ),
         "music": "ACRCloud",
     }
     return " · ".join(
@@ -303,14 +316,14 @@ def build_report(
         lines.append("- 过滤：`--offline-only`（只跑 OCR / 商标词 / 政策）")
     lines += [
         "",
-        "> 本报告只统计真实外部工具实际跑过的用例；跳过的用例不会以 0 分计入。",
-        "> `外部工具` 列为 `—` 的用例只验证离线规则（OCR / 商标词 / 政策），",
-        "> 不是对外部 API 能力的验证。",
+        "> 本报告只统计实际跑过的用例；跳过的用例不会以 0 分计入。",
+        "> `外部工具` 列为 `—` 的用例只验证本地模型 / 离线规则",
+        "> （人脸、图库、OCR、商标、政策），不是对外部 API 能力的验证。",
         "",
         "## 汇总",
         "",
         "| 用例 | 干净集 | 真值 P0/P1 | 命中 | 召回（Wilson） | 预测 P0/P1 | 精确（Wilson） | "
-        "干净集误报 | 外部调用 | 成本 | p50 | p90 |",
+        "干净集误报 | 工具调用 | 成本 | p50 | p90 |",
         "| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |",
         "| {cases} | {clean} | {truth} | {hit} | {recall} | {pred} | {precision} | "
         "{fp}/{clean_cases} | {calls} | ${cost:.4f} | {p50}s | {p90}s |".format(

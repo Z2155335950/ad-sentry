@@ -55,12 +55,28 @@ Phase 3 的 `logo.json` 由 `scripts/make_p3_fixtures.py` 生成（`make p3` 会
 
 凭证齐全后用 `TOOLS_MODE=auto` 切换真实调用；mock 文件缺失时工具返回空，不编造信号。
 
+## 本地 pHash 图库（`fixtures/library/`）
+
+`lib_001.jpg` 是默认的本地演示图库条目；`index.json` 保存 `phash / source_url /
+title / license / domain_kind`。`IMAGE_SEARCH_PROVIDER=local_library` 时只在这个索引里
+做相似图匹配，**不是全网反查**。
+
+新增图片：
+
+1. 把原图放进 `fixtures/library/images/`；
+2. 在 `fixtures/library/index.json` 加一条：`id`、`path`、`title`、`source_url`（真实来源页
+   或本地 `/evidence/...` 快照）、`license`、`domain_kind`（`stock` 才会出 P0）；
+3. 运行 `python scripts/make_local_library.py` 重算 `phash`。
+
+没有来源页/许可的图请把 `domain_kind` 写成 `unknown`，按规则最高 P1，不要冒充图库来源。
+
 ## 用户提供的演示素材（Phase 8）
 
 | 文件 | 用途 | 说明 |
 | --- | --- | --- |
 | `media/v1.jpg` | 干净占位素材（`recheck_pass` 场景） | AURA 海报，仅作占位，不对外声称品牌归属；离线链路零信号 |
-| `media/v2.jpg` / `v3.jpg`、`library/images/lib_001.jpg` | 备选占位图 | 同一组海报的变体，当前未接入场景 |
+| `media/v2.jpg` / `v3.jpg` | 备选占位图 | 同一组海报的变体，当前未接入场景 |
+| `library/images/lib_001.jpg` | 本地 pHash 图库演示素材（`make local-demo`） | 作为图库条目被 `fixtures/library/index.json` 引用；上传后命中 P0 |
 | `library/images/干扰1.png` | AI 球鞋风险样例（`clean_ai` 场景） | 带「豆包AI生成」水印；OCR 真实触发 P3 AI 标注义务；Nike logo 为 **单路 mock**（`fixtures/cache/logo.json` 已标注），按规则最高 P2 |
 
 这些图片用于路演演示占位；其中 Nike 标识的 Vision 命中是演示数据，不是真实 API 结果。

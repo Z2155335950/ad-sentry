@@ -60,8 +60,8 @@ P0–P3 分级卡片 + 可点开的证据链
 | 能力 | 说明 |
 | --- | --- |
 | 图片 / 视频分析 | 视频自动抽帧、切片、语音转写，逐帧过检测 |
-| 版权图像 | 反向图搜，命中图库页面即报，附原页面链接 |
-| 名人肖像 | 人脸检测 + 名人库比对，只记录姓名与置信度，不存人脸图 |
+| 版权图像 | 默认本地 pHash 演示图库命中；可切 Google Vision 反向图搜，附来源页面 |
+| 人脸提示 | 默认本地 OpenCV 检测：出现人脸即 P2，提示确认肖像授权 / AI 标注；不识别身份、不外传人脸 |
 | 背景音乐 | 音频指纹识别曲目，提示核对 BGM 授权 |
 | 商标与 logo | 视觉、向量、文字三路投票，减少误报 |
 | 平台政策 | 检索 TikTok / Meta 条款原文，提示需要标注或整改的点 |
@@ -81,12 +81,12 @@ P0–P3 分级卡片 + 可点开的证据链
 | OCR | PaddleOCR / RapidOCR（ONNX，同一套 PP-OCR 模型） |
 | 检索与匹配 | rank-bm25（政策条款检索）、rapidfuzz（商标模糊匹配）、imagehash（pHash 去重） |
 | 文档解析 | PyMuPDF（授权书 PDF 文本层） |
-| 视觉与音频模型 | Google Cloud Vision（反向图搜 / logo）、AWS Rekognition（公众人物）、ACRCloud（BGM 指纹）、open_clip（logo 向量，可选） |
+| 视觉与音频模型 | 本地 OpenCV 人脸检测 + imagehash 图库（默认）、Google Cloud Vision（图搜 / logo，可选）、AWS Rekognition（名人库，可选）、ACRCloud（BGM 指纹）、open_clip（logo 向量，可选） |
 | LLM | Anthropic Claude（可选，仅用于授权书字段补全） |
 | 机器人 | lark-oapi（飞书长连接 WebSocket） |
 | 工程 | pytest、ruff、Docker / Docker Compose、Make |
 
-外部 AI 服务都是**可替换、可 mock** 的：默认 `TOOLS_MODE=mock` 读本地缓存，不联网也能跑通全流程；凭证齐全后切 `auto` 才走真实接口。
+外部 AI 服务都是**可替换、可 mock** 的：默认 provider 是 `CELEBRITY_PROVIDER=local`、`IMAGE_SEARCH_PROVIDER=local_library`；当 `TOOLS_MODE=auto/live` 时不需要任何 API key 就能跑真实本地检测，`TOOLS_MODE=mock` 仍读本地缓存用于 fixture replay。有凭证后可切 Google Vision / AWS Rekognition。
 
 ## 快速开始
 
@@ -116,7 +116,9 @@ python -m uvicorn app.main:app --reload --port 8000
 
 想先看效果、不想跑流水线的话，用 `make demo` 离线回放五个预置场景。
 
-没有外部凭证时，可以先跑 `make eval-live-offline` 验证 OCR / 商标词 / 政策链路；有凭证后再跑 `make eval-live` 验证真实外部工具。
+想验证本地平替链路（不需要任何外部 API），用 `make local-demo`：上传 `lib_001.jpg` 命中本地图库 P0，上传 `clean_ai.png` 得到人脸 P2 提示。
+
+没有外部凭证时，可以先跑 `make eval-live-offline` 验证本地模型 / OCR / 商标词 / 政策链路；有凭证后再跑 `make eval-live` 验证真实外部工具。
 
 ## 接入飞书机器人
 
@@ -154,8 +156,10 @@ app 与 worker 拆成两个容器，共用 `./data` 目录。目前只支持单�
 
 ## 已知限制
 
-- **工具层默认是 mock**：不接真实凭证也能跑通全流程，但结论来自预置数据。Google Vision、AWS Rekognition 等接口尚未用真实凭证验证。
-- **离线评测是 fixture replay**：`make eval` 只验证管线接线，报告不代表模型能力；真实评测用 `make eval-live`，需要 Google Vision / AWS Rekognition / ACRCloud 凭证，缺凭证时输出 BLOCKED 而不是伪造指标。
+- **默认真实链路是本地平替**：`CELEBRITY_PROVIDER=local` 只检测“有人脸”，不识别身份；`IMAGE_SEARCH_PROVIDER=local_library` 只匹配 `fixtures/library/index.json` 里登记过的图，不是全网反查。`TOOLS_MODE=mock` 仍用于 fixture replay。
+- **Google Vision / AWS Rekognition 仍未用真实凭证验证**：需要时把 provider 切回 `google` / `aws`，并按 `make eval-live` 跑真实对照。
+- **本地图库需要你提供图片与来源**：把原图放进 `fixtures/library/images/`，在 `fixtures/library/index.json` 写标题/来源页/许可/类型，再运行 `python scripts/make_local_library.py` 重算指纹。
+- **离线评测是 fixture replay**：`make eval` 只验证管线接线，报告不代表模型能力；真实评测用 `make eval-live`。默认 local provider 可离线跑；provider 切到 `google` / `aws` 且缺凭证时输出 BLOCKED，而不是伪造指标。
 - **live 评测集只有 9 条**：其中 2 条的真值来自 mock 场景，独立真实素材（图库、名人、BGM）需要按 `fixtures/eval/live_manifest.jsonl` 自行追加并标注来源/许可。
 - **商标词表是演示子集**（56 条），政策条款是摘录，对外引用前需核对官方原文。
 - **授权书识别针对固定模板**，自由格式、手写、盖章文件需要人工补录。

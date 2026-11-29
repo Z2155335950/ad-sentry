@@ -1,7 +1,8 @@
 """版权图像：Google Vision WEB_DETECTION 反向图搜（PROMPT §8.1）。
 
 mock 按「素材 sha256 + 分镜索引」读 `fixtures/cache/image_search.json`；
-live 需要 `GOOGLE_VISION_API_KEY` 或服务账号 JSON（后者需安装 google-auth）。
+live 需要 `GOOGLE_VISION_API_KEY` 或服务账号 JSON（后者需安装 google-auth）；
+local 走本地 pHash 演示图库（`app.tools.imagelib`），不联网。
 未配置时返回 unavailable，由融合层决定是否改用内部 pHash 查重。
 """
 
@@ -15,7 +16,7 @@ from urllib.parse import urlsplit
 import httpx
 
 from app.config import settings
-from app.tools import base
+from app.tools import base, imagelib
 
 logger = logging.getLogger(__name__)
 
@@ -227,6 +228,8 @@ def search_image(
     mode = base.effective_mode("image_search", asset_sha256, scene_index)
 
     def run() -> dict | None:
+        if mode == "local":
+            return imagelib.match(path)
         if mode == "demo":
             return base.demo_entry("image_search", asset_sha256, scene_index)
         if mode == "mock":
@@ -237,7 +240,7 @@ def search_image(
         tool="image_search",
         input_hash=f"{asset_sha256}:{scene_index}:{timestamp:.2f}",
         fn=run,
-        cost_usd=COST_PER_IMAGE_USD,
+        cost_usd=0.0 if mode == "local" else COST_PER_IMAGE_USD,
         mode=mode,
         timeout=settings.timeout_image_search + 2,
     )

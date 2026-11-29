@@ -35,16 +35,19 @@ Laplacian 清晰度优先）→ `ocr`（逐帧）。
 
 `pipeline/detect.py` 是确定性 DAG：按分镜轮流选帧 → 图搜 → 名人 → BGM，单工具失败只丢该信号。
 
-- **版权图像**：Google Vision `WEB_DETECTION`；图库域名 full/partial match → P0，未知来源
-  匹配页 → P1，仅视觉相似 → P2；证据含页面 URL、标题、匹配类型、帧时间戳。
+- **版权图像**：默认 `IMAGE_SEARCH_PROVIDER=local_library`，用本地 pHash 图库
+  （`fixtures/library/index.json`）匹配，图库来源 → P0，未知来源 → P1，仅相似 → P2；
+  证据含本地快照或来源 URL、标题、匹配类型、帧时间戳。切 `google` 时走 Vision `WEB_DETECTION`。
 - **BGM**：头 / 中 / 尾各 10s 窗口送 ACRCloud；识别到曲目 → P2「请核对授权」；全窗口无匹配 →
   P2「未知音乐」；未配置凭证时不产出。
-- **公众人物**：本地 Haar 检测人脸 → 裁剪（外扩 20%）→ AWS Rekognition；命中 ≥0.80 → P1，
-  只落姓名 / 置信度 / bbox / 时间戳，不落人脸图像。
+- **人脸提示**：默认 `CELEBRITY_PROVIDER=local`，OpenCV 检测人脸 → P2「画面出现人脸，
+  请确认肖像授权 / AI 标注」，只落 bbox / 时间戳，不识别身份、不裁剪外发；切 `aws` 时走
+  Rekognition 名人库，命中 ≥0.80 → P1。
 - **运行时**：每素材预算 `BUDGET_PER_ASSET_USD=0.25`；同工具 60s 内 3 次失败熔断 60s；
   live 结果写 `ToolCache`；每次调用写 `ToolCall`。
-- **mock**：`TOOLS_MODE=mock`（默认）读 `fixtures/cache/*.json`，按素材 sha256 + 分镜 / 窗口
-  键控；`TOOLS_MODE=auto` 在凭证齐全时走 live。演示素材见
+- **mock**：`TOOLS_MODE=mock` 读 `fixtures/cache/*.json`，按素材 sha256 + 分镜 / 窗口
+  键控；`TOOLS_MODE=auto` 在 provider 为 local 时走本地实现，否则凭证齐全时走 live。
+  本地图库/人脸 demo 见 `make local-demo`，演示素材见
   [fixtures/README.md](../fixtures/README.md)。
 
 ## 词表、logo 与政策 RAG
@@ -103,8 +106,8 @@ Laplacian 清晰度优先）→ `ocr`（逐帧）。
   它只服务 fixture replay：与 mock 同源，用来验证管线接线，不是模型质量基准。
 - **两套报告**：
   - `make eval` → `eval_report.md`（**fixture replay**，`TOOLS_MODE=mock`，只验接线）；
-  - `make eval-live` → `eval_live_report.md`（**live**，真实外部工具；缺凭证时写 BLOCKED，
-    退出码 2，不生成任何指标）；
+  - `make eval-live` → `eval_live_report.md`（**live**，真实外部工具或本地 provider；
+    外部 provider 缺凭证时写 BLOCKED，退出码 2，不生成任何指标）；
   - `make eval-live-offline` → 只跑不需要外部凭证的用例（OCR / 商标词 / 政策），
     适合无凭证环境验证离线规则。
 - **live manifest**：`fixtures/eval/live_manifest.jsonl`，每条含 `split` / `clean` / `truth` /
@@ -161,8 +164,11 @@ Windows 上 make 通过 winget 安装（`ezwinports.make` 4.4.1）；PATH 未刷
 
 ## 已知限制
 
-- 工具层默认 mock；ACRCloud 已用真实凭证验证（中国区），Google Vision 与 AWS Rekognition
-  仍待验证，切 `TOOLS_MODE=auto` 前先用单素材对照。
+- 工具层默认是本地平替：`CELEBRITY_PROVIDER=local` 只检测人脸不识别身份；
+  `IMAGE_SEARCH_PROVIDER=local_library` 只匹配本地索引，不是全网反查。
+  Google Vision / AWS Rekognition 仍待真实凭证验证。
+- 本地图库依赖用户提供图片：只命中 `fixtures/library/index.json` 登记过的图；
+  新增图片后需运行 `scripts/make_local_library.py` 重算 pHash。
 - 品牌词表是 56 条演示子集（目标 ≥500）；仅 Nike 注册号经核对，其余无注册信息、最高 P2。
   政策条款为演示摘录，对外引用前须逐条核对官方原文与生效日期。
 - logo 的 CLIP 向量库未随仓库分发（需品牌 logo 图片与 `.[clip]` 依赖）；VLM 候选品牌

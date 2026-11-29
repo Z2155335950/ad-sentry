@@ -44,7 +44,7 @@ def fail(message: str) -> None:
 def check_risk_video(client: TestClient) -> dict:
     data = client.get("/demo/replay/risk_video?format=json").json()
     levels = {item["level"] for item in data["findings"]}
-    if levels != {"P0", "P1", "P2"}:
+    if levels != {"P0", "P2"}:
         fail(f"risk_video 等级不符: {levels}")
     if "P0" not in data["card"]["header"]["title"]["content"]:
         fail("risk_video 卡片标题未体现 P0")
@@ -87,7 +87,7 @@ def check_clean_ai(client: TestClient) -> dict:
 
 def check_batch(client: TestClient) -> dict:
     data = client.get("/demo/replay/batch_scan?format=json").json()["batch"]
-    expected = {"P0": 2, "P1": 2, "P2": 2, "P3": 1}
+    expected = {"P0": 2, "P1": 1, "P2": 3, "P3": 1}
     if data["totals"] != expected:
         fail(f"batch_scan 汇总不符: {data['totals']} != {expected}")
     if data["assets"] != 4:

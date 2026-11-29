@@ -110,14 +110,27 @@ class ToolBudget:
         self.spent_usd += max(0.0, cost_usd)
 
 
+def is_local_provider(tool: str) -> bool:
+    """本地平替：celebrity 用 OpenCV 人脸检测，image_search 用本地 pHash 图库。"""
+    if tool == "celebrity":
+        return (settings.celebrity_provider or "").lower() == "local"
+    if tool == "image_search":
+        return (settings.image_search_provider or "").lower() == "local_library"
+    return False
+
+
 def resolve_mode(tool: str) -> str:
     mode = (settings.tools_mode or "mock").lower()
+    if mode in {"auto", "live"} and is_local_provider(tool):
+        return "local"
     if mode == "auto":
         return "live" if _configured(tool) else "mock"
     return mode if mode in {"mock", "live", "off"} else "mock"
 
 
 def _configured(tool: str) -> bool:
+    if is_local_provider(tool):
+        return True
     if tool in ("image_search", "logo"):
         return bool(settings.google_vision_api_key or settings.google_application_credentials)
     if tool == "music":

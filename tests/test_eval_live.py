@@ -19,6 +19,8 @@ def test_live_manifest_is_valid():
 
 
 def test_live_blocks_without_credentials(monkeypatch, tmp_path):
+    monkeypatch.setattr(live.settings, "celebrity_provider", "aws")
+    monkeypatch.setattr(live.settings, "image_search_provider", "google")
     monkeypatch.setattr(live.base, "credentials_available", lambda _tool: False)
 
     result = live.run(output_dir=tmp_path, split="test")
@@ -65,6 +67,10 @@ def test_offline_selection_excludes_external_cases():
     offline = live.select_cases(cases, offline_only=True)
 
     assert {case.case_id for case in offline} == {
+        "live_clean_ai",
+        "live_clean_bike",
+        "live_blank",
+        "live_sample_image",
         "live_nike_text",
         "live_ai_label",
         "live_sample_15s",
@@ -111,7 +117,7 @@ def test_live_report_shows_external_tools_and_case_hits():
         split="test",
     )
 
-    assert "| case-1 | test | human | image_search, logo |" in report
+    assert "| case-1 | test | human | logo |" in report
     assert "100%（" in report
     assert "–100%）" in report
 
