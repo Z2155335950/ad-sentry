@@ -12,6 +12,26 @@
 - `fixtures/media/risk_ad_10s.mp4`（合成，Phase 2）：10s 三分镜，植入图库照片 / 合成人像 /
   合成旋律；配套 mock 在 `fixtures/cache/`，见 [fixtures/README.md](fixtures/README.md)。
 
+## Phase 14（2026-11-29）评测集扩到 P0 下限 20 条
+
+- `fixtures/eval.jsonl` 从 11 条扩到 **20 条**：6 条植入 + 14 条干净，满足 PROMPT §3 的
+  P0 下限（≥20 条、干净 ≥8 条），仍低于 §15 的 40–60 条目标。
+- 新增 4 条植入用例：
+  - `eval_nike_text`：真实 OCR → 商标词 P1（Nike 注册号 6124779）；
+  - `eval_stock_photo`：image_search mock full + stock → 版权图像 P0；
+  - `eval_logo_poster`：logo mock 双路（Vision + CLIP）→ logo P0；
+  - `eval_portrait`：celebrity mock → 公众人物 P1。
+- 新增 5 条干净文字卡（字体、产品、自然、时尚、科技），全部无 P0/P1 误报。
+- `scripts/make_eval_set.py`：去掉 ≤12 条冲刺限制，改为断言 ≥20；新增图片与 mock
+  的统一写入函数，重复运行不会丢失已有 mock 条目。
+- `app/eval/run_eval.py`：报告中的样本量限制改为动态输出 `n=20`，不再写死 n<15。
+- 新增 `tests/test_eval_set.py`：校验 ≥20 条、干净 ≥8、核心类别覆盖、素材存在。
+- 实测 `make eval`（fixture replay，完整链路）：**P0/P1 命中 8/8、干净集误报 0/14、
+  工具调用 79 次、$0**；VLM 缓存基线仅留附录（预测 5 条，干净误报 1/14）。
+
+**验收**：`pytest -q`；`ruff check .`；`make eval` 生成 20 条评测集报告；
+所有植入类别均命中，干净集零 P0/P1。
+
 ## Phase 13（2026-11-29）本地 provider 进入 live 评测
 
 - live manifest 从 9 条扩到 **14 条**，新增 5 条默认本地链路用例：

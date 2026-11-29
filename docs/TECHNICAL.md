@@ -102,7 +102,8 @@ Laplacian 清晰度优先）→ `ocr`（逐帧）。
   并把这一步写进证据。单素材最多 `VERIFIER_MAX_CALLS` 次。
 - **消融开关**：`ABLATION_VERIFIER`、`ABLATION_PLANNER`（关闭后不做帧预算裁剪）、
   `BASELINE_VLM_ONLY`（只由评测脚本读取）。
-- **评测集**：`fixtures/eval.jsonl`，11 条（2 条植入 + 9 条干净，含对抗样本 `clean_bike`）。
+- **评测集**：`fixtures/eval.jsonl`，20 条（6 条植入 + 14 条干净，含对抗样本 `clean_bike`）。
+  植入用例覆盖 logo、商标词、版权图像、公众人物四类；clean 用例覆盖通用文案与 AI 人像。
   它只服务 fixture replay：与 mock 同源，用来验证管线接线，不是模型质量基准。
 - **两套报告**：
   - `make eval` → `eval_report.md`（**fixture replay**，`TOOLS_MODE=mock`，只验接线）；
@@ -143,7 +144,7 @@ Laplacian 清晰度优先）→ `ocr`（逐帧）。
 
 - 图片 p50 **1.04s** / p90 1.17s（目标 <20s）
 - 15s 视频 p50 **9.71s** / p90 9.88s（目标 <60s）
-- 干净集 P0/P1 误报 **0/9**；植入集 P0/P1 命中 4/4
+- 干净集 P0/P1 误报 **0/9**；植入集 P0/P1 命中 4/4（Phase 8 验收时评测集为 11 条）
 
 ## 验收命令
 
@@ -185,7 +186,8 @@ Windows 上 make 通过 winget 安装（`ezwinports.make` 4.4.1）；PATH 未刷
   或人工补录。
 - 卡片为 card 1.0 结构；多维表格未配置时静默跳过。
 - 复核链接指向 `PUBLIC_BASE_URL`，演示前需改成可访问的地址。
-- 评测集只有 11 条（冲刺约束），n<15，precision/recall 只作计数参考。
+- 评测集 20 条（P0 下限），仍低于 PROMPT §15 的 40–60 条目标；分类别多数 n≤2，
+  precision/recall 只作计数参考。
 - live 评测集 14 条，其中 5 条覆盖本地图库 / 本地人脸；样本仍小，只说明这些用例跑通，
   不是稳定指标。本地图库只匹配已登记条目，本地人脸不识别身份。
 - Verifier 在 mock 下不会提升置信（同一分镜命中同一缓存），真实收益需 live 凭证。

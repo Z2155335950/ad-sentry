@@ -1,7 +1,9 @@
-"""生成 Phase 6 评测集：fixtures/eval.jsonl + 干净样本图片 + VLM 基线缓存。
+"""生成 Phase 6 评测集：fixtures/eval.jsonl + 评测图片 + mock + VLM 基线缓存。
 
-评测集控制在 12 条以内（冲刺模式的显式约束）：2 条植入素材 + 干净图片若干。
+评测集覆盖 PROMPT 的 P0 下限：20 条（6 条植入 + 14 条干净）。
 干净图片只含通用文案，用于检查误报；其中 `clean_bike.png` 专门对抗「bike 命中 Nike」。
+植入图片分别覆盖商标词、版权图像、logo 与公众人物；工具结果由 mock 或真实 OCR 产生，
+与 live 评测（`fixtures/eval/live_manifest.jsonl`）相互独立。
 """
 
 from __future__ import annotations
@@ -29,6 +31,11 @@ IMAGES = {
     "clean_promo.png": ["LIMITED OFFER", "ORDER NOW"],
     "clean_plain.png": ["ENJOY THE SUMMER", "FIND YOUR STYLE"],
     "clean_blank.png": [],
+    "clean_font.png": ["SERIF SAMPLE", "TYPE SPECIMEN"],
+    "clean_product.png": ["NEW SNEAKER", "DROP ALERT"],
+    "clean_nature.png": ["SUMMER ESCAPE", "EXPLORE MORE"],
+    "clean_fashion.png": ["STREET STYLE", "LOOKBOOK 2026"],
+    "clean_tech.png": ["SMARTPHONE REVIEW", "TECH DAILY"],
     # 低置信候选：mock 只返回 visually_similar，用来触发 Verifier 二次检索
     "verify_prompt.png": ["VINTAGE POSTER", "RETRO STYLE"],
 }
@@ -61,6 +68,72 @@ def _make_image(path: Path, lines: list[str]) -> None:
 
 def _sha(path: Path) -> str:
     return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def _make_poster(
+    path: Path,
+    lines: list[str],
+    *,
+    font_size: int = 96,
+    bg: tuple[int, int, int] = (20, 24, 34),
+    fg: tuple[int, int, int] = (255, 255, 255),
+) -> None:
+    from PIL import Image, ImageDraw
+
+    image = Image.new("RGB", (640, 360), bg)
+    draw = ImageDraw.Draw(image)
+    font = _font(font_size)
+    line_height = int(font_size * 1.3)
+    y = (360 - len(lines) * line_height) // 2
+    for line in lines:
+        box = draw.textbbox((0, 0), line, font=font)
+        draw.text(
+            ((640 - (box[2] - box[0])) // 2 - box[0], y),
+            line,
+            font=font,
+            fill=fg,
+        )
+        y += line_height
+    image.save(path)
+
+
+def _make_art(path: Path, kind: str) -> None:
+    from PIL import Image, ImageDraw
+
+    image = Image.new("RGB", (640, 360), (18, 22, 30))
+    draw = ImageDraw.Draw(image)
+    if kind == "stock":
+        draw.ellipse((60, 30, 320, 290), fill=(42, 110, 170))
+        draw.rectangle((350, 60, 600, 280), fill=(198, 150, 52))
+        label = "PREMIUM STOCK PHOTO"
+    elif kind == "logo":
+        draw.rounded_rectangle((210, 70, 430, 250), radius=40, fill=(200, 36, 40))
+        draw.arc((250, 95, 390, 235), 200, 340, fill=(255, 255, 255), width=16)
+        label = "RUN CLUB"
+    else:
+        draw.ellipse((250, 55, 390, 195), fill=(214, 178, 148))
+        draw.rounded_rectangle((210, 185, 430, 330), radius=40, fill=(64, 92, 128))
+        label = "PORTRAIT"
+    font = _font(34)
+    box = draw.textbbox((0, 0), label, font=font)
+    draw.text(
+        ((640 - (box[2] - box[0])) // 2 - box[0], 318),
+        label,
+        font=font,
+        fill=(240, 242, 248),
+    )
+    image.save(path)
+
+
+def _upsert_mock(tool: str, sha: str, payload: dict) -> None:
+    path = ROOT / "fixtures" / "cache" / f"{tool}.json"
+    data = {"schema": 1, "assets": {}}
+    if path.exists():
+        data = json.loads(path.read_text(encoding="utf-8"))
+    data.setdefault("assets", {})[sha] = payload
+    path.write_text(
+        json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
+    )
 
 
 def main() -> None:
@@ -132,8 +205,107 @@ def main() -> None:
             }
         )
 
-    if len(entries) > 12:
-        raise SystemExit(f"冲刺模式限制评测集 ≤12 条，当前 {len(entries)}")
+    # 植入图片：商标词走真实 OCR，其余三类用 mock 固定工具返回，只验证管线接线。
+    nike_text = OUT_DIR / "eval_nike_text.png"
+    _make_poster(nike_text, ["NIKE", "JUST DO IT"], font_size=96, bg=(12, 42, 92))
+    entries.append(
+        {
+            "id": "eval_nike_text",
+            "path": "fixtures/eval/eval_nike_text.png",
+            "clean": False,
+            "truth": [{"category": "trademark_text", "ref": "6124779", "level": "P1"}],
+        }
+    )
+
+    stock_photo = OUT_DIR / "eval_stock_photo.png"
+    _make_art(stock_photo, "stock")
+    entries.append(
+        {
+            "id": "eval_stock_photo",
+            "path": "fixtures/eval/eval_stock_photo.png",
+            "clean": False,
+            "truth": [{"category": "copyright_image", "ref": "web:", "level": "P0"}],
+        }
+    )
+    _upsert_mock(
+        "image_search",
+        _sha(stock_photo),
+        {
+            "scenes": {
+                "0": {
+                    "provider": "google_vision(mock)",
+                    "matches": [
+                        {
+                            "url": "/evidence/demo-stock-page.html",
+                            "title": "Premium Stock Photo - Demo",
+                            "match_type": "full",
+                            "domain_kind": "stock",
+                        }
+                    ],
+                    "best_guess_labels": ["stock photo"],
+                }
+            }
+        },
+    )
+
+    logo_poster = OUT_DIR / "eval_logo_poster.png"
+    _make_art(logo_poster, "logo")
+    entries.append(
+        {
+            "id": "eval_logo_poster",
+            "path": "fixtures/eval/eval_logo_poster.png",
+            "clean": False,
+            "truth": [{"category": "logo", "ref": "trademark", "level": "P0"}],
+        }
+    )
+    _upsert_mock(
+        "logo",
+        _sha(logo_poster),
+        {
+            "scenes": {
+                "0": {
+                    "provider": "google_vision_logo(mock)",
+                    "logos": [
+                        {"brand": "Nike", "score": 0.92, "bbox": [0.30, 0.18, 0.70, 0.70]}
+                    ],
+                    "clip": [{"brand": "Nike", "score": 0.87}],
+                }
+            }
+        },
+    )
+
+    portrait = OUT_DIR / "eval_portrait.png"
+    _make_art(portrait, "portrait")
+    entries.append(
+        {
+            "id": "eval_portrait",
+            "path": "fixtures/eval/eval_portrait.png",
+            "clean": False,
+            "truth": [{"category": "celebrity", "ref": "rekognition", "level": "P1"}],
+        }
+    )
+    _upsert_mock(
+        "celebrity",
+        _sha(portrait),
+        {
+            "scenes": {
+                "0": {
+                    "provider": "aws_rekognition(mock)",
+                    "celebrities": [
+                        {
+                            "name": "Demo Celebrity",
+                            "confidence": 0.96,
+                            "bbox": "0.35,0.18,0.65,0.55",
+                        }
+                    ],
+                    "unrecognized_faces": 0,
+                }
+            }
+        },
+    )
+
+    if len(entries) < 20:
+        raise SystemExit(f"评测集至少需要 20 条（PROMPT P0），当前 {len(entries)}")
 
     EVAL_PATH.write_text(
         "\n".join(json.dumps(entry, ensure_ascii=False) for entry in entries) + "\n",
@@ -143,27 +315,26 @@ def main() -> None:
     # 给低置信候选样本写一份 image_search mock：只有 visually_similar（P2 / 0.5），
     # 用来在评测里真实触发 Verifier 的二次检索分支
     verify_image = OUT_DIR / "verify_prompt.png"
-    mock_path = ROOT / "fixtures" / "cache" / "image_search.json"
-    mock = {"schema": 1, "assets": {}}
-    if mock_path.exists():
-        mock = json.loads(mock_path.read_text(encoding="utf-8"))
-    mock.setdefault("assets", {})[_sha(verify_image)] = {
-        "scenes": {
-            "0": {
-                "provider": "google_vision(mock)",
-                "matches": [
-                    {
-                        "url": "/evidence/demo-gallery-page.html",
-                        "title": "Retro poster collection",
-                        "match_type": "similar",
-                        "domain_kind": "blog",
-                    }
-                ],
-                "best_guess_labels": ["poster"],
+    _upsert_mock(
+        "image_search",
+        _sha(verify_image),
+        {
+            "scenes": {
+                "0": {
+                    "provider": "google_vision(mock)",
+                    "matches": [
+                        {
+                            "url": "/evidence/demo-gallery-page.html",
+                            "title": "Retro poster collection",
+                            "match_type": "similar",
+                            "domain_kind": "blog",
+                        }
+                    ],
+                    "best_guess_labels": ["poster"],
+                }
             }
-        }
-    }
-    mock_path.write_text(json.dumps(mock, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        },
+    )
 
     assets: dict[str, list[dict]] = {}
     if sample_15s.exists():

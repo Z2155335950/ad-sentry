@@ -16,6 +16,21 @@
           "unrecognized_faces": 0
         }
       }
+    },
+    "165761c634ea8e41e7748b5247a377c592c1565f247b8785ad5130d065782916": {
+      "scenes": {
+        "0": {
+          "provider": "aws_rekognition(mock)",
+          "celebrities": [
+            {
+              "name": "Demo Celebrity",
+              "confidence": 0.96,
+              "bbox": "0.35,0.18,0.65,0.55"
+            }
+          ],
+          "unrecognized_faces": 0
+        }
+      }
     }
   }
 }

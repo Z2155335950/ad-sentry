@@ -48,7 +48,7 @@ verify-5: p5
 # Phase 6 验收：Verifier / 指标单测 + 评测报告与消融表
 eval:
 	$(PYTHON) -m pytest tests/test_agent_verifier.py tests/test_eval_metrics.py \
-		tests/test_eval_report.py tests/test_eval_live.py -q
+		tests/test_eval_report.py tests/test_eval_live.py tests/test_eval_set.py -q
 	$(PYTHON) -m app.eval.run_eval
 
 verify-6: eval

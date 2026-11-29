@@ -43,6 +43,24 @@
           ]
         }
       }
+    },
+    "ff473554b9340dfd5abbe9e1f5309cd8f9b8a59a56c0e49d75c78eb6db4957ff": {
+      "scenes": {
+        "0": {
+          "provider": "google_vision(mock)",
+          "matches": [
+            {
+              "url": "/evidence/demo-stock-page.html",
+              "title": "Premium Stock Photo - Demo",
+              "match_type": "full",
+              "domain_kind": "stock"
+            }
+          ],
+          "best_guess_labels": [
+            "stock photo"
+          ]
+        }
+      }
     }
   }
 }

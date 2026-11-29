@@ -45,6 +45,31 @@
           ]
         }
       }
+    },
+    "844efa4463e938d70a7f980db0b530d3058018e38febfef8ebd20593df9e77bb": {
+      "scenes": {
+        "0": {
+          "provider": "google_vision_logo(mock)",
+          "logos": [
+            {
+              "brand": "Nike",
+              "score": 0.92,
+              "bbox": [
+                0.3,
+                0.18,
+                0.7,
+                0.7
+              ]
+            }
+          ],
+          "clip": [
+            {
+              "brand": "Nike",
+              "score": 0.87
+            }
+          ]
+        }
+      }
     }
   }
 }

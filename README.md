@@ -160,6 +160,7 @@ app 与 worker 拆成两个容器，共用 `./data` 目录。目前只支持单�
 - **Google Vision / AWS Rekognition 仍未用真实凭证验证**：需要时把 provider 切回 `google` / `aws`，并按 `make eval-live` 跑真实对照。
 - **本地图库需要你提供图片与来源**：把原图放进 `fixtures/library/images/`，在 `fixtures/library/index.json` 写标题/来源页/许可/类型，再运行 `python scripts/make_local_library.py` 重算指纹。
 - **离线评测是 fixture replay**：`make eval` 只验证管线接线，报告不代表模型能力；真实评测用 `make eval-live`。默认 local provider 可离线跑；provider 切到 `google` / `aws` 且缺凭证时输出 BLOCKED，而不是伪造指标。
+- **fixture 评测集 20 条**（6 条植入 + 14 条干净），达到 `PROMPT` 的 P0 下限，但仍低于 §15 的 40–60 条目标；它只验证管线接线，不代表模型能力，真实质量看 live 评测。
 - **live 评测集 14 条**：其中 12 条不需要外部凭证（本地图库、本地人脸、OCR、商标词、政策），本地图库的精确命中、缩放副本、未命中负例和本地人脸的 P2 提示都已进入报告；另 2 条依赖 ACRCloud。独立真实图库、名人、BGM 素材仍需按 `fixtures/eval/live_manifest.jsonl` 自行追加并标注来源/许可。
 - **商标词表是演示子集**（56 条），政策条款是摘录，对外引用前需核对官方原文。
 - **授权书识别针对固定模板**，自由格式、手写、盖章文件需要人工补录。

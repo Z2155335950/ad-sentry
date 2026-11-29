@@ -32,6 +32,14 @@ Phase 3 的 `logo.json` 由 `scripts/make_p3_fixtures.py` 生成（`make p3` 会
 `tests/test_demo_evidence.py` 会校验所有 fixture URL 要么是存在的本地快照，要么在
 真实官方来源允许列表里。
 
+## fixture 评测集（`fixtures/eval/`）
+
+`fixtures/eval.jsonl` 共 20 条（6 条植入 + 14 条干净），由 `scripts/make_eval_set.py`
+生成。`eval_*.png` 是植入图片，`clean_*.png` 是干净负例；植入图片的工具结果来自
+`fixtures/cache/{image_search,logo,celebrity}.json` 的 mock 或真实 OCR（商标词），
+只用于 `make eval` 的 fixture replay，不代表真实 API 能力。真实能力看 `make eval-live`
+与 `fixtures/eval/live_manifest.jsonl`。
+
 ## live 评测素材（`fixtures/eval/live/`）
 
 由 `scripts/make_live_eval_set.py` 生成的合成文字卡（NIKE 文案、AI 标注）和
