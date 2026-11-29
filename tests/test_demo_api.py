@@ -75,6 +75,23 @@ def test_batch_scan_totals(monkeypatch):
         assert batch["needs_action"] == 4
 
 
+def test_csv_export_contains_required_columns_and_sources(monkeypatch):
+    with _client(monkeypatch) as client:
+        response = client.get("/demo/export.csv")
+        assert response.status_code == 200
+        assert response.headers["content-type"].startswith("text/csv")
+        text = response.content.decode("utf-8-sig")
+        header = text.splitlines()[0].split(",")
+        assert header == ["文件名", "风险等级", "可疑元素", "来源链接", "置信度"]
+        assert "/evidence/demo-stock-page.html" in text
+        assert "shutterstock.com/image-photo/demo" not in text
+        assert "P3" in text
+
+        single = client.get("/demo/replay/clean_ai/export.csv")
+        assert single.status_code == 200
+        assert "干扰1.png" in single.content.decode("utf-8-sig")
+
+
 def test_demo_disabled_returns_404(monkeypatch):
     monkeypatch.setattr(settings, "demo_mode", False)
     monkeypatch.setattr(settings, "worker_in_app", False)

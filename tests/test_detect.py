@@ -1,7 +1,24 @@
-"""工具编排与融合：帧选择、去重冲突处理。"""
+"""工具编排与融合：帧选择、去重冲突处理、按需工具子集。"""
 
+from app.models import Asset
+from app.pipeline import detect
 from app.pipeline.detect import select_frames
 from app.pipeline.fuse import dedupe_signals
+
+
+def test_run_only_tools_skips_unrequested(monkeypatch):
+    called: list[str] = []
+    monkeypatch.setattr(detect.settings, "tools_enabled", True)
+    monkeypatch.setattr(detect, "_run_policy", lambda extraction: called.append("policy") or [])
+    monkeypatch.setattr(
+        detect, "_run_trademark", lambda extraction, catalog: called.append("trademark") or []
+    )
+
+    asset = Asset(sha256="x", media_type="image", path="x")
+    signals = detect.run(asset, {"frames": []}, None, only_tools={"policy"})
+
+    assert called == ["policy"]
+    assert signals == []
 
 
 def test_select_frames_round_robin_by_scene():

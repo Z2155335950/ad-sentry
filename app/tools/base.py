@@ -131,6 +131,11 @@ def _configured(tool: str) -> bool:
     return False
 
 
+def credentials_available(tool: str) -> bool:
+    """供评测/验收脚本判断工具是否具备 live 凭证；不触发任何网络调用。"""
+    return _configured(tool)
+
+
 def load_mock(tool: str) -> dict:
     path = Path(settings.fixtures_dir) / "cache" / f"{tool}.json"
     if not path.exists():

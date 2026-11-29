@@ -11,6 +11,8 @@ data/*
 !data/watchlists/
 eval_report.md
 eval_report.json
+eval_live_report.md
+eval_live_report.json
 
 # 用户提供的真人素材：仅本地使用，不入库（见 fixtures/README.md）
 fixtures/media/hero.mp4
@@ -35,6 +37,9 @@ scripts/tts_3min_com.ps1
 
 # 演示视频成片
 素材哨兵_演示视频_3分钟.mp4
+
+# 演示视频工程（Remotion 源码、素材、成片）——仅本地使用
+video_ad_sentry/
 
 # 本地 Claude Code 配置
 .claude/

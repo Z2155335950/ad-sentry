@@ -177,7 +177,10 @@ def write_mocks(sha256: str) -> None:
     CACHE.mkdir(parents=True, exist_ok=True)
     image_search = {
         "schema": 1,
-        "note": "Phase 2 mock：按素材 sha256 + 分镜索引键控，由 make_p2_fixtures.py 生成",
+        "note": (
+            "Phase 2 mock：按素材 sha256 + 分镜索引键控，由 make_p2_fixtures.py 生成；"
+            "ref_url 指向本地演示快照 fixtures/evidence/"
+        ),
         "assets": {
             sha256: {
                 "scenes": {
@@ -185,13 +188,13 @@ def write_mocks(sha256: str) -> None:
                         "provider": "google_vision(mock)",
                         "matches": [
                             {
-                                "url": "https://www.shutterstock.com/image-photo/demo-123456",
+                                "url": "/evidence/demo-stock-page.html",
                                 "title": "Premium Stock Photo - Demo",
                                 "match_type": "full",
                                 "domain_kind": "stock",
                             },
                             {
-                                "url": "https://example-blog.test/design/inspiration",
+                                "url": "/evidence/demo-blog-page.html",
                                 "title": "Design inspiration roundup",
                                 "match_type": "visually_similar",
                                 "domain_kind": "blog",

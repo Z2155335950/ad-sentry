@@ -131,7 +131,9 @@
                 {% if ev.kind == "license" %}
                 <a class="ref" href="#ledger">{{ ev.ref_record_id or "授权记录" }}</a>
                 {% elif ev.ref_url %}
-                <a class="ref" href="{{ ev.ref_url }}" target="_blank" rel="noopener">{{ ev.ref_record_id or ev.clause_id or "打开来源" }}</a>
+                {% set snapshot_link = ev.ref_url[:10] == "/evidence/" %}
+                <a class="ref" href="{{ ev.ref_url }}" target="_blank" rel="noopener">{% if snapshot_link %}查看演示快照{% else %}{{ ev.ref_record_id or ev.clause_id or "打开来源" }}{% endif %}</a>
+                {% if snapshot_link %}<span class="ref">演示</span>{% endif %}
                 {% elif ev.ref_record_id %}
                 <span class="ref">{{ ev.ref_record_id }}</span>
                 {% endif %}

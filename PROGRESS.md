@@ -12,6 +12,43 @@
 - `fixtures/media/risk_ad_10s.mp4`（合成，Phase 2）：10s 三分镜，植入图库照片 / 合成人像 /
   合成旋律；配套 mock 在 `fixtures/cache/`，见 [fixtures/README.md](fixtures/README.md)。
 
+## Phase 11（2026-11-29）评测拆分：fixture replay / live
+
+- `make eval` 报告明确标注 **fixture replay**（只验证管线接线），VLM 缓存基线移入附录；
+  `eval_report.json` 增加 `run_mode` / `measures` / `does_not_measure`。
+- 新增 `app/eval/live.py`、`fixtures/eval/live_manifest.jsonl` 与
+  `scripts/make_live_eval_set.py`：live 模式用真实外部工具跑独立合成素材；
+  缺凭证时写 BLOCKED 报告、退出码 2，不生成任何指标。
+- Makefile 增加 `eval-live`；新增 `tests/test_eval_report.py`、`tests/test_eval_live.py`。
+- 2026-11-29 实际跑通 `live_bgm_unknown`：ACRCloud 返回 `1001 no_match`，1 次调用、
+  $0.008、0.7s，管线产出 P2「未识别出背景音乐」；Google Vision / AWS Rekognition
+  仍缺凭证，包含这两类工具的 live 用例未运行。
+- 2026-11-29 `--offline-only` 跑 3 条：`live_nike_text` 商标词 P1（USPTO 6124779）、
+  `live_ai_label` 政策 P3（Meta AI 披露）、`live_sample_15s` 商标词 P1 + 政策 P3；
+  0 次外部调用、$0 成本。
+
+**验收**：`pytest -q`（151 passed）；`ruff check .`；`make eval` 生成 fixture replay 报告；
+`make eval-live` 在无凭证环境下输出 BLOCKED；ACRCloud BGM 单例与离线 live 用例已真实跑通。
+
+## Phase 10（2026-11-29）演示证据链修复
+
+- 演示 / mock 的 `ref_url` 改为本地证据快照 `/evidence/...`，页面显式标注「演示数据」；
+  复核页、演示页、上传结果页链接文案改为「查看演示快照」，CSV 导出补成绝对地址。
+- 新增 `tests/test_demo_evidence.py`：校验所有 fixture URL 要么是存在的本地快照，
+  要么在真实官方来源允许列表；三个快照页可被应用正常访问。
+- `make_p2_fixtures.py` / `make_eval_set.py` 同步改为快照路径，避免重跑后回退。
+
+**验收**：`pytest -q tests/test_demo_evidence.py tests/test_demo_api.py`；`ruff check .`
+
+## Phase 9（2026-11-26）FDE-01 演示片与 CSV 导出
+
+**验收**：`pytest -q tests/test_demo_api.py`（7 passed）；`ruff check app/api/demo.py app/tools/websearch.py tests/test_demo_api.py`（通过）
+
+- 新增 `GET /demo/export.csv` 与 `GET /demo/replay/{scenario_id}/export.csv`，直接由演示场景生成风险清单 CSV：文件名、风险等级、可疑元素、来源链接、置信度；批量页与复核页增加「导出 CSV」入口。
+- 来源域名识别补充 Getty 中国、视觉中国（`visualchina.com` / `vcg.com`）与新闻站点类型（`news`），覆盖命题要求的图库 / 社交媒体 / 新闻网站 / 其他四类。
+- 新增 FDE-01 三分钟成片工程 `video_ad_sentry/`（Remotion，本地制作，已加入 `.gitignore`）；成片 `out/adsentry-doai-fde01-3min.mp4` 约 180s、1080p30、中文配音与字幕，按命题评分表覆盖元素拆分、逐元素反查、证据链、批量 CSV、授权台账与免责声明。
+- 未提交产品改动；成片、字幕、封面与真实导出的 CSV 见 `video_ad_sentry/FDE01_交付说明.md`。
+
 ## Phase 8（2026-11-25）✅（离线部分）
 
 **验收**：`make verify-8`（全量 pytest + `scripts/p8_check.py`）

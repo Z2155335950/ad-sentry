@@ -1,6 +1,7 @@
-"""评测入口（等价于 `make eval`）：跑评测集、出报告与消融表（PROMPT §15）。
+"""fixture replay 评测入口（等价于 `make eval`）：验证管线接线与消融。
 
 默认离线：`TOOLS_MODE=mock`、抽取结果复用缓存、VLM 基线读缓存。
+报告会明确标注这是 fixture replay，不代表模型能力；真实评测见 `app.eval.live`。
 输出 `eval_report.md` 与 `eval_report.json`。
 """
 
@@ -28,11 +29,11 @@ REPORT_JSON = ROOT / "eval_report.json"
 DB_PATH = ROOT / "data" / "eval_run.db"
 
 GROUP_LABELS = {
-    "baseline_vlm": "纯 VLM 基线（缓存）",
-    "tools_only": "工具层（无 Verifier）",
-    "full": "完整链路（工具 + Verifier）",
-    "full_planner_off": "完整链路（关闭 Planner 帧预算）",
+    "tools_only": "工具层（fixture replay，无 Verifier）",
+    "full": "完整链路（fixture replay，含 Verifier）",
+    "full_planner_off": "完整链路（fixture replay，关闭 Planner 帧预算）",
 }
+BASELINE_LABEL = "缓存 VLM 基线（仅示意，不参与能力对比）"
 
 
 def load_cases() -> list[EvalCase]:
@@ -181,7 +182,10 @@ def _interval(pair: tuple[float, float]) -> str:
 
 
 def build_report(
-    reports: dict[str, dict], cases: list[EvalCase], verifier_totals: dict | None = None
+    reports: dict[str, dict],
+    cases: list[EvalCase],
+    verifier_totals: dict | None = None,
+    illustrative_baseline: dict | None = None,
 ) -> str:
     verifier_totals = verifier_totals or {}
     clean = sum(1 for case in cases if case.clean)
@@ -191,11 +195,17 @@ def build_report(
         f"- 生成时间：{datetime.now().isoformat(timespec='seconds')}",
         f"- 评测集：`fixtures/eval.jsonl`，共 **{len(cases)}** 条（干净 {clean} 条）",
         f"- 运行模式：`TOOLS_MODE={settings.tools_mode}`，抽取结果复用 `data/extracted/` 缓存",
-        "- VLM 基线：`fixtures/cache/vlm_baseline.json` 缓存结果，不是实时调用",
         "",
-        "## 总体对比",
+        "> **运行模式：fixture replay（TOOLS_MODE=mock）。**",
+        "> 本报告只验证管线接线、去重、证据红线与输出格式，"
+        "**不代表模型或外部工具的真实检测能力**。",
+        "> 真实能力请运行 `make eval-live`"
+        "（需要 Google Vision / AWS Rekognition / ACRCloud 凭证）。",
         "",
-        "| 组 | 用例 | P0/P1 预测 | 命中 | 真值 P0/P1 | 召回（Wilson） | 精确（Wilson） | "
+        "## 总体对比（fixture replay）",
+        "",
+        "| 组 | 用例 | fixture P0/P1 预测 | 命中 | 真值 P0/P1 | "
+        "接线召回（Wilson） | 接线精确（Wilson） | "
         "干净集误报 | 外部调用 | 成本 | p50 | p90 |",
         "| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |",
     ]
@@ -221,6 +231,22 @@ def build_report(
                 p90=summary["latency_p90_s"],
             )
         )
+
+    if illustrative_baseline:
+        base = illustrative_baseline
+        lines += [
+            "",
+            "## 附录：缓存 VLM 基线（仅示意，不参与能力对比）",
+            "",
+            "| 组 | 用例 | P0/P1 预测 | 真值 P0/P1 | 干净集误报 |",
+            "| --- | --- | --- | --- | --- |",
+            f"| {BASELINE_LABEL} | {base['cases']} | {base['predicted_risk']} | "
+            f"{base['truth_risk']} | {base['clean_false_positive_cases']}/{base['clean_cases']} |",
+            "",
+            "> 该基线是手工缓存、没有可定位证据，按匹配规则天然 0 命中；",
+            "> 它只能说明「没有证据不能计入」，不能说明模型能力。",
+            "> 需要真实对比时，应让 VLM 在同一批素材上输出 bbox/时间戳，并走同一套匹配规则。",
+        ]
 
     lines += [
         "",
@@ -261,14 +287,12 @@ def build_report(
         "",
         "- 样本量小：整体 n < 15，分类别更少，**precision/recall 只作计数参考**，",
         "  不建议对外引用为稳定指标；表中附 Wilson 区间说明不确定性。",
-        "- 工具层为 mock：外部调用次数与成本真实可测，但召回/误报反映的是 fixture 行为，",
-        "  不是真实 API 表现。",
+        "- **本报告是 fixture replay，不是独立评测**：评测集与 mock 同源，",
+        "  只验证「有 fixture 时能否正确接线、去重、定级」，不代表真实 API 的召回或误报。",
         "- **Verifier 在 mock 下通常不会提升置信**：二次检索对同一分镜会命中同一份缓存。",
         f"  本次从 {verifier_totals.get('candidates', 0)} 条低置信候选上做了 "
         f"{verifier_totals.get('calls', 0)} 次重搜，升级 {verifier_totals.get('upgraded', 0)} 条；"
         "  真实收益需要 live 凭证实测。调用次数差异是真实开销。",
-        "- 纯 VLM 基线来自缓存（含一条人工标注的幻觉误报），用于说明「模型直读会编」，",
-        "  不代表当前模型的真实能力。",
         "- 延迟包含抽取（首次会写缓存，后续命中缓存），不等同线上 SLA。",
         "",
     ]
@@ -301,8 +325,8 @@ def main() -> None:
         engine, cases, assets, verifier=True, planner=False
     )
 
+    illustrative_baseline = summarize(run_vlm_baseline(cases, assets))
     reports = {
-        "baseline_vlm": summarize(run_vlm_baseline(cases, assets)),
         "tools_only": summarize(tools_results),
         "full": summarize(full_results),
         "full_planner_off": summarize(planner_results),
@@ -311,17 +335,32 @@ def main() -> None:
     reports["full"]["verifier"] = full_verify
     reports["full_planner_off"]["verifier"] = planner_verify
 
-    REPORT_MD.write_text(build_report(reports, cases, full_verify), encoding="utf-8")
+    REPORT_MD.write_text(
+        build_report(reports, cases, full_verify, illustrative_baseline), encoding="utf-8"
+    )
     REPORT_JSON.write_text(
         json.dumps(
             {
                 "generated_at": datetime.now().isoformat(timespec="seconds"),
+                "run_mode": "fixture_replay",
                 "tools_mode": settings.tools_mode,
+                "measures": [
+                    "pipeline_wiring",
+                    "dedupe_and_fusion",
+                    "evidence_red_line",
+                    "report_format",
+                ],
+                "does_not_measure": [
+                    "model_quality",
+                    "external_tool_accuracy",
+                    "live_false_positive_rate",
+                ],
                 "cases": [
                     {"id": c.case_id, "path": c.path, "clean": c.clean, "truth": c.truth}
                     for c in cases
                 ],
                 "groups": reports,
+                "illustrative_baseline": illustrative_baseline,
             },
             ensure_ascii=False,
             indent=2,
@@ -330,9 +369,10 @@ def main() -> None:
     )
 
     full = reports["full"]
-    print("[OK] 评测报告已生成: eval_report.md / eval_report.json")
+    print("[OK] fixture replay 报告已生成: eval_report.md / eval_report.json")
+    print("     本报告只验证管线接线，不代表模型能力；真实评测请运行 make eval-live")
     print(
-        "     用例 {cases}（干净 {clean}）| 完整链路 P0/P1 召回 {hit}/{truth}，"
+        "     fixture replay 用例 {cases}（干净 {clean}）| 完整链路 P0/P1 命中 {hit}/{truth}，"
         "干净集误报 {fp}/{clean_cases} | 调用 {calls} 次".format(
             cases=full["cases"],
             clean=full["clean_cases"],

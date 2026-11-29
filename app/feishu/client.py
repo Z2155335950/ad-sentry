@@ -128,7 +128,7 @@ def send_card(chat_id: str, card: dict) -> dict:
 
 
 def download_resource(message_id: str, file_key: str, file_type: str) -> bytes:
-    """file_type: image | file | media（按飞书消息类型传）。"""
+    """file_type: image | file（快照/文件一律用 file，飞书不接受 media）。"""
     if is_mock():
         fallback = settings.fixtures_dir / "media" / "sample_image.png"
         return fallback.read_bytes()

@@ -116,7 +116,7 @@ def _resource(msg: IncomingMessage) -> tuple[str, str, str]:
     if not key:
         raise ValueError("缺少 file_key")
     if msg.message_type == "media":
-        return key, "media", msg.content.get("file_name") or f"feishu-{msg.message_id}.mp4"
+        return key, "file", msg.content.get("file_name") or f"feishu-{msg.message_id}.mp4"
     return key, "file", msg.content.get("file_name") or f"feishu-{msg.message_id}.bin"
 
 

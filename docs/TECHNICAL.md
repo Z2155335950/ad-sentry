@@ -100,9 +100,20 @@ Laplacian 清晰度优先）→ `ocr`（逐帧）。
 - **消融开关**：`ABLATION_VERIFIER`、`ABLATION_PLANNER`（关闭后不做帧预算裁剪）、
   `BASELINE_VLM_ONLY`（只由评测脚本读取）。
 - **评测集**：`fixtures/eval.jsonl`，11 条（2 条植入 + 9 条干净，含对抗样本 `clean_bike`）。
+  它只服务 fixture replay：与 mock 同源，用来验证管线接线，不是模型质量基准。
+- **两套报告**：
+  - `make eval` → `eval_report.md`（**fixture replay**，`TOOLS_MODE=mock`，只验接线）；
+  - `make eval-live` → `eval_live_report.md`（**live**，真实外部工具；缺凭证时写 BLOCKED，
+    退出码 2，不生成任何指标）；
+  - `make eval-live-offline` → 只跑不需要外部凭证的用例（OCR / 商标词 / 政策），
+    适合无凭证环境验证离线规则。
+- **live manifest**：`fixtures/eval/live_manifest.jsonl`，每条含 `split` / `clean` / `truth` /
+  `required_tools` / `source` / `license` / `truth_source`。`truth_source=fixture` 明示真值来自
+  mock 场景；新增的合成文字卡由 `scripts/make_live_eval_set.py` 生成，不参与 mock 缓存。
 - **匹配规则**：类别一致，且 ref 相同 / bbox IoU ≥ 0.3 / 时间重叠 ≥ 50% 之一。
-- **报告**：`make eval` 输出四组对照（纯 VLM 基线 / 无 Verifier / 完整 / 关闭 Planner），
+- **报告**：`make eval` 输出三组对照（无 Verifier / 完整 / 关闭 Planner），
   含召回、精确、干净集误报、调用次数、成本、p50/p90，以及 Wilson 区间与局限说明。
+  纯 VLM 基线是手工缓存、没有可定位证据，只放附录，不参与能力对比。
 
 ## 演示模式与 TTL 清理
 
@@ -110,6 +121,9 @@ Laplacian 清晰度优先）→ `ocr`（逐帧）。
   缓存缺失才回落 `TOOLS_MODE` 的 mock / live。`scripts/make_demo_cache.py` 从 flat mock 生成。
 - **回放**：`GET /demo` 列出五个场景，`GET /demo/replay/{id}` 打开结果页。
   场景：高风险视频全链路、证据链与授权到期、干净占位素材、AI 球鞋素材、历史素材批量巡检。
+- **证据快照**：演示 / mock 的 `ref_url` 指向 `fixtures/evidence/` 下的本地页面，
+  由 `/evidence` 静态路由提供；页面显式标注「演示数据」，不使用不可达的示例域名。
+  复核页与演示页把这类链接显示为「查看演示快照 / 演示快照」。
 - **TTL**：上传素材默认保留 24h（`ASSET_TTL_HOURS`），清理任务每小时跑一次
   （`CLEANUP_INTERVAL_SECONDS`），删除素材记录、关联 Finding/Evidence/Detection/Job、
   素材文件、`extracted/<sha256>/` 与未被引用的旧授权文件；`fixtures/` 演示素材不删。

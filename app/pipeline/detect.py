@@ -185,6 +185,7 @@ def run(
     runtime: base.ToolRuntime,
     on_stage: StageCallback | None = None,
     stats: dict | None = None,
+    only_tools: set[str] | None = None,
 ) -> list[dict]:
     if not settings.tools_enabled:
         if stats is not None:
@@ -193,24 +194,34 @@ def run(
     frames = extraction.get("frames") or []
     catalog = trademark.load_catalog()
     signals: list[dict] = []
+    only = set(only_tools) if only_tools is not None else None
 
-    _notify(on_stage, "image_search")
-    signals.extend(_run_image_search(asset, frames, runtime))
+    def enabled(name: str) -> bool:
+        return only is None or name in only
 
-    _notify(on_stage, "celebrity")
-    signals.extend(_run_celebrity(asset, frames, runtime))
+    if enabled("image_search"):
+        _notify(on_stage, "image_search")
+        signals.extend(_run_image_search(asset, frames, runtime))
 
-    _notify(on_stage, "logo")
-    signals.extend(_run_logo(asset, frames, runtime, catalog))
+    if enabled("celebrity"):
+        _notify(on_stage, "celebrity")
+        signals.extend(_run_celebrity(asset, frames, runtime))
 
-    _notify(on_stage, "trademark")
-    signals.extend(_run_trademark(extraction, catalog))
+    if enabled("logo"):
+        _notify(on_stage, "logo")
+        signals.extend(_run_logo(asset, frames, runtime, catalog))
 
-    _notify(on_stage, "bgm")
-    signals.extend(_run_bgm(asset, extraction, runtime))
+    if enabled("trademark_text"):
+        _notify(on_stage, "trademark")
+        signals.extend(_run_trademark(extraction, catalog))
 
-    _notify(on_stage, "policy")
-    signals.extend(_run_policy(extraction))
+    if enabled("music"):
+        _notify(on_stage, "bgm")
+        signals.extend(_run_bgm(asset, extraction, runtime))
+
+    if enabled("policy"):
+        _notify(on_stage, "policy")
+        signals.extend(_run_policy(extraction))
 
     signals = fuse.dedupe_signals(signals)
 

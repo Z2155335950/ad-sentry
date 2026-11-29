@@ -5,8 +5,10 @@ from __future__ import annotations
 import asyncio
 import contextlib
 from contextlib import asynccontextmanager
+from pathlib import Path
 
 from fastapi import FastAPI
+from fastapi.staticfiles import StaticFiles
 
 from app.api import admin_ledger, demo, feishu, review, upload
 from app.config import settings
@@ -43,6 +45,13 @@ async def lifespan(_app: FastAPI):
 
 
 app = FastAPI(title="素材哨兵 AdSentry", lifespan=lifespan)
+
+# 演示 / mock 证据快照：fixtures/evidence/ 下是显式标注「演示数据」的本地页面，
+# 让 mock 链路产生的 ref_url 不会指向不存在的示例域名。真实工具不会生成这类链接。
+_evidence_dir = Path(settings.fixtures_dir) / "evidence"
+if _evidence_dir.is_dir():
+    app.mount("/evidence", StaticFiles(directory=_evidence_dir, html=True), name="evidence")
+
 app.include_router(upload.router)
 app.include_router(review.router)
 app.include_router(admin_ledger.router)

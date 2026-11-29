@@ -116,6 +116,8 @@ python -m uvicorn app.main:app --reload --port 8000
 
 想先看效果、不想跑流水线的话，用 `make demo` 离线回放五个预置场景。
 
+没有外部凭证时，可以先跑 `make eval-live-offline` 验证 OCR / 商标词 / 政策链路；有凭证后再跑 `make eval-live` 验证真实外部工具。
+
 ## 接入飞书机器人
 
 飞书侧需要一次性配置（缺一项都收不到消息）：
@@ -153,9 +155,10 @@ app 与 worker 拆成两个容器，共用 `./data` 目录。目前只支持单�
 ## 已知限制
 
 - **工具层默认是 mock**：不接真实凭证也能跑通全流程，但结论来自预置数据。Google Vision、AWS Rekognition 等接口尚未用真实凭证验证。
+- **离线评测是 fixture replay**：`make eval` 只验证管线接线，报告不代表模型能力；真实评测用 `make eval-live`，需要 Google Vision / AWS Rekognition / ACRCloud 凭证，缺凭证时输出 BLOCKED 而不是伪造指标。
+- **live 评测集只有 9 条**：其中 2 条的真值来自 mock 场景，独立真实素材（图库、名人、BGM）需要按 `fixtures/eval/live_manifest.jsonl` 自行追加并标注来源/许可。
 - **商标词表是演示子集**（56 条），政策条款是摘录，对外引用前需核对官方原文。
 - **授权书识别针对固定模板**，自由格式、手写、盖章文件需要人工补录。
-- **评测集只有 11 条**，指标只作参考，不是严谨的基准。
 - 完整的问题列表和待办见 [PROGRESS.md](PROGRESS.md)。
 
 ## 更多文档

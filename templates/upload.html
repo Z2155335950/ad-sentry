@@ -270,7 +270,8 @@
       item.append(el("span", "kind", KIND_LABELS[ev.kind] || ev.kind));
       const main = el("span", "ev-main");
       if (ev.ref_url) {
-        const link = el("a", "ref", ev.ref_record_id || ev.clause_id || "打开来源");
+        const isSnapshot = ev.ref_url.indexOf("/evidence/") === 0;
+        const link = el("a", "ref", isSnapshot ? "查看演示快照" : (ev.ref_record_id || ev.clause_id || "打开来源"));
         link.href = ev.ref_url;
         link.target = "_blank";
         link.rel = "noopener";

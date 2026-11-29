@@ -4,13 +4,13 @@
       "provider": "google_vision(mock)",
       "matches": [
         {
-          "url": "https://www.shutterstock.com/image-photo/demo-123456",
+          "url": "/evidence/demo-stock-page.html",
           "title": "Premium Stock Photo - Demo",
           "match_type": "full",
           "domain_kind": "stock"
         },
         {
-          "url": "https://example-blog.test/design/inspiration",
+          "url": "/evidence/demo-blog-page.html",
           "title": "Design inspiration roundup",
           "match_type": "visually_similar",
           "domain_kind": "blog"

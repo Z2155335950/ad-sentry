@@ -1,5 +1,5 @@
 {
-  "note": "Phase 7 演示回放：完整结果预置，不依赖外部工具与网络。所有素材均为合成/公开演示素材。",
+  "note": "Phase 7 演示回放：完整结果预置，不依赖外部工具与网络。所有素材均为合成/公开演示素材；证据链接指向本地快照 /evidence/，页面显式标注演示数据。",
   "scenarios": [
     {
       "id": "risk_video",
@@ -22,13 +22,13 @@
           "level": "P0",
           "confidence": 0.9,
           "suggestion": "检测到与商业图库作品高度一致的画面，建议立即替换或补充授权。",
-          "dedupe_key": "copyright_image:vision:full:shutterstock:demo-001",
+          "dedupe_key": "copyright_image:demo:stock-snapshot",
           "evidence": [
             {
               "kind": "reference",
-              "ref_url": "https://www.shutterstock.com/image-photo/demo-001",
-              "ref_record_id": "vision:full:shutterstock:demo-001",
-              "note": "Google Vision 完整匹配 · 来源页性质：图库"
+              "ref_url": "/evidence/demo-stock-page.html",
+              "ref_record_id": "demo:stock:page-snapshot",
+              "note": "演示数据：图库页面快照（非真实匹配）"
             },
             {
               "kind": "timestamp",

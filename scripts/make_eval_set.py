@@ -153,7 +153,7 @@ def main() -> None:
                 "provider": "google_vision(mock)",
                 "matches": [
                     {
-                        "url": "https://example-gallery.test/retro-poster",
+                        "url": "/evidence/demo-gallery-page.html",
                         "title": "Retro poster collection",
                         "match_type": "similar",
                         "domain_kind": "blog",

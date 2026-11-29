@@ -4,7 +4,7 @@ else
 PYTHON ?= .venv/Scripts/python.exe
 endif
 
-.PHONY: p0 p1 p2 p3 p4 p5 p7 p8 eval verify-0 verify-1 verify-2 verify-3 verify-4 verify-5 verify-6 verify-7 verify-8 demo cleanup test lint run
+.PHONY: p0 p1 p2 p3 p4 p5 p7 p8 eval eval-live eval-live-offline verify-0 verify-1 verify-2 verify-3 verify-4 verify-5 verify-6 verify-7 verify-8 demo cleanup test lint run
 
 # Phase 0 验收：上传样例图，5 秒内产出 fixture 卡片
 p0:
@@ -47,10 +47,20 @@ verify-5: p5
 
 # Phase 6 验收：Verifier / 指标单测 + 评测报告与消融表
 eval:
-	$(PYTHON) -m pytest tests/test_agent_verifier.py tests/test_eval_metrics.py -q
+	$(PYTHON) -m pytest tests/test_agent_verifier.py tests/test_eval_metrics.py \
+		tests/test_eval_report.py tests/test_eval_live.py -q
 	$(PYTHON) -m app.eval.run_eval
 
 verify-6: eval
+
+# 真实工具评测：需要 Google Vision / AWS Rekognition / ACRCloud 凭证；
+# 缺凭证时只写一份 BLOCKED 报告，不伪造指标
+eval-live:
+	$(PYTHON) -m app.eval.live --split all
+
+# 只跑不需要外部凭证的 live 用例（OCR / 商标词 / 政策）
+eval-live-offline:
+	$(PYTHON) -m app.eval.live --offline-only
 
 # Phase 7 验收：TTL 清理（记录 + 文件）+ 部署产物 + 五场景离线回放
 p7:

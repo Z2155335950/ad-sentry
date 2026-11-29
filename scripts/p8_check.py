@@ -2,7 +2,8 @@
 
 三件事：
 1. 真实上传链路延迟：图片 5 次、15s 视频 3 次，断言 p50 达到 PROMPT §7 的目标；
-2. 干净集误报：跑 `app.eval.run_eval`，完整链路干净集 P0/P1 误报必须为 0；
+2. fixture replay 接线检查：跑 `app.eval.run_eval`，断言干净集 P0/P1 误报为 0
+   （只验证 mock 管线不编造信号，不代表 live 检测能力）；
 3. 彩排：五个演示场景离线回放，并打印现场顺序与预期。
 
 实时凭证与 Docker 只做就绪检查：缺失时标记 BLOCKED，不判失败（本机没有这些环境）。
@@ -172,7 +173,7 @@ def check_eval() -> dict:
     full = report["groups"]["full"]
     if full["clean_false_positive_cases"] != 0:
         fail(
-            "干净集出现 P0/P1 误报: "
+            "fixture replay 干净集出现 P0/P1 误报（只代表接线检查）: "
             f"{full['clean_false_positive_cases']}/{full['clean_cases']} "
             f"{full.get('false_positive_cases')}"
         )
@@ -249,7 +250,8 @@ def main() -> None:
         f"（{VIDEO_RUNS} 次，目标 <{VIDEO_P50_LIMIT:.0f}s）"
     )
     print(
-        f"     干净集误报：{full['clean_false_positive_cases']}/{full['clean_cases']}"
+        f"     fixture replay 干净集误报："
+        f"{full['clean_false_positive_cases']}/{full['clean_cases']}"
         f"；植入集 P0/P1 命中 {full['truth_hit']}/{full['truth_risk']}"
     )
     print("     五场景离线回放：通过")

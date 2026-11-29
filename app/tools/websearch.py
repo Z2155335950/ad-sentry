@@ -25,6 +25,7 @@ COST_PER_IMAGE_USD = 0.0015
 STOCK_DOMAINS = (
     "shutterstock.com",
     "gettyimages.com",
+    "gettyimages.cn",
     "istockphoto.com",
     "adobe.com",
     "stock.adobe.com",
@@ -34,6 +35,8 @@ STOCK_DOMAINS = (
     "dreamstime.com",
     "freepik.com",
     "vecteezy.com",
+    "visualchina.com",
+    "vcg.com",
 )
 ECOMMERCE_DOMAINS = (
     "amazon.com",
@@ -68,6 +71,20 @@ BLOG_DOMAINS = (
     "zhihu.com",
     "csdn.net",
 )
+NEWS_DOMAINS = (
+    "bbc.com",
+    "bbc.co.uk",
+    "cnn.com",
+    "nytimes.com",
+    "reuters.com",
+    "apnews.com",
+    "xinhuanet.com",
+    "news.cn",
+    "people.com.cn",
+    "sina.com.cn",
+    "sohu.com",
+    "163.com",
+)
 
 _STRENGTH = {"full": 3, "page": 2, "partial": 2, "similar": 1}
 
@@ -89,6 +106,9 @@ def classify_domain(url: str) -> str:
     for domain in BLOG_DOMAINS:
         if host == domain or host.endswith("." + domain):
             return "blog"
+    for domain in NEWS_DOMAINS:
+        if host == domain or host.endswith("." + domain):
+            return "news"
     return "unknown"
 
 

@@ -8,6 +8,7 @@
   <div class="row tight" style="justify-content: space-between">
     <p class="eyebrow" style="margin: 0">演示回放 · {{ scenario.id }}</p>
     <div class="row tight">
+      <a class="tiny-link" href="/demo/replay/{{ scenario.id }}/export.csv">导出 CSV ↗</a>
       <a class="tiny-link" href="/demo/replay/{{ scenario.id }}?format=json">JSON ↗</a>
       <a class="tiny-link" href="/demo">← 返回演示列表</a>
     </div>
@@ -71,7 +72,7 @@
           {% if ev.clause_id %}<span class="mono">{{ ev.clause_id }}</span>{% endif %}
           {% if ev.bbox %}<span class="mono">bbox({{ ev.bbox }})</span>{% endif %}
           {% if ev.t_start is not none %}<span class="mono">t={{ "%.1f"|format(ev.t_start) }}s</span>{% endif %}
-          {% if ev.ref_url %}<a class="ev-link" href="{{ ev.ref_url }}" target="_blank" rel="noopener">来源 ↗</a>{% endif %}
+          {% if ev.ref_url %}<a class="ev-link" href="{{ ev.ref_url }}" target="_blank" rel="noopener">{{ "演示快照 ↗" if ev.ref_url[:10] == "/evidence/" else "来源 ↗" }}</a>{% endif %}
           {% if ev.note %}<span class="ev-note">{{ ev.note }}</span>{% endif %}
         </span>
       </li>
