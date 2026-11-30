@@ -1,0 +1,422 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://x.com/Jiji88Adriann/status/2120890852860174446",
+      "title": "ガブリエル on X: \"#陳偉霆 Cr：迪桑特DESCENTE微博。2026/11/12 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQg4rFHB-t-HOSKO2HM_h4wTbx3IZKxsMKlBA&s",
+      "source": "X"
+    },
+    {
+      "url": "https://www.instagram.com/p/DPLAOLmkpf-/",
+      "title": "来自迪桑特DESCENTE微博消息品牌代言人William威廉陈伟霆身着 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQINRZZjihUDisYNNp2s-XiXudavcDSC_8lTA&s",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.instagram.com/p/C_KJHHDT4yX/",
+      "title": "来自迪桑特微博消息：#descente 夏日能量持续加持， 一键切换 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRnDYnMDTS2OXNqBm41HKPcS_zs5M-qU9wbw&s",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.instagram.com/p/C1WshySPZI7/",
+      "title": "与迪桑特品牌代言人陈伟霆 一起， 凌越而起，为雪季蓄力！",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-vPC9ysN6QQWmqEQMeXt2nFHNFgQag-aQiA&s",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://cnmobile.prnasia.com/story/556794-1.shtml",
+      "title": "迪桑特发布人物主题短片《追雪山的人》 透过逐雪者的雪山故事 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRV3d1YpoyhPJ3QEV4YfIKrFcoDvlPvBlpk3g&s",
+      "source": "美通社"
+    },
+    {
+      "url": "https://www.facebook.com/WilliamChanFanClubTH/posts/เฉินเหว่ยถิงแบรนด์แอมบาสเดอร์ของ-descente-สวมชุดสกีมืออาชีพรุ่น-rwsb-plus-สำหรับ/1147793537770155/",
+      "title": "เฉินเหว่ยถิง แบรนด์แอมบาสเดอร์ของ DESCENTE สวมชุดสกีมืออาชีพ ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWbo86wGd9QIrcXg_y9np9hBJbHjvpCZEUVA&s",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://sports.ifeng.com/c/89vXZDqjSIN",
+      "title": "雪界强强携手！陈伟霆成高端专业运动品牌代言人_凤凰网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfyJB7XcWbztYl4jbFiPVWAWLIM8kAlcpcqw&s",
+      "source": "体育- 凤凰网"
+    },
+    {
+      "url": "https://www.stellamccartney.com/us/en/stellas-world/introducing-our-first-adidas-by-stella-mccartney-skiwear-collection.html",
+      "title": "adidas by Stella McCartney Skiwear | Stella's World",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFfiYKigxLCcTh6lS81pOrUjs1mOyl85UVVA&s",
+      "source": "Stella McCartney"
+    },
+    {
+      "url": "https://www.sina.cn/news/detail/5364837514479092.html",
+      "title": "雪线之上打磨出的热爱，成了他们面对日常最鲜明的风格|Tatler|迪 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8s9QwKPmHUoYj1_z5TTPohLj5DcAhHp1C4g&s",
+      "source": "新浪"
+    },
+    {
+      "url": "https://www.mammut.com/us/en/products/1010-33030-2290/eiger-free-pro-hs-hooded-jacket-men",
+      "title": "Eiger Free Pro HS Hooded Jacket Men | Mammut",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRe5It-N195Ooi0iuwvaDGyKOMDtaLOhohtVQ&s",
+      "source": "Mammut"
+    },
+    {
+      "url": "http://fashion.luxtarget.com/Accessories/20211027/28218.html",
+      "title": "DESCENTE迪桑特发布全新品牌宣传片，精准过人点燃冬日热情 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7ahjdqiXwnOx3qsOIZnN9rdlEj5macNZysA&s",
+      "source": "尚品- TARGET致品网"
+    },
+    {
+      "url": "https://nordblanc.com/en-ro/products/men-s-yellow-ski-jacket-wildlife-zlo",
+      "title": "Men's ski jacket WILDLIFE yellow | NORDBLANC",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMOxXwXloedXd5pOmaDEBpd9hhXFtbjvzclw&s",
+      "source": "Nordblanc"
+    },
+    {
+      "url": "https://snowbigdeal.com/tobe-velox-mono-suit-2018.html",
+      "title": "TOBE Velox Snowbike-Specific Mono Suit",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-KrzzjMoy69S_cGtzR3bZbzxjIjWvNGQv_w&s",
+      "source": "SnowBigDeal"
+    },
+    {
+      "url": "https://jp.burton.com/en-jp/products/mens-burton-ak-cyclic-gore-tex-2l-pants-100001b-o",
+      "title": "Men's Burton [ak]® Cyclic GORE‑TEX 2L Pants 2026",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNRIARvED5-JtAqozOKq3hIAewCCVDi9udKw&s",
+      "source": "BURTON"
+    },
+    {
+      "url": "https://www.montecwear.com/oracle-ski-outfit-men-burned-orange-black",
+      "title": "Montec Oracle/Dozer Ski Outfit Men Burned Orange/Black ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuQuNiClz1ftX25wO4kYXNUNjiwqwJE-jm8Q&s",
+      "source": "Montec"
+    },
+    {
+      "url": "https://nowre.com/fashion/624446/xuejieqiangqiangxieshoudisangteguanxuanchenweitingweipinpaidaiyanren/",
+      "title": "雪界强强携手，迪桑特官宣陈伟霆为品牌代言人– NOWRE现客",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9THhnh6SLi8GM7sHnNJv28kDCcUPDWFc5FQ&s",
+      "source": "NOWRE"
+    },
+    {
+      "url": "https://nanend.com/products/black-warrior-reflective-trim-hard-shell-ski-suit-set-unisex",
+      "title": "Black Warrior Reflective Hard Shell Ski Suit Set – Unisex ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDFmSUjFJ4Ob0g_3PfTV35drnuSAc9h7BsrQ&s",
+      "source": "nanend"
+    },
+    {
+      "url": "https://www.thenorthface.com/en-us/p/shop-all/icons/himalayan-suit-829908/mens-himalayan-suit-NF0A8BH9",
+      "title": "Men's Himalayan Suit | The North Face",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZEa3nNtWCfGwOifFp-f-1uWNbHwtlZAwfJw&s",
+      "source": "The North Face"
+    },
+    {
+      "url": "https://snowbigdeal.com/tobe-novo-mono-suit-v2.html",
+      "title": "SnowBigDeal | Tobe Novo Mono Suit V2",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOWUEQbcWtEj64kIygTYm2e1LBvQ9J_EPs7g&s",
+      "source": "SnowBigDeal"
+    },
+    {
+      "url": "https://www.mammut.com/us/en/products/1010-33010-2290/eiger-free-advanced-hs-hooded-jacket-men",
+      "title": "Eiger Free Advanced HS Hooded Jacket Men | Mammut",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6g-NffqiwHztG6nK4yigGUJbvdMjHfnIyKg&s",
+      "source": "Mammut"
+    },
+    {
+      "url": "https://www.rossignol.com/us-en/mens-proclivity-athlete-ski-bib-RLOMP26200.html",
+      "title": "MEN'S PROCLIVITY ATHLETE SKI BIB | Outlet | Rossignol",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSycIGRdNku42MEmYUxhBiVXMEPQc73tVDzvA&s",
+      "source": "Rossignol"
+    },
+    {
+      "url": "https://www.norrona.com/us/en/product/lofoten/lofoten-gore-tex-jacket-women-1025-24?color=1004&o=",
+      "title": "Norrøna lofoten Gore-Tex Jacket for Women | Norrøna®",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKnS7CNWzgI5Poyudmnf4VvHCgSuUYVt_z1A&s",
+      "source": "Norrona"
+    },
+    {
+      "url": "https://www.facebook.com/WilliamChanFanClubTH/videos/หล่อมาก-williamchan-เฉินเหว่ยถิง-陈伟霆/1615107350393720/",
+      "title": "หล่อมาก #WilliamChan #เฉินเหว่ยถิง #陈伟霆 | เฉินเหว่ยถิงแฟนคลับ",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIUqIGsrwSrMayn2-CWudRPaPDoc6vebFe0A&s",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://aetherapparel.com/products/altitude-snow-shell-autumn-orange",
+      "title": "Altitude Snow Shell 2.0 - Autumn Orange",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3fjsAweRkMXx-lzkHssNOgXD6I35QJAIJgw&s",
+      "source": "AETHER Apparel"
+    },
+    {
+      "url": "https://jp.burton.com/en-jp/products/womens-burton-ak-tuvak-gore-tex-c-knit-3l-pants-2408910-o",
+      "title": "Women's [ak]® Tuvak GORE-TEX C-KNIT 3L Pants 2025",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsX7WCoGRpIY5Z5GdYXbWiDcohmK5yvk2cPA&s",
+      "source": "BURTON"
+    },
+    {
+      "url": "https://www.montecwear.com/doom-ski-jacket-men-burned-orange-black",
+      "title": "Montec Doom Ski Jacket Men Burned Orange/Black | Montecwear.com",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPPj7Cnzy-0cutgOfPHpYwRBg0d5xtwlJgsg&s",
+      "source": "Montec"
+    },
+    {
+      "url": "https://whitespacesnow.com/products/2l-insulated-cargo-jacket-golden-yellow-rock-ridge-phantom",
+      "title": "2L Insulated Cargo Jacket - Golden Yellow / Rock Ridge ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOUYj6wHxXl7tFPI5SfU1XVdZ1liCJtmn6qw&s",
+      "source": "whitespace"
+    },
+    {
+      "url": "https://eu.thirtytwo.com/products/mens-deep-creek-parka-orange-jkm-dcp-og",
+      "title": "Deep Creek Parka Non-Insulated Jacket Orange | thirtytwo EU",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSieXBoxAL3cSlM2FKAjgN9Ko3Ld6AL1mWpxg&s",
+      "source": "thirtytwo EU"
+    },
+    {
+      "url": "https://www.swedemount.com/en/article/lofoten-3l-shell-jacket-ii/A149612_2161A216/",
+      "title": "Lofoten 3L Shell Jacket II | Jackets | Men | Swedemount",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPczjRNpyR_JDXrOTLGx8rgG8wAWGLj47BgQ&s",
+      "source": "Swedemount"
+    },
+    {
+      "url": "https://www.revolutionrace.com/men/jackets/ski-jackets/atlas-3l-ski-jacket-men",
+      "title": "Atlas 3L Ski Jacket Men Hawaiian Sunset/Black | RevolutionRace",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5lpDjWWWtLdFLGJoo0Pg5wtQXyodnkNNt3w&s",
+      "source": "Revolution Race"
+    },
+    {
+      "url": "https://www.skiwebshop.com/spyder-field-ski-jacket-men-twisted-orange-green-orange-spyd38sa075338xx-two",
+      "title": "Spyder, Field ski jacket men Twisted Orange green, orange ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzDgKJ_n4OOt0rsW8cMGioHXNbVty33N2Nag&s",
+      "source": "SkiWebShop.com"
+    },
+    {
+      "url": "https://www.skimag.com/gear/ski-apparel/jackets/the-perfect-resort-backcountry-crossover-kit-has-finally-arrived/",
+      "title": "The Perfect Resort-Backcountry Crossover Kit Has Finally Arrived",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRlMPN2R-4xcn5Fq0AZhhBu2k_mGq2HqnQTw&s",
+      "source": "www.skimag.com"
+    },
+    {
+      "url": "https://rab.equipment/us/expedition-8000-suit",
+      "title": "Expedition 8000 Suit | Rab® US",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSoMMBecYLK-pM-wpWo4dTP4dMQ_rvxmoRaw&s",
+      "source": "Rab"
+    },
+    {
+      "url": "https://www.snowshred.com/products/mens-mountain-breaker-anorak-snowboard-jacket-with-swag-cargo-snow-pants",
+      "title": "Men's Mountain Breaker Anorak Snowboard Jacket with Swag ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9Z4uzG-bv_12QyIQzAPSFaph4Fs6_d6_-ng&s",
+      "source": "Snowshred"
+    },
+    {
+      "url": "https://us.orage.com/collections/men",
+      "title": "Men's Ski Clothes – Orage outerwear",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-P3OZxYqlxiqKTk2fZWMm4bqysxxtlmg5Pw&s",
+      "source": "Orage"
+    },
+    {
+      "url": "https://sleddermag.com/gear/tobe-macer-jacket-review/",
+      "title": "TOBE Macer Jacket Review | Mountain Sledder",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQv4IBIljxqHdvzPyde-Wih5HV85M0GVr_bAQ&s",
+      "source": "Mountain Sledder"
+    },
+    {
+      "url": "https://exile.space/collections/welem",
+      "title": "WELEM | Design & Quality | EXILE SPACE",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqiP1tK3sm9XH0-qGN0V0udO_E11gLl701xw&s",
+      "source": "Exile Space"
+    },
+    {
+      "url": "https://saloongarment.en.made-in-china.com/product/xtbYjcryaahL/China-One-Pieces-Ski-Suits-Waterproof-Winter-One-Pieces-Snowsuits-Coveralls-for-Snow-Sports.html",
+      "title": "One Pieces Ski Suits Waterproof Winter One Pieces Snowsuits ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTV_b4dXN9G_uumKN0Y8XjvWxw8BGe-KSoxcw&s",
+      "source": "Jiangxi Saloong Garment Co., Ltd"
+    },
+    {
+      "url": "https://www.dainese.com/ca/en/mens-etra-aerosense-dry-core-ready-ski-jacket-204740007482Q.html",
+      "title": "MEN'S ETRA AEROSENSE-DRY CORE READY SKI JACKET | ORIOLE ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQI963HGoDKrzTfl3puEKRRy6-wsStHhYuc9A&s",
+      "source": "Dainese"
+    },
+    {
+      "url": "https://www.blessthisstuff.com/stuff/wear/coats-jackets/peak-performance-vertical-pro-jacket/",
+      "title": "Peak Performance Vertical Pro Jacket",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQzVbuvq6d-wvhF_8WWHHGvAaKcfdVsmmCUQ&s",
+      "source": "BlessThisStuff"
+    },
+    {
+      "url": "https://www.sohu.com/a/618344234_121392045",
+      "title": "彭于晏为迪桑特品牌代言人，精准把控共抵雪颠_搜狐网",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2fa9JSJSxmTa9tdTcvGmr40gJcuze5c_r6Q&s",
+      "source": "搜狐"
+    },
+    {
+      "url": "https://campingrocks.com/men-ski-jacket-picture-organic-picture-object-dark-blue-2024",
+      "title": "Picture Organic Picture Object Men's Insulated Ski Jacket ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-IoMZe6Mju1OYLVzuLlRWMEOqfwGlCYSuyg&s",
+      "source": "CampingRocks"
+    },
+    {
+      "url": "https://www.skiwebshop.com/deluni-challenger-3-ski-jacket-men-orange-aa10del010b",
+      "title": "Deluni, Challenger 3 ski jacket men orange | SkiWebShop",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmc30CGqqTpQbHamAqA-nlfK7odFj_NH1o_g&s",
+      "source": "SkiWebShop.com"
+    },
+    {
+      "url": "https://www.skiheavenly.com/",
+      "title": "Tahoe Skiing & Snowboarding | Heavenly Ski Resort",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2a8M4RjgDRDOmdHdrW5CH4OdUm5UMpCb3Vg&s",
+      "source": "www.skiheavenly.com"
+    },
+    {
+      "url": "https://www.backcountry.com/backcountry-cottonwoods-lt-xpore-3l-bibs-mens",
+      "title": "Backcountry BGA Cottonwoods LT Xpore 3L Bibs - Men's - Clothing",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSr7YHQ0N1uhlFrC0dXGbIQwuI2vvvXOooAcw&s",
+      "source": "Backcountry"
+    },
+    {
+      "url": "https://www.snowfits.com/products/nis-3l-pastel-colorblock-ski-jacket-unisex",
+      "title": "NIS 3L Pastel Colorblock Ski Jacket - Unisex – SnowFits",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSB-1bwrnn0QJQS5AreegT3-_4ZYDREjNUOsw&s",
+      "source": "SnowFits"
+    },
+    {
+      "url": "https://www.christysports.com/product/spyder-field-jacket-mens/499989813150.html",
+      "title": "Spyder Field Jacket Mens | Christy Sports",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIgx1FQdCq3iytuQYrcIoFQ--klDXRNF7nzg&s",
+      "source": "Christy Sports"
+    },
+    {
+      "url": "https://orage.com/products/snow-pro-backpack-32l-db-x-orage-magma-p50941-r121",
+      "title": "Snow Pro Backpack Db x Orage Magma Capsule – Orage outerwear",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqKGVkIo5drZiIBvj7a9v4MHiM1BYEHe-cAg&s",
+      "source": "Orage"
+    },
+    {
+      "url": "https://www.bergfreunde.eu/mammut-eiger-free-pro-hs-bib-pants-ski-touring-trousers/",
+      "title": "Mammut Eiger Free Pro HS Bib Pants - Ski touring trousers ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4eyBDfgtFCr2OMPPRQpK_V3vmVrrPN0H3_Q&s",
+      "source": "Bergfreunde"
+    },
+    {
+      "url": "https://us.oosc-clothing.com/products/yeh-man-mens-ski-snowboard-bib-pant-orange",
+      "title": "Yeh Man Men's Ski & Snowboard Bib Pant - Orange – OOSC ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaN_V_kKdZa3NZu8A45Dl5q35KsFJBienM7g&s",
+      "source": "OOSC Clothing"
+    },
+    {
+      "url": "https://www.snowverb.com/products/mens-snowverb-alpine-ranger-colorblock-anorak-snowboard-jacket",
+      "title": "Mens Snowverb Alpine Ranger Colorblock Anorak Reflective ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRONbtz0TQq7XXrMAL5faloLi1t45-zfnxIXw&s",
+      "source": "Snowverb"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "recorded_at": "2026-11-30T23:16:47",
+    "query_sha256": "e97435bd78c13d6b7f83d3d87309d832b4a2dd3ed07f500f5ce49597b3d3499e",
+    "source_path": "fixtures\\eval_blind\\digitaling_public_ads\\images\\digitaling_01.jpg",
+    "exact_matches": 0,
+    "visual_matches": 59,
+    "latency_s": 6.679
+  }
+}

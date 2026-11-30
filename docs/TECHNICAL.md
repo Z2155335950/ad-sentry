@@ -45,6 +45,14 @@ Laplacian 清晰度优先）→ `ocr`（逐帧）。
 - **版权图像**：默认 `IMAGE_SEARCH_PROVIDER=local_library`，用本地 pHash 图库
   （`fixtures/library/index.json`）匹配，图库来源 → P0，未知来源 → P1，仅相似 → P2；
   证据含本地快照或来源 URL、标题、匹配类型、帧时间戳。切 `google` 时走 Vision `WEB_DETECTION`。
+- **SerpAPI Google Lens（样例回放）**：`IMAGE_SEARCH_PROVIDER=serpapi`，
+  `pipeline` 上传本地图拿 `image_id` 后查 `type=all`；`exact_matches` 映射 full，
+  `visual_matches` / `products` 映射 similar（P2，不伪造 P0/P1）。默认
+  `SERPAPI_CACHE_ONLY=true`，只读 `fixtures/cache/serpapi/<图片 sha256>.json`，
+  未录制返回 unavailable；录制用 `python scripts/record_serpapi_sample.py <图片> --live`
+  （每张 1 次额度），`--check` 只查剩余额度。上传图自动压到 ≤500KB、最长边 1024。
+  首条样例：digitaling_01 整图，0 exact / 59 visual → 归一化 51 条来源，6.68s，
+  回放不联网；元素级裁剪图需单独录制或用 `SERPAPI_CACHE_ONLY=false`。
 - **BGM**：头 / 中 / 尾各 10s 窗口送 ACRCloud；识别到曲目 → P2「请核对授权」；全窗口无匹配 →
   P2「未知音乐」；未配置凭证时不产出。
 - **人脸提示**：默认 `CELEBRITY_PROVIDER=local`，OpenCV 检测人脸 → P2「画面出现人脸，

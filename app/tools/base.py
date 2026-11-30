@@ -132,6 +132,11 @@ def _configured(tool: str) -> bool:
     if is_local_provider(tool):
         return True
     if tool in ("image_search", "logo"):
+        if tool == "image_search" and (
+            settings.image_search_provider or ""
+        ).lower() == "serpapi":
+            # cache_only 即使没有 key 也算“可用”：只回放录制样例，不联网
+            return bool(settings.serpapi_api_key) or bool(settings.serpapi_cache_only)
         return bool(settings.google_vision_api_key or settings.google_application_credentials)
     if tool == "music":
         return bool(

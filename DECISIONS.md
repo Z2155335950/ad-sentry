@@ -2,6 +2,22 @@
 
 按时间倒序，「决策 / 原因 / 影响」。与 PROMPT.md 冲突时以 PROMPT 为准。
 
+## D059 SerpAPI Google Lens 采用「录制一次、默认回放」，额度只花在录制
+
+- 决策：新增 `app/tools/serpapi.py` 与 `scripts/record_serpapi_sample.py`；
+  `IMAGE_SEARCH_PROVIDER=serpapi` 时走 Google Lens（上传本地图拿 `image_id` → `type=all` 搜索）。
+  默认 `SERPAPI_CACHE_ONLY=true`：只读 `fixtures/cache/serpapi/<sha256>.json`，没有录制结果
+  返回 `unavailable`，绝不静默联网；录制必须显式 `--live`（每张 1 次额度）。上传图统一
+  压到 ≤500KB、最长边 1024；`exact_matches` → full，`visual_matches`/`products` → similar。
+  元素级 `ToolCache` 键加入 provider + 裁剪图 sha256，避免切换 provider 读到旧缓存。
+- 原因：免费额度 250 次/月，开发和演示不能反复消耗；录制一次可无限回放，离线评测与现场
+  演示可复现。Google Lens 的 visual match 只是「看起来像」，按 similar 定级为 P2，不能
+  伪造 P0/P1。
+- 影响：首条样例 `digitaling_01.jpg` 消耗 1 次（剩余 249）：59 条 visual、0 exact，归一化
+  51 条来源（social/news 等），6.68s；整图回放已验证不联网。元素级裁剪图未录制时返回
+  unavailable；要真实查询需 `SERPAPI_CACHE_ONLY=false`。未做 10–20 张盲测，检索覆盖率
+  评分暂不提高。
+
 ## D058 拆分补两条「提案 + 归类」逻辑：HOG 行人提案、CLIP 类型纠正
 
 - 决策：把 GitHub 元素拆分程序的通用做法（类别无关候选 → 语义归类）落进

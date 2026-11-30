@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "samples": [
+    {
+      "sha256": "e97435bd78c13d6b7f83d3d87309d832b4a2dd3ed07f500f5ce49597b3d3499e",
+      "image": "fixtures/eval_blind/digitaling_public_ads/images/digitaling_01.jpg",
+      "recorded_at": "2026-11-30T23:16:47",
+      "matches": 51,
+      "exact_matches": 0,
+      "visual_matches": 59
+    }
+  ]
+}

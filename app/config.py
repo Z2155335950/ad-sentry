@@ -97,9 +97,15 @@ class Settings(BaseSettings):
     tools_mode: str = "mock"
     # 本地平替：不依赖外部凭证/网络；auto/live 时优先走本地实现
     celebrity_provider: str = "local"  # local | aws | off
-    image_search_provider: str = "local_library"  # local_library | google | off
+    image_search_provider: str = "local_library"  # local_library | google | serpapi | off
     local_library_index: Path = Path("./fixtures/library/index.json")
     local_library_max_distance: int = 8
+    # SerpAPI Google Lens：上传本地图 → image_id → 搜索。额度保护：默认只回放已录制样例，
+    # 只有 SERPAPI_CACHE_ONLY=false 或录制脚本显式 --live 才会真正调用（每次 1 次额度）。
+    serpapi_api_key: str = ""
+    serpapi_cache_dir: Path = Path("./fixtures/cache/serpapi")
+    serpapi_cache_only: bool = True
+    serpapi_hl: str = "zh-cn"
     tool_image_frames: int = 6
     tool_celebrity_frames: int = 3
     tool_music_windows: int = 3

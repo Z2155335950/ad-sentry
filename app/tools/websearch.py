@@ -1,8 +1,9 @@
-"""版权图像：Google Vision WEB_DETECTION 反向图搜（PROMPT §8.1）。
+"""版权图像：Google Vision WEB_DETECTION / SerpAPI Google Lens 反向图搜（PROMPT §8.1）。
 
 mock 按「素材 sha256 + 分镜索引」读 `fixtures/cache/image_search.json`；
-live 需要 `GOOGLE_VISION_API_KEY` 或服务账号 JSON（后者需安装 google-auth）；
-local 走本地 pHash 演示图库（`app.tools.imagelib`），不联网。
+live 按 `IMAGE_SEARCH_PROVIDER` 分派：`google` 走 Vision，`serpapi` 走 Google Lens；
+`local_library` 走本地 pHash 演示图库（`app.tools.imagelib`），不联网。
+SerpAPI 默认 cache_only，只回放录制样例，未录制时返回 unavailable，不消耗额度。
 未配置时返回 unavailable，由融合层决定是否改用内部 pHash 查重。
 """
 
@@ -199,8 +200,27 @@ def _live_search(image_path: Path) -> dict:
 
 
 def live_search(image_path: str | Path) -> dict:
-    """元素级反查入口：对任意裁剪图做一次 WEB_DETECTION，不读整帧 mock。"""
+    """元素级反查入口：按 IMAGE_SEARCH_PROVIDER 分派 Vision / SerpAPI。
+
+    SerpAPI 默认 cache_only：只回放录制样例，未录制时抛 ToolUnavailable，
+    不会悄悄消耗额度；关闭 SERPAPI_CACHE_ONLY 才真正上传搜索。
+    """
+    provider = (settings.image_search_provider or "").lower()
+    if provider == "serpapi":
+        from app.tools import serpapi
+
+        return serpapi.search_cached(
+            Path(image_path), allow_live=not settings.serpapi_cache_only
+        )
     return _live_search(Path(image_path))
+
+
+def search_cost_usd() -> float:
+    if (settings.image_search_provider or "").lower() == "serpapi":
+        from app.tools import serpapi
+
+        return serpapi.COST_PER_SEARCH_USD
+    return COST_PER_IMAGE_USD
 
 
 def vision_auth() -> tuple[str, dict]:
@@ -239,13 +259,16 @@ def search_image(
             return base.demo_entry("image_search", asset_sha256, scene_index)
         if mode == "mock":
             return base.mock_entry("image_search", asset_sha256, scene_index)
-        return _live_search(path)
+        return live_search(path)
 
     return runtime.call(
         tool="image_search",
-        input_hash=f"{asset_sha256}:{scene_index}:{timestamp:.2f}",
+        input_hash=(
+            f"{(settings.image_search_provider or '').lower()}:"
+            f"{asset_sha256}:{scene_index}:{timestamp:.2f}"
+        ),
         fn=run,
-        cost_usd=0.0 if mode == "local" else COST_PER_IMAGE_USD,
+        cost_usd=0.0 if mode == "local" else search_cost_usd(),
         mode=mode,
         timeout=settings.timeout_image_search + 2,
     )

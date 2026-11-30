@@ -124,6 +124,8 @@ python -m uvicorn app.main:app --reload --port 8000
 
 没有外部凭证时，可以先跑 `make eval-live-offline` 验证本地图库、本地人脸、OCR、商标词与政策链路；有凭证后再跑 `make eval-live` 验证真实外部工具。
 
+想验证真实图搜但不消耗额度：把 `SERPAPI_API_KEY` 写进 `.env`，运行 `python scripts/record_serpapi_sample.py fixtures/eval_blind/digitaling_public_ads/images/digitaling_01.jpg --live` 录制一次（1 次额度），之后设 `IMAGE_SEARCH_PROVIDER=serpapi` 即只回放该样例；`--check` 可查剩余额度。
+
 想单独验证元素拆分的边界/粒度，运行 `make eval-blind`：生成 12 条合成广告种子集，输出前景召回/精确与延迟报告 `eval_blind_report.md`。`make eval-blind-real` 会再跑 8 条 real-photo 合成图（运动鞋/精华/人像/海报），输出 `eval_blind_real_report.md`。这两组都不是客户广告；真实广告按 [fixtures/eval_blind/README.md](fixtures/eval_blind/README.md) 的格式追加 manifest 后重跑。
 
 客户广告图的流程：把 10–20 张图放进 `fixtures/eval_blind/customer/images/` → `make customer-import` 生成预标注和 manifest → 人工确认 `customer_manifest.jsonl` 里的 `elements` → `make eval-blind-customer`。客户素材默认被 `.gitignore` 忽略。公开平台抓来的他人广告不放这里：它们在 `fixtures/eval_blind/digitaling_public_ads/` 作代理集，人工标注后运行 `make eval-blind-digitaling`。
@@ -169,7 +171,7 @@ app 与 worker 拆成两个容器，共用 `./data` 目录。目前只支持单�
 - **元信息线索只作辅助**：EXIF / XMP / PNG 文本可被编辑、清空或继承自模板，命中图库/版权或 AI 关键词只给 P2 供人工核对，不单独定高风险；目前只解析图片，视频容器标签尚未纳入。
 - **元素级本地检索只匹配图库条目**：默认 `local_library` 只有 `lib_001`；真实外部图需切 `IMAGE_SEARCH_PROVIDER=google` 并用凭证验证，mock 模式没有元素级 fixture，不会伪造命中。
 - **默认真实链路是本地平替**：`CELEBRITY_PROVIDER=local` 只检测“有人脸”，不识别身份；`IMAGE_SEARCH_PROVIDER=local_library` 只匹配 `fixtures/library/index.json` 里登记过的图，不是全网反查。`TOOLS_MODE=mock` 仍用于 fixture replay。
-- **Google Vision / AWS Rekognition 仍未用真实凭证验证**：需要时把 provider 切回 `google` / `aws`，并按 `make eval-live` 跑真实对照。
+- **Google Vision / AWS Rekognition 仍未用真实凭证验证**：需要时把 provider 切回 `google` / `aws`，并按 `make eval-live` 跑真实对照。SerpAPI Google Lens 已接通但只录了一条样例：默认 `SERPAPI_CACHE_ONLY=true` 只回放 `fixtures/cache/serpapi/` 里的录制结果，未录制返回不可用、不消耗额度；录制用 `python scripts/record_serpapi_sample.py <图片> --live`（每张 1 次额度，`--check` 只查余额），当前样例 `digitaling_01` 为 0 exact / 59 visual → 51 条来源、P2，元素级裁剪图需单独录制。
 - **本地图库需要你提供图片与来源**：把原图放进 `fixtures/library/images/`，在 `fixtures/library/index.json` 写标题/来源页/许可/类型，再运行 `python scripts/make_local_library.py` 重算指纹。
 - **离线评测是 fixture replay**：`make eval` 只验证管线接线，报告不代表模型能力；真实评测用 `make eval-live`。默认 local provider 可离线跑；provider 切到 `google` / `aws` 且缺凭证时输出 BLOCKED，而不是伪造指标。
 - **fixture 评测集 20 条**（6 条植入 + 14 条干净），达到 `PROMPT` 的 P0 下限，但仍低于 §15 的 40–60 条目标；它只验证管线接线，不代表模型能力，真实质量看 live 评测。

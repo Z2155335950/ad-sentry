@@ -47,11 +47,10 @@ from app.models import (
 )
 from app.pipeline import element_risk, extract, ffmpeg, logo_clip, logo_text, matting
 from app.tools import celebrity, imagelib, trademark, websearch
-from app.tools.base import ToolRuntime
+from app.tools.base import ToolRuntime, file_sha256
 
 logger = logging.getLogger(__name__)
 
-ELEMENT_SEARCH_COST_USD = 0.0015
 Component = tuple[tuple[float, float, float, float], Any, int]
 SIMILARITY_BY_MATCH = {
     "full": 0.95,
@@ -1920,6 +1919,10 @@ def element_search_mode() -> str:
     provider = (settings.image_search_provider or "").lower()
     if provider == "local_library":
         return "local"
+    if provider == "serpapi":
+        # cache_only 时没有 key 也能回放样例；未录制的裁剪图会在调用时返回 unavailable
+        configured = bool(settings.serpapi_api_key or settings.serpapi_cache_only)
+        return "live" if configured else "unavailable"
     if provider == "google":
         configured = bool(
             settings.google_vision_api_key or settings.google_application_credentials
@@ -1933,6 +1936,10 @@ def search_mode_hint() -> str:
     if mode == "local":
         return "本地 pHash 图库（不联网）"
     if mode == "live":
+        if (settings.image_search_provider or "").lower() == "serpapi":
+            if settings.serpapi_cache_only:
+                return "SerpAPI Google Lens（样例回放，不消耗额度）"
+            return "SerpAPI Google Lens 实时反查"
         return "Google Vision 元素级反查"
     if mode == "off":
         return "元素检索已关闭"
@@ -2031,9 +2038,12 @@ def search_element(
 
     result = runtime.call(
         tool="element_search",
-        input_hash=f"{element.asset_id}:{element.id}:{element.bbox}",
+        input_hash=(
+            f"{(settings.image_search_provider or '').lower()}:"
+            f"{file_sha256(path)}:{element.id}"
+        ),
         fn=run,
-        cost_usd=0.0 if mode == "local" else ELEMENT_SEARCH_COST_USD,
+        cost_usd=0.0 if mode == "local" else websearch.search_cost_usd(),
         mode=mode,
         timeout=settings.timeout_image_search + 2,
     )
