@@ -25,6 +25,9 @@ from app.models import (
     AssetLicense,
     Campaign,
     Detection,
+    Element,
+    ElementMatch,
+    ElementOutline,
     Evidence,
     FeishuEvent,
     Finding,
@@ -101,6 +104,7 @@ def cleanup_expired(
         "assets": 0,
         "files": 0,
         "extracted_dirs": 0,
+        "element_dirs": 0,
         "license_files": 0,
         "sha256": [],
     }
@@ -138,6 +142,23 @@ def cleanup_expired(
                 )
             session.execute(delete(Finding).where(Finding.asset_id == asset.id))
             session.execute(delete(Detection).where(Detection.asset_id == asset.id))
+            element_ids = [
+                element.id
+                for element in session.exec(
+                    select(Element).where(Element.asset_id == asset.id)
+                ).all()
+                if element.id is not None
+            ]
+            if element_ids:
+                session.execute(
+                    delete(ElementOutline).where(
+                        ElementOutline.element_id.in_(element_ids)
+                    )
+                )
+                session.execute(
+                    delete(ElementMatch).where(ElementMatch.element_id.in_(element_ids))
+                )
+            session.execute(delete(Element).where(Element.asset_id == asset.id))
             if job_ids:
                 session.execute(delete(ToolCall).where(ToolCall.job_id.in_(job_ids)))
                 session.execute(
@@ -155,6 +176,8 @@ def cleanup_expired(
                 removed["files"] += 1
             if _remove_tree(data_root / "extracted" / sha256, data_root):
                 removed["extracted_dirs"] += 1
+            if _remove_tree(data_root / "elements" / sha256, data_root):
+                removed["element_dirs"] += 1
             removed["assets"] += 1
             removed["sha256"].append(sha256)
 

@@ -5,11 +5,12 @@
 ## 流水线总览
 
 ```
-素材 → 抽取层（probe / asr / scene / frames / ocr）
+素材 → 抽取层（probe / metadata / asr / scene / frames / ocr）
      → 工具层（反向图搜 / 名人 / BGM / logo / 商标 / 政策）
      → Verifier（低置信二次复核）
+     → 元素拆分（产品 / 背景 / 人物 / logo / 水印 / 装饰）→ 逐元素反查
      → 授权台账校准（过期 / 超范围 → 升级等级）
-     → Finding + Evidence → 飞书卡片 / 复核页
+     → Finding + Evidence → 飞书卡片 / 复核页 / 元素页
 ```
 
 主干是确定性 DAG，LLM 不参与工具选择；唯一由 LLM 参与的是可选的授权书字段抽取。
@@ -29,7 +30,13 @@ Laplacian 清晰度优先）→ `ocr`（逐帧）。
 - **ASR**：faster-whisper `small` / `int8` / CPU。首次运行会下载权重到 `ASR_MODEL_DIR`
   （默认 `./data/models`），模型端点默认 `https://hf-mirror.com`，可改 `HF_ENDPOINT`。
 - **帧预算**：`MAX_FRAMES=12`；场景阈值 `SCENE_THRESHOLD=27`、`SCENE_MIN_LEN=15`。
-- 抽取层不产生 Finding；`EXTRACT_ENABLED=false` 可跳过抽取（骨架验收与单测使用）。
+- **元信息**：`pipeline/metadata.py` 用 Pillow 读取 EXIF（相机 / 软件 / 作者 / 版权 /
+  UserComment 等）、XMP（dc:rights、dc:creator、xmp:CreatorTool、xmpRights）、PNG 文本块与
+  JPEG 注释，解析在本机完成、不外传。结果写入 `extraction.json.metadata`；图库 / 版权声明与
+  AI 生成关键词生成 P2 中风险信号（`metadata:copyright` / `metadata:ai`），相机型号等只作展示
+  线索。复核页显示「元信息线索」卡片，元素页显示摘要，CSV 增加「元信息线索」列。
+- 抽取层本身不产生 Finding（元信息线索由 queue 在抽取后单独转成 P2 信号）；
+  `EXTRACT_ENABLED=false` 可跳过抽取（骨架验收与单测使用）。
 
 ## 工具层
 
@@ -49,6 +56,87 @@ Laplacian 清晰度优先）→ `ocr`（逐帧）。
   键控；`TOOLS_MODE=auto` 在 provider 为 local 时走本地实现，否则凭证齐全时走 live。
   本地图库/人脸 demo 见 `make local-demo`，演示素材见
   [fixtures/README.md](../fixtures/README.md)。
+
+## 元素拆分与逐元素反查
+
+`pipeline/elements.py` 在工具层之后运行，把单帧拆成独立元素并逐个反查：
+
+- **拆分**：多 seed GrabCut（人脸 / logo 信号作确定前景，边框作确定背景；OCR 文字不参与种子）
+  粗分前景，失败时回退居中矩形；前景 mask 做连通域，最大非人脸组件作为产品主体，其余显著组件
+  分配为装饰 / 其他元素；GrabCut 失败时用 Otsu + 距离变换 + 分水岭兜底；inpaint 背景；
+  本地 Haar 人脸 / 全身级联补人物；工具层 logo 信号的 bbox 转成 logo 元素；OCR 行按水印
+  关键词或商标词表分成水印 / logo / 文字。结果写 `Element`，裁剪图落 `data/elements/<sha256>/`。
+- **HOG 行人提案**：`element_person_hog`（默认开启）在人物候选之外跑 OpenCV HOG 行人检测
+  （无模型、离线）。门控：SVM 权重 ≥`ELEMENT_PERSON_HOG_MIN_WEIGHT`（0.5）、框内至少
+  50% 落在前景 mask、与已有人物框 IoU ≤0.3，单帧最多 4 个。17 条代理集：person 命中
+  5→9（共 15）、整体 50%/47%→54%/47%，单图约 +0.5 个误检框、+0.06s；默认档 logo 仍为
+  10/12（与规则基线一致）。关闭开关即回到纯连通域人物。
+- **CLIP 类型纠正（可选）**：`element_clip_kind_mode=candidates` 复用 logo 视觉模型，对
+  自动产出的产品/装饰/其他组件只在 {logo, product, decoration} 三个 prompt 里取最高分
+  （≥`ELEMENT_CLIP_KIND_THRESHOLD`=0.5），只改类型、不改框，`source` 追加 `:clip`。
+  17 条代理集：整体 54%/47%→56%/49%、logo 10→12 命中，p50 +约 0.3s；默认 off，
+  需先 `make fetch-logo-clip`。真值裁剪上的零样本准确率：product 85%、logo 78%、
+  decoration 67%、person 33%，所以 person 不交给 CLIP 归类。
+- **OCR 品牌锁定区**：`pipeline/logo_text.py` 用内置品牌别名（可用 `LOGO_BRAND_LEXICON` 扩展
+  JSON）判定品牌行：品牌 token 占正文 ≥`LOGO_TEXT_MIN_SHARE`（默认 0.25）且（占比 ≥50% 或
+  位于行首 / 行尾）；`@` 句柄与「代言人 / 官网 / 详情」等引流文案不升级。命中后从该行出发
+  吸收同带相邻 OCR 行（水平间距 ≤`LOGO_LOCKUP_GROW_RATIO`×行高），再向上扩 1 倍、向下 0.5 倍
+  行高，得到整块品牌锁定区。17 条代理集：logo 召回 0→43%（10/23，预测 12、精确 83%），
+  纯图形标仍需视觉模型（第二步 CLIP 候选复核）。
+- **可选 CLIP 视觉复核**：`pipeline/logo_clip.py` 默认 `LOGO_CLIP_MODE=off`。开启后对顶部 /
+  底部带的强梯度连通域候选（Sobel → 水平膨胀合并字块）用 CLIP 视觉编码器做开放词汇分类：
+  logo 概率 ≥`LOGO_CLIP_THRESHOLD`(0.6) 才升级；与已有元素 IoU>0.25 或包含度 ≥0.6 的候选跳过，
+  避免套内重复框。固定 prompt 嵌入随仓库（`app/resources/clip_logo_prompts.json`，约 80KB，
+  由 int8 文本编码器生成），运行时只加载 int8 视觉编码器（约 89MB，`make fetch-logo-clip`，
+  `--fp32` 可选），不需要 torch / open_clip / 外部凭证。17 条代理集：logo 召回 43%→48%
+  （10→11 命中，预测 15、精确 73%）、整体 50%/47%→51%/47%、p50 +约 0.1s；fp32 视觉模型
+  因与 int8 prompt 嵌入标定不一致，实测误报明显增多，默认用 int8。
+- **粒度与可复现**：人脸所在前景连通块整体判人物（不再落成装饰），身体框覆盖人脸时不再重复
+  输出人脸框；OCR 行按同列 / 字号 / 间距合并成文案块；大面积平坦的退化产品框优先用分水岭
+  紧凑区域兜底；`ELEMENT_GRABCUT_SEED` 固定 GrabCut 随机种子，同一张图结果可复现。
+- **自动边界**：GrabCut / 连通域 mask 取最大外轮廓，简化后写 `ElementOutline.points`（归一化
+  多边形），同时把 mask 写进 alpha 通道存 `*_cut.png`；alpha 做 Gaussian 软边，边缘不再硬锯齿。
+  产品、人物、装饰显示多边形轮廓与透明抠图；背景用前景反选 alpha。人工框选会以所画框为种子
+  再跑一次 GrabCut，自动贴边；logo / 水印 / 文字通常仍是矩形。
+- **可选 BiRefNet 抠图**：`pipeline/matting.py` 在 `ELEMENT_MATTER_MODE` 非 off 且模型文件
+  存在时启用（`make fetch-matter` 下载约 224MB 到 `data/models/`，不进仓库）。`cutout` 只把
+  前景概率乘进已发现元素的 alpha（bbox 不变、软边更贴）；`split` 直接用 BiRefNet 前景替换
+  GrabCut 粗分。ONNX 会话进程级复用、概率图按图片内容做 4 张 LRU（同图人工框选贴边命中缓存
+  <0.05s），worker 启动预热；模型缺失、加载/推理失败、前景占比异常一律回退 GrabCut。
+  实测（17 条代理集）：GrabCut 基线 p50 4.13s / p90 6.07s、召回/精确 40%/41%；split 模式
+  p50 8.78s / p90 12.40s、41%/40%。指标按 bbox IoU 计，抠图提升的是 mask 边缘而非 bbox，
+  因此默认 `off`，批量与 15s 验收保持原链路。
+- **逐元素检索**：对每个裁剪图单独调用 `IMAGE_SEARCH_PROVIDER`。`local_library` 用 pHash
+  匹配本地图库，汉明距离换算成相似度（`1 - distance / 64`）；`google` 走 Vision
+  `WEB_DETECTION`，按 full / partial / page / similar 映射相似度。命中写 `ElementMatch`，
+  含来源 URL、域名类型、匹配类型、相似度。mock 模式没有元素级 fixture，如实返回
+  `unavailable`，不伪造命中。
+- **人工修正**：`/assets/{id}/elements` 支持拖框新增、卡片内改类型 / 坐标 / 标签、删除；
+  勾选两个以上元素可合并（union bbox + GrabCut 贴边 + 重搜），卡片「拆分」可拖框从现有
+  元素拆出新元素；`source=manual` / `manual:merge` / `manual:split` 的元素不会被「重新拆分」
+  覆盖。删除与重新拆分都是两段确认，不依赖浏览器 `confirm` 弹窗。
+- **接口**：`GET /api/assets/{id}/elements`、`POST /api/assets/{id}/elements`、
+  `POST /api/assets/{id}/elements/merge`、`POST /api/assets/{id}/elements/rebuild`、
+  `POST /api/assets/{id}/elements/search`、`PATCH /api/elements/{id}`、
+  `DELETE /api/elements/{id}`、`POST /api/elements/{id}/split`、
+  `POST /api/elements/{id}/search`；裁剪图、透明抠图与所在帧分别走
+  `GET /api/elements/{id}/crop`、`GET /api/elements/{id}/cutout`、
+  `GET /api/elements/{id}/frame`。
+- **性能**：GrabCut 在 `ELEMENT_CUTOUT_MAX_SIDE=640` 上跑；复合图拆分实测 0.79s；
+  本地检索不联网。live 元素检索每个元素一次 Vision 调用，单图默认最多 12 个元素，
+  成本仍在单素材预算内。
+- **风险评级**：`pipeline/element_risk.py` 把图搜命中、关联 Finding、水印文本与授权台账
+  合成 `{level, reasons, chains, sources, action}`。图库 full/partial ≥0.80、非图库
+  full/partial ≥0.85 → 高；图库 page 或相似度 ≥0.60、非图库 page/similar ≥0.60 → 中；
+  其余 → 低。高/中必须至少一条可点来源 URL，否则降为“待确认”。授权过期/超范围升一级，
+  有效授权只加证据不降级。类型链路按元素 kind 限制（logo Finding 只作用于 logo 元素，
+  人物只作用于 person），避免整图 Finding 扩散到所有元素。资产级汇总给出计数、独立来源数、
+  Top 风险元素，并取元素最高级。
+- **CSV**：`GET /api/assets/{id}/export.csv` 输出文件名、风险等级、可疑元素、来源链接、
+  相似度、判定依据、元信息线索、bbox、元素ID；无来源时写“未找到公开来源”。
+- **限制**：拆分是启发式组合，不是语义分割；多对象能拆成独立连通域，但类别分配（产品/装饰/其他）
+  仍是规则，复杂合成图会漏拆或框偏，需要人工框选/合并/拆分。真实合成广告的 mask IoU 与召回
+  尚未盲测；本地图库只匹配已登记条目，现场未知图片必须切真实图搜。
 
 ## 词表、logo 与政策 RAG
 
@@ -79,6 +167,8 @@ Laplacian 清晰度优先）→ `ocr`（逐帧）。
   重算状态，并给授权类型覆盖到的风险类别补一条 `license` 证据。授权过期 / 地域不符 /
   媒介不符 / 范围不符时把等级抬到 P1，**只升不降**。
 - **复核页**：`/review/{finding_id}?token=` 含「授权台账」面板。
+- **免责声明**：`base_instrument.html` 在顶栏下方渲染共享横幅，上传页 / 元素页 / 复核页
+  首屏均可见；文案由 `app/api/review.py::DISCLAIMER` 统一提供，页脚保留完整说明。
 
 ## 飞书接入
 
@@ -115,8 +205,23 @@ Laplacian 清晰度优先）→ `ocr`（逐帧）。
   `required_tools` / `source` / `license` / `truth_source`。`truth_source=fixture` 明示真值来自
   mock 场景；合成文字卡与本地图库缩放副本由 `scripts/make_live_eval_set.py` 生成，
   不参与 mock 缓存。
-- **P2 观察**：本地人脸只输出 P2 肖像提示，报告单独统计 P2 真值命中，不混入 P0/P1
-  召回 / 精确率；这样既能验证本地人脸链路，又不把提示信号当成风险结论。
+- **元素拆分盲测**：`fixtures/eval_blind/manifest.jsonl` + `app/eval/blind.py`，
+  本地 OCR + `split_frame`，同类型 + bbox IoU ≥ 0.3 一对一匹配；背景单独统计，
+  主指标看前景召回/精确。两组代理集：
+  - `make eval-blind`：12 条合成种子集，前景召回 100%、精确 76%，非文字前景 100%/100%，
+    p50 ~1.8s；
+  - `make eval-blind-real`：8 条 real-photo 合成布局（真实照片素材），前景 100%/69%，
+    非文字前景 100%/100%，p50 ~2.2s。
+  两组都**不是客户广告**；真实图按 `fixtures/eval_blind/README.md` 追加 manifest 后重跑。
+- **公开案例代理集**：`fixtures/eval_blind/digitaling_public_ads/` 20 张数英公开项目页广告图
+  （人物 / 电商 / 户外 / 静物 / 文字 + 1 张干净负例），`sources.json` 记录逐张来源；
+  图片、预标注与标注表默认 `.gitignore`。人工填完 `manifest.jsonl` 的 `elements` 后运行
+  `make eval-blind-digitaling`。它是他人品牌的公开广告，**不是客户授权素材**。
+- **客户图流程**：图片放 `fixtures/eval_blind/customer/images/` → `make customer-import`
+  生成 `customer_manifest.jsonl`（`elements` 留空）和预标注 → 人工填真值 →
+  `make eval-blind-customer`。客户素材默认被 `.gitignore` 忽略，避免未授权内容入库。
+- **GrabCut 速度**：`ELEMENT_GRABCUT_SIDE=512`、`ELEMENT_GRABCUT_ITERATIONS=2`；
+  无种子 2 次迭代、有种子 3 次。real-photo p90 从 6.66s 降到 2.52s，指标不变。
 - **匹配规则**：类别一致，且 ref 相同 / bbox IoU ≥ 0.3 / 时间重叠 ≥ 50% 之一。
 - **报告**：`make eval` 输出三组对照（无 Verifier / 完整 / 关闭 Planner），
   含召回、精确、干净集误报、调用次数、成本、p50/p90，以及 Wilson 区间与局限说明。

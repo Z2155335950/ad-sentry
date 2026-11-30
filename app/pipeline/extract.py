@@ -15,7 +15,7 @@ from pathlib import Path
 
 from app.config import settings
 from app.models import Asset, MediaType
-from app.pipeline import asr, ffmpeg, ocr, scene
+from app.pipeline import asr, ffmpeg, metadata, ocr, scene
 
 logger = logging.getLogger(__name__)
 
@@ -90,6 +90,7 @@ def _empty_result(asset: Asset) -> dict:
         },
         "media": {},
         "frames": [],
+        "metadata": {"status": "skipped"},
         "ocr": {"status": "skipped", "engine": None, "text": "", "line_count": 0},
         "asr": {"status": "skipped"},
         "warnings": [],
@@ -98,6 +99,10 @@ def _empty_result(asset: Asset) -> dict:
 
 def _extract_image(asset: Asset, result: dict, on_stage: StageCallback | None) -> None:
     src = Path(asset.path)
+    _notify(on_stage, "metadata")
+    result["metadata"] = metadata.extract_metadata(src)
+    if result["metadata"].get("status") == "error":
+        result["warnings"].append("metadata:error")
     _notify(on_stage, "ocr")
     ocr_result = ocr.ocr_image(src)
     frame = scene.Frame(
@@ -231,6 +236,10 @@ def summary(result: dict) -> dict:
         "frame_count": len(result.get("frames") or []),
         "ocr_status": (result.get("ocr") or {}).get("status"),
         "ocr_text_len": len((result.get("ocr") or {}).get("text") or ""),
+        "metadata_status": (result.get("metadata") or {}).get("status"),
+        "metadata_clue_count": len(
+            (result.get("metadata") or {}).get("clues") or []
+        ),
         "asr_status": (result.get("asr") or {}).get("status"),
         "asr_text_len": len((result.get("asr") or {}).get("text") or ""),
         "warnings": result.get("warnings") or [],

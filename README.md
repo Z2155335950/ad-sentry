@@ -60,7 +60,9 @@ P0–P3 分级卡片 + 可点开的证据链
 | 能力 | 说明 |
 | --- | --- |
 | 图片 / 视频分析 | 视频自动抽帧、切片、语音转写，逐帧过检测 |
+| 元素拆分与逐元素反查 | 把合成广告拆成产品主体、背景、人物、logo、水印、装饰元素；产品/人物/装饰自动贴合轮廓并输出透明抠图，每个元素单独反查来源，并按图搜、关联 Finding、水印与授权多链路给出高/中/低风险；支持人工框选、合并、拆分与坐标修正 |
 | 版权图像 | 默认本地 pHash 演示图库命中；可切 Google Vision 反向图搜，附来源页面 |
+| 元信息线索 | 本机读取 EXIF / XMP / PNG 文本中的相机型号、软件、作者、版权与图库声明、GPS 提示；命中图库/版权或 AI 线索时生成 P2 中风险信号，复核页、元素页与 CSV 均展示，不上传外部服务 |
 | 人脸提示 | 默认本地 OpenCV 检测：出现人脸即 P2，提示确认肖像授权 / AI 标注；不识别身份、不外传人脸 |
 | 背景音乐 | 音频指纹识别曲目，提示核对 BGM 授权 |
 | 商标与 logo | 视觉、向量、文字三路投票，减少误报 |
@@ -118,7 +120,13 @@ python -m uvicorn app.main:app --reload --port 8000
 
 想验证本地平替链路（不需要任何外部 API），用 `make local-demo`：上传 `lib_001.jpg` 命中本地图库 P0，上传 `clean_ai.png` 得到人脸 P2 提示。
 
+想验证元素拆分与逐元素反查，先运行 `python scripts/make_composite_fixture.py` 生成 `fixtures/media/composite_ad.jpg`，上传后打开结果页的「元素拆分」：产品主体会命中本地图库，背景 / 水印 / 文字分别检索，页面顶部给出高/中/低/待确认汇总，元素卡片展示多链路依据，可导出 CSV。
+
 没有外部凭证时，可以先跑 `make eval-live-offline` 验证本地图库、本地人脸、OCR、商标词与政策链路；有凭证后再跑 `make eval-live` 验证真实外部工具。
+
+想单独验证元素拆分的边界/粒度，运行 `make eval-blind`：生成 12 条合成广告种子集，输出前景召回/精确与延迟报告 `eval_blind_report.md`。`make eval-blind-real` 会再跑 8 条 real-photo 合成图（运动鞋/精华/人像/海报），输出 `eval_blind_real_report.md`。这两组都不是客户广告；真实广告按 [fixtures/eval_blind/README.md](fixtures/eval_blind/README.md) 的格式追加 manifest 后重跑。
+
+客户广告图的流程：把 10–20 张图放进 `fixtures/eval_blind/customer/images/` → `make customer-import` 生成预标注和 manifest → 人工确认 `customer_manifest.jsonl` 里的 `elements` → `make eval-blind-customer`。客户素材默认被 `.gitignore` 忽略。公开平台抓来的他人广告不放这里：它们在 `fixtures/eval_blind/digitaling_public_ads/` 作代理集，人工标注后运行 `make eval-blind-digitaling`。
 
 ## 接入飞书机器人
 
@@ -156,6 +164,10 @@ app 与 worker 拆成两个容器，共用 `./data` 目录。目前只支持单�
 
 ## 已知限制
 
+- **元素拆分是启发式组合，不是语义分割模型**：多 seed GrabCut（人脸/logo 作种子）分前景/背景，前景连通域拆成多个独立元素，GrabCut 失败时分水岭兜底；OCR 认水印/文字，OCR 品牌行经 `pipeline/logo_text.py` 合并成品牌锁定区（内置常见品牌词表，可用 `LOGO_BRAND_LEXICON` 扩展；17 条代理集 logo 召回 43%），纯图形 logo 仍会漏；人物在 Haar 人脸/全身之外用 OpenCV HOG 行人提案补漏（`ELEMENT_PERSON_HOG`，默认开启；17 条集 person 命中 5→9/15），代价是约 0.5 个误检框/图；产品/人物/装饰有自动边界与软边透明抠图，logo/文字目前多为矩形。复杂合成图仍会漏拆或框偏，页面提供人工框选、合并、拆分与坐标修正。可选 CLIP 视觉复核：`make fetch-logo-clip` 下载 89MB int8 模型（不进仓库）后设 `LOGO_CLIP_MODE=candidates`，对边缘带强梯度候选做零样本 logo 分类（17 条集 logo 43%→48%、p50 +约 0.1s，默认 `off`）；同一模型还可做类型纠正，设 `ELEMENT_CLIP_KIND_MODE=candidates` 把产品/装饰/其他组件重新归类（17 条集整体 54%/47%→56%/49%，默认 `off`）。可选高质量抠图：`make fetch-matter` 下载 224MB BiRefNet 模型（不进仓库）后设 `ELEMENT_MATTER_MODE=cutout`（只优化软边、bbox 不变）或 `split`（整图前景替换）；17 条代理集实测 bbox 指标不提升、p50 +5s 左右，默认 `off`。
+- **元素风险规则是启发式**：高/中相似度阈值、域名权重和授权升级规则需要按 10–20 张外部图做盲测校准；高/中强制要求可点来源 URL，没有来源的图库水印只标“待确认”。
+- **元信息线索只作辅助**：EXIF / XMP / PNG 文本可被编辑、清空或继承自模板，命中图库/版权或 AI 关键词只给 P2 供人工核对，不单独定高风险；目前只解析图片，视频容器标签尚未纳入。
+- **元素级本地检索只匹配图库条目**：默认 `local_library` 只有 `lib_001`；真实外部图需切 `IMAGE_SEARCH_PROVIDER=google` 并用凭证验证，mock 模式没有元素级 fixture，不会伪造命中。
 - **默认真实链路是本地平替**：`CELEBRITY_PROVIDER=local` 只检测“有人脸”，不识别身份；`IMAGE_SEARCH_PROVIDER=local_library` 只匹配 `fixtures/library/index.json` 里登记过的图，不是全网反查。`TOOLS_MODE=mock` 仍用于 fixture replay。
 - **Google Vision / AWS Rekognition 仍未用真实凭证验证**：需要时把 provider 切回 `google` / `aws`，并按 `make eval-live` 跑真实对照。
 - **本地图库需要你提供图片与来源**：把原图放进 `fixtures/library/images/`，在 `fixtures/library/index.json` 写标题/来源页/许可/类型，再运行 `python scripts/make_local_library.py` 重算指纹。
@@ -174,4 +186,4 @@ app 与 worker 拆成两个容器，共用 `./data` 目录。目前只支持单�
 
 ## 免责声明
 
-本工具输出为基于公开信息的风险提示与技术证据，不构成法律意见；上线前请结合授权文件与法务意见自行判断。
+本工具为风险筛查辅助，不构成法律意见，最终侵权认定需法务确认。输出为基于公开信息的风险提示与技术证据，上线前请结合授权文件与法务意见自行判断。

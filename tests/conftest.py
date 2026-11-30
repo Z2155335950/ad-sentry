@@ -20,6 +20,13 @@ os.environ["FIXTURES_DIR"] = str(ROOT / "fixtures")
 os.environ["WATCHLISTS_DIR"] = str(ROOT / "data" / "watchlists")
 # 单测不跑真实 OCR/ASR/ffmpeg；抽取层有独立单测与 p1 端到端验收
 os.environ["EXTRACT_ENABLED"] = "false"
+# 单测不加载 224MB 抠图模型（开发机可能已下载）；抠图路径由 test_matting 注入假会话覆盖
+os.environ["ELEMENT_MATTER_MODE"] = "off"
+# 单测不加载 351MB CLIP 视觉模型；logo 复核由 test_logo_clip 注入假打分器覆盖
+os.environ["LOGO_CLIP_MODE"] = "off"
+os.environ["ELEMENT_CLIP_KIND_MODE"] = "off"
+# HOG 行人检测在空白/合成测试图上结果不稳定，单测默认关闭，由 test_elements 注入假检测器
+os.environ["ELEMENT_PERSON_HOG"] = "false"
 # 骨架测试依赖 fixtures/fake_findings.json；工具层有独立单测与 p2 端到端验收
 os.environ["TOOLS_ENABLED"] = "false"
 os.environ["TOOLS_MODE"] = "mock"

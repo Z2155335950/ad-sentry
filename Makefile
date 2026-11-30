@@ -4,7 +4,15 @@ else
 PYTHON ?= .venv/Scripts/python.exe
 endif
 
-.PHONY: p0 p1 p2 p3 p4 p5 p7 p8 eval eval-live eval-live-offline verify-0 verify-1 verify-2 verify-3 verify-4 verify-5 verify-6 verify-7 verify-8 demo local-demo cleanup test lint run
+.PHONY: p0 p1 p2 p3 p4 p5 p7 p8 eval eval-live eval-live-offline eval-blind eval-blind-real eval-blind-customer eval-blind-digitaling blind-set blind-real customer-import digitaling-import verify-0 verify-1 verify-2 verify-3 verify-4 verify-5 verify-6 verify-7 verify-8 demo local-demo cleanup test lint run fetch-matter fetch-logo-clip
+
+# 下载可选 BiRefNet 抠图模型（约 224MB，不进仓库；缺失时自动回退 GrabCut）
+fetch-matter:
+	$(PYTHON) scripts/fetch_matter_model.py
+
+# 下载可选 CLIP 视觉复核模型（默认 int8 约 89MB；--fp32 约 351MB，不进仓库）
+fetch-logo-clip:
+	$(PYTHON) scripts/fetch_logo_clip_model.py
 
 # Phase 0 验收：上传样例图，5 秒内产出 fixture 卡片
 p0:
@@ -61,6 +69,34 @@ eval-live:
 # 只跑不需要外部凭证的 live 用例（本地图库 / 本地人脸 / OCR / 商标词 / 政策）
 eval-live-offline:
 	$(PYTHON) -m app.eval.live --offline-only
+
+# 元素拆分盲测：先生成合成种子集，再跑 split_frame 并输出 IoU/召回/延迟报告
+blind-set:
+	$(PYTHON) scripts/make_blind_eval.py
+
+eval-blind: blind-set
+	$(PYTHON) -m app.eval.blind
+
+# real-photo 盲测：真实照片素材合成的广告布局（非客户广告）
+blind-real:
+	$(PYTHON) scripts/make_blind_real.py
+
+eval-blind-real: blind-real
+	$(PYTHON) -m app.eval.blind --manifest fixtures/eval_blind/real_manifest.jsonl --report-prefix eval_blind_real_report
+
+# 客户图导入：把图放进 fixtures/eval_blind/customer/images/ 后运行
+customer-import:
+	$(PYTHON) scripts/import_blind_customer.py
+
+eval-blind-customer:
+	$(PYTHON) -m app.eval.blind --manifest fixtures/eval_blind/customer_manifest.jsonl --report-prefix eval_blind_customer_report
+
+# 公开案例代理集（数英）：不是客户素材，图片默认 gitignore
+digitaling-import:
+	$(PYTHON) scripts/import_blind_customer.py --images-dir fixtures/eval_blind/digitaling_public_ads/images --manifest fixtures/eval_blind/digitaling_public_ads/manifest.jsonl --preannotation fixtures/eval_blind/digitaling_public_ads/preannotation.json --sheet fixtures/eval_blind/digitaling_public_ads/annotation.md --id-prefix digitaling --source "digitaling public case page" --license "public case page; internal evaluation only" --sheet-title "公开案例图标注表"
+
+eval-blind-digitaling:
+	$(PYTHON) -m app.eval.blind --manifest fixtures/eval_blind/digitaling_public_ads/manifest.jsonl --report-prefix eval_blind_digitaling_report
 
 # Phase 7 验收：TTL 清理（记录 + 文件）+ 部署产物 + 五场景离线回放
 p7:

@@ -1,0 +1,2480 @@
+"""素材元素拆分与逐元素反查（FDE-01）。
+
+把一张合成广告图拆成独立元素：产品主体、背景、人物、logo、水印/文字与装饰元素；
+每个元素单独裁剪落盘，并对裁剪图做一次反向图搜。拆分是启发式组合，不依赖重型分割模型；
+可选 BiRefNet 抠图（``app/pipeline/matting.py``）在模型文件存在时替换前景分割：
+
+- 前景/背景：可选 BiRefNet 前景概率 → 多 seed GrabCut，背景 inpaint；
+- 自动边界：GrabCut / 连通域 mask 取轮廓，另存归一化多边形与 alpha 抠图；
+- 人物：本地 Haar 人脸检测 + 全身级联 + OpenCV HOG 行人提案（``element_person_hog``，
+  默认开启），补并排人物被连通域并块、侧脸/背影检测不到脸的情况；
+- logo：复用工具层 logo 信号的 bbox；
+- 水印/文字：OCR 行 + 水印关键词；
+- 装饰元素：高饱和连通区域，避开已识别元素。
+- 可选 CLIP 类型纠正（``element_clip_kind_mode``）：复用 logo 视觉模型，把产品/装饰/
+  其他组件在 logo/product/decoration 里重新归类，不改框、不新增元素。
+
+元素级检索只跟随 ``IMAGE_SEARCH_PROVIDER``：``local_library`` 走本地 pHash 图库，
+``google`` 走 Google Vision；没有元素级 mock fixture，所以 mock 模式如实返回不可用，
+不伪造命中。人工新增/修正的框由 ``add_manual`` / ``update_element`` 写入。
+"""
+
+from __future__ import annotations
+
+import logging
+import re
+import uuid
+from dataclasses import dataclass
+from pathlib import Path
+from typing import Any
+
+from PIL import Image
+from sqlalchemy import delete
+from sqlmodel import Session, select
+
+from app.config import settings
+from app.models import (
+    ELEMENT_KIND_LABELS,
+    Asset,
+    Element,
+    ElementKind,
+    ElementMatch,
+    ElementOutline,
+    Evidence,
+    Finding,
+    MediaType,
+    utcnow,
+)
+from app.pipeline import element_risk, extract, ffmpeg, logo_clip, logo_text, matting
+from app.tools import celebrity, imagelib, trademark, websearch
+from app.tools.base import ToolRuntime
+
+logger = logging.getLogger(__name__)
+
+ELEMENT_SEARCH_COST_USD = 0.0015
+Component = tuple[tuple[float, float, float, float], Any, int]
+SIMILARITY_BY_MATCH = {
+    "full": 0.95,
+    "partial": 0.80,
+    "page": 0.65,
+    "similar": 0.50,
+    "visually_similar": 0.50,
+}
+WATERMARK_RE = re.compile(
+    r"(©|copyright|watermark|水印|AI\s*生成|AI[- ]?generated|shutterstock|gettyimages|"
+    r"getty|视觉中国|vcg|adobe\s*stock|dreamstime|123rf|alamy|depositphotos|demo)",
+    re.IGNORECASE,
+)
+KIND_LIMITS = {
+    ElementKind.product.value: 2,
+    ElementKind.background.value: 1,
+    ElementKind.person.value: 4,
+    ElementKind.logo.value: 3,
+    ElementKind.watermark.value: 4,
+    ElementKind.text.value: 6,
+    ElementKind.decoration.value: 4,
+    ElementKind.other.value: 2,
+}
+KIND_ORDER = {
+    ElementKind.product.value: 0,
+    ElementKind.person.value: 1,
+    ElementKind.logo.value: 2,
+    ElementKind.watermark.value: 3,
+    ElementKind.text.value: 4,
+    ElementKind.decoration.value: 5,
+    ElementKind.background.value: 6,
+    ElementKind.other.value: 7,
+}
+
+
+@dataclass
+class ElementCandidate:
+    kind: str
+    bbox: tuple[float, float, float, float]
+    label: str
+    confidence: float | None
+    source: str
+    image: Image.Image | None = None
+    # 自动边界：归一化多边形 + 透明底裁剪图（产品/人物/装饰/背景）
+    outline: list[tuple[float, float]] | None = None
+    cutout: Image.Image | None = None
+    outline_method: str = "rect"
+
+
+def parse_bbox(value) -> tuple[float, float, float, float] | None:
+    """把逗号字符串 / 四元列表收敛为归一化 (x1,y1,x2,y2)，非法返回 None。"""
+    if value is None:
+        return None
+    try:
+        if isinstance(value, str):
+            parts = [float(part) for part in value.replace(";", ",").split(",")]
+        else:
+            parts = [float(part) for part in value]
+    except (TypeError, ValueError):
+        return None
+    if len(parts) != 4:
+        return None
+    x1, y1, x2, y2 = parts
+    x1, x2 = sorted((x1, x2))
+    y1, y2 = sorted((y1, y2))
+    x1, y1 = max(0.0, min(1.0, x1)), max(0.0, min(1.0, y1))
+    x2, y2 = max(0.0, min(1.0, x2)), max(0.0, min(1.0, y2))
+    if x2 - x1 < 0.002 or y2 - y1 < 0.002:
+        return None
+    return (round(x1, 4), round(y1, 4), round(x2, 4), round(y2, 4))
+
+
+def format_bbox(bbox: tuple[float, float, float, float]) -> str:
+    return ",".join(f"{part:.4f}" for part in bbox)
+
+
+def normalize_kind(value: str) -> str | None:
+    try:
+        return ElementKind(str(value).strip().lower()).value
+    except ValueError:
+        return None
+
+
+def _iou(left: tuple[float, float, float, float], right) -> float:
+    other = parse_bbox(right)
+    if other is None:
+        return 0.0
+    x1 = max(left[0], other[0])
+    y1 = max(left[1], other[1])
+    x2 = min(left[2], other[2])
+    y2 = min(left[3], other[3])
+    if x2 <= x1 or y2 <= y1:
+        return 0.0
+    intersection = (x2 - x1) * (y2 - y1)
+    union = (
+        (left[2] - left[0]) * (left[3] - left[1])
+        + (other[2] - other[0]) * (other[3] - other[1])
+        - intersection
+    )
+    return intersection / union if union > 0 else 0.0
+
+
+def _box_area(bbox: tuple[float, float, float, float]) -> float:
+    return max(0.0, (bbox[2] - bbox[0]) * (bbox[3] - bbox[1]))
+
+
+def _expand(
+    bbox: tuple[float, float, float, float], pad: float
+) -> tuple[float, float, float, float]:
+    x1, y1, x2, y2 = bbox
+    dx, dy = (x2 - x1) * pad, (y2 - y1) * pad
+    return parse_bbox((x1 - dx, y1 - dy, x2 + dx, y2 + dy)) or bbox
+
+
+def _contains_box(
+    outer: tuple[float, float, float, float],
+    inner: tuple[float, float, float, float],
+    ratio: float = 0.8,
+) -> bool:
+    """inner 的中心落在 outer 内，或 inner 的大部分面积被 outer 覆盖。"""
+    cx = (inner[0] + inner[2]) / 2
+    cy = (inner[1] + inner[3]) / 2
+    center_inside = outer[0] <= cx <= outer[2] and outer[1] <= cy <= outer[3]
+    if center_inside:
+        return True
+    x1 = max(outer[0], inner[0])
+    y1 = max(outer[1], inner[1])
+    x2 = min(outer[2], inner[2])
+    y2 = min(outer[3], inner[3])
+    if x2 <= x1 or y2 <= y1:
+        return False
+    inter = (x2 - x1) * (y2 - y1)
+    area = max(1e-6, (inner[2] - inner[0]) * (inner[3] - inner[1]))
+    return inter / area >= ratio
+
+
+def _overlaps_boxes(
+    bbox: tuple[float, float, float, float],
+    boxes: list[tuple[float, float, float, float]],
+    *,
+    iou: float = 0.2,
+    contains: bool = True,
+) -> bool:
+    bbox_area = max(
+        1e-6, (bbox[2] - bbox[0]) * (bbox[3] - bbox[1])
+    )
+    for other in boxes:
+        if _iou(bbox, other) > iou:
+            return True
+        if not contains:
+            continue
+        other_area = max(
+            1e-6, (other[2] - other[0]) * (other[3] - other[1])
+        )
+        # 只有「小框落在大框里」才算包含；避免大组件中心恰好落在小文字框里被误杀。
+        if bbox_area <= other_area * 1.5 and _contains_box(other, bbox):
+            return True
+    return False
+
+
+def _component_core_std(image: Image.Image, mask) -> float:
+    """腐蚀 mask 后只统计内部像素；避免边缘/背景把纯色图形的高标准差带进来。"""
+    try:
+        import cv2
+        import numpy as np
+
+        arr = np.array(image.convert("RGB"))
+        core = cv2.erode(mask, np.ones((9, 9), np.uint8))
+        pixels = arr[core > 0] if (core > 0).any() else arr[mask > 0]
+        if pixels.size == 0:
+            return 0.0
+        return float(pixels.reshape(-1, 3).std(axis=0).mean())
+    except Exception:
+        return 255.0
+
+
+def _component_edge_density(image: Image.Image, mask) -> float:
+    """mask 内 Canny 边缘占比；纯色矩形/椭圆内部几乎没有边缘。"""
+    try:
+        import cv2
+        import numpy as np
+
+        arr = cv2.cvtColor(np.array(image.convert("RGB")), cv2.COLOR_RGB2BGR)
+        gray = cv2.cvtColor(arr, cv2.COLOR_BGR2GRAY)
+        edges = cv2.Canny(gray, 60, 160)
+        selected = mask > 0
+        if not selected.any():
+            return 1.0
+        return float((edges[selected] > 0).mean())
+    except Exception:
+        return 1.0
+
+
+def _component_is_flat(image: Image.Image, mask) -> bool:
+    """判断组件是否像纯色装饰图形：内部几乎无纹理或边缘极少。
+
+    产品照片（瓶子、海报、人物）内部有标签/阴影/纹理，core std 与边缘密度都更高；
+    纯色矩形/椭圆 core std 接近 0，边缘密度也低。阈值保守，避免把真实产品误判为装饰。
+    """
+    return _component_core_std(image, mask) < 5.0 or _component_edge_density(
+        image, mask
+    ) < 0.022
+
+
+def _load_image(path: str | Path) -> Image.Image:
+    with Image.open(path) as image:
+        return image.convert("RGB").copy()
+
+
+def _crop(image: Image.Image, bbox: tuple[float, float, float, float]) -> Image.Image:
+    width, height = image.size
+    x1, y1, x2, y2 = bbox
+    left = max(0, min(width - 1, int(x1 * width)))
+    top = max(0, min(height - 1, int(y1 * height)))
+    right = max(left + 1, min(width, int(x2 * width)))
+    bottom = max(top + 1, min(height, int(y2 * height)))
+    return image.crop((left, top, right, bottom))
+
+
+def _seed_boxes(
+    ocr_lines: list[dict] | None,
+    signals: list[dict] | None,
+    face_boxes: list[str] | None,
+) -> list[tuple[float, float, float, float]]:
+    """从 logo / 人脸框收集 GrabCut 前景种子。
+
+    OCR 文字框不参与前景种子：文字是独立元素，作为种子会把产品/海报切碎；
+    文字/水印/logo 仍由 OCR 单独生成候选，并在候选去重时避开前景组件。
+    """
+    seeds: list[tuple[float, float, float, float]] = []
+    for signal in signals or []:
+        if signal.get("category") not in {"logo", "celebrity"}:
+            continue
+        for evidence in signal.get("evidence") or []:
+            bbox = parse_bbox(evidence.get("bbox"))
+            if bbox is not None:
+                seeds.append(_expand(bbox, 0.05))
+    for value in face_boxes or []:
+        bbox = parse_bbox(value)
+        if bbox is not None:
+            seeds.append(_expand(bbox, 0.12))
+    return seeds[:8]
+
+
+def _grabcut_mask(
+    image: Image.Image, seeds: list[tuple[float, float, float, float]]
+) -> Any | None:
+    """多 seed GrabCut：种子框作确定前景，边框作确定背景；无种子时退回居中矩形。"""
+    try:
+        import cv2
+        import numpy as np
+    except Exception:
+        return None
+    width, height = image.size
+    if width < 24 or height < 24:
+        return None
+    max_side = max(width, height)
+    # 小图保持原分辨率（640 以内），大图降到 512 换取速度；避免把 640x480 的
+    # 小图也降到 512 后把相邻装饰图形合并。
+    if max_side <= 640:
+        scale = 1.0
+    else:
+        scale = min(1.0, settings.element_grabcut_side / max_side)
+    work = image
+    if scale < 1.0:
+        work = image.resize(
+            (max(1, int(width * scale)), max(1, int(height * scale))),
+            Image.Resampling.LANCZOS,
+        )
+    arr = cv2.cvtColor(np.array(work), cv2.COLOR_RGB2BGR)
+    h, w = arr.shape[:2]
+    mask = np.zeros((h, w), np.uint8)
+    bgd = np.zeros((1, 65), np.float64)
+    fgd = np.zeros((1, 65), np.float64)
+    try:
+        cv2.setRNGSeed(settings.element_grabcut_seed)
+        if seeds:
+            mask[:, :] = cv2.GC_PR_BGD
+            band = max(1, int(min(h, w) * 0.04))
+            mask[:band, :] = cv2.GC_BGD
+            mask[-band:, :] = cv2.GC_BGD
+            mask[:, :band] = cv2.GC_BGD
+            mask[:, -band:] = cv2.GC_BGD
+            for x1, y1, x2, y2 in seeds:
+                left = max(0, min(w - 2, int(x1 * w)))
+                top = max(0, min(h - 2, int(y1 * h)))
+                right = max(left + 2, min(w, int(x2 * w)))
+                bottom = max(top + 2, min(h, int(y2 * h)))
+                mask[top:bottom, left:right] = cv2.GC_PR_FGD
+                cx = (left + right) // 2
+                cy = (top + bottom) // 2
+                half_w = max(1, int((right - left) * 0.25))
+                half_h = max(1, int((bottom - top) * 0.25))
+                mask[
+                    max(0, cy - half_h) : min(h, cy + half_h),
+                    max(0, cx - half_w) : min(w, cx + half_w),
+                ] = cv2.GC_FGD
+            if not (mask == cv2.GC_FGD).any() and not (mask == cv2.GC_PR_FGD).any():
+                raise ValueError("empty seeds")
+            cv2.grabCut(
+                arr,
+                mask,
+                None,
+                bgd,
+                fgd,
+                settings.element_grabcut_iterations + 1,
+                cv2.GC_INIT_WITH_MASK,
+            )
+        else:
+            rect = (
+                max(1, int(w * 0.05)),
+                max(1, int(h * 0.05)),
+                max(2, int(w * 0.90)),
+                max(2, int(h * 0.90)),
+            )
+            cv2.grabCut(
+                arr,
+                mask,
+                rect,
+                bgd,
+                fgd,
+                settings.element_grabcut_iterations,
+                cv2.GC_INIT_WITH_RECT,
+            )
+        fg = np.where(
+            (mask == cv2.GC_FGD) | (mask == cv2.GC_PR_FGD), 1, 0
+        ).astype("uint8")
+    except Exception as exc:
+        logger.debug("GrabCut 失败: %s", exc)
+        return None
+    ratio = float(fg.mean())
+    if ratio < 0.02 or ratio > 0.95:
+        return None
+    return cv2.resize(fg * 255, (width, height), interpolation=cv2.INTER_NEAREST)
+
+
+def _mask_components(image: Image.Image, mask) -> list[Component]:
+    """把前景 mask 拆成连通域；每个显著连通块都是一个独立候选。"""
+    if mask is None:
+        return []
+    try:
+        import cv2
+        import numpy as np
+    except Exception:
+        return []
+    height, width = mask.shape[:2]
+    kernel = np.ones((3, 3), np.uint8)
+    work = cv2.morphologyEx(mask, cv2.MORPH_CLOSE, kernel, iterations=1)
+    work = cv2.morphologyEx(work, cv2.MORPH_OPEN, kernel, iterations=1)
+    count, labels, stats, _centroids = cv2.connectedComponentsWithStats(
+        (work > 0).astype("uint8"), 8
+    )
+    total = height * width
+    components: list[Component] = []
+    for index in range(1, count):
+        x, y, bw, bh, area = stats[index]
+        if area < max(64, total * 0.003) or area > total * 0.85:
+            continue
+        if bw < 6 or bh < 6:
+            continue
+        bbox = parse_bbox((x / width, y / height, (x + bw) / width, (y + bh) / height))
+        if bbox is None:
+            continue
+        component = np.where(labels == index, 255, 0).astype("uint8")
+        components.append((bbox, component, int(area)))
+    components.sort(key=lambda item: item[2], reverse=True)
+    return components
+
+
+def _watershed_components(image: Image.Image) -> list[Component]:
+    """GrabCut 失败时的兜底：Otsu + 距离变换 + 分水岭，产出独立区域。"""
+    try:
+        import cv2
+        import numpy as np
+    except Exception:
+        return []
+    width, height = image.size
+    scale = min(1.0, settings.element_cutout_max_side / max(width, height))
+    work = image
+    if scale < 1.0:
+        work = image.resize(
+            (max(1, int(width * scale)), max(1, int(height * scale))),
+            Image.Resampling.LANCZOS,
+        )
+    arr = cv2.cvtColor(np.array(work), cv2.COLOR_RGB2BGR)
+    h, w = arr.shape[:2]
+    gray = cv2.cvtColor(arr, cv2.COLOR_BGR2GRAY)
+    _, thresh = cv2.threshold(
+        gray, 0, 255, cv2.THRESH_BINARY_INV + cv2.THRESH_OTSU
+    )
+    kernel = np.ones((3, 3), np.uint8)
+    opening = cv2.morphologyEx(thresh, cv2.MORPH_OPEN, kernel, iterations=2)
+    sure_bg = cv2.dilate(opening, kernel, iterations=3)
+    distance = cv2.distanceTransform(opening, cv2.DIST_L2, 5)
+    if distance.max() <= 0:
+        return []
+    _, sure_fg = cv2.threshold(distance, 0.3 * distance.max(), 255, 0)
+    sure_fg = np.uint8(sure_fg)
+    unknown = cv2.subtract(sure_bg, sure_fg)
+    _, markers = cv2.connectedComponents(sure_fg)
+    markers = markers + 1
+    markers[unknown == 255] = 0
+    try:
+        markers = cv2.watershed(arr, markers)
+    except Exception as exc:
+        logger.debug("分水岭失败: %s", exc)
+        return []
+    total = h * w
+    components: list[Component] = []
+    # 分水岭可能产生大量细碎区域，限制候选数量，避免兜底路径拖慢主流程。
+    max_label = min(int(markers.max()), 200)
+    for index in range(2, max_label + 1):
+        region = np.where(markers == index, 255, 0).astype("uint8")
+        area = int(region.sum() / 255)
+        if area < max(64, total * 0.003) or area > total * 0.6:
+            continue
+        ys, xs = np.where(region > 0)
+        if len(xs) == 0:
+            continue
+        bbox = parse_bbox(
+            (xs.min() / w, ys.min() / h, (xs.max() + 1) / w, (ys.max() + 1) / h)
+        )
+        if bbox is None:
+            continue
+        region_full = cv2.resize(region, (width, height), interpolation=cv2.INTER_NEAREST)
+        components.append((bbox, region_full, area))
+    components.sort(key=lambda item: item[2], reverse=True)
+    return components
+
+
+def _color_component(
+    image: Image.Image,
+    text_regions: list[tuple[float, float, float, float]],
+    face_regions: list[tuple[float, float, float, float]],
+) -> tuple[tuple[float, float, float, float], Any] | None:
+    """LAB 颜色聚类找主体，用于产品框退化成大半张图时的替代候选。"""
+    try:
+        import cv2
+        import numpy as np
+    except Exception:
+        return None
+    width, height = image.size
+    scale = min(1.0, 256 / max(width, height))
+    if scale < 1.0:
+        work = image.resize(
+            (max(1, int(width * scale)), max(1, int(height * scale))),
+            Image.Resampling.LANCZOS,
+        )
+    else:
+        work = image
+    arr = np.array(work)
+    h, w = arr.shape[:2]
+    if h < 16 or w < 16:
+        return None
+    lab = cv2.cvtColor(arr, cv2.COLOR_RGB2LAB).reshape(-1, 3).astype(np.float32)
+    criteria = (cv2.TERM_CRITERIA_EPS + cv2.TERM_CRITERIA_MAX_ITER, 10, 1.0)
+    cv2.setRNGSeed(settings.element_grabcut_seed)
+    try:
+        _compactness, labels, centers = cv2.kmeans(
+            lab, 3, None, criteria, 3, cv2.KMEANS_PP_CENTERS
+        )
+    except Exception:
+        return None
+    labels = labels.reshape(h, w)
+    border = np.concatenate([labels[0, :], labels[-1, :], labels[:, 0], labels[:, -1]])
+    background = {
+        int(value)
+        for value in np.unique(border)
+        if float((border == value).mean()) >= 0.30
+    }
+    if not background:
+        return None
+    best: tuple[float, tuple[float, float, float, float], Any] | None = None
+    for index in range(3):
+        if index in background:
+            continue
+        region = labels == index
+        area = float(region.mean())
+        if area < 0.03 or area > 0.45:
+            continue
+        ys, xs = np.where(region)
+        if len(xs) == 0:
+            continue
+        bbox = (
+            float(xs.min()) / w,
+            float(ys.min()) / h,
+            float(xs.max() + 1) / w,
+            float(ys.max() + 1) / h,
+        )
+        bbox_area = max(1e-6, (bbox[2] - bbox[0]) * (bbox[3] - bbox[1]))
+        fill = area / bbox_area
+        if fill < 0.30:
+            continue
+        if any(
+            _contains_box(bbox, region_box) or _iou(bbox, region_box) > 0.4
+            for region_box in [*text_regions, *face_regions]
+        ):
+            continue
+        distance = min(
+            float(np.linalg.norm(centers[index] - centers[bg])) for bg in background
+        )
+        score = distance * fill
+        if best is None or score > best[0]:
+            best = (score, bbox, region)
+    if best is None:
+        return None
+    _score, bbox, region = best
+    mask = cv2.resize(
+        region.astype(np.uint8) * 255,
+        (width, height),
+        interpolation=cv2.INTER_NEAREST,
+    )
+    return bbox, mask
+
+
+def _watershed_product(
+    image: Image.Image,
+    text_regions: list[tuple[float, float, float, float]],
+    face_regions: list[tuple[float, float, float, float]],
+) -> tuple[tuple[float, float, float, float], Any] | None:
+    """产品框退化成大半张图时，从分水岭紧凑区域里挑一个替代主体。"""
+    total = image.width * image.height
+    best: tuple[float, tuple[float, float, float, float], Any] | None = None
+    for bbox, component, area in _watershed_components(image):
+        ratio = area / max(1, total)
+        if ratio < 0.005 or ratio > 0.40:
+            continue
+        bbox_area = (bbox[2] - bbox[0]) * (bbox[3] - bbox[1])
+        if bbox_area > 0.45:
+            continue
+        if any(
+            _contains_box(bbox, region) or _iou(bbox, region) > 0.4
+            for region in [*text_regions, *face_regions]
+        ):
+            continue
+        if best is None or ratio > best[0]:
+            best = (ratio, bbox, component)
+    if best is None:
+        return None
+    _ratio, bbox, component = best
+    return bbox, component
+
+
+def _background_image(image: Image.Image, mask) -> Image.Image | None:
+    """用 inpaint 抹掉前景，得到可单独反查的背景元素。"""
+    if mask is None:
+        return None
+    try:
+        import cv2
+        import numpy as np
+
+        arr = cv2.cvtColor(np.array(image), cv2.COLOR_RGB2BGR)
+        # 先膨胀再 inpaint：抠图边界常压在原物体上，紧贴 mask 修补会留下原物体描边。
+        mask = cv2.dilate(mask, np.ones((5, 5), np.uint8), iterations=2)
+        out = cv2.inpaint(arr, mask, 5, cv2.INPAINT_TELEA)
+        return Image.fromarray(cv2.cvtColor(out, cv2.COLOR_BGR2RGB))
+    except Exception as exc:
+        logger.debug("背景 inpaint 失败: %s", exc)
+        return None
+
+
+def _mask_to_outline(mask) -> list[tuple[float, float]] | None:
+    """从二值 mask 取最大外轮廓，简化为归一化多边形。"""
+    if mask is None:
+        return None
+    try:
+        import cv2
+    except Exception:
+        return None
+    try:
+        contours, _ = cv2.findContours(mask, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
+    except Exception:
+        return None
+    if not contours:
+        return None
+    contour = max(contours, key=cv2.contourArea)
+    height, width = mask.shape[:2]
+    if cv2.contourArea(contour) < height * width * 0.003:
+        return None
+    epsilon = 0.01 * cv2.arcLength(contour, True)
+    approx = cv2.approxPolyDP(contour, epsilon, True)
+    if len(approx) < 3:
+        return None
+    points = [
+        (round(float(point[0][0]) / width, 4), round(float(point[0][1]) / height, 4))
+        for point in approx
+    ]
+    return points if len(points) >= 3 else None
+
+
+def _masked_cutout(image: Image.Image, mask, feather: float = 1.2) -> Image.Image | None:
+    """把 mask 写进 alpha 通道，得到透明底元素图；feather 做软边，避免锯齿。"""
+    if mask is None:
+        return None
+    try:
+        import cv2
+        import numpy as np
+
+        rgba = np.array(image.convert("RGBA"))
+        if mask.shape[:2] != rgba.shape[:2]:
+            return None
+        alpha = mask
+        if feather > 0:
+            alpha = cv2.GaussianBlur(mask, (0, 0), feather)
+        rgba[:, :, 3] = np.clip(alpha, 0, 255).astype("uint8")
+        return Image.fromarray(rgba, "RGBA")
+    except Exception as exc:
+        logger.debug("透明裁剪失败: %s", exc)
+        return None
+
+
+def _matter_prob(image: Image.Image) -> Any | None:
+    """可选 BiRefNet 前景概率图；任何失败返回 None，调用方回退 GrabCut。"""
+    try:
+        return matting.predict(image)
+    except Exception as exc:  # 抠图是增强项，不允许打断拆分
+        logger.debug("BiRefNet 抠图不可用: %s", exc)
+        return None
+
+
+def _prob_to_mask(prob) -> Any | None:
+    """前景概率 → 二值 mask；占比异常（几乎全黑/全白）视为抠图失败。"""
+    if prob is None:
+        return None
+    try:
+        ratio = float((prob > 0.5).mean())
+    except Exception:
+        return None
+    if (
+        ratio < settings.element_matter_min_ratio
+        or ratio > settings.element_matter_max_ratio
+    ):
+        logger.debug("BiRefNet 前景占比 %.3f 异常，回退 GrabCut", ratio)
+        return None
+    return ((prob > 0.5) * 255).astype("uint8")
+
+
+def _component_alpha(component, prob, mode: str | None = None) -> Any:
+    """连通域 × 前景概率 → 软边 alpha；无概率图时原样返回二值 mask。
+
+    cutout 模式下只优化「BiRefNet 也认为是前景」的组件（平均概率 ≥0.35）；
+    否则保留 GrabCut 结果，避免把 GrabCut 发现而 BiRefNet 漏掉的产品抠成透明。
+    """
+    if prob is None or component is None:
+        return component
+    try:
+        import numpy as np
+
+        if (mode or matting.mode()) == "cutout":
+            inside = component > 0
+            if not inside.any() or float(prob[inside].mean()) < 0.35:
+                return component
+        alpha = component.astype(np.float32) / 255.0 * prob * 255.0
+        return np.clip(alpha, 0, 255).astype("uint8")
+    except Exception:
+        return component
+
+
+def _inverse_alpha(prob) -> Any | None:
+    """背景 alpha = 1 - 前景概率，保留原图里前景之外的软边。"""
+    if prob is None:
+        return None
+    try:
+        import numpy as np
+
+        return np.clip((1.0 - prob) * 255.0, 0, 255).astype("uint8")
+    except Exception:
+        return None
+
+
+def _refine_with_matter(image: Image.Image, prob, bbox):
+    """用前景概率在框内贴边；框内前景占比异常时返回 (None, None) 交回 GrabCut。"""
+    try:
+        import numpy as np
+
+        width, height = image.size
+        x1, y1, x2, y2 = bbox
+        left = max(0, min(width - 2, int(x1 * width)))
+        top = max(0, min(height - 2, int(y1 * height)))
+        right = max(left + 2, min(width, int(x2 * width)))
+        bottom = max(top + 2, min(height, int(y2 * height)))
+        region = prob[top:bottom, left:right] > 0.5
+        if region.size == 0:
+            return None, None
+        ratio = float(region.mean())
+        if ratio < 0.02 or ratio > 0.92:
+            return None, None
+        mask = np.zeros((height, width), "uint8")
+        mask[top:bottom, left:right] = region.astype("uint8") * 255
+        points = _mask_to_outline(mask)
+        alpha = np.zeros((height, width), "uint8")
+        alpha[top:bottom, left:right] = np.where(
+            region, prob[top:bottom, left:right] * 255.0, 0.0
+        )
+        cutout = _masked_cutout(image, alpha, feather=0.0)
+        if points is None or cutout is None:
+            return None, None
+        return points, cutout
+    except Exception as exc:
+        logger.debug("BiRefNet 边界细化失败: %s", exc)
+        return None, None
+
+
+def _refine_mask(
+    image: Image.Image, bbox: tuple[float, float, float, float]
+) -> tuple[list[tuple[float, float]] | None, Image.Image | None]:
+    """框内贴边：有 BiRefNet 概率图时直接用（更贴边、软边），否则回退 GrabCut。"""
+    prob = _matter_prob(image)
+    if prob is not None:
+        points, cutout = _refine_with_matter(image, prob, bbox)
+        if points is not None and cutout is not None:
+            return points, cutout
+    try:
+        import cv2
+        import numpy as np
+    except Exception:
+        return None, None
+    width, height = image.size
+    if width < 24 or height < 24:
+        return None, None
+    scale = min(1.0, settings.element_cutout_max_side / max(width, height))
+    work = image
+    if scale < 1.0:
+        work = image.resize(
+            (max(1, int(width * scale)), max(1, int(height * scale))),
+            Image.Resampling.LANCZOS,
+        )
+    arr = cv2.cvtColor(np.array(work), cv2.COLOR_RGB2BGR)
+    h, w = arr.shape[:2]
+    x1, y1, x2, y2 = bbox
+    left = max(0, min(w - 2, int(x1 * w)))
+    top = max(0, min(h - 2, int(y1 * h)))
+    rect_w = max(3, min(w - left, int((x2 - x1) * w)))
+    rect_h = max(3, min(h - top, int((y2 - y1) * h)))
+    mask = np.zeros((h, w), np.uint8)
+    bgd = np.zeros((1, 65), np.float64)
+    fgd = np.zeros((1, 65), np.float64)
+    try:
+        cv2.grabCut(
+            arr,
+            mask,
+            (left, top, rect_w, rect_h),
+            bgd,
+            fgd,
+            2,
+            cv2.GC_INIT_WITH_RECT,
+        )
+        fg = np.where((mask == 2) | (mask == 0), 0, 1).astype("uint8")
+    except Exception as exc:
+        logger.debug("边界细化 GrabCut 失败: %s", exc)
+        return None, None
+    if fg.mean() < 0.02 or fg.mean() > 0.92:
+        return None, None
+    mask_full = cv2.resize(fg * 255, (width, height), interpolation=cv2.INTER_NEAREST)
+    points = _mask_to_outline(mask_full)
+    cutout = _masked_cutout(image, mask_full)
+    if points is None or cutout is None:
+        return None, None
+    return points, cutout
+
+
+def _decoration_candidates(
+    image: Image.Image,
+    occupied: list[tuple[float, float, float, float]],
+    limit: int = 2,
+) -> list[ElementCandidate]:
+    try:
+        import cv2
+        import numpy as np
+    except Exception:
+        return []
+    arr = cv2.cvtColor(np.array(image), cv2.COLOR_RGB2BGR)
+    h, w = arr.shape[:2]
+    hsv = cv2.cvtColor(arr, cv2.COLOR_BGR2HSV)
+    mask = cv2.inRange(hsv, np.array([0, 140, 90]), np.array([180, 255, 255]))
+    mask = cv2.morphologyEx(mask, cv2.MORPH_CLOSE, np.ones((5, 5), np.uint8))
+    contours, _ = cv2.findContours(mask, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
+    total = h * w
+    candidates: list[ElementCandidate] = []
+    for contour in sorted(contours, key=cv2.contourArea, reverse=True):
+        area = cv2.contourArea(contour)
+        if area < total * 0.003 or area > total * 0.08:
+            continue
+        x, y, bw, bh = cv2.boundingRect(contour)
+        if bw < 8 or bh < 8:
+            continue
+        aspect = bw / bh
+        if aspect < 0.2 or aspect > 5.0:
+            continue
+        if area / (bw * bh) < 0.45:
+            continue
+        bbox = parse_bbox((x / w, y / h, (x + bw) / w, (y + bh) / h))
+        if bbox is None or _overlaps_boxes(bbox, occupied, iou=0.2, contains=True):
+            continue
+        shape_mask = np.zeros((h, w), np.uint8)
+        cv2.drawContours(shape_mask, [contour], -1, 255, -1)
+        candidates.append(
+            ElementCandidate(
+                kind=ElementKind.decoration.value,
+                bbox=bbox,
+                label="装饰元素",
+                confidence=0.35,
+                source="auto:decoration",
+                outline=_mask_to_outline(shape_mask),
+                cutout=_masked_cutout(image, shape_mask),
+                outline_method="contour",
+            )
+        )
+        if len(candidates) >= limit:
+            break
+    return candidates
+
+
+def _can_merge_text(
+    first: list[float], second: list[float]
+) -> bool:
+    """同一列、字号接近、间距很小的两行文字可以并成一个文案块。"""
+    height_a = first[3] - first[1]
+    height_b = second[3] - second[1]
+    width_a = first[2] - first[0]
+    width_b = second[2] - second[0]
+    if min(height_a, height_b, width_a, width_b) <= 0:
+        return False
+    height = max(height_a, height_b)
+    gap = max(second[1] - first[3], first[1] - second[3], 0.0)
+    if min(height_a, height_b) / height < 0.40:
+        return False
+    same_font = min(height_a, height_b) / height >= 0.80
+    tight_gap = gap <= 0.6 * min(height_a, height_b)
+    loose_gap = same_font and gap <= 1.2 * height
+    if not (tight_gap or loose_gap):
+        return False
+    if min(width_a, width_b) / max(width_a, width_b) < 0.50:
+        return False
+    overlap = max(0.0, min(first[2], second[2]) - max(first[0], second[0]))
+    return overlap / max(1e-6, min(width_a, width_b)) >= 0.50
+
+
+def _merge_text_blocks(texts: list[ElementCandidate]) -> list[ElementCandidate]:
+    """把相邻 OCR 行合并成文案块，贴近人工标注的粒度。"""
+    items: list[list] = [[list(candidate.bbox), candidate] for candidate in texts]
+    changed = True
+    while changed:
+        changed = False
+        merged: list[list] = []
+        used = [False] * len(items)
+        for index, (bbox, candidate) in enumerate(items):
+            if used[index]:
+                continue
+            current = bbox
+            for other_index in range(index + 1, len(items)):
+                if used[other_index]:
+                    continue
+                other_bbox = items[other_index][0]
+                if not _can_merge_text(current, other_bbox):
+                    continue
+                current = [
+                    min(current[0], other_bbox[0]),
+                    min(current[1], other_bbox[1]),
+                    max(current[2], other_bbox[2]),
+                    max(current[3], other_bbox[3]),
+                ]
+                used[other_index] = True
+                changed = True
+            merged.append([current, candidate])
+            used[index] = True
+        items = merged
+    items.sort(
+        key=lambda item: -(
+            (item[0][2] - item[0][0]) * (item[0][3] - item[0][1])
+        )
+    )
+    filtered: list[list] = []
+    kept: list[tuple[list[float], float]] = []
+    for bbox, candidate in items:
+        area = (bbox[2] - bbox[0]) * (bbox[3] - bbox[1])
+        if any(
+            other_area >= area * 1.5 and _contains_box(other, bbox)
+            for other, other_area in kept
+        ):
+            continue
+        filtered.append([bbox, candidate])
+        kept.append((bbox, area))
+    filtered = filtered[: KIND_LIMITS[ElementKind.text.value]]
+    filtered.sort(key=lambda item: (item[0][1], item[0][0]))
+    return [
+        ElementCandidate(
+            kind=ElementKind.text.value,
+            bbox=tuple(bbox),
+            label=candidate.label,
+            confidence=candidate.confidence,
+            source="auto:ocr",
+        )
+        for bbox, candidate in filtered
+    ]
+
+
+def _ocr_brand_label(text: str, catalog) -> tuple[str | None, int, str]:
+    """OCR 行里的品牌：商标词表优先，其次内置品牌词表；返回 (品牌, 命中长度, 别名)。"""
+    if catalog is not None:
+        try:
+            for match in trademark.match_text(text, catalog=catalog):
+                if match.brand.tier not in ("generic", "competitor"):
+                    mark = match.brand.mark
+                    return mark, len(mark), mark
+        except Exception:
+            pass
+    return logo_text.match_brand(text)
+
+
+def _text_candidates(ocr_lines: list[dict]) -> list[ElementCandidate]:
+    entries: list[dict] = []
+    for line in ocr_lines or []:
+        text = str(line.get("text") or "").strip()
+        bbox = parse_bbox(line.get("bbox"))
+        if not text or bbox is None:
+            continue
+        # 椭圆/圆形常被 OCR 读成单个 "O"；单字符不作为文字元素，除非命中水印关键词。
+        if len(text.strip()) < 2 and not WATERMARK_RE.search(text):
+            continue
+        try:
+            confidence = float(line.get("confidence"))
+        except (TypeError, ValueError):
+            confidence = None
+        entries.append({"text": text, "bbox": bbox, "confidence": confidence})
+    if not entries:
+        return []
+
+    try:
+        catalog = trademark.load_catalog()
+    except Exception:
+        catalog = None
+
+    # 品牌行 → logo 锁定区：品牌词占正文比例过闸后，吸收同带相邻 OCR 行并向上纳入
+    # 11.11 之类的图形，贴近人工标注「整块品牌锁定区算一个 logo」的粒度。
+    boxes = [entry["bbox"] for entry in entries]
+    seed_indices: set[int] = set()
+    seeds: list[tuple[int, str]] = []
+    for index, entry in enumerate(entries):
+        text = entry["text"]
+        if logo_text.is_excluded(text):
+            continue
+        brand, matched, alias = _ocr_brand_label(text, catalog)
+        if not brand:
+            continue
+        ok, _share = logo_text.qualified(
+            text, matched, alias, settings.logo_text_min_share
+        )
+        if ok:
+            seeds.append((index, brand))
+    if len(seeds) > KIND_LIMITS[ElementKind.logo.value]:
+        seeds = sorted(
+            seeds,
+            key=lambda item: _box_area(entries[item[0]]["bbox"]),
+            reverse=True,
+        )[: KIND_LIMITS[ElementKind.logo.value]]
+
+    logos: list[ElementCandidate] = []
+    logo_boxes: list[tuple[float, float, float, float]] = []
+    for index, brand in seeds:
+        seed_indices.add(index)
+        entry = entries[index]
+        lockup = logo_text.grow_lockup(
+            entry["bbox"], boxes, settings.logo_lockup_grow_ratio
+        )
+        lockup = logo_text.expand_lockup(
+            lockup, settings.logo_text_expand_up, settings.logo_text_expand_down
+        )
+        if any(_iou(lockup, kept) > 0.5 for kept in logo_boxes):
+            continue
+        logo_boxes.append(lockup)
+        logos.append(
+            ElementCandidate(
+                kind=ElementKind.logo.value,
+                bbox=lockup,
+                label=brand[:40],
+                confidence=entry["confidence"] or 0.6,
+                source="auto:ocr",
+            )
+        )
+
+    watermarks: list[ElementCandidate] = []
+    texts: list[ElementCandidate] = []
+    for index, entry in enumerate(entries):
+        if index in seed_indices:
+            continue
+        text = entry["text"]
+        bbox = entry["bbox"]
+        confidence = entry["confidence"]
+        if WATERMARK_RE.search(text):
+            if len(watermarks) < KIND_LIMITS[ElementKind.watermark.value]:
+                watermarks.append(
+                    ElementCandidate(
+                        kind=ElementKind.watermark.value,
+                        bbox=bbox,
+                        label=text[:24],
+                        confidence=confidence or 0.6,
+                        source="auto:ocr",
+                    )
+                )
+        elif len(texts) < KIND_LIMITS[ElementKind.text.value] * 4:
+            texts.append(
+                ElementCandidate(
+                    kind=ElementKind.text.value,
+                    bbox=bbox,
+                    label=text[:24],
+                    confidence=confidence,
+                    source="auto:ocr",
+                )
+            )
+    return logos + watermarks + _merge_text_blocks(texts)
+
+
+
+def _contained_overlap(
+    a: tuple[float, float, float, float], b: tuple[float, float, float, float]
+) -> float:
+    """交叠面积 / 较小框面积：识别「一个框套在另一个框里」的重复候选。"""
+    x1 = max(a[0], b[0])
+    y1 = max(a[1], b[1])
+    x2 = min(a[2], b[2])
+    y2 = min(a[3], b[3])
+    if x2 <= x1 or y2 <= y1:
+        return 0.0
+    intersection = (x2 - x1) * (y2 - y1)
+    smaller = min(_box_area(a), _box_area(b))
+    return intersection / smaller if smaller > 0 else 0.0
+
+
+def _clip_kind_candidates(
+    image: Image.Image, candidates: list[ElementCandidate]
+) -> list[ElementCandidate]:
+    """可选 CLIP 类型纠正：把自动产出的产品/装饰/其他组件重新归类。
+
+    只在 {logo, product, decoration} 里选（watermark/text prompt 不参与，避免抢走
+    组件框）；概率低于阈值或结论不变时保持原类型。框不动，只改类型，交由 ``_dedupe``
+    按类型上限裁剪。
+    """
+    if logo_clip.kind_mode() == "off" or not logo_clip.available():
+        return candidates
+    targets = [
+        candidate
+        for candidate in candidates
+        if candidate.kind
+        in {ElementKind.product.value, ElementKind.decoration.value, ElementKind.other.value}
+        and candidate.source.startswith("auto:")
+    ]
+    if not targets:
+        return candidates
+    try:
+        results = logo_clip.classify_kinds(
+            image, [candidate.bbox for candidate in targets]
+        )
+    except Exception as exc:  # 类型纠正是增强项，失败保留原类型
+        logger.debug("CLIP 类型纠正失败: %s", exc)
+        return candidates
+    kind_labels = {
+        ElementKind.logo.value: "品牌标识",
+        ElementKind.product.value: "产品主体",
+        ElementKind.decoration.value: "装饰元素",
+    }
+    for candidate, (label, prob) in zip(targets, results, strict=False):
+        if label not in kind_labels or label == candidate.kind:
+            continue
+        if prob < settings.element_clip_kind_threshold:
+            continue
+        candidate.kind = label
+        candidate.label = kind_labels[label]
+        candidate.confidence = round(prob, 3)
+        candidate.source = f"{candidate.source}:clip"
+    return candidates
+
+
+def _logo_clip_candidates(
+    image: Image.Image, candidates: list[ElementCandidate]
+) -> list[ElementCandidate]:
+    """可选 CLIP 视觉复核：强梯度候选 → 零样本 logo 分类，补 OCR 读不到字的图形标。"""
+    if logo_clip.mode() == "off" or not logo_clip.available():
+        return []
+    try:
+        occupied = [
+            candidate.bbox
+            for candidate in candidates
+            if candidate.kind != ElementKind.background.value
+        ]
+        boxes = []
+        for bbox in logo_clip.proposals(image):
+            if any(
+                _iou(bbox, other) > 0.25 or _contained_overlap(bbox, other) >= 0.6
+                for other in occupied
+            ):
+                continue
+            boxes.append(bbox)
+        if not boxes:
+            return []
+        results = logo_clip.score(image, boxes)
+        found: list[ElementCandidate] = []
+        for bbox, (label, prob) in zip(boxes, results, strict=False):
+            if label != "logo" or prob < settings.logo_clip_threshold:
+                continue
+            found.append(
+                ElementCandidate(
+                    kind=ElementKind.logo.value,
+                    bbox=bbox,
+                    label="视觉复核 logo",
+                    confidence=round(prob, 3),
+                    source="auto:clip",
+                )
+            )
+        return found
+    except Exception as exc:  # 视觉复核是增强项，失败不影响拆分
+        logger.debug("CLIP logo 复核失败: %s", exc)
+        return []
+
+
+def _face_candidates(
+    frame_path: str | Path,
+    image: Image.Image,
+    boxes: list[str] | None = None,
+) -> list[ElementCandidate]:
+    if boxes is None:
+        try:
+            boxes = celebrity.detect_faces(frame_path)
+        except Exception as exc:
+            logger.debug("人脸检测失败 %s: %s", frame_path, exc)
+            return []
+    candidates = []
+    for value in boxes:
+        bbox = parse_bbox(value)
+        if bbox is None:
+            continue
+        person_bbox = _expand(bbox, 0.12)
+        outline, cutout = _refine_mask(image, person_bbox)
+        candidates.append(
+            ElementCandidate(
+                kind=ElementKind.person.value,
+                bbox=person_bbox,
+                label="人物",
+                confidence=0.80,
+                source="auto:face",
+                outline=outline,
+                cutout=cutout,
+                outline_method="grabcut" if outline else "rect",
+            )
+        )
+    return candidates
+
+
+def _body_candidates(image: Image.Image) -> list[ElementCandidate]:
+    """没有正脸时用 OpenCV 全身级联补人物元素；失败就交给人工框选。"""
+    try:
+        import cv2
+        import numpy as np
+
+        cascade_path = Path(cv2.data.haarcascades) / "haarcascade_fullbody.xml"
+        cascade = cv2.CascadeClassifier(str(cascade_path))
+        if cascade.empty():
+            return []
+        arr = cv2.cvtColor(np.array(image), cv2.COLOR_RGB2BGR)
+        gray = cv2.cvtColor(arr, cv2.COLOR_BGR2GRAY)
+        height, width = gray.shape[:2]
+        bodies = cascade.detectMultiScale(
+            gray,
+            scaleFactor=1.08,
+            minNeighbors=4,
+            minSize=(max(32, width // 12), max(64, height // 8)),
+        )
+    except Exception as exc:
+        logger.debug("全身检测不可用: %s", exc)
+        return []
+    candidates = []
+    for x, y, w, h in bodies:
+        bbox = parse_bbox((x / width, y / height, (x + w) / width, (y + h) / height))
+        if bbox is None:
+            continue
+        person_bbox = _expand(bbox, 0.05)
+        outline, cutout = _refine_mask(image, person_bbox)
+        candidates.append(
+            ElementCandidate(
+                kind=ElementKind.person.value,
+                bbox=person_bbox,
+                label="人物",
+                confidence=0.55,
+                source="auto:body",
+                outline=outline,
+                cutout=cutout,
+                outline_method="grabcut" if outline else "rect",
+            )
+        )
+    return candidates
+
+
+def _hog_person_candidates(
+    image: Image.Image,
+    mask,
+    person_boxes: list[tuple[float, float, float, float]],
+) -> list[ElementCandidate]:
+    """HOG 行人提案：补「并排人物被并成一块」和「侧脸/背影检测不到脸」的漏检。
+
+    门控：SVM 权重 ≥ ``element_person_hog_min_weight``、框内至少
+    ``element_person_hog_min_coverage`` 落在前景 mask、与已有人物框 IoU ≤0.3。
+    只有 mask 可用时才跑（无前景参考时误检太多）；失败静默返回空列表。
+    """
+    if not settings.element_person_hog or mask is None:
+        return []
+    try:
+        import cv2
+        import numpy as np
+
+        arr = cv2.cvtColor(np.array(image.convert("RGB")), cv2.COLOR_RGB2BGR)
+        height, width = arr.shape[:2]
+        scale = min(1.0, 800 / max(width, height))
+        work = arr
+        if scale < 1.0:
+            work = cv2.resize(
+                arr, (max(1, int(width * scale)), max(1, int(height * scale)))
+            )
+        work_h, work_w = work.shape[:2]
+        hog = cv2.HOGDescriptor()
+        hog.setSVMDetector(cv2.HOGDescriptor_getDefaultPeopleDetector())
+        rects, weights = hog.detectMultiScale(
+            work, winStride=(8, 8), padding=(8, 8), scale=1.05
+        )
+        rects = np.asarray(rects).reshape(-1, 4)
+        weights = np.asarray(weights).reshape(-1)
+    except Exception as exc:
+        logger.debug("HOG 行人检测不可用: %s", exc)
+        return []
+
+    found: list[ElementCandidate] = []
+    accepted = list(person_boxes)
+    for index in np.argsort(weights)[::-1]:
+        weight = float(weights[index])
+        if weight < settings.element_person_hog_min_weight:
+            continue
+        x, y, bw, bh = rects[index]
+        bbox = parse_bbox(
+            (x / work_w, y / work_h, (x + bw) / work_w, (y + bh) / work_h)
+        )
+        if bbox is None:
+            continue
+        box_w = bbox[2] - bbox[0]
+        box_h = bbox[3] - bbox[1]
+        if box_w <= 0 or box_h / box_w < 1.5:
+            continue
+        left = max(0, min(width - 1, int(bbox[0] * width)))
+        top = max(0, min(height - 1, int(bbox[1] * height)))
+        right = max(left + 1, min(width, int(bbox[2] * width)))
+        bottom = max(top + 1, min(height, int(bbox[3] * height)))
+        region = mask[top:bottom, left:right]
+        coverage = float((region > 0).mean()) if region.size else 0.0
+        if coverage < settings.element_person_hog_min_coverage:
+            continue
+        if any(_iou(bbox, other) > 0.3 for other in accepted):
+            continue
+        shape = np.zeros_like(mask)
+        shape[top:bottom, left:right] = region
+        outline = _mask_to_outline(shape)
+        found.append(
+            ElementCandidate(
+                kind=ElementKind.person.value,
+                bbox=bbox,
+                label="人物",
+                confidence=round(min(0.85, 0.55 + 0.1 * weight), 3),
+                source="auto:hog",
+                outline=outline,
+                cutout=_masked_cutout(image, shape),
+                outline_method="hog" if outline else "rect",
+            )
+        )
+        accepted.append(bbox)
+        if len(found) >= settings.element_person_hog_max:
+            break
+    return found
+
+
+def _signal_candidates(signals: list[dict], frame_meta: dict) -> list[ElementCandidate]:
+    timestamp = frame_meta.get("timestamp")
+    candidates: list[ElementCandidate] = []
+    for signal in signals or []:
+        category = signal.get("category")
+        if category not in {"logo", "celebrity"}:
+            continue
+        bbox = None
+        stamp = None
+        for evidence in signal.get("evidence") or []:
+            if bbox is None and evidence.get("bbox"):
+                bbox = parse_bbox(evidence["bbox"])
+            if stamp is None and evidence.get("t_start") is not None:
+                try:
+                    stamp = float(evidence["t_start"])
+                except (TypeError, ValueError):
+                    stamp = None
+        if bbox is None:
+            continue
+        if timestamp is not None and stamp is not None:
+            if abs(stamp - float(timestamp)) > 1.0:
+                continue
+        key = str(signal.get("dedupe_key") or "")
+        if category == "logo":
+            label = key.split(":", 1)[1] if key.startswith("logo:") else "品牌标识"
+            kind, source = ElementKind.logo.value, "auto:logo"
+        else:
+            label = key.split(":", 1)[1] if key.startswith("celebrity:") else "人物"
+            if not label or label == "face_present":
+                label = "人物"
+            kind, source = ElementKind.person.value, "auto:signal"
+        candidates.append(
+            ElementCandidate(
+                kind=kind,
+                bbox=bbox,
+                label=label[:40],
+                confidence=signal.get("confidence"),
+                source=source,
+            )
+        )
+    return candidates
+
+
+def _dedupe(candidates: list[ElementCandidate]) -> list[ElementCandidate]:
+    ordered = sorted(
+        candidates,
+        key=lambda item: item.confidence
+        if isinstance(item.confidence, (int, float))
+        else 0.0,
+        reverse=True,
+    )
+    kept: list[ElementCandidate] = []
+    counts: dict[str, int] = {}
+    for candidate in ordered:
+        limit = KIND_LIMITS.get(candidate.kind, 2)
+        if counts.get(candidate.kind, 0) >= limit:
+            continue
+        if any(
+            candidate.kind == other.kind and _iou(candidate.bbox, other.bbox) > 0.55
+            for other in kept
+        ):
+            continue
+        kept.append(candidate)
+        counts[candidate.kind] = counts.get(candidate.kind, 0) + 1
+    kept.sort(key=lambda item: (KIND_ORDER.get(item.kind, 9), -(item.confidence or 0.0)))
+    limit = settings.element_max_per_frame
+    if len(kept) <= limit:
+        return kept
+    # 背景与 logo 是必输出/高价值项：新增元素不应把它们挤出单帧上限，其余按原顺序截断
+    protected = [
+        item
+        for item in kept
+        if item.kind in {ElementKind.background.value, ElementKind.logo.value}
+    ]
+    protected_ids = {id(item) for item in protected}
+    others = [item for item in kept if id(item) not in protected_ids]
+    trimmed = others[: max(0, limit - len(protected))] + protected
+    trimmed.sort(key=lambda item: (KIND_ORDER.get(item.kind, 9), -(item.confidence or 0.0)))
+    return trimmed
+
+
+def split_frame(
+    frame_path: str | Path,
+    *,
+    ocr_lines: list[dict] | None = None,
+    signals: list[dict] | None = None,
+    frame_meta: dict | None = None,
+) -> list[ElementCandidate]:
+    """把单帧拆成元素候选；纯函数，不读写数据库，便于单测。"""
+    path = Path(frame_path)
+    try:
+        image = _load_image(path)
+    except Exception as exc:
+        logger.warning("元素拆分读取图片失败 %s: %s", path, exc)
+        return []
+
+    face_boxes: list[str] = []
+    try:
+        face_boxes = celebrity.detect_faces(path)
+    except Exception as exc:
+        logger.debug("人脸检测失败 %s: %s", path, exc)
+
+    # 由强到弱：BiRefNet 前景概率（split 模式）→ 多 seed GrabCut → 分水岭兜底。
+    # cutout 模式保留 GrabCut 的发现结果（bbox 不变），概率图只用于软边 alpha。
+    mode = matting.mode()
+    prob = _matter_prob(image) if mode in {"split", "cutout"} else None
+    mask = _prob_to_mask(prob) if mode == "split" else None
+    outline_method = "birefnet" if mask is not None else "grabcut"
+    if mask is None:
+        seeds = _seed_boxes(ocr_lines, signals, face_boxes)
+        mask = _grabcut_mask(image, seeds)
+        outline_method = "grabcut"
+        if seeds:
+            global_mask = _grabcut_mask(image, [])
+            if global_mask is not None:
+                try:
+                    import cv2
+
+                    mask = (
+                        global_mask
+                        if mask is None
+                        else cv2.bitwise_or(mask, global_mask)
+                    )
+                except Exception:
+                    mask = mask if mask is not None else global_mask
+    components = _mask_components(image, mask) if mask is not None else []
+    if not components:
+        components = _watershed_components(image)
+        outline_method = "watershed"
+
+    union_mask = None
+    if components:
+        try:
+            import numpy as np
+
+            union_mask = np.zeros_like(components[0][1])
+            for _bbox, component, _area in components:
+                union_mask = np.maximum(union_mask, component)
+        except Exception:
+            union_mask = None
+
+    background = _background_image(image, union_mask)
+    face_regions = [
+        parsed for value in face_boxes if (parsed := parse_bbox(value)) is not None
+    ]
+    text_regions = [
+        parsed
+        for line in (ocr_lines or [])
+        if len(str(line.get("text") or "").strip()) >= 2
+        and (parsed := parse_bbox(line.get("bbox"))) is not None
+    ]
+
+    candidates: list[ElementCandidate] = []
+    product_indices: set[int] = set()
+    person_component_indices: set[int] = set()
+    if components:
+        for index, (bbox, component, area) in enumerate(components):
+            if len(product_indices) >= KIND_LIMITS[ElementKind.product.value]:
+                break
+            if any(
+                _iou(bbox, face) > 0.3 or _contains_box(bbox, face)
+                for face in face_regions
+            ):
+                area_ratio = area / max(1, image.width * image.height)
+                bbox_area = (bbox[2] - bbox[0]) * (bbox[3] - bbox[1])
+                if area_ratio >= 0.02 and bbox_area <= 0.65:
+                    person_component_indices.add(index)
+                continue
+            if _overlaps_boxes(
+                bbox, text_regions, iou=0.5, contains=True
+            ):
+                continue
+            area_ratio = area / max(1, image.width * image.height)
+            is_flat = _component_is_flat(image, component)
+            if is_flat and not (
+                area_ratio >= 0.2
+                and _component_core_std(image, component) >= 10.0
+            ):
+                continue
+            if area_ratio > 0.45 and is_flat:
+                fallback = _watershed_product(image, text_regions, face_regions)
+                if fallback is not None:
+                    bbox, component = fallback
+                elif (bbox[2] - bbox[0]) * (bbox[3] - bbox[1]) > 0.55:
+                    refined = _color_component(image, text_regions, face_regions)
+                    if refined is not None:
+                        bbox, component = refined
+            product_indices.add(index)
+            product_outline = _mask_to_outline(component)
+            candidates.append(
+                ElementCandidate(
+                    kind=ElementKind.product.value,
+                    bbox=bbox,
+                    label=(
+                        "产品主体"
+                        if len(product_indices) == 1
+                        else f"产品主体 {len(product_indices)}"
+                    ),
+                    confidence=0.60 - 0.05 * (len(product_indices) - 1),
+                    source="auto:cutout",
+                    outline=product_outline,
+                    cutout=_masked_cutout(image, _component_alpha(component, prob)),
+                    outline_method=outline_method if product_outline else "rect",
+                )
+            )
+    else:
+        candidates.append(
+            ElementCandidate(
+                kind=ElementKind.product.value,
+                bbox=(0.12, 0.12, 0.88, 0.88),
+                label="产品主体（中心区域）",
+                confidence=0.30,
+                source="auto:fallback",
+            )
+        )
+    person_boxes: list[tuple[float, float, float, float]] = []
+    for index in sorted(person_component_indices):
+        bbox, component, _area = components[index]
+        outline = _mask_to_outline(component)
+        candidates.append(
+            ElementCandidate(
+                kind=ElementKind.person.value,
+                bbox=bbox,
+                label="人物",
+                confidence=0.65,
+                source="auto:body-component",
+                outline=outline,
+                cutout=_masked_cutout(image, _component_alpha(component, prob)),
+                outline_method=outline_method if outline else "rect",
+            )
+        )
+        person_boxes.append(bbox)
+    if person_boxes:
+        # 人物身体组件里常见「衣服/配饰碎片」被当产品，过滤掉小面积重叠框。
+        candidates = [
+            candidate
+            for candidate in candidates
+            if not (
+                candidate.kind == ElementKind.product.value
+                and (candidate.bbox[2] - candidate.bbox[0])
+                * (candidate.bbox[3] - candidate.bbox[1])
+                < 0.15
+                and any(_contains_box(body, candidate.bbox) for body in person_boxes)
+            )
+        ]
+    remaining = [
+        item
+        for index, item in enumerate(components)
+        if index not in product_indices and index not in person_component_indices
+    ]
+
+    background_cutout = None
+    background_alpha = _inverse_alpha(prob) if mode == "split" else None
+    if background_alpha is not None:
+        try:
+            background_cutout = _masked_cutout(image, background_alpha, feather=0.0)
+        except Exception:
+            background_cutout = None
+    elif union_mask is not None:
+        try:
+            background_cutout = _masked_cutout(image, 255 - union_mask)
+        except Exception:
+            background_cutout = None
+    candidates.append(
+        ElementCandidate(
+            kind=ElementKind.background.value,
+            bbox=(0.0, 0.0, 1.0, 1.0),
+            label="背景",
+            confidence=0.40,
+            source="auto:cutout" if background is not None else "auto:fallback",
+            image=background,
+            cutout=background_cutout,
+            outline=None,
+            outline_method=(
+                "rect"
+                if background_cutout is None
+                else ("birefnet-inverse" if prob is not None else "grabcut-inverse")
+            ),
+        )
+    )
+    uncovered_faces = [
+        value
+        for value in face_boxes
+        if (parsed := parse_bbox(value)) is not None
+        and not any(_contains_box(body, parsed) for body in person_boxes)
+    ]
+    candidates.extend(_face_candidates(path, image, boxes=uncovered_faces))
+    if not any(candidate.kind == ElementKind.person.value for candidate in candidates):
+        candidates.extend(_body_candidates(image))
+    person_boxes = [
+        candidate.bbox
+        for candidate in candidates
+        if candidate.kind == ElementKind.person.value
+    ]
+    candidates.extend(_hog_person_candidates(image, mask, person_boxes))
+    candidates.extend(_signal_candidates(signals or [], frame_meta or {}))
+    candidates.extend(_text_candidates(ocr_lines or []))
+    occupied = [
+        candidate.bbox
+        for candidate in candidates
+        if candidate.kind != ElementKind.background.value
+    ]
+
+    decoration_count = 0
+    other_count = 0
+    for component_bbox, component_mask, _area in remaining:
+        if _overlaps_boxes(component_bbox, occupied, iou=0.2, contains=True):
+            continue
+        is_flat = _component_is_flat(image, component_mask)
+        if is_flat or decoration_count < KIND_LIMITS[ElementKind.decoration.value]:
+            kind = ElementKind.decoration.value
+            label = "装饰元素"
+            confidence = 0.35
+            decoration_count += 1
+        elif other_count < KIND_LIMITS[ElementKind.other.value]:
+            kind = ElementKind.other.value
+            label = "其他元素"
+            confidence = 0.30
+            other_count += 1
+        else:
+            break
+        outline = _mask_to_outline(component_mask)
+        candidates.append(
+            ElementCandidate(
+                kind=kind,
+                bbox=component_bbox,
+                label=label,
+                confidence=confidence,
+                source="auto:component",
+                outline=outline,
+                cutout=_masked_cutout(image, _component_alpha(component_mask, prob)),
+                outline_method=outline_method if outline else "rect",
+            )
+        )
+        occupied.append(component_bbox)
+
+    candidates.extend(_decoration_candidates(image, occupied))
+    candidates = _clip_kind_candidates(image, candidates)
+    candidates.extend(_logo_clip_candidates(image, candidates))
+    return _dedupe(candidates)
+
+
+def _element_dir(asset: Asset) -> Path:
+    return Path(settings.data_dir) / "elements" / asset.sha256
+
+
+def _rel_data(path: Path) -> str:
+    try:
+        return path.resolve().relative_to(Path(settings.data_dir).resolve()).as_posix()
+    except ValueError:
+        return path.resolve().as_posix()
+
+
+def stored_path(value: str | Path) -> Path:
+    path = Path(value)
+    if not path.is_absolute():
+        path = Path(settings.data_dir) / path
+    return path
+
+
+def allowed_path(path: str | Path) -> bool:
+    try:
+        resolved = Path(path).resolve()
+    except OSError:
+        return False
+    roots = (Path(settings.data_dir).resolve(), Path(settings.fixtures_dir).resolve())
+    return any(resolved == root or resolved.is_relative_to(root) for root in roots)
+
+
+def frame_info_for_asset(asset: Asset, frame_index: int = 0) -> tuple[Path, dict]:
+    extraction = extract.load_extraction(asset.sha256)
+    frames = (extraction or {}).get("frames") or []
+    if frames:
+        frame = frames[min(max(0, frame_index), len(frames) - 1)]
+        return extract.frame_file(asset, frame), frame
+    if asset.media_type == MediaType.image.value:
+        return Path(asset.path), {
+            "index": 0,
+            "timestamp": 0.0,
+            "scene_index": 0,
+            "ocr": [],
+        }
+    target = _element_dir(asset) / f"frame_{frame_index:02d}.jpg"
+    ffmpeg.extract_frame(asset.path, 0.0, target)
+    return target, {
+        "index": frame_index,
+        "timestamp": 0.0,
+        "scene_index": 0,
+        "ocr": [],
+    }
+
+
+def _frames_for_build(asset: Asset, extraction: dict | None) -> list[tuple[Path, dict]]:
+    frames = (extraction or {}).get("frames") or []
+    if frames:
+        ordered = sorted(frames, key=lambda frame: float(frame.get("timestamp") or 0.0))
+        if asset.media_type == MediaType.image.value:
+            ordered = ordered[:1]
+        else:
+            ordered = ordered[: max(1, settings.element_max_frames)]
+        return [(extract.frame_file(asset, frame), frame) for frame in ordered]
+    path, meta = frame_info_for_asset(asset, 0)
+    return [(path, meta)]
+
+
+def _signals_from_findings(session: Session, asset: Asset) -> list[dict]:
+    signals: list[dict] = []
+    findings = session.exec(select(Finding).where(Finding.asset_id == asset.id)).all()
+    for finding in findings:
+        if finding.category not in {"logo", "celebrity"}:
+            continue
+        evidence = []
+        for row in session.exec(
+            select(Evidence).where(Evidence.finding_id == finding.id)
+        ).all():
+            item = {"kind": row.kind}
+            if row.bbox:
+                item["bbox"] = row.bbox
+            if row.t_start is not None:
+                item["t_start"] = row.t_start
+            if row.ref_url:
+                item["ref_url"] = row.ref_url
+            if row.ref_record_id:
+                item["ref_record_id"] = row.ref_record_id
+            if row.note:
+                item["note"] = row.note
+            evidence.append(item)
+        signals.append(
+            {
+                "category": finding.category,
+                "confidence": finding.confidence,
+                "dedupe_key": finding.dedupe_key,
+                "evidence": evidence,
+                "suggestion": finding.suggestion,
+            }
+        )
+    return signals
+
+
+def _save_outline(
+    session: Session,
+    element: Element,
+    points: list[tuple[float, float]] | None,
+    cutout: Image.Image | None,
+    method: str,
+) -> ElementOutline | None:
+    """把透明底裁剪图与多边形轮廓存到 ElementOutline（有则更新，无则新建）。"""
+    if cutout is None:
+        return None
+    existing = session.exec(
+        select(ElementOutline).where(ElementOutline.element_id == element.id)
+    ).first()
+    old_cutout = (
+        stored_path(existing.cutout_path)
+        if existing is not None and existing.cutout_path
+        else None
+    )
+    crop_path = stored_path(element.crop_path)
+    directory = crop_path.parent
+    directory.mkdir(parents=True, exist_ok=True)
+    name = f"{crop_path.stem}_cut_{uuid.uuid4().hex[:6]}.png"
+    path = directory / name
+    try:
+        cutout.convert("RGBA").save(path, format="PNG")
+    except Exception as exc:
+        logger.warning("透明裁剪落盘失败 %s: %s", path, exc)
+        return None
+    payload_points = (
+        [[round(float(x), 4), round(float(y), 4)] for x, y in points]
+        if points
+        else None
+    )
+    if existing is None:
+        outline = ElementOutline(
+            element_id=element.id,
+            points=payload_points,
+            cutout_path=_rel_data(path),
+            method=method,
+        )
+        session.add(outline)
+    else:
+        outline = existing
+        outline.points = payload_points
+        outline.cutout_path = _rel_data(path)
+        outline.method = method
+        session.add(outline)
+    session.flush()
+    if old_cutout is not None and old_cutout != path:
+        if allowed_path(old_cutout) and old_cutout.is_file():
+            old_cutout.unlink(missing_ok=True)
+    return outline
+
+
+def _persist_candidates(
+    session: Session,
+    asset: Asset,
+    job_id: int | None,
+    frame_path: Path,
+    frame_meta: dict,
+    candidates: list[ElementCandidate],
+) -> list[Element]:
+    try:
+        image = _load_image(frame_path)
+    except Exception:
+        image = None
+    directory = _element_dir(asset)
+    directory.mkdir(parents=True, exist_ok=True)
+    elements: list[Element] = []
+    for index, candidate in enumerate(candidates):
+        crop = candidate.image
+        if crop is None and image is not None:
+            crop = _crop(image, candidate.bbox)
+        if crop is None:
+            continue
+        name = (
+            f"f{int(frame_meta.get('index') or 0):02d}_{candidate.kind}_"
+            f"{index:02d}_{uuid.uuid4().hex[:6]}.png"
+        )
+        path = directory / name
+        try:
+            crop.convert("RGB").save(path, format="PNG")
+        except Exception as exc:
+            logger.warning("元素裁剪落盘失败 %s: %s", path, exc)
+            continue
+        element = Element(
+            asset_id=asset.id,
+            job_id=job_id,
+            frame_index=int(frame_meta.get("index") or 0),
+            timestamp=frame_meta.get("timestamp"),
+            kind=candidate.kind,
+            label=candidate.label,
+            bbox=format_bbox(candidate.bbox),
+            crop_path=_rel_data(path),
+            frame_path=_rel_data(frame_path),
+            confidence=candidate.confidence,
+            source=candidate.source,
+            search_status="pending",
+        )
+        session.add(element)
+        session.flush()
+        _save_outline(
+            session,
+            element,
+            candidate.outline,
+            candidate.cutout,
+            candidate.outline_method,
+        )
+        elements.append(element)
+    return elements
+
+
+def _delete_outline_rows(session: Session, element_id: int) -> None:
+    outline = session.exec(
+        select(ElementOutline).where(ElementOutline.element_id == element_id)
+    ).first()
+    if outline is None:
+        return
+    if outline.cutout_path:
+        cutout = stored_path(outline.cutout_path)
+        if allowed_path(cutout) and cutout.is_file():
+            cutout.unlink(missing_ok=True)
+    session.delete(outline)
+
+
+def _delete_element_rows(session: Session, element: Element) -> None:
+    _delete_outline_rows(session, element.id)
+    session.execute(delete(ElementMatch).where(ElementMatch.element_id == element.id))
+    if element.crop_path:
+        path = stored_path(element.crop_path)
+        if allowed_path(path) and path.is_file():
+            path.unlink(missing_ok=True)
+    session.delete(element)
+
+
+def _delete_auto(session: Session, asset: Asset) -> None:
+    rows = session.exec(select(Element).where(Element.asset_id == asset.id)).all()
+    for element in rows:
+        if element.source == "manual":
+            continue
+        _delete_element_rows(session, element)
+    session.commit()
+
+
+def element_search_mode() -> str:
+    """元素级检索跟随 IMAGE_SEARCH_PROVIDER，不读整帧 mock。"""
+    if not (settings.elements_enabled and settings.element_search_enabled):
+        return "off"
+    if not settings.tools_enabled or (settings.tools_mode or "").lower() == "off":
+        return "off"
+    provider = (settings.image_search_provider or "").lower()
+    if provider == "local_library":
+        return "local"
+    if provider == "google":
+        configured = bool(
+            settings.google_vision_api_key or settings.google_application_credentials
+        )
+        return "live" if configured else "unavailable"
+    return "unavailable"
+
+
+def search_mode_hint() -> str:
+    mode = element_search_mode()
+    if mode == "local":
+        return "本地 pHash 图库（不联网）"
+    if mode == "live":
+        return "Google Vision 元素级反查"
+    if mode == "off":
+        return "元素检索已关闭"
+    return "未配置可用的图搜 provider"
+
+
+def _store_matches(
+    session: Session,
+    element: Element,
+    data: dict,
+    mode: str,
+) -> list[ElementMatch]:
+    provider = str(
+        data.get("provider")
+        or ("local_library" if mode == "local" else "google_vision")
+    )
+    distance = data.get("distance")
+    rows: list[ElementMatch] = []
+    seen: set[str] = set()
+    for match in data.get("matches") or []:
+        url = str(match.get("url") or "").strip()
+        if not url or url in seen:
+            continue
+        seen.add(url)
+        similarity = match.get("similarity")
+        if similarity is None:
+            if distance is not None:
+                try:
+                    similarity = round(max(0.0, 1.0 - float(distance) / 64.0), 3)
+                except (TypeError, ValueError):
+                    similarity = None
+            else:
+                similarity = SIMILARITY_BY_MATCH.get(str(match.get("match_type") or ""), 0.5)
+        rows.append(
+            ElementMatch(
+                element_id=element.id,
+                provider=provider,
+                url=url,
+                title=str(match.get("title") or ""),
+                domain_kind=str(
+                    match.get("domain_kind") or websearch.classify_domain(url)
+                ),
+                match_type=str(match.get("match_type") or ""),
+                similarity=similarity,
+                note=match.get("note"),
+            )
+        )
+    rows.sort(key=lambda row: row.similarity if row.similarity is not None else -1, reverse=True)
+    for row in rows[: settings.element_search_top_k]:
+        session.add(row)
+    element.search_status = "ok" if rows else "empty"
+    element.search_note = (
+        f"{provider} 命中 {len(rows)} 条" if rows else f"{provider} 未命中"
+    )
+    return rows
+
+
+def search_element(
+    session: Session,
+    element: Element,
+    runtime: ToolRuntime | None = None,
+    *,
+    on_stage=None,
+) -> Element:
+    if on_stage:
+        on_stage("search")
+    session.execute(delete(ElementMatch).where(ElementMatch.element_id == element.id))
+    mode = element_search_mode()
+    if mode in {"off", "unavailable"}:
+        element.search_status = mode
+        element.search_note = (
+            "元素检索已关闭"
+            if mode == "off"
+            else "未配置可用的图搜 provider；切 IMAGE_SEARCH_PROVIDER=local_library 或 google"
+        )
+        element.updated_at = utcnow()
+        session.add(element)
+        session.commit()
+        return element
+
+    path = stored_path(element.crop_path)
+    if not path.exists():
+        element.search_status = "error"
+        element.search_note = "元素裁剪文件不存在"
+        element.updated_at = utcnow()
+        session.add(element)
+        session.commit()
+        return element
+
+    runtime = runtime or ToolRuntime(session, element.job_id)
+
+    def run() -> dict | None:
+        if mode == "local":
+            return imagelib.match(path, max_distance=settings.local_library_max_distance)
+        return websearch.live_search(path)
+
+    result = runtime.call(
+        tool="element_search",
+        input_hash=f"{element.asset_id}:{element.id}:{element.bbox}",
+        fn=run,
+        cost_usd=0.0 if mode == "local" else ELEMENT_SEARCH_COST_USD,
+        mode=mode,
+        timeout=settings.timeout_image_search + 2,
+    )
+    if result.status in {"skipped", "unavailable", "error"}:
+        element.search_status = "unavailable" if result.status != "error" else "error"
+        element.search_note = result.error or result.status
+    elif not result.data:
+        element.search_status = "empty"
+        element.search_note = "本地图库未命中" if mode == "local" else f"{mode} 未返回结果"
+    else:
+        _store_matches(session, element, result.data, mode)
+    element.updated_at = utcnow()
+    session.add(element)
+    session.commit()
+    return element
+
+
+def list_elements(session: Session, asset_id: int) -> list[Element]:
+    return list(
+        session.exec(
+            select(Element).where(Element.asset_id == asset_id).order_by(Element.id)
+        ).all()
+    )
+
+
+def element_payload(session: Session, element: Element) -> dict:
+    matches = list(
+        session.exec(
+            select(ElementMatch)
+            .where(ElementMatch.element_id == element.id)
+            .order_by(ElementMatch.id)
+        ).all()
+    )
+    matches.sort(
+        key=lambda row: row.similarity if row.similarity is not None else -1,
+        reverse=True,
+    )
+    outline = session.exec(
+        select(ElementOutline).where(ElementOutline.element_id == element.id)
+    ).first()
+    cutout_url = (
+        f"/api/elements/{element.id}/cutout"
+        if outline is not None and outline.cutout_path
+        else None
+    )
+    risk = element_risk.assess_element(session, element, matches=matches)
+    return {
+        "id": element.id,
+        "asset_id": element.asset_id,
+        "job_id": element.job_id,
+        "frame_index": element.frame_index,
+        "timestamp": element.timestamp,
+        "kind": element.kind,
+        "kind_label": ELEMENT_KIND_LABELS.get(element.kind, element.kind),
+        "label": element.label,
+        "bbox": element.bbox,
+        "confidence": element.confidence,
+        "source": element.source,
+        "search_status": element.search_status,
+        "search_note": element.search_note,
+        "crop_url": f"/api/elements/{element.id}/crop",
+        "cutout_url": cutout_url,
+        "frame_url": f"/api/elements/{element.id}/frame",
+        "outline": (
+            {
+                "points": outline.points or [],
+                "method": outline.method,
+                "cutout_url": cutout_url,
+            }
+            if outline is not None
+            else None
+        ),
+        "risk": risk,
+        "matches": [
+            {
+                "id": match.id,
+                "provider": match.provider,
+                "url": match.url,
+                "title": match.title,
+                "domain_kind": match.domain_kind,
+                "match_type": match.match_type,
+                "similarity": match.similarity,
+                "note": match.note,
+            }
+            for match in matches
+        ],
+    }
+
+
+def _build(
+    session: Session,
+    asset: Asset,
+    job_id: int | None,
+    extraction: dict | None,
+    signals: list[dict],
+    runtime: ToolRuntime | None,
+    *,
+    search: bool = True,
+    on_stage=None,
+) -> list[Element]:
+    elements: list[Element] = []
+    for frame_path, frame_meta in _frames_for_build(asset, extraction):
+        if on_stage:
+            on_stage("split")
+        candidates = split_frame(
+            frame_path,
+            ocr_lines=frame_meta.get("ocr") or [],
+            signals=signals,
+            frame_meta=frame_meta,
+        )
+        elements.extend(
+            _persist_candidates(
+                session, asset, job_id, frame_path, frame_meta, candidates
+            )
+        )
+    session.commit()
+    if search and settings.element_search_enabled:
+        runtime = runtime or ToolRuntime(session, job_id)
+        for element in elements:
+            search_element(session, element, runtime, on_stage=on_stage)
+    return elements
+
+
+def build_for_job(
+    session: Session,
+    asset: Asset,
+    job_id: int | None,
+    extraction: dict | None,
+    signals: list[dict],
+    runtime: ToolRuntime | None = None,
+    *,
+    on_stage=None,
+) -> list[Element]:
+    if not settings.elements_enabled:
+        return []
+    _delete_auto(session, asset)
+    return _build(
+        session,
+        asset,
+        job_id,
+        extraction,
+        signals,
+        runtime,
+        on_stage=on_stage,
+    )
+
+
+def ensure_for_asset(
+    session: Session,
+    asset: Asset,
+    *,
+    job_id: int | None = None,
+    runtime: ToolRuntime | None = None,
+    force: bool = False,
+    search: bool = True,
+) -> list[Element]:
+    if not settings.elements_enabled:
+        return []
+    existing = list_elements(session, asset.id)
+    if existing and not force:
+        if any(element.source != "manual" for element in existing):
+            return existing
+    if force:
+        _delete_auto(session, asset)
+    extraction = extract.load_extraction(asset.sha256)
+    signals = _signals_from_findings(session, asset)
+    return _build(
+        session,
+        asset,
+        job_id,
+        extraction,
+        signals,
+        runtime,
+        search=search,
+    )
+
+
+def _create_from_bbox(
+    session: Session,
+    asset: Asset,
+    *,
+    kind: str,
+    bbox: tuple[float, float, float, float],
+    frame_index: int,
+    label: str,
+    source: str,
+) -> Element:
+    """按框创建人工元素：裁剪、贴边 mask、落盘、检索；新增/合并/拆分共用。"""
+    frame_path, frame_meta = frame_info_for_asset(asset, frame_index)
+    image = _load_image(frame_path)
+    crop = _crop(image, bbox)
+    outline, cutout = _refine_mask(image, bbox)
+    directory = _element_dir(asset)
+    directory.mkdir(parents=True, exist_ok=True)
+    tag = source.replace(":", "_")
+    name = f"{tag}_{kind}_{uuid.uuid4().hex[:8]}.png"
+    path = directory / name
+    crop.convert("RGB").save(path, format="PNG")
+    element = Element(
+        asset_id=asset.id,
+        job_id=None,
+        frame_index=int(frame_meta.get("index") or 0),
+        timestamp=frame_meta.get("timestamp"),
+        kind=kind,
+        label=label[:80],
+        bbox=format_bbox(bbox),
+        crop_path=_rel_data(path),
+        frame_path=_rel_data(frame_path),
+        confidence=None,
+        source=source,
+        search_status="pending",
+    )
+    session.add(element)
+    session.flush()
+    _save_outline(
+        session,
+        element,
+        outline,
+        cutout,
+        "grabcut" if outline else "rect",
+    )
+    session.commit()
+    session.refresh(element)
+    if settings.element_search_enabled:
+        search_element(session, element)
+    return element
+
+
+def _union_bbox(items: list[Element]) -> tuple[float, float, float, float]:
+    boxes = [parse_bbox(item.bbox) for item in items]
+    valid = [box for box in boxes if box is not None]
+    if not valid:
+        raise ValueError("元素缺少有效 bbox")
+    return (
+        min(box[0] for box in valid),
+        min(box[1] for box in valid),
+        max(box[2] for box in valid),
+        max(box[3] for box in valid),
+    )
+
+
+def merge_elements(
+    session: Session,
+    asset: Asset,
+    element_ids: list[int],
+    *,
+    kind: str | None = None,
+    label: str | None = None,
+) -> Element:
+    """把同一帧的多个元素合并成一个；用于修掉过分割。"""
+    if not settings.elements_enabled:
+        raise ValueError("元素拆分未启用")
+    ids = list(dict.fromkeys(element_ids))
+    if len(ids) < 2:
+        raise ValueError("至少选择两个元素")
+    items: list[Element] = []
+    for element_id in ids:
+        element = session.get(Element, element_id)
+        if element is None or element.asset_id != asset.id:
+            raise ValueError("元素不存在或不属于该素材")
+        items.append(element)
+    if len({int(item.frame_index or 0) for item in items}) > 1:
+        raise ValueError("只能合并同一帧的元素")
+
+    if kind is not None:
+        normalized = normalize_kind(kind)
+        if normalized is None:
+            raise ValueError("未知元素类型")
+    else:
+        kinds = {item.kind for item in items}
+        normalized = items[0].kind if len(kinds) == 1 else ElementKind.other.value
+
+    if label is None:
+        labels: list[str] = []
+        for item in items:
+            if item.label and item.label not in labels:
+                labels.append(item.label)
+        label = "合并 · " + " + ".join(labels[:3]) if labels else "合并元素"
+
+    merged = _create_from_bbox(
+        session,
+        asset,
+        kind=normalized,
+        bbox=_union_bbox(items),
+        frame_index=int(items[0].frame_index or 0),
+        label=label,
+        source="manual:merge",
+    )
+    for item in items:
+        _delete_element_rows(session, item)
+    session.commit()
+    return merged
+
+
+def split_element(
+    session: Session,
+    element: Element,
+    *,
+    bbox: str,
+    kind: str | None = None,
+    label: str | None = None,
+) -> Element:
+    """从现有元素中按新框拆出一个元素；原元素保留，用户可再调整/删除。"""
+    if not settings.elements_enabled:
+        raise ValueError("元素拆分未启用")
+    asset = session.get(Asset, element.asset_id)
+    if asset is None:
+        raise ValueError("元素所属素材不存在")
+    parsed = parse_bbox(bbox)
+    if parsed is None:
+        raise ValueError("bbox 格式应为 x1,y1,x2,y2（0–1）")
+    if kind is not None:
+        normalized = normalize_kind(kind)
+    else:
+        normalized = element.kind
+    if normalized is None:
+        raise ValueError("未知元素类型")
+    base_label = element.label or ELEMENT_KIND_LABELS.get(normalized, normalized)
+    return _create_from_bbox(
+        session,
+        asset,
+        kind=normalized,
+        bbox=parsed,
+        frame_index=int(element.frame_index or 0),
+        label=label or f"{base_label}（拆分）",
+        source="manual:split",
+    )
+
+
+def add_manual(
+    session: Session,
+    asset: Asset,
+    *,
+    kind: str,
+    bbox: str,
+    frame_index: int = 0,
+    label: str = "",
+) -> Element:
+    if not settings.elements_enabled:
+        raise ValueError("元素拆分未启用")
+    normalized = normalize_kind(kind)
+    if normalized is None:
+        raise ValueError("未知元素类型")
+    parsed = parse_bbox(bbox)
+    if parsed is None:
+        raise ValueError("bbox 格式应为 x1,y1,x2,y2（0–1）")
+    return _create_from_bbox(
+        session,
+        asset,
+        kind=normalized,
+        bbox=parsed,
+        frame_index=frame_index,
+        label=label.strip() or ELEMENT_KIND_LABELS.get(normalized, normalized),
+        source="manual",
+    )
+
+
+def update_element(
+    session: Session,
+    element: Element,
+    *,
+    kind: str | None = None,
+    bbox: str | None = None,
+    label: str | None = None,
+) -> Element:
+    changed = False
+    if kind is not None:
+        normalized = normalize_kind(kind)
+        if normalized is None:
+            raise ValueError("未知元素类型")
+        if normalized != element.kind:
+            element.kind = normalized
+            changed = True
+    if bbox is not None:
+        parsed = parse_bbox(bbox)
+        if parsed is None:
+            raise ValueError("bbox 格式应为 x1,y1,x2,y2（0–1）")
+        if format_bbox(parsed) != element.bbox:
+            old_path = stored_path(element.crop_path)
+            frame_path = stored_path(element.frame_path)
+            image = _load_image(frame_path)
+            crop = _crop(image, parsed)
+            outline, cutout = _refine_mask(image, parsed)
+            directory = old_path.parent
+            if not directory.exists():
+                asset = session.get(Asset, element.asset_id)
+                if asset is None:
+                    raise ValueError("元素所属素材不存在")
+                directory = _element_dir(asset)
+            directory.mkdir(parents=True, exist_ok=True)
+            name = f"f{element.frame_index:02d}_{element.kind}_{uuid.uuid4().hex[:6]}.png"
+            new_path = directory / name
+            crop.convert("RGB").save(new_path, format="PNG")
+            element.bbox = format_bbox(parsed)
+            element.crop_path = _rel_data(new_path)
+            if allowed_path(old_path) and old_path.is_file():
+                old_path.unlink(missing_ok=True)
+            if cutout is None:
+                _delete_outline_rows(session, element.id)
+            else:
+                _save_outline(
+                    session,
+                    element,
+                    outline,
+                    cutout,
+                    "grabcut" if outline else "rect",
+                )
+            changed = True
+    if label is not None:
+        element.label = label.strip()[:80]
+        changed = True
+    if not changed:
+        return element
+    session.execute(delete(ElementMatch).where(ElementMatch.element_id == element.id))
+    element.search_status = "pending"
+    element.search_note = ""
+    element.updated_at = utcnow()
+    session.add(element)
+    session.commit()
+    session.refresh(element)
+    if settings.element_search_enabled:
+        search_element(session, element)
+    return element
+
+
+def delete_element(session: Session, element: Element) -> None:
+    _delete_element_rows(session, element)
+    session.commit()
+
+
+def search_all(
+    session: Session,
+    asset: Asset,
+    runtime: ToolRuntime | None = None,
+    *,
+    on_stage=None,
+) -> list[Element]:
+    elements = list_elements(session, asset.id)
+    runtime = runtime or (
+        ToolRuntime(session, elements[0].job_id) if elements else None
+    )
+    for element in elements:
+        search_element(session, element, runtime, on_stage=on_stage)
+    return elements

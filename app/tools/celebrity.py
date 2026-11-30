@@ -32,10 +32,15 @@ def detect_faces(image_path: str | Path) -> list[str]:
     """本地 Haar 级联找人脸，返回归一化 bbox；不可用时返回空列表。"""
     try:
         import cv2
+        import numpy as np
 
         cascade_path = Path(cv2.data.haarcascades) / "haarcascade_frontalface_default.xml"
         cascade = cv2.CascadeClassifier(str(cascade_path))
         image = cv2.imread(str(image_path))
+        if image is None:
+            # Windows 中文/非 ASCII 路径下 cv2.imread 会失败，用 imdecode 兜底
+            raw = np.fromfile(str(image_path), dtype=np.uint8)
+            image = cv2.imdecode(raw, cv2.IMREAD_COLOR) if raw.size else None
         if image is None or cascade.empty():
             return []
         height, width = image.shape[:2]

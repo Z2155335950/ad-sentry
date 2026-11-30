@@ -25,9 +25,19 @@
       <span class="slabel">总等级</span>
       <span class="svalue mono levelmark lv-{{ finding.level }}">{{ finding.level }}</span>
     </div>
+    {% if asset %}
+    <a class="btn" href="/assets/{{ asset.id }}/elements" title="查看元素拆分与逐元素反查">元素拆分</a>
+    {% endif %}
     <a class="btn strip-btn" href="/" title="回到检测台上传素材并重新检测">重新检测</a>
   </div>
 </div>
+{% endblock %}
+
+{% block head %}
+<style>
+  .meta-clues { margin-top: 16px; border-top: 1px solid var(--line); padding-top: 12px; }
+  .meta-clues .ev { margin-top: 8px; }
+</style>
 {% endblock %}
 
 {% block content %}
@@ -93,6 +103,37 @@
     </div>
     {% elif asset and asset.media_type == "video" %}
     <div class="timeline empty-line">无时间戳证据</div>
+    {% endif %}
+
+    {% if metadata and metadata.fields %}
+    <div class="meta-clues" aria-labelledby="meta-title">
+      <div class="ev-head">
+        <h3 id="meta-title">元信息线索</h3>
+        <span class="meta mono">{{ metadata.fields|length }} 项 · {{ metadata.format or "—" }}</span>
+      </div>
+      {% set flags = metadata.flags or {} %}
+      {% if flags.stock_watermark or flags.copyright_notice or flags.ai_generated or flags.gps %}
+      <div class="chips">
+        {% for value in (flags.stock_watermark or [])[:2] %}<span class="chip">图库水印 · {{ value }}</span>{% endfor %}
+        {% for value in (flags.copyright_notice or [])[:2] %}<span class="chip">版权声明 · {{ value }}</span>{% endfor %}
+        {% for value in (flags.ai_generated or [])[:2] %}<span class="chip">AI 生成 · {{ value }}</span>{% endfor %}
+        {% if flags.gps %}<span class="chip">含 GPS 定位</span>{% endif %}
+      </div>
+      {% endif %}
+      <ul class="ev">
+        {% for field in metadata.fields[:10] %}
+        <li>
+          <span class="kind">{{ field.label }}</span>
+          <span class="ev-main">
+            <span class="ev-note">{{ field.value }}</span>
+            <span class="ref mono">{{ field.source }} · {{ field.key }}</span>
+          </span>
+        </li>
+        {% endfor %}
+      </ul>
+      {% if metadata.fields|length > 10 %}<p class="meta">另有 {{ metadata.fields|length - 10 }} 项，见导出 CSV。</p>{% endif %}
+      <p class="meta">元信息可被编辑或继承自模板，仅作辅助线索；解析在本机完成，不上传外部服务。</p>
+    </div>
     {% endif %}
   </section>
 

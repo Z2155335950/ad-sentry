@@ -1,0 +1,551 @@
+"""元素拆分与逐元素反查：裁剪、信号映射、人工框选 CRUD 与本地图库命中。"""
+
+from __future__ import annotations
+
+from io import BytesIO
+from pathlib import Path
+
+import pytest
+from app.config import settings
+from app.db import engine
+from app.main import app
+from app.models import Asset, Element, Job
+from app.pipeline import elements, logo_clip
+from fastapi.testclient import TestClient
+from PIL import Image, ImageDraw
+from sqlmodel import Session, select
+
+ROOT = Path(__file__).resolve().parents[1]
+SAMPLE_IMAGE = ROOT / "fixtures" / "media" / "sample_image.png"
+COMPOSITE_IMAGE = ROOT / "fixtures" / "media" / "composite_ad.jpg"
+
+
+def _composite(tmp_path: Path) -> Path:
+    image = Image.new("RGB", (640, 480), (238, 236, 230))
+    draw = ImageDraw.Draw(image)
+    draw.rectangle((180, 120, 460, 360), fill=(180, 40, 40))
+    draw.ellipse((500, 340, 580, 420), fill=(20, 80, 200))
+    draw.text((410, 420), "DEMO STOCK WATERMARK", fill=(40, 40, 40))
+    path = tmp_path / "composite.png"
+    image.save(path)
+    return path
+
+
+def test_split_frame_returns_required_element_kinds(tmp_path):
+    path = _composite(tmp_path)
+    candidates = elements.split_frame(
+        path,
+        ocr_lines=[
+            {
+                "text": "© DEMO STOCK",
+                "confidence": 0.91,
+                "bbox": [0.62, 0.86, 0.95, 0.95],
+            }
+        ],
+        frame_meta={"index": 0, "timestamp": 0.0},
+    )
+    kinds = {candidate.kind for candidate in candidates}
+    # 纯色矩形/椭圆是装饰图形，不应被当成产品照片。
+    assert {"background", "watermark", "decoration"} <= kinds
+    watermark = next(c for c in candidates if c.kind == "watermark")
+    assert watermark.bbox == (0.62, 0.86, 0.95, 0.95)
+    assert all(elements.parse_bbox(c.bbox) is not None for c in candidates)
+
+
+def test_split_frame_uses_logo_signal_bbox(tmp_path):
+    path = _composite(tmp_path)
+    signals = [
+        {
+            "category": "logo",
+            "confidence": 0.93,
+            "dedupe_key": "logo:Nike",
+            "evidence": [
+                {"kind": "bbox", "bbox": "0.71,0.12,0.88,0.30"},
+                {"kind": "timestamp", "t_start": 0.0},
+            ],
+        }
+    ]
+    candidates = elements.split_frame(
+        path, signals=signals, frame_meta={"index": 0, "timestamp": 0.0}
+    )
+    logo = next(c for c in candidates if c.kind == "logo")
+    assert logo.label == "Nike"
+    assert logo.bbox == (0.71, 0.12, 0.88, 0.3)
+
+
+def test_ocr_brand_becomes_logo_element(tmp_path):
+    path = _composite(tmp_path)
+    candidates = elements.split_frame(
+        path,
+        ocr_lines=[
+            {"text": "NIKE", "confidence": 0.95, "bbox": [0.1, 0.1, 0.3, 0.2]},
+            {"text": "DEMO STOCK", "confidence": 0.9, "bbox": [0.6, 0.8, 0.9, 0.9]},
+        ],
+        frame_meta={"index": 0, "timestamp": 0.0},
+    )
+    logo = next(c for c in candidates if c.kind == "logo")
+    assert logo.label == "Nike"
+    assert logo.source == "auto:ocr"
+    assert any(c.kind == "watermark" for c in candidates)
+
+
+def test_manual_element_crud_and_page(monkeypatch):
+    monkeypatch.setattr(settings, "worker_in_app", False)
+    with TestClient(app) as client:
+        response = client.post(
+            "/api/upload",
+            files={"file": ("sample.png", SAMPLE_IMAGE.read_bytes(), "image/png")},
+        )
+        assert response.status_code == 200
+        asset_id = response.json()["asset_id"]
+
+        listing = client.get(f"/api/assets/{asset_id}/elements")
+        assert listing.status_code == 200
+        data = listing.json()
+        assert data["count"] >= 2
+        assert "risk_summary" in data
+        assert all("risk" in item for item in data["elements"])
+        assert {"product", "background"} <= {
+            item["kind"] for item in data["elements"]
+        }
+
+        created = client.post(
+            f"/api/assets/{asset_id}/elements",
+            json={
+                "kind": "person",
+                "bbox": "0.10,0.10,0.50,0.50",
+                "frame_index": 0,
+                "label": "人工框选",
+            },
+        )
+        assert created.status_code == 200
+        element = created.json()
+        assert element["kind"] == "person"
+        assert element["source"] == "manual"
+        assert element["bbox"] == "0.1000,0.1000,0.5000,0.5000"
+        assert element["risk"]["level"] in {"high", "medium", "review", "low"}
+
+        crop = client.get(element["crop_url"])
+        assert crop.status_code == 200
+        assert crop.headers["content-type"].startswith("image/")
+
+        patched = client.patch(
+            f"/api/elements/{element['id']}",
+            json={"kind": "logo", "bbox": "0.20,0.20,0.60,0.60", "label": "修正后"},
+        )
+        assert patched.status_code == 200
+        assert patched.json()["kind"] == "logo"
+        assert patched.json()["bbox"] == "0.2000,0.2000,0.6000,0.6000"
+
+        searched = client.post(f"/api/elements/{element['id']}/search")
+        assert searched.status_code == 200
+        assert searched.json()["search_status"] in {
+            "ok",
+            "empty",
+            "unavailable",
+            "off",
+            "error",
+        }
+
+        page = client.get(f"/assets/{asset_id}/elements")
+        assert page.status_code == 200
+        assert "元素拆分" in page.text
+        assert "产品主体" in page.text
+        assert "整体风险" in page.text
+
+        removed = client.delete(f"/api/elements/{element['id']}")
+        assert removed.status_code == 200
+        with Session(engine) as session:
+            assert session.get(Element, element["id"]) is None
+
+
+def test_split_frame_separates_multiple_objects(tmp_path):
+    image = Image.new("RGB", (800, 600), (240, 240, 235))
+    draw = ImageDraw.Draw(image)
+    draw.rectangle((80, 80, 260, 260), fill=(200, 40, 40))
+    draw.ellipse((520, 320, 720, 520), fill=(30, 80, 200))
+    path = tmp_path / "multi.png"
+    image.save(path)
+
+    candidates = elements.split_frame(
+        path, frame_meta={"index": 0, "timestamp": 0.0}
+    )
+    kinds = [candidate.kind for candidate in candidates]
+    assert "background" in kinds
+    assert "product" not in kinds
+    decorations = [c for c in candidates if c.kind == "decoration"]
+    assert len(decorations) >= 2
+    assert min(c.bbox[0] for c in decorations) < 0.5
+    assert max(c.bbox[0] for c in decorations) > 0.5
+
+
+def test_merge_and_split_elements(monkeypatch):
+    monkeypatch.setattr(settings, "worker_in_app", False)
+    with TestClient(app) as client:
+        response = client.post(
+            "/api/upload",
+            files={"file": ("sample.png", SAMPLE_IMAGE.read_bytes(), "image/png")},
+        )
+        assert response.status_code == 200
+        asset_id = response.json()["asset_id"]
+
+        first = client.post(
+            f"/api/assets/{asset_id}/elements",
+            json={"kind": "decoration", "bbox": "0.10,0.10,0.30,0.30"},
+        ).json()
+        second = client.post(
+            f"/api/assets/{asset_id}/elements",
+            json={"kind": "decoration", "bbox": "0.40,0.40,0.60,0.60"},
+        ).json()
+
+        merged = client.post(
+            f"/api/assets/{asset_id}/elements/merge",
+            json={
+                "element_ids": [first["id"], second["id"]],
+                "kind": "product",
+                "label": "合并测试",
+            },
+        )
+        assert merged.status_code == 200
+        merged_payload = merged.json()
+        assert merged_payload["kind"] == "product"
+        assert merged_payload["label"] == "合并测试"
+        assert merged_payload["source"] == "manual:merge"
+        assert merged_payload["bbox"] == "0.1000,0.1000,0.6000,0.6000"
+
+        listing = client.get(f"/api/assets/{asset_id}/elements").json()
+        ids = {item["id"] for item in listing["elements"]}
+        assert first["id"] not in ids
+        assert second["id"] not in ids
+
+        split = client.post(
+            f"/api/elements/{merged_payload['id']}/split",
+            json={"bbox": "0.15,0.15,0.35,0.35"},
+        )
+        assert split.status_code == 200
+        split_payload = split.json()
+        assert split_payload["kind"] == "product"
+        assert split_payload["source"] == "manual:split"
+        assert "拆分" in split_payload["label"]
+
+
+def test_local_library_hits_product_element(monkeypatch):
+    monkeypatch.setattr(settings, "tools_enabled", True)
+    monkeypatch.setattr(settings, "tools_mode", "auto")
+    monkeypatch.setattr(settings, "image_search_provider", "local_library")
+    with Session(engine) as session:
+        asset = Asset(
+            sha256="e" * 64,
+            media_type="image",
+            path=str(COMPOSITE_IMAGE),
+            width=960,
+            height=640,
+        )
+        session.add(asset)
+        session.flush()
+        job = Job(asset_id=asset.id, status="done")
+        session.add(job)
+        session.commit()
+        session.refresh(asset)
+        session.refresh(job)
+
+        items = elements.ensure_for_asset(session, asset, job_id=job.id)
+        product = next(item for item in items if item.kind == "product")
+        assert product.search_status == "ok"
+        payload = elements.element_payload(session, product)
+        assert payload["matches"]
+        match = payload["matches"][0]
+        assert match["domain_kind"] == "stock"
+        assert match["similarity"] is not None and match["similarity"] > 0.8
+        assert match["url"]
+
+
+def test_product_element_has_auto_outline_and_cutout(monkeypatch):
+    monkeypatch.setattr(settings, "tools_enabled", False)
+    with Session(engine) as session:
+        asset = Asset(
+            sha256="d" * 64,
+            media_type="image",
+            path=str(COMPOSITE_IMAGE),
+            width=960,
+            height=640,
+        )
+        session.add(asset)
+        session.commit()
+        session.refresh(asset)
+
+        items = elements.ensure_for_asset(session, asset, search=False)
+        product = next(item for item in items if item.kind == "product")
+        payload = elements.element_payload(session, product)
+        assert payload["outline"] is not None
+        assert len(payload["outline"]["points"]) >= 3
+        assert payload["outline"]["method"] == "grabcut"
+        assert payload["cutout_url"]
+
+        manual = elements.add_manual(
+            session,
+            asset,
+            kind="product",
+            bbox="0.3375,0.09375,0.6625,0.90625",
+            label="手工贴边",
+        )
+        manual_payload = elements.element_payload(session, manual)
+        assert manual_payload["outline"] is not None
+        assert len(manual_payload["outline"]["points"]) >= 3
+
+        updated = elements.update_element(
+            session,
+            manual,
+            bbox="0.34,0.10,0.66,0.90",
+            label="缩小后",
+        )
+        updated_payload = elements.element_payload(session, updated)
+        assert updated_payload["bbox"] == "0.3400,0.1000,0.6600,0.9000"
+        assert updated_payload["outline"] is not None
+        assert len(updated_payload["outline"]["points"]) >= 3
+        assert updated_payload["outline"]["cutout_url"]
+
+    with TestClient(app) as client:
+        response = client.get(payload["cutout_url"])
+        assert response.status_code == 200
+        assert response.headers["content-type"].startswith("image/")
+        image = Image.open(BytesIO(response.content))
+        assert "A" in image.getbands()
+        low, high = image.getchannel("A").getextrema()
+        assert low == 0 and high == 255
+
+
+def test_brand_wordmark_becomes_lockup_logo(tmp_path):
+    image = Image.new("RGB", (800, 600), (240, 240, 236))
+    path = tmp_path / "brand_ad.png"
+    image.save(path)
+
+    candidates = elements.split_frame(
+        path,
+        ocr_lines=[
+            {"text": "京东", "confidence": 0.95, "bbox": [0.30, 0.30, 0.40, 0.34]},
+            {"text": "11.11", "confidence": 0.90, "bbox": [0.15, 0.28, 0.29, 0.36]},
+            {
+                "text": "上京东搜「搭把手」",
+                "confidence": 0.90,
+                "bbox": [0.10, 0.80, 0.90, 0.84],
+            },
+        ],
+        frame_meta={"index": 0, "timestamp": 0.0},
+    )
+    logos = [c for c in candidates if c.kind == "logo"]
+    assert logos and logos[0].label == "京东"
+    lockup = logos[0].bbox
+    # 吸收左侧 11.11 并向上扩，接近人工标注的品牌锁定区
+    assert lockup[0] <= 0.151
+    assert lockup[1] < 0.28
+    assert lockup[3] > 0.36
+    # 广告语中间提到品牌不升级为 logo，仍是文字元素
+    texts = [c for c in candidates if c.kind == "text"]
+    assert any("上京东搜" in c.label for c in texts)
+
+
+def test_element_tables_cascade_when_asset_cleanup(tmp_path):
+    from app.workers.cleanup import cleanup_expired
+
+    with Session(engine) as session:
+        asset = Asset(
+            sha256="f" * 64,
+            media_type="image",
+            path=str(SAMPLE_IMAGE),
+            expires_at=None,
+        )
+        session.add(asset)
+        session.flush()
+        element = Element(
+            asset_id=asset.id,
+            kind="product",
+            bbox="0.1,0.1,0.9,0.9",
+            crop_path=str(SAMPLE_IMAGE),
+        )
+        session.add(element)
+        session.commit()
+        session.refresh(asset)
+        session.refresh(element)
+        from datetime import timedelta
+
+        from app.models import ElementMatch, ElementOutline, utcnow
+
+        session.add(
+            ElementMatch(
+                element_id=element.id,
+                provider="test",
+                url="https://example.com/a",
+                domain_kind="stock",
+            )
+        )
+        session.add(
+            ElementOutline(
+                element_id=element.id,
+                points=[[0.1, 0.1], [0.9, 0.1], [0.9, 0.9]],
+                cutout_path=str(SAMPLE_IMAGE),
+                method="grabcut",
+            )
+        )
+        asset.expires_at = utcnow() - timedelta(hours=1)
+        session.add(asset)
+        session.commit()
+
+        result = cleanup_expired(session=session, data_dir=tmp_path)
+        assert result["assets"] >= 1
+        assert session.exec(select(Element).where(Element.id == element.id)).all() == []
+        assert (
+            session.exec(select(ElementMatch).where(ElementMatch.element_id == element.id)).all()
+            == []
+        )
+        assert (
+            session.exec(
+                select(ElementOutline).where(ElementOutline.element_id == element.id)
+            ).all()
+            == []
+        )
+
+
+def test_person_body_component_is_not_decoration(tmp_path, monkeypatch):
+    import numpy as np
+
+    image = Image.new("RGB", (400, 400), (240, 240, 240))
+    draw = ImageDraw.Draw(image)
+    draw.rectangle((100, 80, 300, 380), fill=(180, 60, 40))
+    path = tmp_path / "person_body.png"
+    image.save(path)
+
+    mask = np.zeros((400, 400), np.uint8)
+    mask[80:380, 100:300] = 255
+    monkeypatch.setattr(
+        elements.celebrity, "detect_faces", lambda _path: ["0.55,0.25,0.68,0.40"]
+    )
+    monkeypatch.setattr(elements, "_grabcut_mask", lambda _image, _seeds: mask)
+
+    candidates = elements.split_frame(
+        path, ocr_lines=[], signals=[], frame_meta={"index": 0, "timestamp": 0.0}
+    )
+    persons = [candidate for candidate in candidates if candidate.kind == "person"]
+    body = (0.25, 0.2, 0.75, 0.95)
+    assert any(elements._iou(candidate.bbox, body) > 0.8 for candidate in persons)
+    assert not any(
+        candidate.kind == "decoration" and elements._iou(candidate.bbox, body) > 0.5
+        for candidate in candidates
+    )
+
+
+def test_adjacent_text_lines_merge_but_different_blocks_do_not():
+    def line(bbox, label):
+        return elements.ElementCandidate(
+            kind="text", bbox=bbox, label=label, confidence=0.9, source="auto:ocr"
+        )
+
+    merged = elements._merge_text_blocks(
+        [
+            line((0.20, 0.20, 0.60, 0.23), "A"),
+            line((0.20, 0.234, 0.60, 0.264), "B"),
+        ]
+    )
+    assert len(merged) == 1
+    assert abs(merged[0].bbox[1] - 0.20) < 1e-6
+    assert abs(merged[0].bbox[3] - 0.264) < 1e-6
+
+    separate = elements._merge_text_blocks(
+        [
+            line((0.312, 0.069, 0.597, 0.128), "FULL BLEED"),
+            line((0.405, 0.192, 0.598, 0.286), "AURA"),
+        ]
+    )
+    assert len(separate) == 2
+
+
+def test_hog_person_candidates_filter_by_weight_and_foreground(monkeypatch):
+    import cv2
+    import numpy as np
+
+    class _FakeHOG:
+        def setSVMDetector(self, _detector):
+            return None
+
+        def detectMultiScale(self, image, **_kwargs):
+            height, width = image.shape[:2]
+            return (
+                np.array(
+                    [
+                        [
+                            int(width * 0.40),
+                            int(height * 0.12),
+                            int(width * 0.20),
+                            int(height * 0.60),
+                        ],
+                        [0, 0, int(width * 0.05), int(height * 0.05)],
+                    ]
+                ),
+                np.array([0.9, 0.2]),
+            )
+
+    monkeypatch.setattr(cv2, "HOGDescriptor", lambda: _FakeHOG())
+    monkeypatch.setattr(cv2, "HOGDescriptor_getDefaultPeopleDetector", lambda: None)
+    monkeypatch.setattr(settings, "element_person_hog", True)
+    image = Image.new("RGB", (400, 300), (240, 240, 240))
+    mask = np.full((300, 400), 255, np.uint8)
+
+    found = elements._hog_person_candidates(image, mask, [])
+    assert len(found) == 1
+    person = found[0]
+    assert person.kind == "person"
+    assert person.source == "auto:hog"
+    assert person.bbox[3] > person.bbox[1]
+    # 与已有人物框重叠 → 跳过
+    assert elements._hog_person_candidates(image, mask, [person.bbox]) == []
+    # 前景覆盖不足 → 跳过
+    assert elements._hog_person_candidates(image, np.zeros_like(mask), []) == []
+    # 关闭开关 → 跳过
+    monkeypatch.setattr(settings, "element_person_hog", False)
+    assert elements._hog_person_candidates(image, mask, []) == []
+
+
+def test_clip_kind_candidates_relabel_auto_components(monkeypatch):
+    image = Image.new("RGB", (200, 200), (240, 240, 240))
+    monkeypatch.setattr(settings, "element_clip_kind_mode", "candidates")
+    monkeypatch.setattr(settings, "element_clip_kind_threshold", 0.5)
+    monkeypatch.setattr(logo_clip, "kind_mode", lambda: "candidates")
+    monkeypatch.setattr(logo_clip, "available", lambda: True)
+    monkeypatch.setattr(
+        logo_clip, "classify_kinds", lambda _image, _boxes: [("decoration", 0.72)]
+    )
+    candidates = [
+        elements.ElementCandidate(
+            kind="product",
+            bbox=(0.1, 0.1, 0.4, 0.5),
+            label="产品主体",
+            confidence=0.6,
+            source="auto:cutout",
+        ),
+        elements.ElementCandidate(
+            kind="product",
+            bbox=(0.5, 0.5, 0.8, 0.9),
+            label="人工产品",
+            confidence=0.6,
+            source="manual",
+        ),
+    ]
+    result = elements._clip_kind_candidates(image, candidates)
+    assert result[0].kind == "decoration"
+    assert result[0].source == "auto:cutout:clip"
+    assert result[0].confidence == pytest.approx(0.72)
+    assert result[1].kind == "product" and result[1].source == "manual"
+
+    monkeypatch.setattr(
+        logo_clip, "classify_kinds", lambda _image, _boxes: [("decoration", 0.3)]
+    )
+    fresh = elements.ElementCandidate(
+        kind="product",
+        bbox=(0.1, 0.1, 0.4, 0.5),
+        label="产品主体",
+        confidence=0.6,
+        source="auto:cutout",
+    )
+    unchanged = elements._clip_kind_candidates(image, [fresh])
+    assert unchanged[0].kind == "product"
+

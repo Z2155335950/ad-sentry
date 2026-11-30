@@ -80,6 +80,29 @@ class EvidenceKind(StrEnum):
     license = "license"
 
 
+class ElementKind(StrEnum):
+    product = "product"
+    background = "background"
+    person = "person"
+    logo = "logo"
+    watermark = "watermark"
+    decoration = "decoration"
+    text = "text"
+    other = "other"
+
+
+ELEMENT_KIND_LABELS: dict[str, str] = {
+    ElementKind.product.value: "产品主体",
+    ElementKind.background.value: "背景",
+    ElementKind.person.value: "人物",
+    ElementKind.logo.value: "logo / 标识",
+    ElementKind.watermark.value: "水印",
+    ElementKind.decoration.value: "装饰元素",
+    ElementKind.text.value: "文字",
+    ElementKind.other.value: "其他",
+}
+
+
 class ReviewActionType(StrEnum):
     confirm = "confirm"
     reject = "reject"
@@ -151,6 +174,60 @@ class Evidence(SQLModel, table=True):
     t_end: float | None = None
     clause_id: str | None = None
     note: str | None = Field(default=None, sa_column=Column(Text))
+
+
+class Element(SQLModel, table=True):
+    """素材拆分出的独立图像元素；每个元素单独裁剪、单独反查。"""
+
+    id: int | None = Field(default=None, primary_key=True)
+    asset_id: int = Field(foreign_key="asset.id", index=True)
+    job_id: int | None = Field(default=None, foreign_key="job.id", index=True)
+    frame_index: int = Field(default=0, index=True)
+    timestamp: float | None = None
+    kind: str = Field(index=True)
+    label: str = ""
+    bbox: str = ""
+    crop_path: str = ""
+    frame_path: str = ""
+    confidence: float | None = None
+    # auto:face / auto:logo / auto:ocr / auto:cutout / manual
+    source: str = Field(default="auto", index=True)
+    # pending | ok | empty | unavailable | off | error
+    search_status: str = Field(default="pending", index=True)
+    search_note: str = Field(default="", sa_column=Column(Text))
+    created_at: datetime = Field(default_factory=utcnow)
+    updated_at: datetime = Field(default_factory=utcnow)
+
+
+class ElementMatch(SQLModel, table=True):
+    """元素级反向检索命中的来源；相似度是元素裁剪图与来源的匹配分。"""
+
+    id: int | None = Field(default=None, primary_key=True)
+    element_id: int = Field(foreign_key="element.id", index=True)
+    provider: str = ""
+    url: str = Field(default="", sa_column=Column(Text))
+    title: str = Field(default="", sa_column=Column(Text))
+    domain_kind: str = Field(default="unknown", index=True)
+    match_type: str = ""
+    similarity: float | None = None
+    note: str | None = Field(default=None, sa_column=Column(Text))
+    created_at: datetime = Field(default_factory=utcnow)
+
+
+class ElementOutline(SQLModel, table=True):
+    """元素的自动边界：GrabCut / 连通域轮廓 + 透明裁剪图。
+
+    单独建表而不是给 Element 加列，是为了兼容已存在的 SQLite 库
+    （``create_all`` 只会建新表，不会 ALTER 旧表）。
+    """
+
+    id: int | None = Field(default=None, primary_key=True)
+    element_id: int = Field(foreign_key="element.id", index=True, unique=True)
+    # 归一化多边形点 [[x, y], ...]；背景这类整幅元素可以没有多边形，只留 alpha 裁剪
+    points: list | None = Field(default=None, sa_column=Column(JSON))
+    cutout_path: str = ""
+    method: str = Field(default="rect", index=True)
+    created_at: datetime = Field(default_factory=utcnow)
 
 
 class LicenseRecord(SQLModel, table=True):

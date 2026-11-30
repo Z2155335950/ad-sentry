@@ -111,6 +111,22 @@ class Settings(BaseSettings):
     tool_logo_frames: int = 3
     logo_clip_top_k: int = 5
     logo_clip_min_score: float = 0.80
+    # OCR 品牌行 → logo 锁定区（app/pipeline/logo_text.py）。规则用 17 条代理集标定：
+    # 命中 12/23 个 logo 真值、误报 1；纯图形标 OCR 读不到字，需要视觉模型才能补。
+    logo_brand_lexicon: str = ""  # 额外品牌词表 JSON；为空只用内置常见品牌
+    logo_text_min_share: float = 0.25  # 品牌 token 占行内正文比例下限
+    logo_lockup_grow_ratio: float = 5.0  # 同带相邻 OCR 行并入锁定区的最大间距（行高倍数）
+    logo_text_expand_up: float = 1.0  # 锁定区向上扩行高倍数（纳入 11.11 等图形）
+    logo_text_expand_down: float = 0.5
+    # 可选 CLIP 视觉复核：强梯度候选 + 固定 prompt 零样本分类，补 OCR 读不到字的图形 logo。
+    # 默认 int8 视觉模型（约 89MB，make fetch-logo-clip），不进仓库；默认 off，失败自动跳过。
+    # prompt 嵌入由 int8 文本编码器生成，配 int8 视觉模型打分更稳（fp32 视觉会明显多报）。
+    # 17 条代理集标定：阈值 0.6 + 边缘带候选 → 净新增 4 个 logo 真值、2 个误报。
+    logo_clip_mode: str = "off"  # off | candidates
+    logo_clip_model: Path = Path("./data/models/clip_vit_b32_vision_quantized.onnx")
+    logo_clip_threshold: float = 0.6
+    logo_clip_max_candidates: int = 10
+    logo_clip_threads: int = 0
     # 拉丁词模糊匹配的最小长度：短词（bike/nike）只允许精确匹配，避免误报
     trademark_fuzzy_min_len: int = 6
     policy_top_k: int = 3
@@ -120,6 +136,47 @@ class Settings(BaseSettings):
     # 授权台账（Phase 4）。默认走规则解析；开启后用 LLM 补空字段，失败自动回退。
     ledger_llm_enabled: bool = False
     ledger_llm_model: str = "claude-opus-5-5"
+
+    # 元素拆分与逐元素反查（FDE-01）
+    elements_enabled: bool = True
+    # 视频每个素材只拆前 N 个关键帧；图片固定 1 帧
+    element_max_frames: int = 1
+    element_max_per_frame: int = 12
+    element_search_enabled: bool = True
+    element_search_top_k: int = 5
+    # GrabCut 工作分辨率上限；只影响拆分速度，不改变落盘原图
+    element_cutout_max_side: int = 640
+    element_grabcut_side: int = 512
+    element_grabcut_iterations: int = 2
+    element_grabcut_seed: int = 12345
+    # 可选 BiRefNet 抠图（模型文件存在时生效，缺失/失败自动回退 GrabCut）。
+    # off=不用；cutout=仅优化已发现元素的软边 alpha（bbox 不变）；split=替换整图前景分割。
+    # 实测 split 在 17 条代理集上 bbox 指标无提升、p50 4.1s→8.8s，故默认 off。
+    # 下载：make fetch-matter（约 224MB，不进仓库）
+    element_matter_mode: str = "off"  # off | cutout | split
+    element_matter_model: Path = Path("./data/models/birefnet_lite.onnx")
+    element_matter_input_side: int = 1024
+    element_matter_threads: int = 0  # 0=onnxruntime 自动
+    # 前景占比超出范围视为抠图失败，回退 GrabCut
+    element_matter_min_ratio: float = 0.003
+    element_matter_max_ratio: float = 0.92
+    element_matter_warmup: bool = True
+    # 人物补检：OpenCV HOG 行人检测（无模型、离线）。前景连通域常把并排人物并成一块，
+    # HOG 直接给人体框。17 条代理集标定：权重 ≥0.5 且 50% 落在前景 → person 命中 5→9，
+    # 单图约 +0.5 个误检、耗时约 0.06s，故默认开启。
+    element_person_hog: bool = True
+    element_person_hog_min_weight: float = 0.5
+    element_person_hog_min_coverage: float = 0.5
+    element_person_hog_max: int = 4
+    # 可选 CLIP 类型纠正：复用 logo 视觉模型的零样本能力，把 product/decoration/other
+    # 组件按 {logo, product, decoration} 重新归类（需 make fetch-logo-clip 的模型）。
+    # 17 条代理集：+2 命中、不新增预测框；默认 off。
+    element_clip_kind_mode: str = "off"  # off | candidates
+    element_clip_kind_threshold: float = 0.5
+    # 元素风险阈值：图库来源 / 其他来源的高风险相似度，以及中风险下限
+    element_high_stock_similarity: float = 0.80
+    element_high_other_similarity: float = 0.85
+    element_medium_similarity: float = 0.60
 
     # 消融与评测（Phase 6，PROMPT §10）
     ablation_verifier: bool = True

@@ -1,0 +1,227 @@
+{
+ "retrieved_at": "2026-11-30",
+ "note": "Public marketing-case pages on digitaling.com; proxy set for internal element-segmentation evaluation, not customer-authorized material. Not for redistribution or external reverse search without permission. Ground truth must be human-reviewed; digitaling_05/06/07 are mini-program screenshots excluded from scoring, and digitaling_09 contains a person and text (not a clean negative).",
+ "items": [
+  {
+   "file": "digitaling_01.jpg",
+   "site": "digitaling (数英)",
+   "page_url": "https://www.digitaling.com/projects/383053.html",
+   "page_title": "迪桑特雪季新故事：追雪山的人 - 数英",
+   "image_url": "https://file.digitaling.com/eImg/uimages/20261124/1795491362603357.jpg",
+   "width": 2000,
+   "height": 2667,
+   "sha256": "e97435bd78c13d6b7f83d3d87309d832b4a2dd3ed07f500f5ce49597b3d3499e",
+   "path": "fixtures/eval_blind/digitaling_public_ads/images/digitaling_01.jpg"
+  },
+  {
+   "file": "digitaling_02.jpg",
+   "site": "digitaling (数英)",
+   "page_url": "https://www.digitaling.com/projects/383053.html",
+   "page_title": "迪桑特雪季新故事：追雪山的人 - 数英",
+   "image_url": "https://file.digitaling.com/eImg/uimages/20261124/1795491362136183.jpg",
+   "width": 2000,
+   "height": 2667,
+   "sha256": "4466a6cb6f866570ce97949c4686b88b7f6bbec92ebe3629f9c16c32bc14d017",
+   "path": "fixtures/eval_blind/digitaling_public_ads/images/digitaling_02.jpg"
+  },
+  {
+   "file": "digitaling_03.jpg",
+   "site": "digitaling (数英)",
+   "page_url": "https://www.digitaling.com/projects/383053.html",
+   "page_title": "迪桑特雪季新故事：追雪山的人 - 数英",
+   "image_url": "https://file.digitaling.com/eImg/uimages/20261124/1795491363453912.jpg",
+   "width": 2000,
+   "height": 2667,
+   "sha256": "086a1f422080ab1f7058cc6f5113fb07300646df6bbfabe14e6cc0e29e60ba11",
+   "path": "fixtures/eval_blind/digitaling_public_ads/images/digitaling_03.jpg"
+  },
+  {
+   "file": "digitaling_04.jpg",
+   "site": "digitaling (数英)",
+   "page_url": "https://www.digitaling.com/projects/383053.html",
+   "page_title": "迪桑特雪季新故事：追雪山的人 - 数英",
+   "image_url": "https://file.digitaling.com/eImg/uimages/20261124/1795491362132178.jpg",
+   "width": 1500,
+   "height": 2000,
+   "sha256": "07393ed53a713316075575872a6a462bf39d5b3bfa951998bf5fc6fa9b1b6d83",
+   "path": "fixtures/eval_blind/digitaling_public_ads/images/digitaling_04.jpg"
+  },
+  {
+   "file": "digitaling_05.png",
+   "site": "digitaling (数英)",
+   "page_url": "https://www.digitaling.com/projects/379294.html",
+   "page_title": "金典公益：一张猫咪证件照， 帮小流浪真正落户 - 数英",
+   "image_url": "https://file.digitaling.com/eImg/uimages/20260924/1790248614321615.png",
+   "width": 1135,
+   "height": 2385,
+   "sha256": "b9339219aaab3b09ebd426e86dac96ac35f523e746835ead5936474ad2246bba",
+   "path": "fixtures/eval_blind/digitaling_public_ads/images/digitaling_05.png"
+  },
+  {
+   "file": "digitaling_06.png",
+   "site": "digitaling (数英)",
+   "page_url": "https://www.digitaling.com/projects/379294.html",
+   "page_title": "金典公益：一张猫咪证件照， 帮小流浪真正落户 - 数英",
+   "image_url": "https://file.digitaling.com/eImg/uimages/20260924/1790248473414805.png",
+   "width": 1132,
+   "height": 2388,
+   "sha256": "427e8d81d52c0402b56d66e9bd1678e5d1a89a35d558beb09869c0e1f3e81c3d",
+   "path": "fixtures/eval_blind/digitaling_public_ads/images/digitaling_06.png"
+  },
+  {
+   "file": "digitaling_07.png",
+   "site": "digitaling (数英)",
+   "page_url": "https://www.digitaling.com/projects/379294.html",
+   "page_title": "金典公益：一张猫咪证件照， 帮小流浪真正落户 - 数英",
+   "image_url": "https://file.digitaling.com/eImg/uimages/20260924/1790248363337726.png",
+   "width": 1118,
+   "height": 2321,
+   "sha256": "7d19c6aa45494965e9807f603a305f709cfec6b49fa71a06f134940645a1832a",
+   "path": "fixtures/eval_blind/digitaling_public_ads/images/digitaling_07.png"
+  },
+  {
+   "file": "digitaling_08.png",
+   "site": "digitaling (数英)",
+   "page_url": "https://www.digitaling.com/projects/382997.html",
+   "page_title": "LV，为老广拍了一支小片 - 数英",
+   "image_url": "https://file.digitaling.com/eImg/uimages/20261125/1795592096302510.png",
+   "width": 1080,
+   "height": 1920,
+   "sha256": "68784e7868f85a6716885787003b8dd55041c2776fd8eb5f957f8c140d2d94bd",
+   "path": "fixtures/eval_blind/digitaling_public_ads/images/digitaling_08.png"
+  },
+  {
+   "file": "digitaling_09.png",
+   "site": "digitaling (数英)",
+   "page_url": "https://www.digitaling.com/projects/382997.html",
+   "page_title": "LV，为老广拍了一支小片 - 数英",
+   "image_url": "https://file.digitaling.com/eImg/uimages/20261125/1795592218298406.png",
+   "width": 1080,
+   "height": 1920,
+   "sha256": "e3f15a2254196ae47c7fa95a9e542fb0f7b380d085efc66c78856de6f2f3c241",
+   "path": "fixtures/eval_blind/digitaling_public_ads/images/digitaling_09.png"
+  },
+  {
+   "file": "digitaling_10.jpg",
+   "site": "digitaling (数英)",
+   "page_url": "https://www.digitaling.com/projects/380680.html",
+   "page_title": "京东重阳节：家，会为爱改变2次 - 数英",
+   "image_url": "https://file.digitaling.com/eImg/uimages/20261020/1792428174160453.jpg",
+   "width": 1080,
+   "height": 1600,
+   "sha256": "25b069ee71318e90bab76215361351e42e4a046bd381e3acbc083fb39b43b73d",
+   "path": "fixtures/eval_blind/digitaling_public_ads/images/digitaling_10.jpg"
+  },
+  {
+   "file": "digitaling_11.jpg",
+   "site": "digitaling (数英)",
+   "page_url": "https://www.digitaling.com/projects/380680.html",
+   "page_title": "京东重阳节：家，会为爱改变2次 - 数英",
+   "image_url": "https://file.digitaling.com/eImg/uimages/20261020/1792428176614869.jpg",
+   "width": 1080,
+   "height": 1600,
+   "sha256": "f3621d038ced6edff575b91b5b8f28c3bea63c4ed37629f35a603e4f7f45fa2d",
+   "path": "fixtures/eval_blind/digitaling_public_ads/images/digitaling_11.jpg"
+  },
+  {
+   "file": "digitaling_12.jpg",
+   "site": "digitaling (数英)",
+   "page_url": "https://www.digitaling.com/projects/380680.html",
+   "page_title": "京东重阳节：家，会为爱改变2次 - 数英",
+   "image_url": "https://file.digitaling.com/eImg/uimages/20261020/1792428178267936.jpg",
+   "width": 1080,
+   "height": 1600,
+   "sha256": "7b116725cab9476251b722ac7f0ae0c40b37675f9c96a00128e5a5237c5ca3f7",
+   "path": "fixtures/eval_blind/digitaling_public_ads/images/digitaling_12.jpg"
+  },
+  {
+   "file": "digitaling_13.jpg",
+   "site": "digitaling (数英)",
+   "page_url": "https://www.digitaling.com/projects/380680.html",
+   "page_title": "京东重阳节：家，会为爱改变2次 - 数英",
+   "image_url": "https://file.digitaling.com/eImg/uimages/20261020/1792428179944220.jpg",
+   "width": 1080,
+   "height": 1600,
+   "sha256": "949306be8e4faf2815ade66c0ce5fa7813b78e7388350ada758cee7fe2a3ced3",
+   "path": "fixtures/eval_blind/digitaling_public_ads/images/digitaling_13.jpg"
+  },
+  {
+   "file": "digitaling_14.jpg",
+   "site": "digitaling (数英)",
+   "page_url": "https://www.digitaling.com/projects/380680.html",
+   "page_title": "京东重阳节：家，会为爱改变2次 - 数英",
+   "image_url": "https://file.digitaling.com/eImg/uimages/20261020/1792428181917458.jpg",
+   "width": 1080,
+   "height": 1600,
+   "sha256": "59c3d912637aa692626d6d684c8ee33a184e7c56f000d8dbba8931484b9b32a3",
+   "path": "fixtures/eval_blind/digitaling_public_ads/images/digitaling_14.jpg"
+  },
+  {
+   "file": "digitaling_15.jpg",
+   "site": "digitaling (数英)",
+   "page_url": "https://www.digitaling.com/projects/381128.html",
+   "page_title": "CeraVe香港户外广告，靠讲废话出圈了 - 数英",
+   "image_url": "https://file.digitaling.com/eImg/uimages/20261028/1793161292549410.jpg",
+   "width": 1400,
+   "height": 1050,
+   "sha256": "e7cb94011eddeb61f7a3fe72d483e02a2774e8ddebeddfadd8d4cd8c3637e690",
+   "path": "fixtures/eval_blind/digitaling_public_ads/images/digitaling_15.jpg"
+  },
+  {
+   "file": "digitaling_16.jpg",
+   "site": "digitaling (数英)",
+   "page_url": "https://www.digitaling.com/projects/381128.html",
+   "page_title": "CeraVe香港户外广告，靠讲废话出圈了 - 数英",
+   "image_url": "https://file.digitaling.com/eImg/uimages/20261028/1793158515188857.jpg",
+   "width": 1206,
+   "height": 1217,
+   "sha256": "214a5369b03a9a54376a5a9dbd142282ca347d0afe7d356a950e47a2ada97077",
+   "path": "fixtures/eval_blind/digitaling_public_ads/images/digitaling_16.jpg"
+  },
+  {
+   "file": "digitaling_17.png",
+   "site": "digitaling (数英)",
+   "page_url": "https://www.digitaling.com/projects/381247.html",
+   "page_title": "巴黎时装周，名创优品YOYO为中国设计举个例子 - 数英",
+   "image_url": "https://file.digitaling.com/eImg/uimages/20261029/1793203275337766.png",
+   "width": 1400,
+   "height": 929,
+   "sha256": "49c5b2b74ba27c75bb8b07a63b4a46a32dee902b55a88499acb0e91b18b6f351",
+   "path": "fixtures/eval_blind/digitaling_public_ads/images/digitaling_17.png"
+  },
+  {
+   "file": "digitaling_18.png",
+   "site": "digitaling (数英)",
+   "page_url": "https://www.digitaling.com/projects/381247.html",
+   "page_title": "巴黎时装周，名创优品YOYO为中国设计举个例子 - 数英",
+   "image_url": "https://file.digitaling.com/eImg/uimages/20261029/1793203496458885.png",
+   "width": 1334,
+   "height": 886,
+   "sha256": "91563bef8bdb09fcf0d5321139cf0b38f7ce9db4e81437257deaf297aaf72b7d",
+   "path": "fixtures/eval_blind/digitaling_public_ads/images/digitaling_18.png"
+  },
+  {
+   "file": "digitaling_19.png",
+   "site": "digitaling (数英)",
+   "page_url": "https://www.digitaling.com/projects/382906.html",
+   "page_title": "支付宝阿宝：一个会过日子的AI - 数英",
+   "image_url": "https://file.digitaling.com/eImg/uimages/20261120/1795161934560161.png",
+   "width": 1400,
+   "height": 789,
+   "sha256": "06f73c1918a4de84bf924b12810c7b7d6ba8abd3775d54940d9f17c31bcc842b",
+   "path": "fixtures/eval_blind/digitaling_public_ads/images/digitaling_19.png"
+  },
+  {
+   "file": "digitaling_20.jpeg",
+   "site": "digitaling (数英)",
+   "page_url": "https://www.digitaling.com/projects/379511.html",
+   "page_title": "Columbia×蒋奇明：计划不如现挂 - 数英",
+   "image_url": "https://file.digitaling.com/eImg/uimages/20260929/1790664303405567.jpeg",
+   "width": 1400,
+   "height": 788,
+   "sha256": "034eb9c38f238c05dba0651c18040e2ded0831cfcc8c56134bf4877b866d95de",
+   "path": "fixtures/eval_blind/digitaling_public_ads/images/digitaling_20.jpeg"
+  }
+ ],
+ "status": "public proxy set; ground truth not filled"
+}

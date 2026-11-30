@@ -369,6 +369,12 @@
     time.append("耗时 ");
     time.append(el("span", "mono", seconds + "s"));
     meta.append(time);
+    if (asset && asset.id) {
+      const link = el("a", "mono", "元素拆分 ↗");
+      link.href = "/assets/" + asset.id + "/elements";
+      link.style.color = "var(--accent)";
+      meta.append(link);
+    }
     info.append(meta);
 
     head.append(info);

@@ -1,0 +1,763 @@
+{% extends "base_instrument.html" %}
+{% block title %}元素拆分 · 素材哨兵{% endblock %}
+{% block head %}
+<style>
+  .elements-layout {
+    display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+    gap: 24px; padding-top: 8px; padding-bottom: 48px; align-items: start;
+  }
+  .stage-panel { position: sticky; top: 64px; }
+  .stage-wrap { padding: 16px; }
+  .stage { position: relative; display: inline-block; max-width: 100%; line-height: 0; }
+  .stage img {
+    display: block; max-width: 100%; height: auto;
+    border: 1px solid var(--line); border-radius: var(--r); background: #f0f0ec;
+  }
+  .overlay { position: absolute; inset: 0; z-index: 2; }
+  .overlay.drawing { cursor: crosshair; }
+  .overlay.drawing .box, .overlay.drawing .poly { pointer-events: none; }
+  .outline-layer {
+    position: absolute; inset: 0; width: 100%; height: 100%;
+    overflow: visible; pointer-events: none;
+  }
+  .poly {
+    fill: rgba(29, 78, 216, 0.12); stroke: var(--accent); stroke-width: 1.5;
+    vector-effect: non-scaling-stroke; pointer-events: auto; cursor: pointer;
+  }
+  .poly.kind-person { fill: rgba(15, 118, 110, 0.14); stroke: var(--p2); }
+  .poly.kind-logo { fill: rgba(199, 119, 0, 0.14); stroke: var(--p1); }
+  .poly.kind-watermark { fill: rgba(192, 57, 43, 0.14); stroke: var(--p0); }
+  .poly.kind-decoration { fill: rgba(124, 58, 237, 0.12); stroke: #7c3aed; }
+  .poly.kind-text { fill: rgba(14, 116, 144, 0.12); stroke: #0e7490; }
+  .poly.selected { stroke-width: 3; }
+  .poly-label {
+    position: absolute; z-index: 3; transform: translateY(-100%);
+    max-width: 220px; padding: 1px 5px; overflow: hidden;
+    border-radius: 3px 3px 0 0; background: var(--ink); color: var(--surface);
+    font: 500 10px/16px var(--sans); white-space: nowrap; text-overflow: ellipsis;
+    pointer-events: none;
+  }
+  .box {
+    position: absolute; z-index: 2; padding: 0; margin: 0;
+    border: 1.5px solid var(--accent); background: rgba(29, 78, 216, 0.08);
+    cursor: pointer; line-height: 1;
+  }
+  .box.kind-background {
+    border: 1.5px dashed var(--ink-2); background: transparent;
+    pointer-events: none; z-index: 1;
+  }
+  .box.kind-person { border-color: var(--p2); background: rgba(15, 118, 110, 0.08); }
+  .box.kind-logo { border-color: var(--p1); background: rgba(199, 119, 0, 0.08); }
+  .box.kind-watermark { border-color: var(--p0); background: rgba(192, 57, 43, 0.08); }
+  .box.kind-decoration { border-color: #7c3aed; background: rgba(124, 58, 237, 0.07); }
+  .box.kind-text { border-color: #0e7490; background: rgba(14, 116, 144, 0.07); }
+  .box.selected { box-shadow: 0 0 0 2px var(--surface), 0 0 0 4px var(--accent); }
+  .box > span {
+    position: absolute; left: -1px; top: -18px; display: block;
+    max-width: 220px; padding: 1px 5px; overflow: hidden;
+    border-radius: 3px 3px 0 0; background: var(--ink); color: var(--surface);
+    font: 500 10px/16px var(--sans); white-space: nowrap; text-overflow: ellipsis;
+    line-height: 16px;
+  }
+  .box.drawing { border-style: dashed; background: rgba(29, 78, 216, 0.12); }
+  .stage-toolbar { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+  .stage-toolbar select { flex: 1; min-width: 140px; font-size: 12px; }
+  .stage-toolbar .btn { flex: none; }
+  .element-col { min-width: 0; }
+  .element-list { display: flex; flex-direction: column; gap: 12px; padding: 12px; }
+  .el-card {
+    border: 1px solid var(--line); border-radius: var(--r); background: var(--surface);
+    padding: 12px; display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 12px;
+    transition: border-color 150ms var(--ease), box-shadow 150ms var(--ease);
+  }
+  .el-card.selected { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
+  .el-thumb {
+    width: 104px; height: 104px; object-fit: contain;
+    border: 1px solid var(--line); border-radius: 4px; background: #f4f4f0;
+  }
+  .el-thumb.cutout {
+    background:
+      repeating-conic-gradient(#ecebe6 0 25%, #ffffff 0 50%) 0 0 / 12px 12px;
+  }
+  .el-main { min-width: 0; }
+  .el-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+  .el-head-left { display: flex; gap: 8px; align-items: flex-start; min-width: 0; }
+  .el-check { margin-top: 3px; flex: none; }
+  .el-kind { font-weight: 600; font-size: 14px; }
+  .el-label { color: var(--ink-2); font-size: 12px; overflow-wrap: anywhere; }
+  .el-meta { margin-top: 4px; color: var(--ink-2); font: 11px/1.6 var(--mono); }
+  .el-note { margin-top: 4px; color: var(--ink-2); font-size: 12px; }
+  .match-list { margin: 8px 0 0; padding: 0; list-style: none; }
+  .match { padding: 6px 0; border-top: 1px solid var(--line); }
+  .match a { color: var(--accent); overflow-wrap: anywhere; font-size: 12px; }
+  .match .m-meta { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 2px;
+    color: var(--ink-2); font: 11px/1.5 var(--mono); }
+  .el-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+  .el-actions .btn { height: 28px; padding: 0 10px; font-size: 12px; }
+  .btn.danger { color: var(--p0); border-color: var(--p0); }
+  .risk-summary {
+    display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-start;
+    padding: 12px 16px; margin-bottom: 16px;
+  }
+  .risk-summary-main { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+  .risk-summary .counts { display: flex; flex-wrap: wrap; gap: 8px; }
+  .risk-summary .count {
+    display: inline-flex; gap: 4px; align-items: baseline;
+    padding: 2px 8px; border: 1px solid var(--line); border-radius: 999px;
+    font-size: 12px; color: var(--ink-2);
+  }
+  .risk-summary .top { flex-basis: 100%; font-size: 12px; color: var(--ink-2); }
+  .meta-strip {
+    display: flex; flex-wrap: wrap; gap: 8px; align-items: center;
+    padding: 10px 16px; margin-bottom: 16px; font-size: 12px; color: var(--ink-2);
+  }
+  .risk-badge {
+    display: inline-flex; align-items: center; height: 20px; padding: 0 7px;
+    border-radius: 3px; font: 600 11px/1 var(--sans); white-space: nowrap;
+  }
+  .risk-high { background: rgba(192, 57, 43, 0.12); color: var(--p0); }
+  .risk-medium { background: rgba(199, 119, 0, 0.12); color: var(--p1); }
+  .risk-review { background: rgba(106, 106, 100, 0.12); color: var(--ink-2); }
+  .risk-low { background: rgba(15, 118, 110, 0.10); color: var(--p2); }
+  .el-card.risk-high { border-left: 3px solid var(--p0); }
+  .el-card.risk-medium { border-left: 3px solid var(--p1); }
+  .el-card.risk-review { border-left: 3px solid var(--ink-2); }
+  .el-card.risk-low { border-left: 3px solid var(--p2); }
+  .risk-reasons { margin: 6px 0 0; padding-left: 16px; font-size: 12px; color: var(--ink-2); }
+  .risk-chains { margin-top: 6px; font-size: 12px; }
+  .risk-chains summary { cursor: pointer; color: var(--ink-2); }
+  .chain {
+    display: flex; gap: 8px; align-items: baseline;
+    padding: 5px 0; border-top: 1px solid var(--line);
+  }
+  .el-edit { margin-top: 8px; }
+  .el-edit summary { cursor: pointer; color: var(--ink-2); font-size: 12px; }
+  .edit-grid {
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px; margin-top: 8px;
+  }
+  .edit-grid label { display: flex; flex-direction: column; gap: 2px; font-size: 11px; color: var(--ink-2); }
+  .edit-grid input, .edit-grid select { min-height: 28px; font-size: 12px; }
+  .edit-grid .wide { grid-column: 1 / -1; }
+  .empty-state { padding: 24px 16px; color: var(--ink-2); font-size: 13px; }
+  @media (max-width: 900px) {
+    .elements-layout { grid-template-columns: 1fr; }
+    .stage-panel { position: static; }
+  }
+</style>
+{% endblock %}
+{% block topbar %}
+<div class="statusbar">
+  <div class="shell statusbar-inner" aria-label="元素拆分状态">
+    <a class="brandmark" href="/" aria-label="回到检测台">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <rect x="3.5" y="3.5" width="17" height="17" rx="4" stroke="currentColor" stroke-width="1.5"/>
+        <circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M12 6v2M12 16v2M6 12h2M16 12h2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+      </svg>
+    </a>
+    <span class="vsep" aria-hidden="true"></span>
+    <div class="sfield">
+      <span class="slabel">素材</span>
+      <span class="svalue mono">{{ asset.sha256[:10] }}</span>
+    </div>
+    <div class="sfield">
+      <span class="slabel">元素</span>
+      <span class="svalue mono" id="strip-count">{{ elements|length }}</span>
+    </div>
+    <div class="sfield">
+      <span class="slabel">检索</span>
+      <span class="svalue">{{ search_hint }}</span>
+    </div>
+    <a class="btn" href="/api/assets/{{ asset.id }}/export.csv">导出 CSV</a>
+    <a class="btn strip-btn" href="/">检测台</a>
+  </div>
+</div>
+{% endblock %}
+
+{% block content %}
+<div class="page-head">
+  <h1>元素拆分 · 逐元素反查</h1>
+  <p class="lede">把合成广告拆成产品主体、背景、人物、logo、水印与装饰元素。产品/人物/装饰会自动贴合轮廓并输出透明抠图；拖动鼠标可人工补框，框选后也会自动贴边，卡片内含勾选合并、按框拆分与坐标微调。</p>
+</div>
+
+<section class="panel risk-summary" id="risk-summary" aria-live="polite"></section>
+
+{% if metadata_summary %}
+<section class="panel meta-strip" aria-label="元信息线索">
+  <span class="risk-badge risk-low">元信息</span>
+  <span>{{ metadata_summary }}</span>
+  {% set flags = metadata.flags or {} %}
+  {% if flags.stock_watermark or flags.copyright_notice or flags.ai_generated %}
+  <span class="meta">已生成元信息风险信号，可到复核页查看证据。</span>
+  {% endif %}
+</section>
+{% endif %}
+
+<div class="elements-layout">
+  <section class="panel stage-panel">
+    <header class="panel-head">
+      <h2>源素材</h2>
+      <span class="meta">
+        {% if asset.width and asset.height %}<span class="mono">{{ asset.width }}×{{ asset.height }}</span>{% endif %}
+        <span>共 {{ elements|length }} 个元素</span>
+      </span>
+    </header>
+    <div class="stage-wrap">
+      <div class="stage" id="stage">
+        <img id="stage-img" src="/api/assets/{{ asset.id }}/frame" alt="素材源图">
+        <div class="overlay" id="overlay"></div>
+      </div>
+      <div class="stage-toolbar">
+        <select id="new-kind" aria-label="新元素类型">
+          {% for value, label in kind_labels.items() %}
+          <option value="{{ value }}">{{ label }}</option>
+          {% endfor %}
+        </select>
+        <button class="btn" id="draw-btn" type="button">框选新增</button>
+        <button class="btn" id="merge-btn" type="button">合并选中</button>
+        <button class="btn" id="rebuild-btn" type="button">重新拆分</button>
+        <button class="btn" id="search-all-btn" type="button">检索全部</button>
+      </div>
+      <p class="statusline" id="page-status" role="status" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <section class="panel element-col">
+    <header class="panel-head">
+      <h2>元素与来源</h2>
+      <span class="meta" id="element-count">{{ elements|length }} 个</span>
+    </header>
+    <div class="element-list" id="element-list"></div>
+  </section>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+  const ASSET_ID = {{ asset.id }};
+  const KIND_LABELS = {{ kind_labels | tojson }};
+  const SEARCH_MODE = {{ search_mode | tojson }};
+  const INITIAL_ELEMENTS = {{ elements | tojson }};
+  const INITIAL_RISK = {{ risk_summary | tojson }};
+  const DOMAIN_LABELS = {
+    stock: "版权图库", social: "社交媒体", news: "新闻网站",
+    ecommerce: "电商", blog: "博客", unknown: "其他/未知",
+  };
+  const STATUS_LABELS = {
+    pending: "待检索", ok: "已检索", empty: "未命中",
+    unavailable: "不可用", off: "已关闭", error: "检索失败",
+  };
+  const OUTLINE_LABELS = {
+    grabcut: "自动轮廓", contour: "自动轮廓",
+    "grabcut-inverse": "透明背景", rect: "矩形边界",
+  };
+  const RISK_LABELS = { high: "高", medium: "中", review: "待确认", low: "低" };
+  const RISK_ORDER = { high: 0, medium: 1, review: 2, low: 3 };
+  const CHAIN_LABELS = {
+    image_search: "图搜", watermark: "水印", logo: "logo / 商标",
+    celebrity: "人物", trademark_text: "商标词", copyright_image: "版权图",
+    policy: "平台政策", ai_generated: "AI 生成", license: "授权",
+  };
+  const state = {
+    elements: INITIAL_ELEMENTS,
+    risk: INITIAL_RISK,
+    drawMode: false,
+    selectedId: null,
+    selectedIds: new Set(),
+    splitSourceId: null,
+  };
+
+  const stage = document.getElementById("stage");
+  const image = document.getElementById("stage-img");
+  const overlay = document.getElementById("overlay");
+  const list = document.getElementById("element-list");
+  const statusEl = document.getElementById("page-status");
+  const countEl = document.getElementById("element-count");
+  const stripCount = document.getElementById("strip-count");
+  const kindSelect = document.getElementById("new-kind");
+
+  function el(tag, cls, text) {
+    const node = document.createElement(tag);
+    if (cls) node.className = cls;
+    if (text != null) node.textContent = text;
+    return node;
+  }
+
+  function setStatus(text) { statusEl.textContent = text || ""; }
+
+  function renderSummary(summary) {
+    const box = document.getElementById("risk-summary");
+    if (!box) return;
+    box.replaceChildren();
+    if (!summary) {
+      box.hidden = true;
+      return;
+    }
+    box.hidden = false;
+    const main = el("div", "risk-summary-main");
+    main.append(el("span", "risk-badge risk-" + (summary.level || "low"),
+      summary.label || "—"));
+    main.append(el("span", null, "整体风险"));
+    main.append(el("span", "meta",
+      `${summary.elements || 0} 个元素 · ${summary.unique_sources || 0} 个独立来源 · `
+      + `${summary.with_source || 0}/${summary.elements || 0} 个有可点来源`));
+    box.append(main);
+
+    const counts = el("div", "counts");
+    for (const level of ["high", "medium", "review", "low"]) {
+      const chip = el("span", "count");
+      chip.append(el("span", "risk-badge risk-" + level, RISK_LABELS[level]));
+      chip.append(el("span", null, String((summary.counts || {})[level] || 0)));
+      counts.append(chip);
+    }
+    box.append(counts);
+
+    if (summary.top && summary.top.length) {
+      const top = el("div", "top");
+      top.textContent = "重点关注：" + summary.top.slice(0, 3).map((item) =>
+        `${item.risk_label} · ${item.kind_label}${item.label ? " · " + item.label : ""}`
+      ).join("；");
+      box.append(top);
+    }
+    if (summary.action) box.append(el("div", "top", summary.action));
+  }
+
+  function safeHref(url) {
+    if (!url) return null;
+    if (/^https?:\/\//i.test(url)) return url;
+    if (url.startsWith("/")) return url;
+    return null;
+  }
+
+  function bboxParts(value) {
+    const parts = String(value || "").split(",").map(Number);
+    return parts.length === 4 && parts.every((n) => Number.isFinite(n)) ? parts : null;
+  }
+
+  function setSelected(id) {
+    state.selectedId = id;
+    renderBoxes();
+    renderCards();
+    const card = document.querySelector(`.el-card[data-id="${id}"]`);
+    if (card) card.scrollIntoView({ block: "nearest", behavior: "smooth" });
+  }
+
+  function renderBoxes() {
+    overlay.replaceChildren();
+    const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+    svg.setAttribute("class", "outline-layer");
+    svg.setAttribute("viewBox", "0 0 100 100");
+    svg.setAttribute("preserveAspectRatio", "none");
+    overlay.append(svg);
+    for (const item of state.elements) {
+      if (item.frame_index !== 0) continue;
+      const selected = item.id === state.selectedId ? " selected" : "";
+      const points = item.outline && Array.isArray(item.outline.points)
+        ? item.outline.points
+        : [];
+      if (points.length >= 3) {
+        const poly = document.createElementNS("http://www.w3.org/2000/svg", "polygon");
+        poly.setAttribute(
+          "points",
+          points.map((point) => `${point[0] * 100},${point[1] * 100}`).join(" "),
+        );
+        poly.setAttribute("class", "poly kind-" + item.kind + selected);
+        poly.setAttribute("vector-effect", "non-scaling-stroke");
+        poly.addEventListener("click", (event) => {
+          event.stopPropagation();
+          setSelected(item.id);
+        });
+        svg.append(poly);
+        const box = bboxParts(item.bbox);
+        if (box) {
+          const label = el("span", "poly-label",
+            item.kind_label + (item.label ? " · " + item.label : ""));
+          label.style.left = (box[0] * 100) + "%";
+          label.style.top = (box[1] * 100) + "%";
+          overlay.append(label);
+        }
+        continue;
+      }
+      const box = bboxParts(item.bbox);
+      if (!box) continue;
+      const node = el("div", "box kind-" + item.kind + selected);
+      node.style.left = (box[0] * 100) + "%";
+      node.style.top = (box[1] * 100) + "%";
+      node.style.width = ((box[2] - box[0]) * 100) + "%";
+      node.style.height = ((box[3] - box[1]) * 100) + "%";
+      node.dataset.id = item.id;
+      const tag = el("span", null, item.kind_label + (item.label ? " · " + item.label : ""));
+      node.append(tag);
+      node.addEventListener("click", (event) => {
+        event.stopPropagation();
+        setSelected(item.id);
+      });
+      overlay.append(node);
+    }
+  }
+
+  function matchList(item) {
+    const ul = el("ul", "match-list");
+    if (!item.matches || !item.matches.length) {
+      const li = el("li", "match");
+      li.append(el("span", "el-note", item.search_note || "暂无来源命中"));
+      ul.append(li);
+      return ul;
+    }
+    for (const match of item.matches) {
+      const li = el("li", "match");
+      const href = safeHref(match.url);
+      const title = match.title || match.url;
+      if (href) {
+        const a = el("a", null, title);
+        a.href = href;
+        a.target = "_blank";
+        a.rel = "noopener";
+        li.append(a);
+      } else {
+        li.append(el("span", "el-note", title));
+      }
+      const meta = el("div", "m-meta");
+      meta.append(el("span", null, DOMAIN_LABELS[match.domain_kind] || match.domain_kind || "其他"));
+      if (match.match_type) meta.append(el("span", null, match.match_type));
+      if (typeof match.similarity === "number") {
+        meta.append(el("span", null, "相似度 " + Math.round(match.similarity * 100) + "%"));
+      }
+      if (match.provider) meta.append(el("span", null, match.provider));
+      li.append(meta);
+      ul.append(li);
+    }
+    return ul;
+  }
+
+  function arm(button, label, armedLabel, action) {
+    let armed = false;
+    let timer = null;
+    button.addEventListener("click", () => {
+      if (!armed) {
+        armed = true;
+        button.textContent = armedLabel;
+        button.classList.add("danger");
+        timer = window.setTimeout(() => {
+          armed = false;
+          button.textContent = label;
+          button.classList.remove("danger");
+        }, 3000);
+        return;
+      }
+      window.clearTimeout(timer);
+      armed = false;
+      button.textContent = label;
+      button.classList.remove("danger");
+      action();
+    });
+  }
+
+  function card(item) {
+    const risk = item.risk || { level: "low", label: "低" };
+    const article = el("article",
+      "el-card risk-" + (risk.level || "low")
+      + (item.id === state.selectedId ? " selected" : ""));
+    article.dataset.id = item.id;
+
+    const thumb = el("img", "el-thumb");
+    thumb.src = item.cutout_url || item.crop_url;
+    if (item.cutout_url) thumb.classList.add("cutout");
+    thumb.addEventListener("error", () => {
+      if (thumb.dataset.fallback) return;
+      thumb.dataset.fallback = "1";
+      thumb.src = item.crop_url;
+    });
+    thumb.alt = item.kind_label + " 裁剪";
+    thumb.loading = "lazy";
+
+    const main = el("div", "el-main");
+    const head = el("div", "el-head");
+    const left = el("div", "el-head-left");
+    const check = el("input", "el-check");
+    check.type = "checkbox";
+    check.checked = state.selectedIds.has(item.id);
+    check.title = "勾选后可与其它元素合并";
+    check.addEventListener("change", () => {
+      if (check.checked) state.selectedIds.add(item.id);
+      else state.selectedIds.delete(item.id);
+    });
+    const leftText = el("div");
+    leftText.append(el("div", "el-kind", item.kind_label));
+    if (item.label) leftText.append(el("div", "el-label", item.label));
+    left.append(check, leftText);
+    head.append(left);
+    head.append(el("span", "risk-badge risk-" + (risk.level || "low"),
+      risk.label || RISK_LABELS[risk.level] || "—"));
+    head.append(el("span", "el-meta", STATUS_LABELS[item.search_status] || item.search_status));
+    main.append(head);
+
+    const meta = el("div", "el-meta");
+    meta.append(el("span", null, "帧 " + item.frame_index));
+    meta.append(el("span", null, "bbox " + item.bbox));
+    if (item.outline && item.outline.method) {
+      meta.append(el("span", null, OUTLINE_LABELS[item.outline.method] || item.outline.method));
+    }
+    if (typeof item.confidence === "number") {
+      meta.append(el("span", null, "置信 " + item.confidence.toFixed(2)));
+    }
+    meta.append(el("span", null, "来源 " + item.source));
+    main.append(meta);
+    if (item.search_note) main.append(el("div", "el-note", item.search_note));
+    if (risk.reasons && risk.reasons.length) {
+      const reasons = el("ul", "risk-reasons");
+      for (const reason of risk.reasons.slice(0, 3)) reasons.append(el("li", null, reason));
+      main.append(reasons);
+    }
+    if (risk.action) main.append(el("div", "el-note", "建议：" + risk.action));
+    main.append(matchList(item));
+
+    if (risk.chains && risk.chains.length) {
+      const details = el("details", "risk-chains");
+      details.append(el("summary", null, "多链路依据（" + risk.chains.length + "）"));
+      for (const chain of risk.chains) {
+        const row = el("div", "chain");
+        row.append(el("span", "risk-badge risk-" + (chain.level || "low"),
+          RISK_LABELS[chain.level] || chain.level || "—"));
+        row.append(el("span", null, (CHAIN_LABELS[chain.name] || chain.name || "链路")
+          + "：" + (chain.detail || "")));
+        details.append(row);
+      }
+      main.append(details);
+    }
+
+    const actions = el("div", "el-actions");
+    const searchBtn = el("button", "btn", "重新检索");
+    searchBtn.type = "button";
+    searchBtn.addEventListener("click", () => runAction(
+      `/api/elements/${item.id}/search`, { method: "POST" }, "检索中…"
+    ));
+    const deleteBtn = el("button", "btn", "删除");
+    deleteBtn.type = "button";
+    arm(deleteBtn, "删除", "确认删除", () => runAction(
+      `/api/elements/${item.id}`, { method: "DELETE" }, "删除中…"
+    ));
+    const locateBtn = el("button", "btn", "定位");
+    locateBtn.type = "button";
+    locateBtn.addEventListener("click", () => setSelected(item.id));
+    const splitBtn = el("button", "btn", "拆分");
+    splitBtn.type = "button";
+    splitBtn.addEventListener("click", () => {
+      state.splitSourceId = item.id;
+      setDrawMode(true);
+      setStatus("拖框拆出新元素；点「退出框选」取消");
+    });
+    actions.append(searchBtn, locateBtn, splitBtn, deleteBtn);
+    main.append(actions);
+
+    main.append(editPanel(item));
+    article.append(thumb, main);
+    return article;
+  }
+
+  function editPanel(item) {
+    const details = el("details", "el-edit");
+    details.append(el("summary", null, "调整框选 / 类型"));
+    const grid = el("div", "edit-grid");
+
+    const kindLabel = el("label");
+    kindLabel.append(el("span", null, "类型"));
+    const kind = el("select");
+    for (const [value, label] of Object.entries(KIND_LABELS)) {
+      const option = el("option", null, label);
+      option.value = value;
+      if (value === item.kind) option.selected = true;
+      kind.append(option);
+    }
+    kindLabel.append(kind);
+    grid.append(kindLabel);
+
+    const labelLabel = el("label");
+    labelLabel.append(el("span", null, "标签"));
+    const label = el("input");
+    label.value = item.label || "";
+    labelLabel.append(label);
+    grid.append(labelLabel);
+
+    const parts = bboxParts(item.bbox) || [0, 0, 1, 1];
+    const inputs = [];
+    for (const [index, name] of ["x1", "y1", "x2", "y2"].entries()) {
+      const field = el("label");
+      field.append(el("span", null, name));
+      const input = el("input");
+      input.type = "number";
+      input.min = "0";
+      input.max = "1";
+      input.step = "0.01";
+      input.value = parts[index].toFixed(3);
+      field.append(input);
+      grid.append(field);
+      inputs.push(input);
+    }
+
+    const save = el("button", "btn", "保存修改");
+    save.type = "button";
+    save.addEventListener("click", async () => {
+      const bbox = inputs.map((input) => Number(input.value).toFixed(3)).join(",");
+      await runAction(`/api/elements/${item.id}`, {
+        method: "PATCH",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ kind: kind.value, label: label.value, bbox }),
+      }, "保存中…");
+    });
+    const saveWrap = el("div", "wide");
+    saveWrap.append(save);
+    grid.append(saveWrap);
+    details.append(grid);
+    return details;
+  }
+
+  function renderCards() {
+    list.replaceChildren();
+    if (!state.elements.length) {
+      const empty = el("div", "empty-state");
+      empty.append(el("p", null, "还没有拆出元素。"));
+      empty.append(el("p", null, "点「框选新增」在图上拖一个框，或点「重新拆分」。"));
+      list.append(empty);
+    } else {
+      const ordered = [...state.elements].sort((left, right) => {
+        const leftRisk = RISK_ORDER[left.risk && left.risk.level] ?? 9;
+        const rightRisk = RISK_ORDER[right.risk && right.risk.level] ?? 9;
+        return leftRisk - rightRisk || (left.id || 0) - (right.id || 0);
+      });
+      for (const item of ordered) list.append(card(item));
+    }
+    countEl.textContent = state.elements.length + " 个";
+    stripCount.textContent = String(state.elements.length);
+    renderSummary(state.risk);
+  }
+
+  async function refresh() {
+    const response = await fetch(`/api/assets/${ASSET_ID}/elements`);
+    const data = await response.json().catch(() => ({}));
+    if (!response.ok) throw new Error(data.detail || "刷新失败");
+    state.elements = data.elements || [];
+    state.risk = data.risk_summary || state.risk;
+    renderBoxes();
+    renderCards();
+  }
+
+  async function runAction(url, options, pendingText) {
+    setStatus(pendingText || "处理中…");
+    try {
+      const response = await fetch(url, options);
+      const data = await response.json().catch(() => ({}));
+      if (!response.ok) throw new Error(data.detail || "操作失败");
+      await refresh();
+      setStatus("完成");
+    } catch (error) {
+      setStatus(error.message || "操作失败");
+    }
+  }
+
+  function setDrawMode(on) {
+    state.drawMode = on;
+    if (!on) state.splitSourceId = null;
+    overlay.classList.toggle("drawing", on);
+    document.getElementById("draw-btn").textContent = on ? "退出框选" : "框选新增";
+    setStatus(on
+      ? (state.splitSourceId ? "拖框拆出新元素；点「退出框选」取消" : "在图上按住鼠标拖出一个框")
+      : "");
+  }
+
+  document.getElementById("draw-btn").addEventListener("click", () => setDrawMode(!state.drawMode));
+  document.getElementById("merge-btn").addEventListener("click", async () => {
+    const ids = [...state.selectedIds];
+    if (ids.length < 2) {
+      setStatus("至少勾选两个元素再合并");
+      return;
+    }
+    state.selectedIds.clear();
+    await runAction(`/api/assets/${ASSET_ID}/elements/merge`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ element_ids: ids }),
+    }, "合并元素中…");
+  });
+  const rebuildBtn = document.getElementById("rebuild-btn");
+  arm(rebuildBtn, "重新拆分", "确认重新拆分", () => {
+    runAction(`/api/assets/${ASSET_ID}/elements/rebuild`, { method: "POST" }, "重新拆分中…");
+  });
+  document.getElementById("search-all-btn").addEventListener("click", () => {
+    runAction(`/api/assets/${ASSET_ID}/elements/search`, { method: "POST" }, "逐元素检索中…");
+  });
+
+  let drag = null;
+  function point(event) {
+    const rect = image.getBoundingClientRect();
+    const x = Math.min(1, Math.max(0, (event.clientX - rect.left) / rect.width));
+    const y = Math.min(1, Math.max(0, (event.clientY - rect.top) / rect.height));
+    return { x, y };
+  }
+
+  overlay.addEventListener("pointerdown", (event) => {
+    if (!state.drawMode) return;
+    event.preventDefault();
+    const start = point(event);
+    const node = el("div", "box drawing");
+    overlay.append(node);
+    drag = { start, node, pointerId: event.pointerId };
+    overlay.setPointerCapture(event.pointerId);
+  });
+
+  overlay.addEventListener("pointermove", (event) => {
+    if (!drag) return;
+    const now = point(event);
+    const x1 = Math.min(drag.start.x, now.x);
+    const y1 = Math.min(drag.start.y, now.y);
+    const x2 = Math.max(drag.start.x, now.x);
+    const y2 = Math.max(drag.start.y, now.y);
+    drag.node.style.left = (x1 * 100) + "%";
+    drag.node.style.top = (y1 * 100) + "%";
+    drag.node.style.width = ((x2 - x1) * 100) + "%";
+    drag.node.style.height = ((y2 - y1) * 100) + "%";
+    drag.current = { x1, y1, x2, y2 };
+  });
+
+  overlay.addEventListener("pointerup", async (event) => {
+    if (!drag) return;
+    const current = drag.current;
+    const node = drag.node;
+    drag = null;
+    overlay.releasePointerCapture(event.pointerId);
+    node.remove();
+    if (!current) return;
+    if (current.x2 - current.x1 < 0.01 || current.y2 - current.y1 < 0.01) {
+      setStatus("框太小，请拖大一点");
+      return;
+    }
+    const bbox = [current.x1, current.y1, current.x2, current.y2]
+      .map((value) => value.toFixed(4)).join(",");
+    const splitId = state.splitSourceId;
+    setDrawMode(false);
+    if (splitId) {
+      await runAction(`/api/elements/${splitId}/split`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ bbox }),
+      }, "拆分元素中…");
+      return;
+    }
+    await runAction(`/api/assets/${ASSET_ID}/elements`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ kind: kindSelect.value, bbox, frame_index: 0 }),
+    }, "保存元素中…");
+  });
+
+  image.addEventListener("load", () => {
+    if (SEARCH_MODE === "unavailable" || SEARCH_MODE === "mock") {
+      setStatus("当前没有可用的元素级图搜 provider：元素会拆出来，但来源检索不可用。");
+    }
+  });
+
+  renderBoxes();
+  renderCards();
+</script>
+{% endblock %}

@@ -6,6 +6,7 @@
 | `sample_15s.mp4` | 合成：`scripts/make_fixture_video.py`（Pillow 画面 + Windows SAPI 口播） | 15s、1280×720、H.264/AAC、3 个分镜、中英文画面文字、英文口播 | Phase 1 验收：分镜 / 关键帧 / OCR / ASR |
 | `clean_ai.png` | 用户提供；豆包 AI 生成 | 384×384 PNG，右下角含水印「豆包AI生成」 | 干净 AI 人像负例（P0/P1 误报=0 的评测样本）；OCR 可读出水印，后续可作为 AI 标注义务线索 |
 | `risk_ad_10s.mp4` | 合成：`scripts/make_p2_fixtures.py`（Pillow 画面 + numpy 合成旋律） | 10s、960×540、H.264/AAC、3 个分镜 | Phase 2 验收：植入「图库照片 / 合成人像 / 示例曲目」，命中版权图像 P0、公众人物 P1、BGM P2 |
+| `composite_ad.jpg` | 合成：`scripts/make_composite_fixture.py`（本地图库海报 + 背景 + 水印文字） | 960×640 JPEG | 元素拆分演示：产品主体命中本地图库 `lib_001`，背景 / 水印元素分别检索；用于 `local-demo` 与人工框选演示 |
 
 ## Mock fixture（`fixtures/cache/`）
 

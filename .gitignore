@@ -43,3 +43,40 @@ video_ad_sentry/
 
 # 本地 Claude Code 配置
 .claude/
+
+# 客户素材与公开代理集图片：可能含未公开品牌/人物，默认不入库
+fixtures/eval_blind/customer/images/*
+!fixtures/eval_blind/customer/images/.gitkeep
+fixtures/eval_blind/customer_manifest.jsonl
+fixtures/eval_blind/customer_manifest.jsonl.bak
+fixtures/eval_blind/customer_preannotation.json
+fixtures/eval_blind/customer_annotation.md
+fixtures/eval_blind/digitaling_public_ads/images/*
+!fixtures/eval_blind/digitaling_public_ads/images/.gitkeep
+fixtures/eval_blind/digitaling_public_ads/preannotation.json
+fixtures/eval_blind/digitaling_public_ads/annotation.md
+fixtures/eval_blind/digitaling_public_ads/manifest_draft.jsonl
+fixtures/eval_blind/digitaling_public_ads/manifest_draft_scored.jsonl
+fixtures/eval_blind/digitaling_public_ads/draft_annotation.md
+fixtures/eval_blind/china_public_ads/images/*
+fixtures/eval_blind/nypl_public_ads/images/*
+fixtures/eval_blind/public_proxy/images/*
+
+# 合成种子图与 real-photo 布局由 make blind-set / make blind-real 生成，不入库
+fixtures/eval_blind/images/*
+fixtures/eval_blind/real/
+
+# 盲测集自动备份
+fixtures/eval_blind/manifest.jsonl.bak
+fixtures/eval_blind/real_manifest.jsonl.bak
+fixtures/eval_blind/*/manifest*.bak
+
+# 根目录盲测报告是过程产物，保留在本地用于交接
+eval_blind_*_report.md
+eval_blind_*_report.json
+eval_blind_report.md
+eval_blind_report.json
+eval_blind_digitaling_report.md
+eval_blind_digitaling_report.json
+eval_blind_customer_report.md
+eval_blind_customer_report.json

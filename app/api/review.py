@@ -25,6 +25,7 @@ from app.models import (
     ReviewActionType,
     ReviewStatus,
 )
+from app.pipeline import extract
 
 BASE_DIR = Path(__file__).resolve().parents[2]
 templates = Jinja2Templates(directory=str(BASE_DIR / "templates"))
@@ -32,8 +33,8 @@ templates = Jinja2Templates(directory=str(BASE_DIR / "templates"))
 router = APIRouter()
 
 DISCLAIMER = (
-    "本工具输出为基于公开信息的风险提示与技术证据，不构成法律意见；"
-    "上线前请结合授权文件与法务意见自行判断。"
+    "本工具为风险筛查辅助，不构成法律意见，最终侵权认定需法务确认。"
+    "输出为基于公开信息的风险提示与技术证据，上线前请结合授权文件与法务意见自行判断。"
 )
 
 
@@ -100,6 +101,8 @@ def review_page(
         select(Evidence).where(Evidence.finding_id == finding.id).order_by(Evidence.id)
     ).all()
     ledger = gate.ledger_context(session, finding.asset_id) if asset else None
+    extraction = extract.load_extraction(asset.sha256) if asset else None
+    metadata = (extraction or {}).get("metadata") or {}
     return templates.TemplateResponse(
         request,
         "review.html",
@@ -108,6 +111,7 @@ def review_page(
             "asset": asset,
             "evidences": evidences,
             "ledger": ledger,
+            "metadata": metadata,
             "category_label": CATEGORY_LABELS.get(finding.category, finding.category),
             "review_status_label": REVIEW_STATUS_LABELS.get(
                 finding.review_status, finding.review_status

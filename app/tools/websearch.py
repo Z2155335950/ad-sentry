@@ -198,6 +198,11 @@ def _live_search(image_path: Path) -> dict:
     return normalize_vision_response(response.json())
 
 
+def live_search(image_path: str | Path) -> dict:
+    """元素级反查入口：对任意裁剪图做一次 WEB_DETECTION，不读整帧 mock。"""
+    return _live_search(Path(image_path))
+
+
 def vision_auth() -> tuple[str, dict]:
     if settings.google_vision_api_key:
         return f"{VISION_URL}?key={settings.google_vision_api_key}", {}

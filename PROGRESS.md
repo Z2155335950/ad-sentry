@@ -12,6 +12,158 @@
 - `fixtures/media/risk_ad_10s.mp4`（合成，Phase 2）：10s 三分镜，植入图库照片 / 合成人像 /
   合成旋律；配套 mock 在 `fixtures/cache/`，见 [fixtures/README.md](fixtures/README.md)。
 
+## Phase 24（2026-11-30）拆分修复：代理集召回/精确 13%→40%
+
+- 数英代理集 17 条人工复核初测召回/精确 13%/13%；逐图诊断定位：人物身体连通块落入 decoration、产品框退化成半图大框、文字按 OCR 行拆、GrabCut 无固定种子导致同图结果漂移。
+- 修复：
+  - `_grabcut_mask` 固定 `ELEMENT_GRABCUT_SEED`（默认 12345），同一张图结果可复现。
+  - 人脸所在前景连通块整体判 person；身体框覆盖人脸时不再重复输出；人物身体内的小产品碎片过滤。
+  - OCR 行按同列/字号/间距合并成文案块，text 上限 4→6，合并后去掉被大块包含的小块。
+  - 大面积平坦退化产品框优先走分水岭紧凑组件，其次 LAB 颜色聚类；仅退化时触发。
+- 验收：`pytest -q` **197 passed（26.69s）**；`ruff check .` 全绿；新增 2 条单测（人物身体、文字合并）。
+- 复测：代理集召回 **40%** / 精确 **41%**（初测 13%/13%），非文字 16%/31%、文字 71%、p50 4.45s / p90 6.31s；合成集 100%/76%、real-photo 100%/69%，无回归。
+- 未完成：logo/水印在无工具信号时为 0（评测口径）；产品框退化仍有个例（白物件浅底）；客户集仍等授权素材。
+
+## Phase 23（2026-11-30）三页首屏显著免责声明
+
+- `templates/base_instrument.html` 在顶栏下方新增共享免责声明横幅（浅琥珀底 + 「风险筛查辅助」标签），上传页 / 元素页 / 复核页都继承该骨架，首屏即可见；页脚保留完整说明。
+- `app/api/review.py::DISCLAIMER` 文案改为先写「本工具为风险筛查辅助，不构成法律意见，最终侵权认定需法务确认」，再保留原风险提示与授权核对说明；飞书卡片与演示页复用同一常量。
+- 新增 `tests/test_disclaimer.py` 2 条：上传页；复核页 + 元素页。断言指定句子存在，且横幅出现在 `<main>` 之前。
+- 验收：`pytest -q` **195 passed（36.87s）**；`ruff check .` 全绿；预览服务在 1280px 与窄屏下逐页截图确认横幅可见。
+
+## Phase 22（2026-11-30）EXIF / XMP / PNG 元信息线索
+
+- 新增 `app/pipeline/metadata.py`：Pillow 读取 EXIF（相机品牌/型号、镜头、软件、作者、版权声明、UserComment、XP 字段、拍摄时间、GPS 是否存疑）、XMP（dc:rights、dc:creator、xmp:CreatorTool、xmpRights、photoshop:Credit 等）、PNG 文本块与 JPEG 注释；解析在本机完成、不外传，不新增依赖。
+- 抽取层：图片抽取时写入 `extraction.json.metadata`（fields / clues / flags / summary）；视频暂标 `skipped`。`summary()` 增加 `metadata_status` / `metadata_clue_count`。
+- 风险信号：`queue.process_job` 在抽取后单独落库，图库/版权声明 → `copyright_image` P2，AI 生成关键词 → `ai_generated` P2；`dedupe_key` 为 `metadata:copyright` / `metadata:ai`，元信息线索不影响高/中风险定级。
+- 展示与导出：复核页新增「元信息线索」卡片（字段、风险 chips、解析说明）；元素页顶部显示元信息摘要；`GET /api/assets/{id}/export.csv` 增加「元信息线索」列。
+- 新增 `tests/test_metadata.py` 7 条：EXIF/UserComment 解码、PNG+XMP、信号分级、空元信息、损坏文件降级、抽取落盘、复核页/元素页/CSV 接入。
+- 验收：`pytest -q` **193 passed（29.91s）**；`ruff check .` 全绿。
+- 未完成：视频容器标签；元信息只作辅助线索，盲测/阈值校准仍按评估文件 P0-1/P0-5。
+
+## Phase 21（2026-11-30）数英公开案例代理集 20 张
+
+- 从数英公开项目页正文抓取 168 张图，按尺寸与画面筛出 20 张存入 `fixtures/eval_blind/digitaling_public_ads/images/`：迪桑特雪季/时装海报 4、宠物电商 campaign 3、LV 产品静物 1、森林干净负例 1、卫浴电商海报 5（含 1 张人物场景）、CeraVe 地铁/公交广告 2、埃菲尔铁塔移动广告 1、YOYO 玩偶门店 1、支付宝 AI 广告剧照 1、Columbia 文字海报 1。
+- `sources.json` 逐张记录来源页、标题、原图 URL、尺寸与 SHA-256；`manifest.jsonl` 20 条、`elements` 留空；README 写明公开代理集边界。
+- 按评估文件的边界条款，未放入 `customer/images/`（客户集仍为 0）；图片、预标注、标注表默认 `.gitignore`。
+- `scripts/import_blind_customer.py` 增加 `--id-prefix` / `--source` / `--license` / `--sheet-title`（默认值不变），修正标注表相对路径解析。
+- Makefile 增加 `digitaling-import` / `eval-blind-digitaling`。
+- 验收：`pytest -q` **186 passed（29.32s）**；`ruff check .` 全绿；20 张均可被 PIL 打开、宽 1080–2000。
+- 未完成：人工标注后跑代理集指标；真实客户集仍需客户/代理授权的投放原图。
+
+## Phase 20（2026-11-29）客户图导入与预标注流程
+
+- 新增 `fixtures/eval_blind/customer/`：`images/` 放客户广告图（默认 `.gitignore`），README 说明放图/标注/跑测流程。
+- 新增 `scripts/import_blind_customer.py`：
+  - 扫描 `customer/images/` 的 JPG/PNG/WebP；
+  - 生成 `customer_manifest.jsonl`，`elements` 留空、`truth_source=human`，避免用预测当真值；
+  - 用 `split_frame` 生成 `customer_preannotation.json` 与 `customer_annotation.md`，只作人工标注起点；
+  - 保留已有 manifest 条目，重跑不会丢人工填的真值。
+- Makefile 增加 `customer-import` / `eval-blind-customer`；`.gitignore` 忽略客户图片、manifest、预标注、标注表与客户报告。
+- 新增 `tests/test_blind_customer.py`：ID、manifest 保留、dry-run 计数。
+- 现状：项目目录、Downloads、Desktop、Pictures 未找到客户广告图，Pictures 只有 SerpAPI 验证截图；因此还没有客户集指标。
+- 验收：`pytest -q` **186 passed**；`ruff check .` 全绿；用一张 real-photo 图冒烟导入成功（1 条 manifest、4 个预标注元素）后清理。
+- 下一步：用户把 10–20 张客户广告图放进 `fixtures/eval_blind/customer/images/`，运行 `make customer-import`，人工确认 `elements` 后 `make eval-blind-customer`。
+
+## Phase 19（2026-11-29）real-photo 盲测集与 GrabCut 提速
+
+- 新增 `scripts/make_blind_real.py`：用仓库内真实照片素材（运动鞋、精华海报、人像、产品海报）合成 8 条 real-photo 广告布局，写 `fixtures/eval_blind/real_manifest.jsonl`。
+- `app/eval/blind.py` 支持 `--report-prefix`，real-photo 报告独立为 `eval_blind_real_report.md/json`；Makefile 增加 `blind-real` / `eval-blind-real`。
+- 新增 GrabCut 配置 `ELEMENT_GRABCUT_SIDE=512` / `ELEMENT_GRABCUT_ITERATIONS=2`：`_grabcut_mask` 用 512 工作分辨率，无种子 2 次、有种子 3 次迭代；real-photo p90 从 6.66s 降到 2.52s，指标不变。
+- 实测 real-photo 8 条：前景召回 **100%**、精确 **69%**；非文字前景（产品/人物/logo/水印）**100%/100%**；干净误报 **0**；p50 **2.22s** / p90 **2.52s**。
+- 合成集复跑：前景 100%/76%，非文字 100%/100%，p50 **1.84s** / p90 **2.41s**。
+- 注意：real-photo 集是真实照片素材 + 合成布局，**不是客户广告**；真实客户广告 10–20 张仍待补。
+- 验收：`pytest -q` **186 passed**；`ruff check .` 全绿。
+- 未完成：客户广告盲测；mask IoU/多边形真值；EfficientSAM 修边。
+
+## Phase 18（2026-11-29）元素拆分盲测集与基线
+
+- 新增 `fixtures/eval_blind/`：12 条合成广告 + `manifest.jsonl` 真值（产品/人物/logo/水印/文字/装饰，含 2 条干净负例），由 `scripts/make_blind_eval.py` 可复现生成。
+- 新增 `app/eval/blind.py`：本地 OCR + `elements.split_frame`，同类型 + bbox IoU ≥ 0.3 一对一匹配；输出前景/非文字前景/分类型/逐条指标、Wilson 区间与 p50/p90。
+- 新增 `tests/test_blind_eval.py`、`fixtures/eval_blind/README.md`、Makefile `blind-set` / `eval-blind`。
+- 根据首轮盲测修正算法：
+  - 产品上限 1→2、装饰上限 2→4；全局 GrabCut + seed mask 合并，避免人脸种子只切人物、漏掉产品。
+  - 跳过文字/人脸/纯色图形组件；`_overlaps_boxes` 加面积守卫，避免大产品中心落在小文字框里被误杀；OCR 单字符（椭圆被读成 O）过滤。
+  - 干净图误报改为只统计多余预测元素，不再把正确的文字元素算成误报。
+- 实测：`make eval-blind` 12 条，前景召回 **100%**、精确 **76%**；非文字前景（产品/人物/logo/装饰/水印）**100%/100%**；干净图误报元素 **0**；p50 **~2.4s** / p90 **~2.9s**。
+- 分类型：产品/装饰/人物/logo/水印 100%、文字召回 100%（文字精确约 47%，主因产品包装 AURA 被额外拆成 text）。
+- 注意：12 条合成种子集上的 100% 不能外推到真实广告；真实 10–20 张仍待补。
+- 验收：`pytest -q` **182 passed**；`ruff check .` 全绿。
+- 未完成：真实 10–20 张合成广告盲测（当前是合成种子集）；mask IoU/多边形真值；EfficientSAM 修边未接入。
+
+## Phase 17（2026-11-29）元素切分无依赖改进
+
+- `app/pipeline/elements.py`：
+  - 多 seed GrabCut：人脸/logo 信号作确定前景、边框作确定背景；OCR 文字框不参与种子，避免把产品/海报切碎；无种子时回退居中矩形。
+  - 前景 mask 做连通域拆分：最大非人脸组件作为「产品主体」，其余显著组件按面积/重叠分配为「装饰元素」或「其他元素」；GrabCut 失败时用 Otsu + 距离变换 + 分水岭兜底。
+  - 软边 alpha：透明抠图的 alpha 通道做 Gaussian feather，边缘不再硬锯齿。
+  - 新增 `_create_from_bbox` 公共创建逻辑；`merge_elements` 合并同帧多元素（union bbox + GrabCut 贴边 + 重搜）；`split_element` 按新框从现有元素拆出新元素。
+- `app/api/elements.py`：新增 `POST /api/assets/{id}/elements/merge`、`POST /api/elements/{id}/split`。
+- `templates/elements.html`：卡片勾选框 + 「合并选中」按钮 + 「拆分」按钮（进入拖框拆分模式）。
+- 测试：新增双对象拆分、合并/拆分用例；本地图库用例改用 `composite_ad.jpg`（旧用例依赖 GrabCut 掩码反转导致的近全图 bbox）。
+- 实测：复合图含 OCR 拆 6 元素、拆分 0.79s；双对象合成图拆出产品（左）+ 装饰（右）+ 背景；软边 alpha 中间过渡像素 9,960/614,400；浏览器实测 6 元素合并成 5、再拆出「AURA（拆分）」。
+- 验收：`pytest -q` **179 passed**；`ruff check .` 全绿。
+- 未完成：10–20 张真实合成广告盲测（mask IoU/召回/人工修正率）；语义分类仍为启发式；FastSAM-s + CLIP 未接入；视频仍只拆首帧。
+
+## Phase 16（2026-11-29）元素风险评级与多链路汇总
+
+- 新增 `app/pipeline/element_risk.py`：单元素风险按四条链路合成——
+  1. 图搜链路：元素自己的 `ElementMatch`（域名、match_type、相似度）；
+  2. 类型链路：同位置/同类型的 logo、人物、商标、政策 Finding；
+  3. 水印链路：OCR 识别出的图库/版权水印文本；
+  4. 授权链路：素材挂接的授权记录（过期 / 地域不符 / 范围不符升级）。
+- 等级规则：图库 full/partial ≥0.80 → 高；非图库 full/partial ≥0.85 → 高；
+  图库 page 或相似度 ≥0.60 → 中；非图库 page/similar ≥0.60 → 中；
+  无来源或弱相似 → 低。高/中必须至少一条可点来源 URL，否则降为“待确认”。
+- 授权过期/超范围会把低→中、中→高；有效授权只加“已登记，需核对范围”证据，不自动降级。
+- 资产级汇总：元素计数（高/中/待确认/低）、有来源元素数、独立来源数、Top 风险元素；
+  资产整体等级取元素最高级。图库水印无来源时标“待确认”，不硬凑高风险。
+- 元素页新增风险汇总条、每张卡片的等级徽标、判定理由与“多链路依据”折叠；卡片按风险排序。
+  「导出 CSV」输出文件名、风险等级、可疑元素、来源链接、相似度、判定依据、bbox、元素ID。
+- 阈值进配置：`ELEMENT_HIGH_STOCK_SIMILARITY` / `ELEMENT_HIGH_OTHER_SIMILARITY` /
+  `ELEMENT_MEDIUM_SIMILARITY`，现场可按盲测调。
+- 验收：`pytest -q` **177 passed**；`ruff check .` 全绿；浏览器实测复合图资产
+  汇总为“高 1 / 中 0 / 待确认 1 / 低 4”，产品主体显示高 + 版权图库来源 + 100% 相似度，
+  CSV 导出含风险列与来源链接。
+- 未完成：风险规则仍为启发式，需用 10–20 张外部图做盲测校准；有效授权不自动降级；
+  人工覆盖等级与元素级复核动作尚未落库。
+
+## Phase 15（2026-11-29）元素拆分与逐元素反查
+
+- 新增 `Element` / `ElementMatch` 模型：元素类型（产品主体 / 背景 / 人物 / logo / 水印 /
+  装饰 / 文字 / 其他）、归一化 bbox、裁剪图、所在帧、检索状态与逐来源命中。
+- 新增 `app/pipeline/elements.py`：GrabCut 前景 + inpaint 背景；Haar 人脸 / 全身补人物；
+  logo 信号 bbox 转 logo 元素；OCR 水印关键词与商标词表分类水印 / logo / 文字；
+  高饱和连通区域补装饰元素。单帧最多 12 个元素，视频默认只拆首帧。
+- 逐元素反查：每个裁剪图单独调用 `IMAGE_SEARCH_PROVIDER`；本地 pHash 命中把汉明距离换算
+  为相似度，Google Vision 按 full/partial/page/similar 映射；命中写来源 URL、域名类型、
+  匹配类型与相似度。mock 模式没有元素级 fixture，如实返回不可用，不伪造命中。
+- 新增元素页 `/assets/{id}/elements`：源图叠加 bbox / SVG 多边形轮廓、拖框新增、卡片内改类型 /
+  坐标 / 标签、单元素重新检索、删除；`source=manual` 的人工元素不会被「重新拆分」覆盖。
+- 自动边界：新增 `ElementOutline` 表，GrabCut / 连通域轮廓写归一化多边形，透明底抠图存
+  `data/elements/<sha256>/*_cut.png`；产品主体、人物、装饰元素显示多边形轮廓和透明缩略图，
+  背景用反选 alpha 抠图。人工框选也会以所画框为种子跑一次 GrabCut，自动贴边。
+- 删除交互改为「点一次进入确认态、再点一次删除」，不依赖 `window.confirm`；重新拆分同样
+  两段确认，避免内嵌浏览器拦截确认框导致按钮无反应。
+- API：`GET/POST /api/assets/{id}/elements`、`POST .../rebuild`、`POST .../search`、
+  `PATCH/DELETE /api/elements/{id}`、`POST /api/elements/{id}/search`、
+  `GET /api/elements/{id}/crop|frame`、`GET /api/assets/{id}/frame`。
+- 流水线接入：工具层之后执行 `elements.build_for_job`；元素拆分失败只记日志，不拖垮 Job。
+  TTL 清理同步删除 Element / ElementMatch 与 `data/elements/<sha256>/`。
+- 演示：`scripts/make_composite_fixture.py` 生成 `fixtures/media/composite_ad.jpg`
+  （本地图库海报 + 背景 + 水印），产品主体裁剪后 pHash 距离 0，本地链路可演示
+  「拆分 → 逐元素反查 → 来源链接 + 相似度」。
+- 修复：Windows 中文/非 ASCII 路径下 `cv2.imread` 读不到图，`celebrity.detect_faces`
+  改用 `np.fromfile + cv2.imdecode` 兜底。
+- 验收：`pytest -q` **169 passed**；`ruff check .` 全绿；浏览器实测 demo 资产
+  拆出产品 / logo / 背景，人工拖框新增成功；复合图产品主体命中本地图库，相似度 1.00；
+  产品/背景透明抠图与 SVG 轮廓正常显示，两段确认删除可用。
+- Phase 8 回归：`scripts/p8_check.py` 通过，图片 p50 **3.68s** / p90 4.14s（目标 <20s），
+  15s 视频 p50 **19.19s** / p90 20.10s（目标 <60s）；fixture replay 干净集误报 0/14，
+  植入集 P0/P1 命中 8/8。
+- 未完成：元素级风险等级（高/中/低）与真实资产 CSV 导出、EXIF 元信息、批量上传与
+  50 张 / 3 分钟压测；真实外部图搜仍需 Google Vision 凭证验证。
+
 ## Phase 14（2026-11-29）评测集扩到 P0 下限 20 条
 
 - `fixtures/eval.jsonl` 从 11 条扩到 **20 条**：6 条植入 + 14 条干净，满足 PROMPT §3 的

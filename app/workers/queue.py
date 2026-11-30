@@ -24,7 +24,7 @@ from app.models import (
     ReviewStatus,
     utcnow,
 )
-from app.pipeline import detect, extract, fuse
+from app.pipeline import detect, elements, extract, fuse, metadata
 from app.tools.base import ToolRuntime
 
 logger = logging.getLogger(__name__)
@@ -170,6 +170,17 @@ def process_job(job_id: int) -> None:
                 )
                 session.commit()
 
+                # 元信息线索是本地抽取产物，不依赖外部工具开关，单独落库。
+                metadata_items = metadata.metadata_signals(
+                    extraction_result.get("metadata") or {}
+                )
+                if metadata_items:
+                    _persist_signals(
+                        session, job, asset, metadata_items, default_tool="metadata"
+                    )
+                    session.commit()
+                    logger.info("job %s 元信息线索 %d 条", job_id, len(metadata_items))
+
             if settings.tools_enabled and extraction_result is not None:
                 job.stage = "tools"
                 session.add(job)
@@ -190,7 +201,27 @@ def process_job(job_id: int) -> None:
                     runtime.budget.spent_usd,
                 )
             else:
+                signals = []
+                runtime = None
                 _apply_fixture(session, job, asset, _load_fixture())
+
+            if settings.elements_enabled and extraction_result is not None:
+                job.stage = "elements"
+                session.add(job)
+                session.commit()
+                try:
+                    elements.build_for_job(
+                        session,
+                        asset,
+                        job.id,
+                        extraction_result,
+                        signals,
+                        runtime,
+                        on_stage=lambda stage: _set_stage(job_id, f"elements:{stage}"),
+                    )
+                    logger.info("job %s 元素拆分完成", job_id)
+                except Exception:  # 元素拆分失败不拖垮主任务
+                    logger.warning("job %s 元素拆分失败", job_id, exc_info=True)
 
             job.status = JobStatus.done.value
             job.stage = "done"
@@ -219,6 +250,16 @@ def process_job(job_id: int) -> None:
 
 async def worker_loop(stop: asyncio.Event, poll_seconds: float = 0.5) -> None:
     logger.info("worker started")
+    if settings.element_matter_warmup:
+        from app.pipeline import matting
+
+        if matting.available():
+            # 预热在 worker 线程里做：首个真实任务不再承担 ONNX 图优化与内存分配
+            await asyncio.to_thread(matting.warmup)
+    from app.pipeline import logo_clip
+
+    if logo_clip.enabled() and logo_clip.available():
+        await asyncio.to_thread(logo_clip.warmup)
     while not stop.is_set():
         job_id = await asyncio.to_thread(claim_next_job)
         if job_id is None:
