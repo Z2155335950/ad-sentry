@@ -207,12 +207,9 @@ def _match_chain(matches: list[ElementMatch]) -> dict | None:
             else:
                 level = "low"
         else:
+            # 非图库、非品牌官网：公开网络同图只是「来源线索」，不直接判高；
+            # 像素级同图（full/partial）与页面命中都落中风险，交人工确认授权。
             if (
-                match_type in {"full", "partial"}
-                and similarity >= settings.element_high_other_similarity
-            ):
-                level = "high"
-            elif (
                 match_type in {"full", "partial", "page", "similar", "visually_similar"}
                 and similarity >= settings.element_medium_similarity
             ):
@@ -227,6 +224,8 @@ def _match_chain(matches: list[ElementMatch]) -> dict | None:
         )
         if match_type in {"similar", "visually_similar"}:
             detail += "；仅视觉相似，未做同图核验，建议人工核验或开启 ORB"
+        elif domain not in {"stock", "official"} and match_type in {"full", "partial"}:
+            detail += "；公开网络同图，需确认是否为授权来源"
         if match.note:
             detail += f"；{match.note}"
         if domain == "official":

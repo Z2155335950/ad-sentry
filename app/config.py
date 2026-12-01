@@ -243,7 +243,6 @@ class Settings(BaseSettings):
     element_fastsam_threads: int = 0
     # 元素风险阈值：图库来源 / 其他来源的高风险相似度，以及中风险下限
     element_high_stock_similarity: float = 0.80
-    element_high_other_similarity: float = 0.85
     element_medium_similarity: float = 0.60
 
     # 消融与评测（Phase 6，PROMPT §10）

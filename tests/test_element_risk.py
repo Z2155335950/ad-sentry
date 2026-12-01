@@ -5,6 +5,7 @@ from __future__ import annotations
 from datetime import date, timedelta
 from pathlib import Path
 
+import pytest
 from app.db import engine, init_db
 from app.main import app
 from app.models import (
@@ -116,21 +117,24 @@ def test_stock_page_match_is_medium_and_no_match_is_low():
         assert "未命中公开来源" in " ".join(low_risk["reasons"])
 
 
-def test_unknown_strong_match_is_high():
+@pytest.mark.parametrize(
+    "domain", ["news", "ecommerce", "social", "unknown", "blog"]
+)
+def test_public_network_strong_match_is_medium_not_high(domain):
     with Session(engine) as session:
         asset = _asset(session, "3" * 64)
         element = _element(session, asset)
         _match(
             session,
             element,
-            domain="news",
-            match_type="partial",
-            similarity=0.90,
-            url="https://news.example.com/story/photo",
+            domain=domain,
+            match_type="full",
+            similarity=0.95,
+            url="https://example.com/story/photo",
         )
         risk = element_risk.assess_element(session, element)
-        assert risk["level"] == "high"
-        assert any("新闻网站" in reason for reason in risk["reasons"])
+        assert risk["level"] == "medium"
+        assert any("公开网络同图" in reason for reason in risk["reasons"])
 
 
 def test_expired_license_upgrades_medium_to_high():
