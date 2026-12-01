@@ -140,6 +140,7 @@ class Settings(BaseSettings):
     logo_brand_lexicon: str = ""  # 额外品牌词表 JSON；为空只用内置常见品牌
     logo_text_min_share: float = 0.25  # 品牌 token 占行内正文比例下限
     logo_lockup_grow_ratio: float = 5.0  # 同带相邻 OCR 行并入锁定区的最大间距（行高倍数）
+    logo_lockup_min_height_ratio: float = 0.70  # 相邻行高度下限（种子行高倍数），挡住小字号 Slogan
     logo_text_expand_up: float = 1.0  # 锁定区向上扩行高倍数（纳入 11.11 等图形）
     logo_text_expand_down: float = 0.5
     # 可选 CLIP 视觉复核：强梯度候选 + 固定 prompt 零样本分类，补 OCR 读不到字的图形 logo。

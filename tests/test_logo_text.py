@@ -37,6 +37,21 @@ def test_grow_lockup_absorbs_adjacent_band_only():
     assert grown[3] < 0.4
 
 
+def test_grow_lockup_rejects_smaller_slogan_line():
+    # blind_04：NIKE 与「JUST DO IT」同带，但 Slogan 行高只有种子的 69%。
+    seed = (0.0615, 0.0922, 0.224, 0.1781)
+    slogan = (0.4385, 0.1328, 0.6896, 0.1922)
+    assert logo_text.grow_lockup(seed, [seed, slogan], 5.0) == seed
+
+
+def test_grow_lockup_keeps_similar_height_wide_lockup():
+    # digitaling_13：京东 + 头等舱文字同属一个宽 lockup，行高比例 0.93。
+    seed = (0.6352, 0.0344, 0.7194, 0.0619)
+    neighbor = (0.8537, 0.0431, 0.9685, 0.0688)
+    grown = logo_text.grow_lockup(seed, [seed, neighbor], 5.0)
+    assert grown[2] >= 0.9684
+
+
 def test_expand_lockup_extends_and_clamps():
     expanded = logo_text.expand_lockup((0.10, 0.00, 0.20, 0.05), 2.0, 1.0)
     assert expanded[1] == 0.0

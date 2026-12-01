@@ -7,8 +7,9 @@
   （``{"brands": [{"mark": "...", "aliases": [...]}]}`` 或 ``{"品牌": ["别名", ...]}``）；
 - 行级命中：品牌 token 占该行正文（去空白标点）≥ ``LOGO_TEXT_MIN_SHARE``，
   且不是 ``@`` 句柄 / 「代言人」「官网」「详情」等引流文案；
-- 锁定区：从品牌行出发，吸收同带、水平间距 ≤ ``LOGO_LOCKUP_GROW_RATIO`` × 行高的
-  相邻 OCR 行，再向上/下扩 ``LOGO_TEXT_EXPAND_UP`` / ``_DOWN`` 倍行高。
+- 锁定区：从品牌行出发，吸收同带、水平间距 ≤ ``LOGO_LOCKUP_GROW_RATIO`` × 行高、
+  且高度 ≥ ``LOGO_LOCKUP_MIN_HEIGHT_RATIO`` × 种子行高的相邻 OCR 行（小字号 Slogan
+  不并入），再向上/下扩 ``LOGO_TEXT_EXPAND_UP`` / ``_DOWN`` 倍行高。
 
 规则在 17 条代理集上标定：命中 12/23 个 logo 真值、误报 1（未命中主因是纯图形标，
 OCR 读不到字）。未命中阈值时一律退回普通文字元素，不影响原有链路。
@@ -229,9 +230,12 @@ def grow_lockup(
     seed: tuple[float, float, float, float],
     boxes: list[tuple[float, float, float, float]],
     gap_ratio: float,
+    min_height_ratio: float = 0.70,
 ) -> tuple[float, float, float, float]:
-    """从品牌行出发吸收同带相邻 OCR 行：垂直重叠 ≥50% 且水平间距 ≤ gap_ratio×行高。"""
+    """从品牌行出发吸收同带相邻 OCR 行：垂直重叠 ≥50%、水平间距 ≤ gap_ratio×行高，
+    且高度不低于种子行的 ``min_height_ratio``（避免把字号更小的 Slogan 并进 logo）。"""
     current = seed
+    seed_height = max(0.0, seed[3] - seed[1])
     changed = True
     while changed:
         changed = False
@@ -248,6 +252,8 @@ def grow_lockup(
             height = min(current[3] - current[1], other[3] - other[1])
             y_overlap = min(current[3], other[3]) - max(current[1], other[1])
             if height <= 0 or y_overlap < 0.5 * height:
+                continue
+            if seed_height > 0 and other[3] - other[1] < min_height_ratio * seed_height:
                 continue
             gap = max(other[0] - current[2], current[0] - other[2])
             limit = gap_ratio * max(current[3] - current[1], other[3] - other[1])

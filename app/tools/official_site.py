@@ -50,8 +50,12 @@ def _cache_path(engine: str, query: str) -> Path:
     return Path(settings.serpapi_text_cache_dir) / f"{_digest(f'{engine}:{query}')}.json"
 
 
-def load_cached(query: str, *, engine: str = "google") -> dict | None:
-    path = _cache_path(engine, query)
+def _legacy_cache_path(query: str) -> Path:
+    """2026-12-01 之前的缓存只按 query 哈希，不带 engine 前缀。"""
+    return Path(settings.serpapi_text_cache_dir) / f"{_digest(query)}.json"
+
+
+def _read_payload(path: Path) -> dict | None:
     if not path.is_file():
         return None
     try:
@@ -59,6 +63,21 @@ def load_cached(query: str, *, engine: str = "google") -> dict | None:
     except (OSError, ValueError):
         return None
     return payload if isinstance(payload, dict) else None
+
+
+def load_cached(query: str, *, engine: str = "google") -> dict | None:
+    payload = _read_payload(_cache_path(engine, query))
+    if payload is not None:
+        return payload
+    # 兼容旧键；必须核对 engine/query，避免把 google 的结果回放给 baidu。
+    legacy = _read_payload(_legacy_cache_path(query))
+    if legacy is None:
+        return None
+    if str(legacy.get("engine") or "") != engine:
+        return None
+    if str(legacy.get("query") or query) != query:
+        return None
+    return legacy
 
 
 def save_cached(query: str, data: dict, *, engine: str = "google") -> Path:

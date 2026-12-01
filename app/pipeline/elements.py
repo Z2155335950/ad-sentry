@@ -1028,7 +1028,10 @@ def _text_candidates(ocr_lines: list[dict]) -> list[ElementCandidate]:
         seed_indices.add(index)
         entry = entries[index]
         lockup = logo_text.grow_lockup(
-            entry["bbox"], boxes, settings.logo_lockup_grow_ratio
+            entry["bbox"],
+            boxes,
+            settings.logo_lockup_grow_ratio,
+            settings.logo_lockup_min_height_ratio,
         )
         lockup = logo_text.expand_lockup(
             lockup, settings.logo_text_expand_up, settings.logo_text_expand_down

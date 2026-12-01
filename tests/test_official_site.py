@@ -2,6 +2,9 @@
 
 from __future__ import annotations
 
+import hashlib
+import json
+
 import pytest
 from app.config import settings
 from app.tools import base, brand_domains, official_site
@@ -61,6 +64,36 @@ def test_search_text_without_key_is_unavailable(monkeypatch, tmp_path):
     monkeypatch.setattr(settings, "serpapi_api_key", "")
     with pytest.raises(base.ToolUnavailable):
         official_site.search_text("site:anta.com 安踏", allow_live=True)
+
+
+def _write_legacy_cache(tmp_path, query: str, engine: str, link: str) -> None:
+    directory = tmp_path / "text"
+    directory.mkdir(parents=True, exist_ok=True)
+    path = directory / f"{hashlib.sha256(query.encode('utf-8')).hexdigest()}.json"
+    payload = {
+        "engine": engine,
+        "query": query,
+        "results": [{"position": 1, "link": link}],
+        "_meta": {},
+    }
+    path.write_text(json.dumps(payload, ensure_ascii=False), encoding="utf-8")
+
+
+def test_load_cached_reads_legacy_query_only_key(monkeypatch, tmp_path):
+    monkeypatch.setattr(settings, "serpapi_text_cache_dir", tmp_path / "text")
+    query = "site:mi.com 小米 Xiaomi 17"
+    _write_legacy_cache(tmp_path, query, "google", "https://www.mi.com/tw/product/xiaomi-17/")
+    data = official_site.load_cached(query)
+    assert data is not None
+    assert data["results"][0]["link"] == "https://www.mi.com/tw/product/xiaomi-17/"
+
+
+def test_load_cached_legacy_key_checks_engine(monkeypatch, tmp_path):
+    monkeypatch.setattr(settings, "serpapi_text_cache_dir", tmp_path / "text")
+    query = "site:anta.com 安踏"
+    _write_legacy_cache(tmp_path, query, "baidu", "https://www.anta.cn/")
+    assert official_site.load_cached(query, engine="google") is None
+    assert official_site.load_cached(query, engine="baidu") is not None
 
 
 def test_build_query_uses_primary_root():
