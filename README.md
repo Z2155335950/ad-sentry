@@ -89,7 +89,7 @@ P0–P3 分级卡片 + 可点开的证据链
 | 机器人 | lark-oapi（飞书长连接 WebSocket） |
 | 工程 | pytest、ruff、Docker / Docker Compose、Make |
 
-外部 AI 服务都是**可替换、可 mock** 的：默认 provider 是 `CELEBRITY_PROVIDER=local`、`IMAGE_SEARCH_PROVIDER=local_library`；当 `TOOLS_MODE=auto/live` 时不需要任何 API key 就能跑真实本地检测，`TOOLS_MODE=mock` 仍读本地缓存用于 fixture replay。有凭证后可切 Google Vision / AWS Rekognition。
+外部 AI 服务都是**可替换、可 mock** 的：默认 `IMAGE_SEARCH_PROVIDER=local_library` 离线跑本地 pHash 图库；需要联网时改 `auto`（有 `SERPAPI_API_KEY` 走 SerpAPI 实时）或 `serpapi`，并把 `SERPAPI_CACHE_ONLY=false`。默认 `SERPAPI_CACHE_ONLY=true` 只回放录制样例、不耗额度；`mock` 仍用于 fixture replay。
 
 ## 快速开始
 
@@ -114,6 +114,17 @@ python scripts/make_p2_fixtures.py
 ```bash
 python -m uvicorn app.main:app --reload --port 8000
 ```
+
+### 联网演示 profile（可选，显式开启）
+
+默认启动是离线的（`local_library` + `SERPAPI_CACHE_ONLY=true`）。现场要演示真实反查时用 `.env.demo`：
+
+```bash
+make demo-live-check   # 只读 .env.demo/.env，不发网络请求
+make demo-live         # 预检通过后启动；Ctrl-C 停止
+```
+
+`.env.demo` 显式设置 `TOOLS_MODE=live`、`IMAGE_SEARCH_PROVIDER=serpapi`、`SERPAPI_CACHE_ONLY=false`、`ELEMENT_SEARCH_STRATEGY=fast`；密钥仍从 `.env` 读取，`.env.demo` 不含密钥。每张未录制图约 **1–3 次** SerpAPI 调用（整图 1 + 关键元素补搜 ≤2），20 张 ≤60 次；`SERPAPI_EXACT_PASS` 默认 off，需要更强证据再改 `whole`（每图 +1）。演示结束回到 `make run` 即恢复离线。
 
 打开 <http://127.0.0.1:8000/>，上传 `fixtures/media/risk_ad_10s.mp4`，就能看到 P0/P1/P2 三类信号。
 
@@ -174,11 +185,13 @@ app 与 worker 拆成两个容器，共用 `./data` 目录。目前只支持单�
 - **元素拆分是启发式组合，不是语义分割模型**：多 seed GrabCut（人脸/logo 作种子）分前景/背景，前景连通域拆成多个独立元素，GrabCut 失败时分水岭兜底；OCR 认水印/文字，OCR 品牌行经 `pipeline/logo_text.py` 合并成品牌锁定区（内置常见品牌词表，可用 `LOGO_BRAND_LEXICON` 扩展；17 条代理集 logo 召回 43%），纯图形 logo 仍会漏；人物在 Haar 人脸/全身之外用 OpenCV HOG 行人提案补漏（`ELEMENT_PERSON_HOG`，默认开启；17 条集 person 命中 5→9/15），代价是约 0.5 个误检框/图；产品/人物/装饰有自动边界与软边透明抠图，logo/文字目前多为矩形。复杂合成图仍会漏拆或框偏，页面提供人工框选、合并、拆分与坐标修正。可选 CLIP 视觉复核：`make fetch-logo-clip` 下载 89MB int8 模型（不进仓库）后设 `LOGO_CLIP_MODE=candidates`，对边缘带强梯度候选做零样本 logo 分类（17 条集 logo 43%→48%、p50 +约 0.1s，默认 `off`）；同一模型还可做类型纠正，设 `ELEMENT_CLIP_KIND_MODE=candidates` 把产品/装饰/其他组件重新归类（17 条集整体 54%/47%→56%/49%，默认 `off`）。可选高质量抠图：`make fetch-matter` 下载 224MB BiRefNet 模型（不进仓库）后设 `ELEMENT_MATTER_MODE=cutout`（只优化软边、bbox 不变）或 `split`（整图前景替换）；17 条代理集实测 bbox 指标不提升、p50 +5s 左右，默认 `off`。可选 FastSAM-s 实例提案：`make fetch-fastsam` 下载 47MB ONNX 模型（AGPL-3.0 权重，仅比赛演示/研究用）后设 `ELEMENT_FASTSAM_MODE=refine|supplement`，吸收「先提案、后分类」——FastSAM 只给类别无关实例框（单图约 0.3–0.75s），类型交给现有 CLIP；17 条代理集实测（VLM supplement 基线 64.1%/46.8% 之上）：supplement **66.0%/43.0%**、refine 66.0%/42.8%，召回 +2 但精确 −4，故默认 `off`，开启后用于实例 mask、人工框选贴边（box prompt）与样例演示。
 - **元素风险规则是启发式**：高/中相似度阈值、域名权重和授权升级规则需要按 10–20 张外部图做盲测校准；高/中强制要求可点来源 URL，没有来源的图库水印只标“待确认”。
 - **元信息线索只作辅助**：EXIF / XMP / PNG 文本可被编辑、清空或继承自模板，命中图库/版权或 AI 关键词只给 P2 供人工核对，不单独定高风险；目前只解析图片，视频容器标签尚未纳入。
-- **元素级本地检索只匹配图库条目**：默认 `local_library` 只有 `lib_001`；真实外部图需切 `IMAGE_SEARCH_PROVIDER=google` 并用凭证验证，mock 模式没有元素级 fixture，不会伪造命中。
+- **元素检索跟随生效 provider**：默认 `local_library`（只有 `lib_001`）；联网时改 `auto` / `serpapi` 并设 `SERPAPI_CACHE_ONLY=false`；`mock` 模式没有元素级 fixture，不会伪造命中。
 - **live 元素检索已并发、超时按 provider 对齐，但单图 15s 仍需并行调度**：`ELEMENT_SEARCH_CONCURRENCY=4` 时每个元素用独立 Session 并发检索（local/mock 仍串行）；runtime 等待上限改为 `SERPAPI_TIMEOUT + 2`（默认 22s），不再用 10s 误杀 p90 12.4s 的 SerpAPI 请求。12 个元素全量 live 仍约 3 轮，叠加 OCR/拆分后单图会超过 15s；50 张批量更依赖附录 C 的「整图 1 次 + 本地归属」快速模式（已实现，默认 live 生效）。
-- **快速模式（`ELEMENT_SEARCH_STRATEGY=fast`，默认 live）**：每个素材只做 1 次整图反查（优先复用工具层 ToolCache / SerpAPI 样例缓存），再把候选图按 `image → thumbnail → 来源页抽图` 抓取一次，用 ORB + RANSAC 把来源归属到元素裁剪；只有未归属上的产品/人物/logo 才补搜最多 `ELEMENT_FAST_TARGETED=2` 个。每个元素仍保留自己的来源 URL、相似度与 bbox，未归属的元素如实标「未命中」。实测华为 Mate90 hero（缓存回放、0 额度）：整图 50 条候选 → 产品归属 2 条（consumer.huawei.com，partial 0.8），背景未命中，未发生元素级外部调用；耗时 2.3s（ORB 缓存热态）。限制：候选图依赖来源页可抓，SPA/登录墙页面会跳过；整图检索与抽取仍串行，单图 15s 需要再把整图反查与 OCR/拆分并行。`ELEMENT_SEARCH_STRATEGY=element` 保留逐元素独立检索。
-- **默认真实链路是本地平替**：`CELEBRITY_PROVIDER=local` 只检测“有人脸”，不识别身份；`IMAGE_SEARCH_PROVIDER=local_library` 只匹配 `fixtures/library/index.json` 里登记过的图，不是全网反查。`TOOLS_MODE=mock` 仍用于 fixture replay。
-- **Google Vision / AWS Rekognition 仍未用真实凭证验证**：需要时把 provider 切回 `google` / `aws`，并按 `make eval-live` 跑真实对照。SerpAPI Google Lens 已接通并录制 **19 条样例**（digitaling_01 整图 + digitaling_20 产品/人物/logo 元素，共 4 次；china 品牌公开图盲测 15 张，共 20 次；累计消耗 39 次、剩余 211）：默认 `SERPAPI_CACHE_ONLY=true` 只回放 `fixtures/cache/serpapi/` 里的录制结果，未录制返回不可用、不消耗额度；录制用 `python scripts/record_serpapi_sample.py <图片> --live`（每张 1 次额度，`--check` 只查余额），盲测用 `python scripts/eval_serpapi_blind.py --record`。盲测 Top-5 官方来源主机命中 **6/15（40%）**、页面 27%，低于 60% 建议线；命中时全部第 1 名；exact 0 / visual 899；p50 8.4s。样例均为 visual → P2，没有伪造 P0/P1；`SERPAPI_TIMEOUT=20`（实测 6–13s，8s 会误杀）。**精确匹配第二遍** `SERPAPI_EXACT_PASS=off|whole|all`（默认 off，整图每图 +1 次额度）：精确命中映射 full 并标注「像素级重复」；整图 Finding 定级与元素风险链同口径——**图库 full/partial 才判高，公开网络同图落中，仅品牌官网 exact 落待确认**（`websearch.finding_level`）；15 张 exact 盲测 **主机 40%、页面 20%**，与 visual 基本持平，价值在 full 证据而非覆盖提升；单图 exact 最多几百条，合并上限 10 条。部分精确结果给的是 `google.com/goto` 跳转链接，域名只能算 unknown。
+- **整图反查与抽取并行**：图片且图搜为 live 时，worker 在 OCR/拆帧前先提交整图反查（`PREFETCH_IMAGE_SEARCH=true`，默认），抽取结束后 join；检测阶段用同一 input_hash 命中 ToolCache，不再重复上传/搜索。视频、local、mock 自动跳过。串行耗时是「抽取 + 整图搜索」相加，并行后约等于两者较大值；尚未用 live 彩排实测 p90。
+- **快速模式（`ELEMENT_SEARCH_STRATEGY=fast`，默认 live）**：job 同步链路只负责整图反查 + 拆分，并把元素标为 `pending`；整图反查复用工具层 ToolCache / SerpAPI 样例缓存。**整图 ORB 归属与关键元素补搜在 job 完成后由后台任务执行**（`POSTPROCESS_WORKERS=2`），元素页每 3s 轮询 `search_status`，pending 清零后自动刷新。每个元素仍保留自己的来源 URL、相似度与 bbox；未归属且非关键的元素如实标「未命中」，关键元素补搜最多 `ELEMENT_FAST_TARGETED=2` 个。live 彩排（5 张真实广告，13 额度）：**卡片 p50 11.6s / p90 12.3s（15s 达标）**，元素页后台完成 p50 29.1s；2.6 次付费调用/图。`ELEMENT_SEARCH_STRATEGY=element` 保留逐元素同步检索。
+- **产品框精修（默认开，需本地模型）**：大广告的整图前景常把产品/人物/装饰并成一块，最大连通域做产品框会变成近全图大框。产品框面积 >0.40 时，用 FastSAM 实例 + CLIP 分类在框内找最大的 product 候选替换（只替换、不新增）；需先 `make fetch-fastsam` + `make fetch-logo-clip`，模型缺失时自动跳过。17 条代理集离线实测：产品命中 **4→6**、整体召回 **54.4%→56.3%**、精确 **47.1%→48.3%**，p50 **4.11→5.65s**；这是样本内结果，留出集仍需验证。15s 卡片的 demo profile 默认关闭（`ELEMENT_PRODUCT_REFINE=false`），需要更强拆分时再打开（卡片仍有余量）。
+- **默认离线、联网需显式开启**：`IMAGE_SEARCH_PROVIDER=local_library` + `SERPAPI_CACHE_ONLY=true` 时不联网、不耗额度；联网时设 `IMAGE_SEARCH_PROVIDER=auto`（有 key 走 SerpAPI）或 `serpapi`，并把 `SERPAPI_CACHE_ONLY=false`（每张未录制图 1–3 次调用，注意额度）。`CELEBRITY_PROVIDER=local` 只检测“有人脸”，不识别身份。
+- **Google Vision / AWS Rekognition 仍未用真实凭证验证**：需要时把 provider 切回 `google` / `aws`，并按 `make eval-live` 跑真实对照。SerpAPI Google Lens 已接通并录制 **19 条样例**（digitaling_01 整图 + digitaling_20 产品/人物/logo 元素，共 4 次；china 品牌公开图盲测 15 张，共 20 次；累计消耗 39 次、剩余约 177）：默认 `SERPAPI_CACHE_ONLY=true` 只回放 `fixtures/cache/serpapi/` 里的录制结果，未录制返回不可用、不消耗额度；设为 `false` 才实时反查；录制用 `python scripts/record_serpapi_sample.py <图片> --live`（每张 1 次额度，`--check` 只查余额），盲测用 `python scripts/eval_serpapi_blind.py --record`。盲测 Top-5 官方来源主机命中 **6/15（40%）**、页面 27%，低于 60% 建议线；命中时全部第 1 名；exact 0 / visual 899；p50 8.4s。样例均为 visual → P2，没有伪造 P0/P1；`SERPAPI_TIMEOUT=20`（实测 6–13s，8s 会误杀）。**精确匹配第二遍** `SERPAPI_EXACT_PASS=off|whole|all`（默认 off，整图每图 +1 次额度）：精确命中映射 full 并标注「像素级重复」；整图 Finding 定级与元素风险链同口径——**图库 full/partial 才判高，公开网络同图落中，仅品牌官网 exact 落待确认**（`websearch.finding_level`）；15 张 exact 盲测 **主机 40%、页面 20%**，与 visual 基本持平，价值在 full 证据而非覆盖提升；单图 exact 最多几百条，合并上限 10 条。部分精确结果给的是 `google.com/goto` 跳转链接，域名只能算 unknown。
 - **ORB 局部特征复核（可选，默认 off）**：`ORB_VERIFY=true` 时对 Top-3 命中抓缩略图，做 ORB + RANSAC 单应性验证；内点 ≥30 且内点率 ≥30% 升为 full（相似度 ≥0.90），内点 ≥12 且 ≥15% 升为 partial（≥0.80），只升级不下调，note 写入内点/内点率。抓取有 SSRF 防护（只允许公网 http/https、5MB、4s 总超时），缩略图按 URL 哈希缓存在 `data/orb_cache/`。实测数英原图 URL：同图 600 内点 / 内点率 1.0，异图 0 命中；限制是本机 gstatic 缩略图连接超时、SerpAPI exact 代理缩略图 404，现有 SerpAPI 缓存暂时无法复核，需要可直达的原图/缩略图源。元素页每条来源旁的「匹配连线图」调用 `GET /api/elements/{id}/match-visual?url=...`：后端自动抓取来源页、抽取 og:image/`<img>`，逐张与元素裁剪做 ORB + RANSAC，把内点最多的命中图与裁剪并排画出连线，作为「相似是否可信」的可视化证据；抓图失败或特征不足时如实返回 404。
 - **千问 VL 元素提案是可选的语义增强，不是分割模型**：`ELEMENT_VLM_MODE=supplement` 时才启用，大模型（默认 `qwen-vl-max`，专属工作空间实测 `qwen3-vl-plus`）看图输出人物/产品/纯图形 logo 等语义框；supplement 模式只收与现有元素 IoU < 0.3 的新框，避免重复。默认只采纳 `person,product,logo` 三类（`ELEMENT_VLM_KINDS`），文字/水印仍交给 OCR；VLM 新增框默认只给面积最大的 2 个做 GrabCut 贴边（`ELEMENT_VLM_REFINE_MAX=2`，设为 0 可再省约 0.6s）。默认 `off`，且默认 `ELEMENT_VLM_CACHE_ONLY=true` 只回放 `fixtures/cache/qwen_vl/` 里已录制的样例，未录制直接降级、不联网、不耗 token；录制用 `scripts/record_qwen_vl_sample.py --live`（按 token 计费）。17 条代理集（17 条全部录制后回放）：前景召回 **54.4%→64.1%**、精确 **47.1%→46.8%**，产品 4→7、人物 9→10、logo 10→16；回放 p50 7.4s，真实调用单图 4.5–11.6s。模型只出粗框，结果仍需人工复核。
 - **本地图库需要你提供图片与来源**：把原图放进 `fixtures/library/images/`，在 `fixtures/library/index.json` 写标题/来源页/许可/类型，再运行 `python scripts/make_local_library.py` 重算指纹。

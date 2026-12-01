@@ -218,11 +218,13 @@ def score(
         names = wanted
         text_vectors = text_vectors[indices]
     try:
-        batch = [_preprocess(image, bbox) for bbox in boxes]
-        batch = [item for item in batch if item is not None]
+        prepared = [
+            (index, _preprocess(image, bbox)) for index, bbox in enumerate(boxes)
+        ]
+        batch = [(index, item) for index, item in prepared if item is not None]
         if not batch:
             return []
-        tensor = np.stack(batch).astype(np.float32)
+        tensor = np.stack([item for _index, item in batch]).astype(np.float32)
         started = time.perf_counter()
         embeds = session.run(None, {session.get_inputs()[0].name: tensor})[0]
         embeds = embeds / np.maximum(np.linalg.norm(embeds, axis=1, keepdims=True), 1e-6)
@@ -236,9 +238,11 @@ def score(
     except Exception as exc:
         logger.warning("CLIP 推理失败，跳过视觉复核: %s", exc)
         return []
-    return [
-        (names[int(row.argmax())], float(row.max())) for row in probs
-    ]
+    # 预处理失败的框保留占位，保证返回值与输入 boxes 一一对应
+    results: list[tuple[str, float]] = [("", 0.0) for _ in boxes]
+    for (index, _item), row in zip(batch, probs, strict=True):
+        results[index] = (names[int(row.argmax())], float(row.max()))
+    return results
 
 
 def classify_kinds(

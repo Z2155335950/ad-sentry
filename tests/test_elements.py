@@ -1382,6 +1382,7 @@ def test_fast_mode_attributes_whole_image_and_targets_key_element(monkeypatch):
 
         def fake_search_element(_session, element, runtime=None, *, on_stage=None):
             targeted.append(element.id)
+            element.search_status = "ok"
             return element
 
         monkeypatch.setattr(elements.websearch, "search_image", fake_search_image)
@@ -1398,7 +1399,7 @@ def test_fast_mode_attributes_whole_image_and_targets_key_element(monkeypatch):
             settings, "element_fast_target_kinds", "product,person,logo"
         )
 
-        elements._search_elements(session, [product, logo, text], asset=asset)
+        elements.run_fast_element_search(session, [product, logo, text], asset=asset)
 
         assert len(search_calls) == 1
         assert targeted == [logo.id]
@@ -1411,5 +1412,142 @@ def test_fast_mode_attributes_whole_image_and_targets_key_element(monkeypatch):
         assert "快速模式" in (product.search_note or "")
         session.refresh(logo)
         session.refresh(text)
-        assert logo.search_status == "empty"
+        assert logo.search_status == "ok"
         assert text.search_status == "empty"
+
+
+def test_fast_mode_sync_marks_elements_pending(monkeypatch):
+    init_db()
+    with Session(engine) as session:
+        asset = Asset(
+            sha256="9b" * 32,
+            media_type="image",
+            path=str(COMPOSITE_IMAGE),
+            width=640,
+            height=480,
+        )
+        session.add(asset)
+        session.commit()
+        session.refresh(asset)
+        product = Element(
+            asset_id=asset.id,
+            kind="product",
+            bbox="0.20,0.20,0.80,0.80",
+            label="产品主体",
+            crop_path=str(COMPOSITE_IMAGE),
+            frame_path=str(COMPOSITE_IMAGE),
+        )
+        session.add(product)
+        session.commit()
+        session.refresh(product)
+
+        calls: list[int] = []
+
+        def fake_search_image(*_args, **_kwargs):
+            calls.append(1)
+            return base.ToolResult(tool="image_search", status="ok", data={})
+
+        monkeypatch.setattr(elements.websearch, "search_image", fake_search_image)
+        monkeypatch.setattr(elements, "element_search_mode", lambda: "live")
+        monkeypatch.setattr(settings, "element_search_strategy", "fast")
+
+        elements._search_elements(session, [product], asset=asset)
+
+        assert calls == []
+        session.refresh(product)
+        assert product.search_status == "pending"
+        assert "后台" in (product.search_note or "")
+        assert (
+            session.exec(
+                select(ElementMatch).where(ElementMatch.element_id == product.id)
+            ).first()
+            is None
+        )
+
+
+def test_pick_product_refinement_prefers_largest_contained_product():
+    current = (0.05, 0.05, 0.95, 0.95)
+    proposals = [
+        elements.fastsam.Proposal(bbox=(0.10, 0.10, 0.90, 0.90), score=0.9),
+        elements.fastsam.Proposal(bbox=(0.20, 0.20, 0.40, 0.40), score=0.5),
+        elements.fastsam.Proposal(bbox=(0.30, 0.50, 0.70, 0.90), score=0.45),
+        elements.fastsam.Proposal(bbox=(0.90, 0.90, 1.00, 1.00), score=0.9),
+    ]
+    scored = [
+        ("decoration", 0.9),
+        ("product", 0.5),
+        ("product", 0.45),
+        ("product", 0.9),
+    ]
+    picked = elements._pick_product_refinement(
+        current,
+        proposals,
+        scored,
+        min_prob=0.4,
+        contain_required=0.6,
+        min_area=0.03,
+        max_area=0.6,
+    )
+    assert picked is not None
+    proposal, prob = picked
+    assert proposal.bbox == (0.30, 0.50, 0.70, 0.90)
+    assert prob == 0.45
+
+
+def test_product_refine_replaces_degenerate_product(monkeypatch):
+    image = Image.new("RGB", (640, 480), (200, 200, 200))
+    product = elements.ElementCandidate(
+        kind="product",
+        bbox=(0.05, 0.05, 0.95, 0.95),
+        label="产品主体",
+        confidence=0.6,
+        source="auto:cutout",
+    )
+    person = elements.ElementCandidate(
+        kind="person",
+        bbox=(0.10, 0.10, 0.30, 0.50),
+        label="人物",
+        confidence=0.6,
+        source="auto:body-component",
+    )
+    proposal = elements.fastsam.Proposal(bbox=(0.20, 0.20, 0.60, 0.70), score=0.6)
+    monkeypatch.setattr(settings, "element_product_refine", True)
+    monkeypatch.setattr(elements.fastsam, "available", lambda: True)
+    monkeypatch.setattr(elements.logo_clip, "available", lambda: True)
+    monkeypatch.setattr(
+        elements.fastsam, "proposals_for", lambda _image, force=False: [proposal]
+    )
+    monkeypatch.setattr(
+        elements.logo_clip, "score", lambda _image, _boxes: [("product", 0.6)]
+    )
+
+    refined = elements._product_refine(image, [product, person])
+
+    products = [candidate for candidate in refined if candidate.kind == "product"]
+    assert len(products) == 1
+    assert products[0].bbox == proposal.bbox
+    assert products[0].source == "auto:fastsam:product-refine"
+    assert any(candidate.kind == "person" for candidate in refined)
+
+
+def test_product_refine_skips_small_or_unavailable(monkeypatch):
+    image = Image.new("RGB", (640, 480), (200, 200, 200))
+    small = elements.ElementCandidate(
+        kind="product",
+        bbox=(0.20, 0.20, 0.50, 0.50),
+        label="产品主体",
+        confidence=0.6,
+        source="auto:cutout",
+    )
+    monkeypatch.setattr(settings, "element_product_refine", True)
+    assert elements._product_refine(image, [small]) == [small]
+
+    big = elements.ElementCandidate(
+        kind="product",
+        bbox=(0.05, 0.05, 0.95, 0.95),
+        label="产品主体",
+        confidence=0.6,
+        source="auto:cutout",
+    )
+    monkeypatch.setattr(elements.fastsam, "available", lambda: False)
+    assert elements._product_refine(image, [big]) == [big]

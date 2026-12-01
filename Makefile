@@ -4,7 +4,7 @@ else
 PYTHON ?= .venv/Scripts/python.exe
 endif
 
-.PHONY: p0 p1 p2 p3 p4 p5 p7 p8 eval eval-live eval-live-offline eval-blind eval-blind-real eval-blind-customer eval-blind-digitaling blind-set blind-real customer-import digitaling-import verify-0 verify-1 verify-2 verify-3 verify-4 verify-5 verify-6 verify-7 verify-8 demo local-demo cleanup test lint run fetch-matter fetch-logo-clip fetch-fastsam batch-check
+.PHONY: p0 p1 p2 p3 p4 p5 p7 p8 eval eval-live eval-live-offline eval-blind eval-blind-real eval-blind-customer eval-blind-digitaling blind-set blind-real customer-import digitaling-import verify-0 verify-1 verify-2 verify-3 verify-4 verify-5 verify-6 verify-7 verify-8 demo local-demo demo-live demo-live-check cleanup test lint run fetch-matter fetch-logo-clip fetch-fastsam batch-check
 
 # 下载可选 BiRefNet 抠图模型（约 224MB，不进仓库；缺失时自动回退 GrabCut）
 fetch-matter:
@@ -140,3 +140,11 @@ lint:
 
 run:
 	$(PYTHON) -m uvicorn app.main:app --reload --port 8000
+
+# 联网演示 profile 预检：只读 .env.demo/.env，不发网络请求
+demo-live-check:
+	$(PYTHON) scripts/check_demo_profile.py
+
+# 联网演示服务：预检通过后启动；Ctrl-C 停止；日常离线仍用 make run
+demo-live: demo-live-check
+	$(PYTHON) -m uvicorn app.main:app --env-file .env.demo --port 8000

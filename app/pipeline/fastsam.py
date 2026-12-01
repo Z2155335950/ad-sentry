@@ -186,9 +186,15 @@ def decode(
     return proposals
 
 
-def propose(image: Image.Image, *, with_masks: bool = False) -> list[Proposal]:
-    """对整图产出实例提案；失败返回空列表（增强项，不打断主链路）。"""
-    if mode() == "off" or not available():
+def propose(
+    image: Image.Image, *, with_masks: bool = False, force: bool = False
+) -> list[Proposal]:
+    """对整图产出实例提案；失败返回空列表（增强项，不打断主链路）。
+
+    ``force=True`` 时忽略 ``ELEMENT_FASTSAM_MODE=off``，供「产品框精修」这类
+    只借用实例提案、不启用全局 FastSAM 增强的路径使用。
+    """
+    if (not force and mode() == "off") or not available():
         return []
     session = load_session()
     if session is None:
@@ -248,16 +254,25 @@ _cached_proposals: list[Proposal] | None = None
 _cache_lock = threading.Lock()
 
 
-def proposals_for(image: Image.Image) -> list[Proposal]:
-    """同一张图在一次拆分里只推理一次（提案与人工框贴边共用）。"""
+def proposals_for(image: Image.Image, *, force: bool = False) -> list[Proposal]:
+    """同一张图在一次拆分里只推理一次（提案与人工框贴边共用）。
+
+    ``force`` 允许在全局 FastSAM 模式关闭时复用/触发实例提案（产品框精修）。
+    缓存里有非空提案时优先复用，避免同一张图推理两次。
+    """
     global _cached_image, _cached_proposals
     with _cache_lock:
-        if _cached_image is image and _cached_proposals is not None:
-            return _cached_proposals
-    proposals = propose(image, with_masks=True)
+        if _cached_image is image and (_cached_proposals or not force):
+            return _cached_proposals or []
+    proposals = (
+        propose(image, with_masks=True, force=True)
+        if force
+        else propose(image, with_masks=True)
+    )
     with _cache_lock:
-        _cached_image = image
-        _cached_proposals = proposals
+        if proposals or not force:
+            _cached_image = image
+            _cached_proposals = proposals
     return proposals
 
 

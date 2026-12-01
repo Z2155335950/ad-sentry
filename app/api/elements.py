@@ -19,6 +19,7 @@ from app.db import get_session
 from app.models import ELEMENT_KIND_LABELS, Asset, Element, ElementOutline
 from app.pipeline import element_risk, elements, extract, official_check
 from app.tools import brand_domains, features, fetch, official_site
+from app.workers import postprocess
 
 BASE_DIR = Path(__file__).resolve().parents[2]
 templates = Jinja2Templates(directory=str(BASE_DIR / "templates"))
@@ -70,6 +71,7 @@ def element_page(
 ):
     asset = _asset_or_404(session, asset_id)
     items = _ensure(session, asset)
+    postprocess.schedule(asset.id)
     extraction = extract.load_extraction(asset.sha256) or {}
     metadata = extraction.get("metadata") or {}
     return templates.TemplateResponse(
@@ -96,6 +98,7 @@ def list_asset_elements(
 ):
     asset = _asset_or_404(session, asset_id)
     items = _ensure(session, asset)
+    postprocess.schedule(asset.id)
     return _summary(session, asset, items)
 
 
@@ -203,6 +206,7 @@ def rebuild_elements(
 ):
     asset = _asset_or_404(session, asset_id)
     items = _ensure(session, asset, force=True)
+    postprocess.schedule(asset.id)
     return _summary(session, asset, items)
 
 
@@ -217,6 +221,7 @@ def search_asset_elements(
         items = _ensure(session, asset)
     else:
         items = elements.search_all(session, asset)
+    postprocess.schedule(asset.id)
     return _summary(session, asset, items)
 
 

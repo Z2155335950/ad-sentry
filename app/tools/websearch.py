@@ -244,7 +244,7 @@ def live_search(image_path: str | Path, *, scope: str = "element") -> dict:
     ``scope="whole"`` 表示整图检索；``SERPAPI_EXACT_PASS=whole`` 时只对整图
     追加 exact_matches 第二遍，元素裁剪默认不追加（省额度）。
     """
-    provider = (settings.image_search_provider or "").lower()
+    provider = base.image_search_provider()
     if provider == "serpapi":
         from app.tools import serpapi
 
@@ -276,7 +276,7 @@ def live_search(image_path: str | Path, *, scope: str = "element") -> dict:
 
 
 def exact_pass_enabled(scope: str) -> bool:
-    if (settings.image_search_provider or "").lower() != "serpapi":
+    if base.image_search_provider() != "serpapi":
         return False
     from app.tools import serpapi
 
@@ -293,17 +293,17 @@ def search_timeout() -> float:
     SerpAPI 整图实测 p50 8.07s / p90 12.43s（最大 16.8s）；原先共用
     ``timeout_image_search + 2 = 10s`` 会在现场错杀约 20% 的请求。
     """
-    provider = (settings.image_search_provider or "").lower()
-    base = (
+    provider = base.image_search_provider()
+    timeout_base = (
         settings.serpapi_timeout
         if provider == "serpapi"
         else settings.timeout_image_search
     )
-    return float(base) + 2.0
+    return float(timeout_base) + 2.0
 
 
 def search_cost_usd(*, exact: bool = False) -> float:
-    if (settings.image_search_provider or "").lower() == "serpapi":
+    if base.image_search_provider() == "serpapi":
         from app.tools import serpapi
 
         return serpapi.COST_PER_SEARCH_USD * (2 if exact else 1)
@@ -352,7 +352,7 @@ def search_image(
     return runtime.call(
         tool="image_search",
         input_hash=(
-            f"{(settings.image_search_provider or '').lower()}:"
+            f"{base.image_search_provider()}:"
             f"{asset_sha256}:{scene_index}:{timestamp:.2f}:"
             f"exact={int(exact)}:orb={int(orb_enabled())}"
         ),

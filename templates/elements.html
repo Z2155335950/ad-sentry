@@ -851,5 +851,34 @@
 
   renderBoxes();
   renderCards();
+
+  // 快速模式：元素级来源在 job 完成后后台补齐，页面轮询到 pending 清零再刷新
+  (function pollPendingElements() {
+    if (!state.elements.some((item) => item.search_status === "pending")) return;
+    setStatus("元素级来源后台处理中，完成后页面会自动刷新…");
+    let attempts = 0;
+    const timer = setInterval(async () => {
+      attempts += 1;
+      if (attempts > 40) {
+        clearInterval(timer);
+        setStatus("后台处理超时，可点「重新检索」重试。");
+        return;
+      }
+      try {
+        const response = await fetch(`/api/assets/${ASSET_ID}/elements`);
+        if (!response.ok) return;
+        const data = await response.json();
+        const pending = (data.elements || []).some(
+          (item) => item.search_status === "pending"
+        );
+        if (!pending) {
+          clearInterval(timer);
+          location.reload();
+        }
+      } catch (error) {
+        // 网络抖动时继续轮询
+      }
+    }, 3000);
+  })();
 </script>
 {% endblock %}

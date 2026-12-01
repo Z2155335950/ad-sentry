@@ -121,3 +121,22 @@ def test_demo_cache_takes_priority_over_live(monkeypatch):
 
     monkeypatch.setattr(settings, "demo_mode", False)
     assert base.effective_mode("image_search", sha256, 0) == "live"
+
+
+def test_image_search_provider_auto_resolves_by_key(monkeypatch):
+    from app.config import settings
+
+    monkeypatch.setattr(settings, "image_search_provider", "auto")
+    monkeypatch.setattr(settings, "serpapi_api_key", "key")
+    monkeypatch.setattr(settings, "serpapi_cache_only", False)
+    monkeypatch.setattr(settings, "tools_mode", "auto")
+    assert base.image_search_provider() == "serpapi"
+    assert base.resolve_mode("image_search") == "live"
+
+    monkeypatch.setattr(settings, "serpapi_api_key", "")
+    assert base.image_search_provider() == "local_library"
+    assert base.resolve_mode("image_search") == "local"
+
+    monkeypatch.setattr(settings, "serpapi_cache_only", True)
+    assert base.image_search_provider() == "serpapi"
+    assert base.resolve_mode("image_search") == "live"

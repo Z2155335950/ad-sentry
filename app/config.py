@@ -97,16 +97,19 @@ class Settings(BaseSettings):
     frame_workers: int = 4
 
     # 工具层（Phase 2）。mock 读 fixtures/cache/<tool>.json；live 走真实 API；
-    # auto 在凭证齐全时走 live，否则回 mock（PROMPT §18：先 mock 再接真）。
+    # auto 在凭证齐全时走 live，否则回本地/mock（PROMPT §18：先 mock 再接真）。
     tools_enabled: bool = True
     tools_mode: str = "mock"
+    # 整图反查与抽取并行：图片且图搜为 live 时，在 OCR/拆帧期间预取整图结果
+    prefetch_image_search: bool = True
     # 本地平替：不依赖外部凭证/网络；auto/live 时优先走本地实现
     celebrity_provider: str = "local"  # local | aws | off
-    image_search_provider: str = "local_library"  # local_library | google | serpapi | off
+    # 默认离线 local_library；联网时显式改 auto（有 key 走 SerpAPI）或 serpapi
+    image_search_provider: str = "local_library"  # auto | local_library | google | serpapi | off
     local_library_index: Path = Path("./fixtures/library/index.json")
     local_library_max_distance: int = 8
-    # SerpAPI Google Lens：上传本地图 → image_id → 搜索。额度保护：默认只回放已录制样例，
-    # 只有 SERPAPI_CACHE_ONLY=false 或录制脚本显式 --live 才会真正调用（每次 1 次额度）。
+    # SerpAPI Google Lens：上传本地图 → image_id → 搜索。
+    # 默认只回放录制样例（不联网、不耗额度）；SERPAPI_CACHE_ONLY=false 才实时调用。
     serpapi_api_key: str = ""
     serpapi_cache_dir: Path = Path("./fixtures/cache/serpapi")
     serpapi_text_cache_dir: Path = Path("./fixtures/cache/serpapi_text")
@@ -172,6 +175,8 @@ class Settings(BaseSettings):
     element_max_per_frame: int = 12
     element_search_enabled: bool = True
     element_search_top_k: int = 10
+    # 快速模式的元素级来源在 job 完成后后台执行；这里控制并发资产数
+    postprocess_workers: int = 2
     # live 元素检索并发数；local/mock 仍串行（pHash 已足够快）。并发时每个元素
     # 使用独立 Session，避免跨线程共享 SQLAlchemy Session。
     element_search_concurrency: int = 4
@@ -256,6 +261,17 @@ class Settings(BaseSettings):
     element_fastsam_supplement_iou: float = 0.3
     element_fastsam_max_elements: int = 4
     element_fastsam_threads: int = 0
+    # 产品框精修：产品候选框退化（面积 > 0.40）时，用 FastSAM 实例 + CLIP 分类
+    # 找框内最大的 product 候选替换。只替换一个框、不新增元素；模型缺失跳过。
+    # 17 条代理集实测：10/15/16/18 由漏检变命中，11/13/14 保持。
+    element_product_refine: bool = True
+    element_product_refine_area: float = 0.40
+    element_product_refine_very_large: float = 0.60
+    element_product_refine_contain: float = 0.60
+    element_product_refine_contain_large: float = 0.80
+    element_product_refine_min_area: float = 0.03
+    element_product_refine_max_area: float = 0.60
+    element_product_refine_min_prob: float = 0.40
     # 元素风险阈值：图库来源 / 其他来源的高风险相似度，以及中风险下限
     element_high_stock_similarity: float = 0.80
     element_medium_similarity: float = 0.60

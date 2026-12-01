@@ -25,8 +25,10 @@ from app.models import (
     ReviewStatus,
     utcnow,
 )
-from app.pipeline import detect, elements, extract, fuse, metadata
+from app.pipeline import detect, elements, extract, fuse, metadata, prefetch
+from app.tools import websearch
 from app.tools.base import ToolRuntime
+from app.workers import postprocess
 
 logger = logging.getLogger(__name__)
 
@@ -157,14 +159,21 @@ def process_job(job_id: int) -> None:
                 raise RuntimeError(f"asset {job.asset_id} 不存在")
 
             extraction_result = None
+            prefetch_future = None
             if settings.extract_enabled:
                 job.stage = "extract"
                 session.add(job)
                 session.commit()
 
+                # 图片整图反查只依赖原图，先和 OCR/拆帧并行跑；检测阶段吃缓存
+                prefetch_future = prefetch.submit(asset, job.id)
                 extraction_result = extract.extract_asset(
                     asset,
                     on_stage=lambda stage: _set_stage(job_id, f"extract:{stage}"),
+                )
+                prefetch.wait(
+                    prefetch_future,
+                    timeout=websearch.search_timeout() + 5,
                 )
                 media = extraction_result.get("media") or {}
                 if media.get("duration") is not None:
@@ -241,6 +250,9 @@ def process_job(job_id: int) -> None:
             job.finished_at = utcnow()
             session.add(job)
             session.commit()
+
+            # 快速模式的元素级来源在卡片可用后后台补齐（元素页轮询刷新）
+            postprocess.schedule(asset.id, job.id)
 
         # 飞书来源的任务把卡片推回原会话；通知失败不影响任务状态
         try:

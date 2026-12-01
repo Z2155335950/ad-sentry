@@ -42,14 +42,20 @@ Laplacian 清晰度优先）→ `ocr`（逐帧）。
 
 `pipeline/detect.py` 是确定性 DAG：按分镜轮流选帧 → 图搜 → 名人 → BGM，单工具失败只丢该信号。
 
-- **版权图像**：默认 `IMAGE_SEARCH_PROVIDER=local_library`，用本地 pHash 图库
+- **整图反查与抽取并行**：`pipeline/prefetch.py` 在图片抽取（OCR/拆帧）开始前
+  提交一次后台整图图搜（`PREFETCH_IMAGE_SEARCH=true`，仅图片且生效模式为 live），
+  抽取结束后 join；检测阶段用同一 `input_hash` 命中 ToolCache，不再重复上传/搜索。
+  视频、local、mock 自动跳过。
+
+- **版权图像**：默认 `IMAGE_SEARCH_PROVIDER=local_library` 离线用本地 pHash 图库
   （`fixtures/library/index.json`）匹配，图库来源 → P0，未知来源 → P1，仅相似 → P2；
-  证据含本地快照或来源 URL、标题、匹配类型、帧时间戳。切 `google` 时走 Vision `WEB_DETECTION`。
-- **SerpAPI Google Lens（样例回放）**：`IMAGE_SEARCH_PROVIDER=serpapi`，
+  证据含本地快照或来源 URL、标题、匹配类型、帧时间戳。联网时显式改 `auto`（有 key
+  走 SerpAPI）或 `serpapi`；切 `google` 时走 Vision `WEB_DETECTION`。
+- **SerpAPI Google Lens**：`IMAGE_SEARCH_PROVIDER=serpapi`（或 auto + key），
   `pipeline` 上传本地图拿 `image_id` 后查 `type=all`；`exact_matches` 映射 full，
-  `visual_matches` / `products` 映射 similar（P2，不伪造 P0/P1）。默认
-  `SERPAPI_CACHE_ONLY=true`，只读 `fixtures/cache/serpapi/<图片 sha256>.json`，
-  未录制返回 unavailable；录制用 `python scripts/record_serpapi_sample.py <图片> --live`
+  `visual_matches` / `products` 映射 similar。默认 `SERPAPI_CACHE_ONLY=true` 只读
+  `fixtures/cache/serpapi/<图片 sha256>.json`，未录制返回 unavailable；设为 `false`
+  才实时调用；录制用 `python scripts/record_serpapi_sample.py <图片> --live`
   （每张 1 次额度），`--check` 只查剩余额度。上传图自动压到 ≤500KB、最长边 1024。
   首条样例：digitaling_01 整图，0 exact / 59 visual → 归一化 51 条来源，6.68s；
   digitaling_20 的产品/人物/logo 三个元素裁剪各录一条（58/60/42 条 visual，0 exact），
@@ -194,7 +200,14 @@ Laplacian 清晰度优先）→ `ocr`（逐帧）。
   **68/103、66.0%/43.0%**、p50 6.43s；refine 68/103、66.0%/42.8%、p50 7.14s；
   类别无关提案覆盖 31–40/58，召回 +2 但精确 −4，默认 off；保留它用于实例 mask、
   人工框选贴边与「先提案、后分类」演示。
-- **逐元素检索**：对每个裁剪图单独调用 `IMAGE_SEARCH_PROVIDER`。`local_library` 用 pHash
+- **产品框精修**：产品候选面积 >0.40 时，用 FastSAM 实例提案 + CLIP 分类，在退化
+  产品框内找最大的 `product` 实例替换（`_product_refine`，只替换不新增）；模型缺失
+  自动跳过。17 条代理集：产品命中 4→6、整体召回 54.4%→56.3%、精确 47.1%→48.3%，
+  p50 +1.5s。CLIP 打分对预处理失败的框保留占位，保证分数与框一一对应。
+- **逐元素检索**：`ELEMENT_SEARCH_STRATEGY=fast`（默认 live）时，job 同步链路只做
+  整图反查 + 拆分并标 `pending`；整图 ORB 归属与关键元素补搜由 job 完成后的
+  `workers/postprocess.py` 后台执行（`POSTPROCESS_WORKERS`），元素页轮询刷新。
+  `element` 策略则对每个裁剪图单独调用生效 provider。`local_library` 用 pHash
   匹配本地图库，汉明距离换算成相似度（`1 - distance / 64`）；`google` 走 Vision
   `WEB_DETECTION`，按 full / partial / page / similar 映射相似度。命中写 `ElementMatch`，
   含来源 URL、域名类型、匹配类型、相似度。mock 模式没有元素级 fixture，如实返回
@@ -391,8 +404,9 @@ Windows 上 make 通过 winget 安装（`ezwinports.make` 4.4.1）；PATH 未刷
 
 ## 已知限制
 
-- 工具层默认是本地平替：`CELEBRITY_PROVIDER=local` 只检测人脸不识别身份；
-  `IMAGE_SEARCH_PROVIDER=local_library` 只匹配本地索引，不是全网反查。
+- 工具层默认离线：`IMAGE_SEARCH_PROVIDER=local_library` + `SERPAPI_CACHE_ONLY=true`
+  不联网、不耗额度；联网时显式改 `auto`/`serpapi` 并设 `SERPAPI_CACHE_ONLY=false`。
+  `CELEBRITY_PROVIDER=local` 只检测人脸不识别身份。
   Google Vision / AWS Rekognition 仍待真实凭证验证。
 - 本地图库依赖用户提供图片：只命中 `fixtures/library/index.json` 登记过的图；
   新增图片后需运行 `scripts/make_local_library.py` 重算 pHash。

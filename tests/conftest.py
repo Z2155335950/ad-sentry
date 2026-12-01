@@ -29,6 +29,8 @@ os.environ["ELEMENT_CLIP_KIND_MODE"] = "off"
 os.environ["ELEMENT_PERSON_HOG"] = "false"
 # 千问 VL 语义提案默认关闭；单测由 test_qwen_vl / test_elements 注入假客户端
 os.environ["ELEMENT_VLM_MODE"] = "off"
+# 产品框精修会加载 FastSAM + CLIP 模型；单测关闭，选择逻辑由假提案覆盖
+os.environ["ELEMENT_PRODUCT_REFINE"] = "false"
 # 骨架测试依赖 fixtures/fake_findings.json；工具层有独立单测与 p2 端到端验收
 os.environ["TOOLS_ENABLED"] = "false"
 os.environ["TOOLS_MODE"] = "mock"
@@ -41,6 +43,7 @@ for _key in (
     "ANTHROPIC_API_KEY",
     "GOOGLE_VISION_API_KEY",
     "GOOGLE_APPLICATION_CREDENTIALS",
+    "SERPAPI_API_KEY",
     "ACRCLOUD_HOST",
     "ACRCLOUD_ACCESS_KEY",
     "ACRCLOUD_ACCESS_SECRET",

@@ -110,12 +110,27 @@ class ToolBudget:
         self.spent_usd += max(0.0, cost_usd)
 
 
+def image_search_provider() -> str:
+    """生效的图搜 provider。
+
+    ``auto``（默认）：有 ``SERPAPI_API_KEY`` 或显式 ``SERPAPI_CACHE_ONLY=true``
+    回放时走 serpapi，否则降级本地图库。演示机有 key 就默认联网，没有 key 的
+    环境仍能跑本地检测，不会一上来就 unavailable。
+    """
+    provider = (settings.image_search_provider or "auto").lower()
+    if provider == "auto":
+        if (settings.serpapi_api_key or "").strip() or settings.serpapi_cache_only:
+            return "serpapi"
+        return "local_library"
+    return provider
+
+
 def is_local_provider(tool: str) -> bool:
     """本地平替：celebrity 用 OpenCV 人脸检测，image_search 用本地 pHash 图库。"""
     if tool == "celebrity":
         return (settings.celebrity_provider or "").lower() == "local"
     if tool == "image_search":
-        return (settings.image_search_provider or "").lower() == "local_library"
+        return image_search_provider() == "local_library"
     return False
 
 
@@ -132,9 +147,7 @@ def _configured(tool: str) -> bool:
     if is_local_provider(tool):
         return True
     if tool in ("image_search", "logo"):
-        if tool == "image_search" and (
-            settings.image_search_provider or ""
-        ).lower() == "serpapi":
+        if tool == "image_search" and image_search_provider() == "serpapi":
             # cache_only 即使没有 key 也算“可用”：只回放录制样例，不联网
             return bool(settings.serpapi_api_key) or bool(settings.serpapi_cache_only)
         return bool(settings.google_vision_api_key or settings.google_application_credentials)

@@ -59,7 +59,7 @@ from app.tools import (
     trademark,
     websearch,
 )
-from app.tools.base import ToolRuntime, file_sha256
+from app.tools.base import ToolRuntime, file_sha256, image_search_provider
 
 logger = logging.getLogger(__name__)
 
@@ -1564,6 +1564,129 @@ def _fastsam_candidates(
     return updated
 
 
+def _bbox_area(bbox: tuple[float, float, float, float]) -> float:
+    return max(0.0, bbox[2] - bbox[0]) * max(0.0, bbox[3] - bbox[1])
+
+
+def _containment_ratio(
+    inner: tuple[float, float, float, float],
+    outer: tuple[float, float, float, float],
+) -> float:
+    x1 = max(inner[0], outer[0])
+    y1 = max(inner[1], outer[1])
+    x2 = min(inner[2], outer[2])
+    y2 = min(inner[3], outer[3])
+    if x2 <= x1 or y2 <= y1:
+        return 0.0
+    area = _bbox_area(inner)
+    return (x2 - x1) * (y2 - y1) / area if area > 0 else 0.0
+
+
+def _pick_product_refinement(
+    product_bbox: tuple[float, float, float, float],
+    proposals,
+    scored,
+    *,
+    min_prob: float,
+    contain_required: float,
+    min_area: float,
+    max_area: float,
+):
+    """在退化产品框内选「最大的 product 实例」；返回 (proposal, prob) 或 None。"""
+    picks = []
+    for proposal, (label, prob) in zip(proposals, scored, strict=False):
+        if label != ElementKind.product.value or float(prob) < min_prob:
+            continue
+        bbox = proposal.bbox
+        area = _bbox_area(bbox)
+        if not (min_area <= area <= max_area):
+            continue
+        if _containment_ratio(bbox, product_bbox) < contain_required:
+            continue
+        picks.append((area, float(prob), proposal))
+    if not picks:
+        return None
+    _area, prob, proposal = max(picks, key=lambda item: (item[0], item[1]))
+    return proposal, prob
+
+
+def _product_refine(
+    image: Image.Image, candidates: list[ElementCandidate]
+) -> list[ElementCandidate]:
+    """产品框退化时用 FastSAM+CLIP 的精修框替换，只替换不新增。
+
+    大型广告的整图前景常把产品、人物、装饰并成一块，最大连通域做产品框会
+    变成近全图大框（17 条代理集产品 IoU 多数 <0.3）。这里对面积 > 0.40 的
+    产品框，在框内找最大的 product 实例替换；模型缺失/推理失败原样返回。
+    """
+    if not settings.element_product_refine:
+        return candidates
+    products = [
+        candidate
+        for candidate in candidates
+        if candidate.kind == ElementKind.product.value
+    ]
+    if not products:
+        return candidates
+    target = max(products, key=lambda candidate: _bbox_area(candidate.bbox))
+    area = _bbox_area(target.bbox)
+    if area <= float(settings.element_product_refine_area):
+        return candidates
+    if not (fastsam.available() and logo_clip.available()):
+        return candidates
+    very_large = area > float(settings.element_product_refine_very_large)
+    contain_required = float(
+        settings.element_product_refine_contain
+        if very_large
+        else settings.element_product_refine_contain_large
+    )
+    try:
+        proposals = fastsam.proposals_for(image, force=True)
+        if not proposals:
+            return candidates
+        min_area = float(settings.element_product_refine_min_area)
+        max_area = float(settings.element_product_refine_max_area)
+        shortlist = [
+            proposal
+            for proposal in proposals
+            if min_area <= _bbox_area(proposal.bbox) <= max_area
+            and _containment_ratio(proposal.bbox, target.bbox) >= contain_required
+        ]
+        if not shortlist:
+            return candidates
+        scored = logo_clip.score(
+            image, [proposal.bbox for proposal in shortlist]
+        )
+        if len(scored) != len(shortlist):
+            return candidates
+    except Exception as exc:  # noqa: BLE001 - 精修失败保底原框
+        logger.debug("产品框精修失败: %s", exc)
+        return candidates
+    picked = _pick_product_refinement(
+        target.bbox,
+        shortlist,
+        scored,
+        min_prob=float(settings.element_product_refine_min_prob),
+        contain_required=contain_required,
+        min_area=min_area,
+        max_area=max_area,
+    )
+    if picked is None:
+        return candidates
+    proposal, prob = picked
+    refined = _fastsam_element(
+        proposal,
+        ElementKind.product.value,
+        prob,
+        image,
+        source="auto:fastsam:product-refine",
+    )
+    logger.debug("产品框精修 %s -> %s（CLIP %.2f）", target.bbox, refined.bbox, prob)
+    return [
+        refined if candidate is target else candidate for candidate in candidates
+    ]
+
+
 def _signal_candidates(signals: list[dict], frame_meta: dict) -> list[ElementCandidate]:
     timestamp = frame_meta.get("timestamp")
     candidates: list[ElementCandidate] = []
@@ -1904,6 +2027,7 @@ def split_frame(
     candidates.extend(_decoration_candidates(image, occupied))
     candidates = _clip_kind_candidates(image, candidates)
     candidates = _fastsam_candidates(image, candidates)
+    candidates = _product_refine(image, candidates)
     candidates.extend(_logo_clip_candidates(image, candidates))
     return _dedupe(candidates)
 
@@ -2155,7 +2279,7 @@ def element_search_mode() -> str:
         return "off"
     if not settings.tools_enabled or (settings.tools_mode or "").lower() == "off":
         return "off"
-    provider = (settings.image_search_provider or "").lower()
+    provider = image_search_provider()
     if provider == "local_library":
         return "local"
     if provider == "serpapi":
@@ -2175,7 +2299,7 @@ def search_mode_hint() -> str:
     if mode == "local":
         return "本地 pHash 图库（不联网）"
     if mode == "live":
-        if (settings.image_search_provider or "").lower() == "serpapi":
+        if image_search_provider() == "serpapi":
             if settings.serpapi_cache_only:
                 return "SerpAPI Google Lens（样例回放，不消耗额度）"
             return "SerpAPI Google Lens 实时反查"
@@ -2348,7 +2472,7 @@ def search_element(
     result = runtime.call(
         tool="element_search",
         input_hash=(
-            f"{(settings.image_search_provider or '').lower()}:"
+            f"{image_search_provider()}:"
             f"{file_sha256(path)}:{element.id}:exact={int(exact)}:"
             f"orb={int(websearch.orb_enabled())}"
         ),
@@ -2454,7 +2578,7 @@ def _fast_targets(elements: list[Element]) -> list[Element]:
     return pool[: max(0, int(settings.element_fast_targeted or 0))]
 
 
-def _search_elements_fast(
+def run_fast_element_search(
     session: Session,
     elements: list[Element],
     runtime: ToolRuntime | None = None,
@@ -2462,10 +2586,10 @@ def _search_elements_fast(
     on_stage=None,
     asset: Asset,
 ) -> None:
-    """快速模式：整图反查 1 次 → 本地 ORB 归属 → 只补搜少量关键元素。
+    """快速模式的元素级来源（后台执行）：整图反查 → ORB 归属 → 少量补搜。
 
-    外部调用从「每元素 1 次」降到「每图 1 次整图 + 最多 N 次补搜」；整图
-    结果优先复用工具层已经写入的 ToolCache / SerpAPI 样例缓存。
+    job 同步链路只负责拆分并把元素标为 pending；本函数由 worker 完成后的
+    后台任务调用，整图结果优先复用工具层已经写入的 ToolCache / SerpAPI 缓存。
     """
     if on_stage:
         on_stage("search")
@@ -2522,7 +2646,11 @@ def _search_elements_fast(
         )
         session.commit()
 
-    needs: list[Element] = []
+    needs: list[Element] = [
+        element for element in elements if not attributed.get(element.id)
+    ]
+    targets = _fast_targets(needs)
+    target_ids = {element.id for element in targets}
     for element in elements:
         hits = attributed.get(element.id) or []
         if hits:
@@ -2544,16 +2672,39 @@ def _search_elements_fast(
             session.add(element)
             session.commit()
         else:
-            element.search_status = "empty"
-            element.search_note = "快速模式：整图候选未归属到该元素，未单独检索"
+            if element.id in target_ids:
+                element.search_status = "pending"
+                element.search_note = "快速模式：整图候选未归属，后台补搜中"
+            else:
+                element.search_status = "empty"
+                element.search_note = "快速模式：整图候选未归属；非关键元素不补搜"
             element.updated_at = utcnow()
             session.add(element)
             session.commit()
-            needs.append(element)
 
-    targets = _fast_targets(needs)
     if targets:
         _search_elements_full(session, targets, runtime, on_stage=None)
+
+
+def _mark_elements_pending(session: Session, elements: list[Element]) -> None:
+    """快速模式的同步链路：清旧来源、把元素标成 pending，交给后台任务。"""
+    if not elements:
+        return
+    element_ids = [element.id for element in elements if element.id is not None]
+    if element_ids:
+        session.execute(
+            delete(ElementMatch).where(
+                ElementMatch.element_id.in_(element_ids),
+                ElementMatch.provider != "official_site",
+            )
+        )
+        session.commit()
+    for element in elements:
+        element.search_status = "pending"
+        element.search_note = "元素级来源后台处理中（整图反查已完成）"
+        element.updated_at = utcnow()
+        session.add(element)
+    session.commit()
 
 
 def _search_elements(
@@ -2564,13 +2715,13 @@ def _search_elements(
     on_stage=None,
     asset: Asset | None = None,
 ) -> None:
-    """元素检索入口：live 且 strategy=fast 时走快速模式，否则逐元素检索。"""
+    """元素检索入口：live 且 strategy=fast 时只标 pending，来源由后台补。"""
     if not elements:
         return
     if asset is not None and _fast_mode():
-        _search_elements_fast(
-            session, elements, runtime, on_stage=on_stage, asset=asset
-        )
+        if on_stage:
+            on_stage("search")
+        _mark_elements_pending(session, elements)
         return
     _search_elements_full(session, elements, runtime, on_stage=on_stage)
 

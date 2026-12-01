@@ -15,7 +15,7 @@ from sqlmodel import Session, delete, select
 
 from app.config import settings
 from app.models import Asset, Element, ElementKind, ElementMatch
-from app.tools import brand_domains, official_site, serpapi
+from app.tools import base, brand_domains, official_site, serpapi
 
 logger = logging.getLogger(__name__)
 
@@ -221,7 +221,7 @@ def auto_run(
         return []
     if asset.media_type != "image":
         return []
-    if (settings.image_search_provider or "").lower() != "serpapi":
+    if base.image_search_provider() != "serpapi":
         return []
     matches = _cached_matches(session, asset, elements)
     if not matches:
