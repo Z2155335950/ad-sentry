@@ -1,0 +1,447 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://www.apple.com/ca/iphone-18-pro/",
+      "title": "iPhone 18 Pro and iPhone 18 Pro Max - Apple (CA)",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSytTglelmixcPF-YExTSHJZsDNEQx6YtFeIg&s",
+      "image": "https://www.apple.com/v/iphone-18-pro/d/images/meta/iphone-18-pro_overview__bl9no3txkonm_og.png?202611191338",
+      "source": "Apple"
+    },
+    {
+      "url": "https://www.apple.com/lae/iphone/",
+      "title": "iPhone - Apple",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6sXBTtwJ5czT5vw3IfI7iyq5qGzIbpzp0Vg&s",
+      "image": "https://www.apple.com/v/iphone/home/ck/images/overview/priority-router/hero_iphone_18_pro__cybfx8phkvu6_large.jpg",
+      "source": "Apple"
+    },
+    {
+      "url": "https://www.whathifi.com/smartphones-tablets/smartphones/the-iphone-18-range-launches-with-two-new-pro-models",
+      "title": "The iPhone 18 range launches with a foldable iPhone and two ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTerpSemsY7e-OVd-YjAKFbFQBkA1_IeOiRag&s",
+      "image": "https://cdn.mos.cms.futurecdn.net/qBaeReDUTUJ8utCkczPKEb.jpg",
+      "source": "What Hi-Fi?"
+    },
+    {
+      "url": "https://www.instagram.com/p/DdFAG6eDj0g/",
+      "title": "iPhone 18 Pro colors: Burgundy, Silver, Black, Glacier",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtrghXIx4sa2S_56hr6gCockLfa99UoUqPMQ&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=4002077167620175005",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://iphoneislam.com/zh-CN/2026/09/apple-iphone-18-pro-max-announcement-specs-price/171379",
+      "title": "iPhone 18 Pro 和iPhone 18 Pro Max：摄影革命和超强A20 Pro ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkHpy8JCtAruZp1xEPwxR25wyKqbfJI3FPlw&s",
+      "image": "https://iphoneislam.com/wp-content/uploads/2026/09/iphone-18-pro.jpeg",
+      "source": "iphoneislam.com"
+    },
+    {
+      "url": "https://tech.yahoo.com/phones/articles/apple-just-put-1-199-190124831.html",
+      "title": "Apple Just Put a $1,199 Price Tag on the iPhone 18 Pro",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlAjHEyez_-HWS5GDCRI9ySy7JpBc_iAT8bA&s",
+      "image": "https://s.yimg.com/lo/mysterio/api/4c5e306ccc326630e076e1110790f3d00c7ca484d7fa7ecc98652c08a98dd2b1/lightyear_networkapi/resizefill_w1200;quality_80;format_webp/https://media.zenfs.com/en/gadget_review_articles_822/a566231a9d48ebd7f80ca4e8110fc6d2.jpg",
+      "source": "Yahoo Tech"
+    },
+    {
+      "url": "https://www.apple.com/iphone-18-pro/",
+      "title": "iPhone 18 Pro and iPhone 18 Pro Max - Apple",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-2YWgToX5A4UqzP9vPFrE4LBTrkclatXHfQ&s",
+      "image": "https://www.apple.com/v/iphone-18-pro/e/images/overview/media-hero/hero_endframe__fbxsnz8txcia_large.jpg",
+      "source": "Apple"
+    },
+    {
+      "url": "https://ispot.sk/",
+      "title": "iSpot.sk | Prémiové produkty Apple a špičkové príslušenstvo",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-stIu8Qesks39qtWZHq4FY-G0tBArUD_LQw&s",
+      "image": "https://ispot.sk/wp-content/uploads/2026/09/iphone-18-pro-banner.png",
+      "source": "ispot.sk"
+    },
+    {
+      "url": "https://ambassador.com.ph/",
+      "title": "Ambassador Home and Electronics Centre, Inc. | Latest Apple ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSK1xHtF0hh6fqDvyY1jaSyhkLNyzGtXOMxvg&s",
+      "image": "https://ambassador.com.ph/Uploads/Home-Slider/2026/11/apple-iphone_11152026-054308.jpg",
+      "source": "ambassador.com.ph"
+    },
+    {
+      "url": "https://www.reddit.com/r/iphone18pro/comments/1wecevn/the_promo_pic_looks_very_familiar/",
+      "title": "The promo pic looks very familiar : r/iphone18pro",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnaOBz8JOHslHgUXfR_sO-rhgu1Oix3fwZSA&s",
+      "image": "https://preview.redd.it/the-promo-pic-looks-very-familiar-v0-1wum9h5sa3ph1.png?width=1080&crop=smart&auto=webp&s=2e22a3efd668186dea38f806d752a1f0f656c370",
+      "source": "Reddit"
+    },
+    {
+      "url": "https://www.nuvoltatech.com.cn/about/news/499.html",
+      "title": "伏达半导体为iPhone 18 Pro 打造快充升级方案：定制芯片服务+ ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQBUdbaVWI6v3nFxbOdKgY61TznnRUidNBnw&s",
+      "image": "https://www.nuvoltatech.com.cn/uploads/05921476_1789711049.jpg",
+      "source": "伏达半导体"
+    },
+    {
+      "url": "https://istyle.ae/blogs/istyle-blogs/iphone-18-pro-specifications-explained-display-camera-chip-more",
+      "title": "iPhone 18 Pro Specifications Explained: Display, Camera ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWP-zSs5Xs-QxBOaka8W5iCO-jAZgkceFlfg&s",
+      "image": "http://istyle.ae/cdn/shop/articles/Shopify-blog-hero-1000x600_5.png?v=1792134951",
+      "source": "iSTYLE UAE"
+    },
+    {
+      "url": "https://styles.refero.design/style/40be36d7-7fe6-4451-9f2d-7ceccfd43be8",
+      "title": "Apple iPhone 18 Pro design system | Refero Styles",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQatoiZeLH6g6kKlLnR2uuKCPHj4eYvi3dQQ&s",
+      "image": "https://images.refero.design/styles/refero.design/image/ac9ab541-b33a-4a00-9d14-a0744321024f.jpg",
+      "source": "Refero Styles"
+    },
+    {
+      "url": "https://www.vodafone.com.au/mobile/mobile-phones/apple/iphone-18-pro-max",
+      "title": "iPhone 18 Pro Max – Buy Now | Vodafone Australia",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlAdZc4iTgwNmQyro9MGJa2lwa5PtG1uF0gw&s",
+      "image": "https://www.vodafone.com.au/images/meta/iphone-18-pro-max-og.jpg",
+      "source": "Vodafone Australia"
+    },
+    {
+      "url": "https://www.threads.com/@huangweijie688/post/Ddm3GGAjrL9/iphone-duo-先試水溫pro-系列可能在-2029-年跟進傳聞-apple-將導入無偏光片-oled讓螢幕更薄更亮還更省電摺疊機的新技術最後還是要下放來/",
+      "title": "iPhone Duo 先試水溫，Pro 系列可能在2029 年跟進。👀 傳聞Apple ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTP0SaZfjyhxRbaLPnLdxjpYgeR2H40TJR-Rg&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/threads/Df_3AEUm-nN/0/image.jpg",
+      "source": "Threads"
+    },
+    {
+      "url": "https://www.sunrise.ch/en/mobile/iconic-bundle",
+      "title": "Iconic Bundle: Smartphones, Roaming & Flex Upgrade | Sunrise",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFWHsi-egcKvvJ5aNgVrf0D04RphQ7u5yBIQ&s",
+      "image": "https://a.storyblok.com/f/113473/1320x960/90cd1038eb/singlegrid_iphone18pro_en_660x480.png",
+      "source": "Sunrise"
+    },
+    {
+      "url": "https://m.aitntnews.com/newDetail.html?newId=30089",
+      "title": "苹果新品全家桶大剧透，最大的个人AI 终端是你家",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRw4MOQEzQpyZBUFRoto2hF8_VcwfuOdOQI7g&s",
+      "image": "https://www.aitntnews.com/pictures/2026/10/9/d3de9c26-c3ba-11f1-8212-fa163e47d677.webp",
+      "source": "AI TNT"
+    },
+    {
+      "url": "https://www.facebook.com/photo.php?fbid=2150677639668660&set=gm.4517458755236970&type=3",
+      "title": "Deep purple Apple iPhone 18Pro max with a triple-lens camera ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZhTy1PC2w5_TcJemzjXHgk8xEFE2eZ_VCDQ&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1579492417552441",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://covercompany.com.uy/products/apple-iphone-18-pro-max-512gb",
+      "title": "Apple iPhone 18 Pro Max 512gb – Cover Company",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCks4P76u9WZ20hIQwXnQXK62OCYqHf0IEXg&s",
+      "image": "https://covercompany.com.uy/cdn/shop/files/iphone_18_pro_video_portada.webp?v=1790795511&width=2500",
+      "source": "Cover Company"
+    },
+    {
+      "url": "https://www.threads.com/@rjeytech/post/DdExertFoxd/burgundy-i-phone-pro-looks-so-nice/",
+      "title": "Burgundy iPhone 18 PRO looks so nice.",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpc0lwu7Qr2YzqoPprF803sVUabVIcN61aPA&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/threads/DdExertFoxd/0/image.jpg",
+      "source": "Threads"
+    },
+    {
+      "url": "https://www.att.com/device-compare/apple-iphone-17e-vs-apple-iphone-18-pro-max/",
+      "title": "Apple iPhone 17e vs Apple iPhone 18 Pro Max | AT&T",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWWr4-WLrqpPxtKDgYMKQSrlcC9aypk7KPuw&s",
+      "image": "https://www.att.com/scmsassets/global/devices/other/apple/apple-iphone-18-pro-max/defaultimage/burgundy-hero-zoom.png",
+      "source": "AT&T"
+    },
+    {
+      "url": "https://www.t-mobile.com/offers",
+      "title": "Our Best Cell Phone Deals & Device Promotions | T-Mobile",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLQDuiJuXoMhHQGDkrBtRT_1qy-OwRH4berw&s",
+      "image": "https://t-mobile.scene7.com/is/image/Tmusprod/iphone-17-lavender-transparent-background:4x3?fmt=png&fmt=png-alpha&qlt=86,0&resMode=sharp2&op_usm=1.75,0.3,2,0",
+      "source": "T-Mobile"
+    },
+    {
+      "url": "https://oneclickmobile.com.np/",
+      "title": "Apple Authorised Store in Birtamode, Jhapa | One Click Mobile",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQf7yKSK6NfyY5907WiqmsbRctj2FmyM5R8jw&s",
+      "image": "https://oneclickmobile.com.np/assets/hero/iphone-18-pro-cutout-2.webp",
+      "source": "oneclickmobile.com.np"
+    },
+    {
+      "url": "https://www.xfinity.com/mobile/",
+      "title": "Xfinity Mobile: Shop Cell Phone Plans, Devices & Deals",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJzTlNtRP2NheH_wcjsHpn7wMH5_hp9oIzdg&s",
+      "image": "https://img.xfinitymobile.com/image/upload/c_fit,f_auto,q_auto,fl_lossy/v1793897636/client/v2/images/2026_Dotcom-Links/November-2026/HomepageASpot_Pixel-11-Pro-XL-on-us_Size_1280.png",
+      "source": "Xfinity"
+    },
+    {
+      "url": "https://tech.yahoo.com/ai/apple-intelligence/articles/iphone-18-range-launches-foldable-174754576.html",
+      "title": "The iPhone 18 range launches with a foldable iPhone and two ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYJU6wO3SR5J3vUKQdkkY3xbFLtNQiKVy1iQ&s",
+      "image": "https://s.yimg.com/lo/mysterio/api/f30c6784d0e215ef61c1f3b2159c97eaf1c66879c1c245b32161c1a4088f619c/lightyear_networkapi/resizefill_w1200;quality_80;format_jpg/https://media.zenfs.com/en/what_hi_fi_263/ee0a86521306ff242592cf579a0d3a3a.jpg",
+      "source": "Yahoo Tech"
+    },
+    {
+      "url": "https://www.wiregcc.com/products/iphone-18-pro-max-512gb-burgundy-copy-1",
+      "title": "iPhone 18 Pro Max 512GB , Burgundy (Japanese Version) – wiregcc",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-1GpD1CY2u_2UCG1v8Ake6ACbJFYZf0ef7A&s",
+      "image": "http://www.wiregcc.com/cdn/shop/files/iphone-18-pro-max-256gb-burgundy-front-and-back-view_d2ee5127-af7c-4207-8891-82aacef7e0f2.webp?v=1789636387",
+      "source": "wiregcc"
+    },
+    {
+      "url": "https://www.guardstation.com.tw/pages/newiphone-18",
+      "title": "iPhone 18 Pro / Pro Max 預購｜三大好禮任選一・配件9 折｜保衛站",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSs1cYGa3F673QajTUOTcSP-Ht6pXLfLRqTUw&s",
+      "image": "https://shoplineimg.com/632bfb2a2a56c80081edecb0/6aa23df273a30f3fd824a9bf/750x.png?",
+      "source": "保衛站"
+    },
+    {
+      "url": "https://www.threads.com/@thegalox_/post/Dbr9cjKADyN/i-phone-pro-max-a-pro-inch-hz-oled-ltpo-display-mp-main-with-variable-aperture/",
+      "title": "iPhone 18 Pro Max • A20 Pro • 6.9 inch 120hz OLED LTPO+ ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflitwPpDYKLF_Nx90R547lOU81kI1BdsU4g&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/threads/DdPXGQbiKg-/0/image.jpg",
+      "source": "Threads"
+    },
+    {
+      "url": "https://finance.biggo.com.tw/news/a560d92a-37f0-489f-ad00-0953684d443c",
+      "title": "iPhone 18 Pro電池續航達47小時…可變光圈擴大拍攝表現力— BigGo 財經",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIPB6YzoYKSv8vnN1Tfteh2kOtslN3r0hFyw&s",
+      "image": "https://img.biggo.com/9oZc4lneaQBQdZ6cnnelFTkob8HYdCAHEQNGG_hqoDI/fit/1720/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEwL2E1NjBkOTJhLTM3ZjAtNDg5Zi1hZDAwLTA5NTM2ODRkNDQzY18xNzkxMDgxNTMwX2RlZmF1bHQud2VicA.webp",
+      "source": "BigGo 財經"
+    },
+    {
+      "url": "https://www.istudio.store/en/products/iphone-18-pro-mjy44zp-a",
+      "title": "iPhone 18 Pro Max 2TB Burgundy",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTovQBP8NGN_zPoJcRcc_cEgRL3Yd71Jwh5cQ&s",
+      "image": "https://www.istudio.store/cdn/shop/files/IMG-21443903_26c8f877-2264-480d-ba89-c9dc2692a3df.jpg?v=1789002397&width=823",
+      "source": "istudio.store"
+    },
+    {
+      "url": "https://www.kutztown.edu/",
+      "title": "Kutztown University of Pennsylvania - Kutztown University",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRni1wwfZcYMv5UgHEICt2pFFDPj0SBPu7tOQ&s",
+      "image": "https://www.kutztown.edu//Homepage/Hero/HPfourLG.webp",
+      "source": "www.kutztown.edu"
+    },
+    {
+      "url": "https://techstorm-tn.com/iphone-18-pro-apple-redefines-the-iphone-once-again/",
+      "title": "iPhone 18 Pro: Apple Redefines the iPhone Once Again TechStorm",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgsaZCJEldJ1wgFR9hqtQ2_bN5xJZJbF4C3g&s",
+      "image": "https://techstorm-tn.com/wp-content/uploads/2026/09/IMG_1935-1.jpeg",
+      "source": "TechStorm"
+    },
+    {
+      "url": "https://www.instagram.com/p/DdFo-hiAXaV/",
+      "title": "iPhone 18 Pro 正式发布！9月18日起正式开售啦！ 黑色、银色 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSy1z_rmHIg3M0Wu9vbtgS-vCFD0wRrMyc87Q&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3982769623702781389",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.apple.com/my/shop/buy-iphone/iphone-18-pro/6.3-inch-display-256gb-burgundy?cid=aos-my-seo-pla-iphone",
+      "title": "Buy iPhone 18 Pro 256GB Burgundy - Apple (MY)",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSd_qsCpxsMbdqmq0xfKWOWLU53a6uTyV_PhA&s",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-18-pro-finish-select-202609-6-3inch-burgundy_AV2?wid=5120&hei=2880&fmt=p-jpg&qlt=80&.v=ODB3TEdtbk8ybkd3clM3dWVML3VCYTBPcjFUQzN2eEEzbTlaeVZmVmk4TjdBdnlBVi8zdmxKbnZ6SzNiVlIvWmFYbmx5VXM5VmdFM01vbjAvK3dBNXVRU0p3cnVrZzhmdWQwTDVYRlMxUFpybkIybk5RZmlyRnNkQjBrajdkK0x6Zy9mWnQyamZzakNBbXFjclphcjJB&traceId=1",
+      "source": "Apple"
+    },
+    {
+      "url": "https://timeline.sohu.com/news/RPWKQtxzDR",
+      "title": "四卡双待+2TB！苹果官宣新机：9月12日预售- 搜狐时间线",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkHdHPEkayyLnFSmxCgK00_g6VD8M45mCyZQ&s",
+      "image": "https://n1.itc.cn/img7/adapt/wb/sohulife/2026/09/11/178913845437870803_664_2000.PNG",
+      "source": "时间线- 搜狐"
+    },
+    {
+      "url": "https://www.t-mobile.com/",
+      "title": "T-Mobile® Official Site | Best 5G Network & Unlimited Data Plans",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8T9tyfMOf19Hmboy8WoShlKAjHYtJGtgKWw&s",
+      "image": "https://t-mobile.scene7.com/is/image/Tmusprod/iPhone_18_Pro_Max-Glacier-With-Logo-FG-1500x1500:1x1?fmt=png&fmt=png-alpha&qlt=100,0&resMode=sharp2&op_usm=1.75,0.3,2,0",
+      "source": "www.t-mobile.com"
+    },
+    {
+      "url": "https://www.avfc.co.uk/news/2026/november/29/postmatch-gomes-and-manzambi-on-ipswich-draw/",
+      "title": "Gomes and Manzambi on Ipswich draw | Aston Villa",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNcCAE_31Zcad54l68eZyLiE0PVmj5cdME8w&s",
+      "image": "https://images.gc.avfcservices.co.uk/fit-in/1600x1600/876fb380-eb7d-11f1-8f53-f5cbdaac565b.jpg",
+      "source": "Aston Villa"
+    },
+    {
+      "url": "https://www.facebook.com/wirelesswave/",
+      "title": "WIRELESSWAVE (@wirelesswave) • Facebook",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-c-w8DNzgVusuUWo8Uxmn8t_joPTqjct4Vg&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1825522371796811&get_thumbnail=1",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://www.csudh.edu/",
+      "title": "California State University Dominguez Hills",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzhEqNLbfyqI45y3CfRy3xlbRuTFohnJBWWA&s",
+      "image": "https://www.csudh.edu/Assets/csudh-sites/dh-home/images/22sp-strategic-plan-video-1920x1080-1.jpg",
+      "source": "www.csudh.edu"
+    },
+    {
+      "url": "https://www.avfc.co.uk/news/2026/november/30/prematch-everton-fpl-preview/",
+      "title": "Everton FPL preview | Aston Villa",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOwG_WdYQdUSZLp5c-SWZArW6YgXrkyXDRsA&s",
+      "image": "https://images.gc.avfcservices.co.uk/fit-in/1600x1600/70961f90-ecd2-11f1-9f82-f7a84fdaccc1.jpg",
+      "source": "Aston Villa"
+    },
+    {
+      "url": "https://www.cultofmac.com/news/iphone-18-pro-max-storage-speed-craters-under-heavy-loads",
+      "title": "1TB iPhone 18 Pro Max storage speed craters under sustained ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0xZEjhTUmjDno0r0U9H2xYJVAOKi86lwYOw&s",
+      "image": "https://www.cultofmac.com/wp-content/uploads/2026/09/iPhone-18-Pro-Max.jpg.webp",
+      "source": "Cult of Mac"
+    },
+    {
+      "url": "https://1.me/en/homepage",
+      "title": "One Crna Gora - Private users",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbbb1_CAdOvs-O0Bk6Ayr-HIGdaOJgH2xvug&s",
+      "image": "https://1.me/api/uploads/9680_7f1c4d7e4f.jpg",
+      "source": "One Crna Gora"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:IPhone_18_Pro_Max_rear.jpg",
+      "title": "File:IPhone 18 Pro Max rear.jpg - Wikimedia Commons",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNQ1C6W9snyYKK00DeTB1wlE5KlMJXgdIATw&s",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/IPhone_18_Pro_Max_rear.jpg/250px-IPhone_18_Pro_Max_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+      "source": "Wikimedia Commons - Wikimedia.org"
+    },
+    {
+      "url": "https://x.com/zollotech/status/2097739481939911029",
+      "title": "Aaron Zollo on X: \"iPhone 18 Pro and iPhone 18 Pro Max ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnqPaUWRgIFGQtOloKgcqNz0mtcnWWF_l1lA&s",
+      "image": "https://jf.x.com/images/media-preview/2097739481939911029",
+      "source": "X"
+    },
+    {
+      "url": "https://www.three.com.hk/tc/phones.html",
+      "title": "Three.com.hk | Phones",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTJ8uK1dlZqQLfUKMV66tmCXOD57Z_I9gUzw&s",
+      "image": "https://www.three.com.hk/media/phones/1022-3com-18pro-mob-tc.webp",
+      "source": "3香港"
+    },
+    {
+      "url": "https://finance.biggo.com/news/e0219a9f-1755-487a-a054-7b17ac349ad7",
+      "title": "Apple's iPhone Storage Upgrades Still Cost Buyers 3x What ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpE2_cdhdN-TFvhYB5Dh5_uycM-lpDDYwFhw&s",
+      "image": "https://img.biggo.com/M2XnDl0XDz15Pwo60vQ7cDYOOICNTvLJ4M8Z_AoTtIM/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTExL2UwMjE5YTlmLTE3NTUtNDg3YS1hMDU0LTdiMTdhYzM0OWFkN18xNzkzODAzMDIxX2RlZmF1bHQud2VicA.jpg",
+      "source": "BigGo Finance"
+    },
+    {
+      "url": "https://www.avfc.co.uk/news/2026/december/01/feature-the-villa-christmas-countdown-day-1/",
+      "title": "The Villa Christmas Countdown Day 1 | Aston Villa",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6y2L6XDcvnPOh-4jmO_WuakVkEr2174U5og&s",
+      "image": "https://images.gc.avfcservices.co.uk/fit-in/1600x1600/ba5e98f0-ed59-11f1-b9b5-63cc6e7d025e.jpg",
+      "source": "Aston Villa"
+    },
+    {
+      "url": "https://www.instagram.com/p/DdFxFQUiM3h/",
+      "title": "📱 iPhone 18 Pro/Max 4色正式登场！ 之前传闻的黑色、银色 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2mcxGRnBjWIKtrEneZIwKs97Tp9xxBQc6SA&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=4011167349167745132",
+      "source": "Instagram"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "search_type": "all",
+    "recorded_at": "2026-12-01T19:45:31",
+    "query_sha256": "1be45c5cdaba45dd727902fb766469caca2da08f4e89f5f4f4f016df473f735f",
+    "source_path": "D:/ai game creat/ad-sentry/fixtures/eval_blind/clean_real_ads/images/apple_iphone_pro.jpg",
+    "exact_matches": 0,
+    "visual_matches": 60,
+    "latency_s": 10.012
+  }
+}

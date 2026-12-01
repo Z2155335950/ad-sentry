@@ -357,3 +357,57 @@ def test_nonstock_partial_below_high_threshold_is_medium():
     chain = element_risk._match_chain([match])
     assert chain is not None
     assert chain["level"] == "medium"
+
+
+def _copyright_finding(
+    session: Session,
+    asset: Asset,
+    *,
+    level: str,
+    dedupe_key: str = "copyright_image:https://example.com/a",
+) -> None:
+    finding = Finding(
+        asset_id=asset.id,
+        category="copyright_image",
+        level=level,
+        suggestion="画面与公开图像存在视觉相似，建议补充素材来源说明。",
+        dedupe_key=dedupe_key,
+    )
+    session.add(finding)
+    session.commit()
+    session.refresh(finding)
+    session.add(
+        Evidence(
+            finding_id=finding.id,
+            kind="reference",
+            ref_url="https://example.com/a",
+            t_start=0.0,
+        )
+    )
+    session.commit()
+
+
+def test_weak_visual_p3_copyright_image_is_review_not_medium():
+    with Session(engine) as session:
+        asset = _asset(session, "4" * 64)
+        element = _element(session, asset)
+        _copyright_finding(session, asset, level="P3")
+
+        risk = element_risk.assess_element(session, element)
+        assert risk["level"] == "review"
+        assert risk["label"] == "待确认"
+        chain = next(c for c in risk["chains"] if c["name"] == "copyright_image")
+        assert chain["level"] == "review"
+
+
+def test_p2_copyright_image_still_medium():
+    # 元信息等非弱视觉的 P2 不受影响，仍按中风险处理。
+    with Session(engine) as session:
+        asset = _asset(session, "5" * 64)
+        element = _element(session, asset)
+        _copyright_finding(
+            session, asset, level="P2", dedupe_key="metadata:copyright"
+        )
+
+        risk = element_risk.assess_element(session, element)
+        assert risk["level"] == "medium"

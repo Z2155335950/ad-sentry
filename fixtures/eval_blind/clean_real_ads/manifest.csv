@@ -1,0 +1,31 @@
+﻿name,brand,title,path,source_page,width,height,format,content_flags,no_person_visual,origin
+huawei_mate80_hero,华为,华为 Mate 80 新品发布会,fixtures/eval_blind/china_public_ads/images/huawei_mate80_hero.jpg,https://consumer.huawei.com/cn/press/events/2025/huawei-mate-80-series-mate-x7-and-all-scenario-new-product-launch-event/,1080,1824,JPEG,text|graphic,True,reused_official_brand
+huawei_mate90_hero,华为,华为 Mate90 系列发布会,fixtures/eval_blind/china_public_ads/images/huawei_mate90_hero.jpg,https://consumer.huawei.com/cn/press/events/2026/huawei-mate-90-series-and-all-scenario-new-product-launch-event/,1534,1040,JPEG,product|text,True,reused_official_brand
+huawei_mate90_product,华为,华为 Mate90 Pro Max,fixtures/eval_blind/china_public_ads/images/huawei_mate90_product.jpg,https://consumer.huawei.com/cn/press/events/2026/huawei-mate-90-series-and-all-scenario-new-product-launch-event/,800,800,JPEG,product,True,reused_official_brand
+huawei_1111_hero,华为,华为双十一焕新季,fixtures/eval_blind/china_public_ads/images/huawei_1111_hero.png,https://consumer.huawei.com/cn/press/events/2026/huawei-double-eleven-renewal-season-and-all-scenario-new-product-launch-event/,1534,1040,PNG,graphic|text,True,reused_official_brand
+huawei_x8_product,华为,华为 Mate X8,fixtures/eval_blind/china_public_ads/images/huawei_x8_product.png,https://consumer.huawei.com/cn/press/events/2026/huawei-mate-x8-and-all-scenario-new-product-launch-event/,800,800,PNG,product,True,reused_official_brand
+xiaomi17_hero,小米,Xiaomi 17 产品主视觉,fixtures/eval_blind/china_public_ads/images/xiaomi17_hero.png,https://www.mi.com/prod/xiaomi-17,5120,2600,PNG,product|logo|text,True,reused_official_brand
+xiaomi17_visual,小米,Xiaomi 17 产品视觉,fixtures/eval_blind/china_public_ads/images/xiaomi17_visual.jpg,https://www.mi.com/prod/xiaomi-17,2560,1330,JPEG,person_ai|product,False,reused_official_brand
+xiaomi17_detail,小米,Xiaomi 17 产品场景,fixtures/eval_blind/china_public_ads/images/xiaomi17_detail.jpg,https://www.mi.com/prod/xiaomi-17,1120,840,JPEG,person_ai|animal,False,reused_official_brand
+chagee_hero,霸王茶姬,霸王茶姬鲜奶茶页面主视觉,fixtures/eval_blind/china_public_ads/images/chagee_hero.png,https://www.chagee.com/zh-cn/product/fresh-milk-tea-series,1920,850,PNG,background,True,reused_official_brand
+chagee_product_a,霸王茶姬,霸王茶姬鲜奶茶产品图 A,fixtures/eval_blind/china_public_ads/images/chagee_product_a.jpg,https://www.chagee.com/zh-cn/product/fresh-milk-tea-series,1200,900,JPEG,product|logo|text,True,reused_official_brand
+chagee_product_b,霸王茶姬,霸王茶姬鲜奶茶产品图 B,fixtures/eval_blind/china_public_ads/images/chagee_product_b.jpg,https://www.chagee.com/zh-cn/product/fresh-milk-tea-series,1200,900,JPEG,product|logo|text,True,reused_official_brand
+anta_shoe_a,安踏,安踏动态超级跑鞋视觉 A,fixtures/eval_blind/china_public_ads/images/anta_shoe_a.png,https://anta.com/news/detail?id_news=556,1920,1080,PNG,product,True,reused_official_brand
+anta_shoe_b,安踏,安踏动态超级跑鞋视觉 B,fixtures/eval_blind/china_public_ads/images/anta_shoe_b.png,https://anta.com/news/detail?id_news=556,1920,1080,PNG,product,True,reused_official_brand
+oppo_findx9_a,OPPO,OPPO Find X9 Pro 产品视觉 A,fixtures/eval_blind/china_public_ads/images/oppo_findx9_a.webp,https://www.oppo.com/cn/smartphones/series-find-x/find-x9-pro/,1270,1650,WEBP,product,True,reused_official_brand
+oppo_findx9_b,OPPO,OPPO Find X9 Pro 产品视觉 B,fixtures/eval_blind/china_public_ads/images/oppo_findx9_b.webp,https://www.oppo.com/cn/smartphones/series-find-x/find-x9-pro/,1272,1648,WEBP,product,True,reused_official_brand
+oneplus_ace7_hero,一加,一加 Ace 7 系列「风头正劲」主视觉,fixtures/eval_blind/clean_real_ads/images/oneplus_ace7_hero.jpg,https://www.oneplus.com/cn,9000,2250,JPEG,product|text|logo,True,new_official_campaign
+oneplus_os17_hero,一加,一加 OS17 系统主题主视觉,fixtures/eval_blind/clean_real_ads/images/oneplus_os17_hero.jpg,https://www.oneplus.com/cn,9000,1950,JPEG,graphic|text|logo,True,new_official_campaign
+oneplus_turbo_hero,一加,一加 Turbo 系列产品特写,fixtures/eval_blind/clean_real_ads/images/oneplus_turbo_hero.jpg,https://www.oneplus.com/cn,9000,1950,JPEG,product|text,True,new_official_campaign
+oneplus_ace6_handheld,一加,一加 Ace 6 至尊版手柄场景,fixtures/eval_blind/clean_real_ads/images/oneplus_ace6_handheld.jpg,https://www.oneplus.com/cn,9000,2250,JPEG,product|hands|text,False,new_official_campaign
+oneplus_os16_hero,一加,一加 OS16 系统主题主视觉,fixtures/eval_blind/clean_real_ads/images/oneplus_os16_hero.jpg,https://www.oneplus.com/cn,9000,2250,JPEG,graphic|text|haar_face_candidate,False,new_official_campaign
+oneplus_15t_foldable,一加,一加 15T 折叠屏产品图,fixtures/eval_blind/clean_real_ads/images/oneplus_15t_foldable.jpg,https://www.oneplus.com/cn,4500,1500,JPEG,product,True,new_official_campaign
+oneplus_15t_colors,一加,一加 15T 多配色产品图,fixtures/eval_blind/clean_real_ads/images/oneplus_15t_colors.jpg,https://www.oneplus.com/cn,4500,1500,JPEG,product,True,new_official_campaign
+xiaopeng_p7_hero,小鹏,小鹏 P7 产品主视觉,fixtures/eval_blind/clean_real_ads/images/xiaopeng_p7_hero.jpg,https://www.xiaopeng.com/p7.html,3840,2160,JPEG,vehicle|text,True,new_official_campaign
+xiaopeng_p7_city_a,小鹏,小鹏 P7 城市场景 A,fixtures/eval_blind/clean_real_ads/images/xiaopeng_p7_city_a.jpg,https://www.xiaopeng.com/p7.html,2520,1360,JPEG,vehicle|scene,True,new_official_campaign
+xiaopeng_p7_city_b,小鹏,小鹏 P7 城市场景 B,fixtures/eval_blind/clean_real_ads/images/xiaopeng_p7_city_b.jpg,https://www.xiaopeng.com/p7.html,2520,1360,JPEG,vehicle|scene,True,new_official_campaign
+xiaopeng_p7_studio,小鹏,小鹏 P7 双车棚拍,fixtures/eval_blind/clean_real_ads/images/xiaopeng_p7_studio.jpg,https://www.xiaopeng.com/p7.html,3840,2160,JPEG,vehicle,True,new_official_campaign
+xiaopeng_p7_storefront,小鹏,小鹏 P7 街景,fixtures/eval_blind/clean_real_ads/images/xiaopeng_p7_storefront.jpg,https://www.xiaopeng.com/p7.html,2520,1360,JPEG,vehicle|scene|person_incidental,False,new_official_campaign
+apple_iphone_duo,Apple,iPhone 双机主视觉,fixtures/eval_blind/clean_real_ads/images/apple_iphone_duo.jpg,https://www.apple.com.cn/iphone/,1260,612,JPEG,product|hands,False,new_official_campaign
+apple_iphone_pro,Apple,iPhone Pro 主视觉,fixtures/eval_blind/clean_real_ads/images/apple_iphone_pro.jpg,https://www.apple.com.cn/iphone/,1260,612,JPEG,product|logo|text,True,new_official_campaign
+dji_pocket3,DJI,DJI Osmo Pocket 3 产品图,fixtures/eval_blind/clean_real_ads/images/dji_pocket3.jpg,https://www.dji.com/cn/osmo-pocket-3,2560,1440,JPEG,product,True,new_official_campaign

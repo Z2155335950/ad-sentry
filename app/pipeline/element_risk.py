@@ -284,9 +284,13 @@ def _finding_chain(finding: Finding, evidences: list[Evidence]) -> dict:
                     provider="finding",
                 )
             )
+    level = _finding_level(finding.level)
+    if finding.category == "copyright_image" and finding.level == "P3":
+        # 整图只有 visually similar 的弱线索：P3 不直接算低，按「待确认」交给人工。
+        level = "review"
     return {
         "name": finding.category,
-        "level": _finding_level(finding.level),
+        "level": level,
         "detail": finding.suggestion or finding.category,
         "sources": _dedupe_sources(sources),
     }

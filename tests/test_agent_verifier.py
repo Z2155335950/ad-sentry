@@ -95,3 +95,39 @@ def test_verify_ignores_high_confidence_signals(monkeypatch, tmp_path):
     )
     assert stats["candidates"] == 0
     assert stats["calls"] == 0
+
+
+def test_verify_upgrades_p3_weak_visual(monkeypatch, tmp_path):
+    monkeypatch.setattr(settings, "ablation_verifier", True)
+    frame = tmp_path / "frame.jpg"
+    Image.new("RGB", (100, 100)).save(frame)
+
+    signal = {
+        "category": "copyright_image",
+        "level": "P3",
+        "confidence": 0.5,
+        "dedupe_key": "copyright_image:https://example.com/a",
+        "evidence": [
+            {"kind": "bbox", "bbox": "0.4,0.4,0.6,0.6"},
+            {"kind": "reference", "ref_url": "https://example.com/a"},
+            {"kind": "timestamp", "t_start": 0.0},
+        ],
+    }
+    asset = _asset(frame)
+    extraction = {"frames": [{"path": "frame.jpg", "timestamp": 0.0, "scene_index": 0}]}
+
+    monkeypatch.setattr(verifier, "crop_frame", lambda *a, **k: frame)
+    monkeypatch.setattr(
+        verifier,
+        "_rerun",
+        lambda *a, **k: base.ToolResult(
+            tool="image_search", status="ok", data={}, mode="mock"
+        ),
+    )
+    monkeypatch.setattr(verifier, "_second_confidence", lambda *a, **k: 0.9)
+
+    stats = verifier.verify(asset, extraction, [signal], runtime=None)
+
+    assert stats["candidates"] == 1
+    assert stats["upgraded"] == 1
+    assert signal["level"] == "P1"

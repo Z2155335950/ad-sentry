@@ -1,0 +1,510 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://www.instagram.com/p/DVyGV19jpaC/",
+      "title": "Starlight Red arrives for XPENG P7. A color that doesn't ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9QEVnKvfTscD8I8WtbagcDw10_ukZgdy9cw&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3851168387104120328",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.instagram.com/p/DXsxrTDFMc8/",
+      "title": "We don't work for a reward. We work for a vision. For a goal ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTi2iSod2b4WkZiAmV3H8Vt7wO7xn1SOaJLRg&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3885697390015023546",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.drive.com.au/news/xpeng-p7-to-expand-beyond-china-but-not-to-australia-yet/",
+      "title": "Australia to miss out on XPeng's Tesla Model 3 rival",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTt7WUSAKzYCkwcM3eU9Gsj6ojCNUdkdicuTw&s",
+      "image": "https://media.drive.com.au/obj/tx_q:50,rs:auto:1920:1080:1/driveau/upload/cms/uploads/c8ee5182-4e36-5949-b523-bc323e450000",
+      "source": "Drive"
+    },
+    {
+      "url": "https://chejiahao.autohome.com.cn/info/25012527",
+      "title": "下一代小鹏P7，车长5017mm，搭载第二代VLA Max，续航1550公里_车 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtscqoKAEAMyZ0A1pk3coFzXv6Ds_ceq6yDQ&s",
+      "image": "https://cjh2.autoimg.cn/chejiahaodfs/g33/M06/04/A7/autohomecar__ChxpVWm5bE-AduwpAD7rVdzXqyI459.png?x_image_process=text/6aOe6b6Z6K-E6L2mNTE4/fontSize/12",
+      "source": "车家号- 汽车之家"
+    },
+    {
+      "url": "https://bbs.xiaopeng.com/article/3749932?tidType=1",
+      "title": "黑红双车这次拍爽了｜三个场景四种情绪| 小鹏汽车在线社区",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnpgWm3hwhWP7cP0y-XexbxtQckz_-AS6qwQ&s",
+      "image": "https://s.xiaopeng.com/bbs/uploaded/v2/orig/20260422/media_20260422213148959_1844_file_w_1464@h_2196.jpeg?x-oss-process=image/resize,m_mfit,w_1150,limit_1/format,webp/quality,q_90",
+      "source": "小鹏汽车在线社区"
+    },
+    {
+      "url": "https://finance.sina.com.cn/jjxw/2026-03-13/doc-inhqvhtr7928854.shtml",
+      "title": "小鹏P7将推全新车色和内饰色3月18日发布_新浪财经",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwAW4WNohZcxSrV3XA9TdoCvHlgPMvkZug5A&s",
+      "image": "https://n.sinaimg.cn/spider20260313/380/w1267h713/20260313/a91f-afd72a3a3a096911eb006526b11a4cee.jpg",
+      "source": "新浪财经"
+    },
+    {
+      "url": "https://www.sina.cn/news/detail/5277887076238385.html",
+      "title": "3月18日晚上，小鹏P7新版型与全新配色正式亮相，这场活动没有 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTO2pCWE44_ei6n-ZVCuaefFx1R73rrI8o_MA&s",
+      "image": "http://wx3.sinaimg.cn/middle/006gOSZPgy1ibb5h6rp7pj31e01uohdv.jpg",
+      "source": "新浪"
+    },
+    {
+      "url": "https://chejiahao.autohome.com.cn/info/25030760",
+      "title": "小鹏P7上市：当一台车不再只是交通工具，它究竟在回应什么_车家 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThJ6oBgDpzgIVhZEO8MTJL3T7j42D2_rheFw&s",
+      "image": "https://cjh2.autoimg.cn/chejiahaodfs/g33/M03/26/93/autohomecar__Chto52m815uAMZZYAAprbrMMn78636.jpg?x_image_process=text/56em55qH5bKb6L2m5biC/fontSize/12",
+      "source": "车家号- 汽车之家"
+    },
+    {
+      "url": "https://riderath.com/2026/11/xpeng-malaysia-bermaz-auto-new-models/",
+      "title": "XPENG Malaysia 转为直营模式！结束与Bermaz Auto 合作，未来将 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRyjDcqSwuij3sbLyqAoU9tpn59u2WPae2XA&s",
+      "image": "https://riderath.com/wp-content/uploads/2026/11/youtube-thumbnail-100-1024x576.png",
+      "source": "- riderath.com"
+    },
+    {
+      "url": "https://visor.ph/cars/xpeng-merges-technological-advancements-with-automotive-innovation/",
+      "title": "XPeng merges technological advancements with automotive ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3GB0h70oss_RIhQ4tjsNQT1113wKM-3vwWA&s",
+      "image": "https://visor.ph/wp-content/uploads/2026/06/Auto-China-2026-XPeng-main03.jpg",
+      "source": "VISOR"
+    },
+    {
+      "url": "https://www.xiaopeng.com/p7.html",
+      "title": "小鹏P7 未来AI豪华轿跑| 小鹏汽车官网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReXlcN-LSuPxPXfpjjxEYAYV6_5xFMtJ93Sg&s",
+      "image": "https://xps01.xiaopeng.com/cms/material/pic/2026/03-12/pic_20260312111359_69023.jpg",
+      "source": "小鹏"
+    },
+    {
+      "url": "https://www.facebook.com/Carlist.my/posts/only-rm114k-for-this-at-auto-china-2026-the-second-gen-xpeng-p7-ultra-was-spotte/1429634322538829/",
+      "title": "Xpeng P7 Ultra price and specs revealed",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbA9jhGmml5FTezXRo4dvRh-HCp57ypeGlKA&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1429634042538857",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://www.ifanr.com/1658862",
+      "title": "降价减配！小鹏P7 认清了现实，只卖20.38 万元| 爱范儿",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWzF1u1fptah8_OY_ZTeu40HraOJcF93nEFw&s",
+      "image": "https://s3.ifanr.com/wp-content/uploads/2026/03/ScreenShot_2026-03-19_162418_714.jpg",
+      "source": "爱范儿"
+    },
+    {
+      "url": "https://www.tiktok.com/@mobile.world538/photo/7626656802158955796?image_index=3&lang=es",
+      "title": "Vivo X300 Ultra Night Photography Review | TikTok",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_2OGJ5zgtFi06-2ViY832i96boVmF2bxhuw&s",
+      "image": "https://www.tiktok.com/api/img/?itemId=7626656802158955796&location=3&aid=1988&index=2",
+      "source": "TikTok"
+    },
+    {
+      "url": "https://auto.sina.cn/2026-07-09/detail-inihfpqx5262742.d.html?vt=4",
+      "title": "小鹏P7+_20万内三款电动中大型轿车实测对比：智能纯电、越级舒适 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0Rps1f3mQ02P8YLAStFilqRLidScdjXy8Sg&s",
+      "image": "https://k.sinaimg.cn/n/sinakd20121/316/w690h426/20260709/ba38-078ecfdac5854027a18304f99191fab7.jpg/w300h300z1l10t10q1009cb.jpg",
+      "source": "新浪汽车"
+    },
+    {
+      "url": "https://m.yoojia.com/article/9318539166205016390",
+      "title": "小鹏P7全新“星曜红”官图！色彩鲜艳，饱和度拉满，3月18日发布- 有驾",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZrb5XX3j9NCSWqAYF3ZH3IRvmzxWI13D-MA&s",
+      "image": "https://pic.rmb.bdstatic.com/bjh/news/aeb2dc0176b6b2106149a6384c9d2004.jpeg",
+      "source": "有驾"
+    },
+    {
+      "url": "https://x.com/RoamingNorway/status/2125781987075989658/photo/1",
+      "title": "William Jarbeaux on X: \"Striking!\" / X",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT46Ds_TR5N2EZV_C2jji2SzCjZkB0O3cAfsA&s",
+      "image": "https://pbs.twimg.com/media/HYBLb4IWUAAZQbK?format=webp&name=large",
+      "source": "X"
+    },
+    {
+      "url": "https://www.tuningblog.eu/dies-u-das/xpeng-p7-europa-start-800-volt-805037/",
+      "title": "Xpeng P7 vor Europa-Start: mehr Power, 800 Volt und Google ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZbj22k3TAnUREz8LOEQjU7RVUT7afksefbQ&s",
+      "image": "https://www.tuningblog.eu/wp-content/uploads/2026/10/xpeng-p7-800-volt-technik-03.jpg",
+      "source": "Tuningblog"
+    },
+    {
+      "url": "https://www.youtube.com/shorts/a1yavBBNZmg",
+      "title": "2026 NEW XPENG P7 EV 820km range starting price $35,000 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSS_60LFlgAkVXqqO2ZVPOv4dsXRs6nsVwy4w&s",
+      "image": "https://i.ytimg.com/vi/a1yavBBNZmg/oardefault.jpg?sqp=-oaymwEYCJUDENAFSFqQAgHyq4qpAwcIARUAAIhC&rs=AOn4CLCyldIVtxXAv0DyYxsLq0EXcl3VbA",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://www.bitauto.com/article/1003108403000/",
+      "title": "20.38万元起，小鹏P7新版型上市：好看之外还有什么？ | BitAuto",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7qQ5L0CPElHO8df0lJV64kRAUduV2Frn3fw&s",
+      "image": "https://global-img.bitauto.com/usercenter/yhzx/20260319/549/w1200_yichecar_390250354973733.jpg.webp",
+      "source": "BitAuto"
+    },
+    {
+      "url": "https://english.news.cn/20260426/1eca931fc79b4068bb39b9c769d11283/c.html",
+      "title": "Economic Watch: Intelligence the new horsepower at world's ...",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRY_jfuz6autxdxbUX9N-qN5Dnnu-qlwZ0JXg&s",
+      "image": "https://english.news.cn/20260426/1eca931fc79b4068bb39b9c769d11283/EFkg3b9vlgqjNcP4.jpg",
+      "source": "Xinhua"
+    },
+    {
+      "url": "https://www.instagram.com/p/DXtUWbylOJ1/",
+      "title": "Spotted at Auto China 2026: the second-gen 2026 Xpeng P7 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3wb0qLM3_lQLZhD-M7vK_TRsaG0owFNT30A&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3885851367320173480",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://carnewschina.com/2026/03/19/xpeng-p7-refreshes-with-new-trims-setting-to-challenge-the-new-xiaomi-su7-launching-tonight/",
+      "title": "Xpeng P7 refreshes with new trims, setting to challenge the ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzYPB7tArzPocrNxRmoLoUyJjQEmOlU0G3MA&s",
+      "image": "https://carnewschina.com/wp-content/uploads/2026/03/e59bbee78987-198-e1773886860605.png",
+      "source": "Car News China"
+    },
+    {
+      "url": "https://news.qq.com/rain/a/20250806A03P7U00",
+      "title": "全新小鹏P7实车外观亮相今晚开启预售续航最高820km",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScOs-qbR9YogP2Qxbt556buUlOLBbmG4cj3w&s",
+      "image": "https://inews.gtimg.com/om_bt/OSjb6a-HhrPtaIz6QvZUcNPY0wzhldIbxivIy7dWWAq2UAA/641",
+      "source": "腾讯新闻"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=SSRpbodJEWk",
+      "title": "The XPENG Next P7 | 2026 Full Showcase - YouTube",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0qcAnntnm2tVVJR8BV2s-cSeVBmtXYkO16g&s",
+      "image": "https://i.ytimg.com/vi/SSRpbodJEWk/maxresdefault.jpg",
+      "source": "YouTube"
+    },
+    {
+      "url": "http://www.news.cn/auto/20250828/9b486cae32714e9fa25d32710d82c19c/c.html",
+      "title": "全新小鹏P7正式上市21.98万元起售-新华网",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnphLFExlnOXxN7gYptwgFWW0UMSUFZskbzA&s",
+      "image": "http://www.news.cn/auto/20250828/9b486cae32714e9fa25d32710d82c19c/202508289b486cae32714e9fa25d32710d82c19c_202508281018178169rId15image11.png",
+      "source": "新华网"
+    },
+    {
+      "url": "https://www.storm.mg/lifestyle/11066722",
+      "title": "小鵬P7二代在慕尼黑登場！586匹電動轎跑挑戰Tesla，售價僅台幣93 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgE0VUzPP0yEwOQPOZ1L7SzG0Ki1t9owLGjw&s",
+      "image": "https://images.storm.mg/cloud/a1190b936745283a36ee7b228e53a6a32177afa9.jpg?url=s3://new-storm-public-resource/gallery/2081413/moQek7ZhFF041yWRoMzStuiWJ3YzAHu9NXfZv9pv.jpg&g=sm&h=900&resize=fill&w=1600&format=jpg",
+      "source": "風傳媒"
+    },
+    {
+      "url": "https://auto.sina.cn/newcar/2026-03-18/detail-inhrmpqe4644839.d.html",
+      "title": "小鹏P7新增Max与Ultra SE版新增三颜色20.38万元起售-手机新浪汽车",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyjcWH33xDp6_oV3RV-ZfMX0LpKx_cRLFkog&s",
+      "image": "https://n.sinaimg.cn/auto/transform/355/w660h495/20260318/a699-3566af066d396f0d488a8c11090bfc1e.png",
+      "source": "新浪汽车"
+    },
+    {
+      "url": "https://www.grandprix.co.th/xpeng-p7-5/",
+      "title": "Xpeng P7 เพิ่มความสดอัปเกรดเทคโนโลยีพร้อมปรับรุ่นย่อยใหม่",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjL0sTzq4nKWyeehXZSLaOXrwXTVBEWhso2Q&s",
+      "image": "https://www.grandprix.co.th/wp-content/uploads/2026/03/Xpeng_P7_Upgrade_1.jpg",
+      "source": "Grand Prix Online"
+    },
+    {
+      "url": "https://news.mydrivers.com/1/1110/1110204.htm",
+      "title": "剑指特斯拉Model 3！小鹏P7 Max版上市：20.38万起-快科技-科技 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLQEfVoow8H8E0k5dQ_DvHs_i_aQE9AmTbXA&s",
+      "image": "https://img1.mydrivers.com/img/20260319/65953123684e4c86998bc5f14113e04d.png",
+      "source": "快科技"
+    },
+    {
+      "url": "https://www.instagram.com/p/DfV6K0JAoWc/",
+      "title": "XPENG The Next P7 ເຕັກໂນໂລຊີລົດໄຟຟ້າ AI ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVaVdS4lmAd5shom9HHNtB_bqcvrFeGnu-lQ&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=4023377603518943956",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.facebook.com/61556746001180/posts/ບໍ່ວ່າຈະເປັນການເດີນທາງໃນເມືອງ-ຫຼື-ທຣິບທາງໄກthe-next-xpeng-p7-ພ້ອມດູແລທ່ານດ້ວຍຫ້ອ/122341317992224866/",
+      "title": "ບໍ່ວ່າຈະເປັນການເດີນທາງໃນເມືອງ ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRgATzVPtNa6XAR2xK4mdqBJbLMKQE2Wazng&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=122341325282224866",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://m.yoojia.com/article/9389022062034242087",
+      "title": "21.98万起！小鹏新车官宣：3月18日，正式发布- 有驾",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyINrmhFGDQ64IrPp2zS0dLUpTY1k5jpzHGg&s",
+      "image": "https://pic.rmb.bdstatic.com/bjh/260316/dump/f4aba4f24ae179429a4aea7c526c939e.jpeg",
+      "source": "有驾"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=s10Qza9EzKw",
+      "title": "2026 NEW XPENG P7 EV 820km range starting price $35,000 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEUOviOIjhAJjramGW_l31_7QDswVdRHictQ&s",
+      "image": "https://i.ytimg.com/vi/s10Qza9EzKw/maxresdefault.jpg",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://m.leiphone.com/category/transportation/CNj3gT39jUWsDUZb.html",
+      "title": "全新小鹏P7，决定命运的关键7小时| 雷峰网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQy-iZ_j3mvnrIB2tGjsW0tJp2UNAXKswOvlQ&s",
+      "image": "https://static.leiphone.com/uploads/new/article/pic/202511/6923c49cca2cb.jpg",
+      "source": "雷峰网"
+    },
+    {
+      "url": "https://chejiahao.autohome.com.cn/info/26914143",
+      "title": "IRON机器人即将亮相，小鹏科技日不只聊汽车，还有哪些新看点？_ ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4F9QuSARsGKFXCitoTXct-9VA08vN8X1KkQ&s",
+      "image": "https://www2.autoimg.cn/chejiahaodfs/g34/M09/BE/95/400x400_0_f42_autohomecar__ChxpV2r-dnWAdkoyAA7x8xtfFCk716.png",
+      "source": "车家号- 汽车之家"
+    },
+    {
+      "url": "https://www.reuters.com/business/autos-transportation/chinese-ev-maker-xpeng-q4-net-loss-narrows-42-yy-2021-03-08/",
+      "title": "Chinese electric vehicle maker Xpeng's Q4 net loss narrows ...",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvgwOX8VRPAlM-VFJcq7ofLf4MzEyzz4LIsQ&s",
+      "image": "https://www.reuters.com/resizer/v2/YNOQZABCKBO2DCSJOYWQRTG74Q.jpg?auth=e951e075a3296423ba49c54f8a0b68aec80a2a393598f6da8aa5143423539ff6",
+      "source": "Reuters"
+    },
+    {
+      "url": "https://www.sohu.com/a/927700352_430526",
+      "title": "官方指导价21.98-30.18万元全新小鹏P7正式上市_搜狐网",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYX1XRGQpBidBWlC7wyhWSUSpe1OvkoMKmvg&s",
+      "image": "https://q8.itc.cn/q_70/images01/20250825/01b7589cb18b4bc29c7fb4149e4adb29.jpeg",
+      "source": "搜狐"
+    },
+    {
+      "url": "https://news.qq.com/rain/a/20260312A02O2Z00",
+      "title": "小鹏P7 全新车色“星曜红”3 月18 日发布，官图先睹为快",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFXjuU346fe4lRSpEWHo6FMN7k4lV9zaQmHw&s",
+      "image": "https://inews.gtimg.com/om_bt/O5Dv84nKRQ8PjLTOnAEkZIHWB9tRylqH20uA9Lp18ZIcwAA/641",
+      "source": "腾讯新闻"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1gtsr6aEvo",
+      "title": "小鹏Q3财报深度分析】营收242.8亿元创新高，却仍营业亏损7.52亿 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTca_JPSrQaq4QwzPVtnc29ju6yjzjE1Wigsw&s",
+      "image": "https://i1.hdslb.com/bfs/archive/50144b683c43b1453296772789422a342279e9d9.jpg@1280w_720h",
+      "source": "Bilibili"
+    },
+    {
+      "url": "https://developer.unity.cn/projects/5c6b92faedbc2a001f9e6d3e",
+      "title": "Unity推出免费全新标准材质库- 技术专栏- Unity官方开发者社区",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_aYL-ZCpeSorBpQvhtrOqObAD3YZ1qjDX0A&s",
+      "image": "https://u3d-connect-cdn-public-prd.cdn.unity.cn/h1/20190219/p/images/0b9fe24f-aad9-4668-bd14-a6d84ab57912_640.jpeg",
+      "source": "Unity 社区"
+    },
+    {
+      "url": "https://www.audiusa.com/en/models/q5/sq5/2027/overview/",
+      "title": "2027 Audi SQ5 | Luxury Sport SUV | Audi USA",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5vSZZ_0nqfIqI22izlL42OVYM4Vuqo9WrcA&s",
+      "image": "https://nar-dam.audi.com/adobe/assets/urn:aaid:aem:6e485f3c-cb9a-45ca-a816-e01fa1bb5a80/as/1920X1080_P1_MY25---SQ6-e-tron---Front---Profile---Parked---5304.jpg?width=342",
+      "source": "Audi"
+    },
+    {
+      "url": "https://sea.ign.com/delorean-ev/189270/news/delorean-alpha5-ev-prototype-revealed-at-pebble-beach",
+      "title": "DeLorean Alpha5 EV Prototype Revealed at Pebble Beach",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWmHM3yQbW8vYPIRF64UUETCHRlkcsbeZMYA&s",
+      "image": "https://sm.ign.com/ign_ap/gallery/d/delorean-a/delorean-alpha5-ev-prototype-photos_k1jg.jpg",
+      "source": "IGN Southeast Asia"
+    },
+    {
+      "url": "https://www.caranddriver.com/news/a40116931/delorean-evolved-concept/",
+      "title": "DeLorean Alpha5 Previews a New Electric Sports Car",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgIxaiGXHx0-doaOHcGTgWDBBZSdVk9c9aPQ&s",
+      "image": "https://hips.hearstapps.com/hmg-prod/images/delorean-evolved-concept-front-1653579062.jpg?crop=0.567xw:1.00xh;0.308xw,0&resize=1200:*",
+      "source": "Car and Driver"
+    },
+    {
+      "url": "https://www.mazdausa.com/certified-pre-owned",
+      "title": "Mazda Used Cars & Vehicles - Certified Pre-Owned | Mazda USA",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQO_Ft_QgobbJPIq0YK9zHXc32qt4qJnaIaOA&s",
+      "image": "https://www.mazdausa.com/siteassets/images/cpo/mx5-tunnel-mazdacpo.jpg?w=1800",
+      "source": "Mazda USA"
+    },
+    {
+      "url": "https://www.mitsubishicars.com/",
+      "title": "Cars, SUVs, Electric Vehicles & Crossovers | Mitsubishi Motors",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZfiCyv1czOFs_BdsG59jV7F8HGx4Q66pqYg&s",
+      "image": "https://www.mitsubishicars.com/content/dam/mitsubishi-motors-us/images/siteimages/homepage/carrousel/PFA-eclipse-d.jpg",
+      "source": "www.mitsubishicars.com"
+    },
+    {
+      "url": "https://www.kia.com/in/buy/download-brochure.html",
+      "title": "Kia Brochures - Download Now | Sonet | Seltos | EV6 | Carens",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4B9UUsojVMkZxkYw01sT83KAmFqHvJ7F4Zw&s",
+      "image": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/sorento/5gw7d5g1fev1ee018/exterior/ar2/67-d.png",
+      "source": "Kia"
+    },
+    {
+      "url": "https://waymo.com/",
+      "title": "Waymo - Self-Driving Cars - Autonomous Vehicles - Ride-Hail",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRt1BxST2fZGuw1sb3C4qQDYt9Ij1IGtAKxUw&s",
+      "image": "https://lh3.googleusercontent.com/uf0j8WYGh7iNKt7j27GjpLEblPpJa2xob8-zxGgxaKU5HvWfAtggPHXPxTVlBlsRz386_Qbk7DlQuswSA9wR2NVwkcKVMX6Y8Xw=e365-s420",
+      "source": "waymo.com"
+    },
+    {
+      "url": "https://www.lg.com/us/newsroom",
+      "title": "LG U.S. Newsroom",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4q1nA9LptB6wnS-j9cm6VOfy7huFJ60-Xzg&s",
+      "image": "https://media.us.lg.com/transform/2019182c-0124-4921-8ebb-3a8bdd2d78e4/OBS_NEWSROOM_THUMBNAIL_SKS-and-NEDC",
+      "source": "LG Electronics"
+    },
+    {
+      "url": "https://www.miniusa.com/",
+      "title": "MINI USA Official Site | Compact Cars & SUVs",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRP9ZFZido8RuIg1d-3jYtUAac7Ag_RJeTibQ&s",
+      "image": "https://cache.miniusa.com/cosy.arox?pov=walkaround&brand=WBMI&vehicle=27MM&client=NVCO&paint=P0C74&fabric=FTCB2&sa=S01AG,S01CB,S01CR,S01D0,S01K3,S0248,S02TF,S02VB,S02VD,S02XH,S0302,S0322,S0386,S03B5,S0402,S0430,S0431,S044C,S0494,S04VF,S05A4,S05AC,S05AS,S05AT,S05DM,S0645,S0655,S06AC,S06AD,S06AE,S06NX,S06PA,S06WE,S07EA,S07RS,S0823,S0842,S0850,S0853,S08KL,S08R9,S08SM,S08TN,S0925,S0992,S09T3,S0Z0S,S0ZJY,S0ZKO,S0ZNH,CTRLLIGHTSON,CTRLILLUMINATED,CTRLLIGHTMODE1&cut=3&resp=png&BKGND=TRANSPARENT&width=2000&height=1350&align=bottom&quality=90&sharp=100&angle=90",
+      "source": "www.miniusa.com"
+    },
+    {
+      "url": "https://mobilsiden.dk/nyheder/opkoblede-biler/xpeng/foerste-kig-paa-xpeng-p7/",
+      "title": "Første kig på XPENG P7 - Mobilsiden.dk",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtib_-D-y7rWmq5p8WFD708NUO4nw2YWtcDw&s",
+      "image": "https://mobilsiden.s3.eu-central-1.amazonaws.com/wp-content/uploads/2022/04/08130715/IMG_1785-scaled.jpg",
+      "source": "Mobilsiden"
+    },
+    {
+      "url": "https://www.mazda.com.au/",
+      "title": "Mazda Australia | New Cars, Offers, Dealerships - Zoom-Zoom",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUZ8S3CKs54eIXVUB57r3rl7E8V8toG-yhMw&s",
+      "image": "https://www.mazda.com.au/4966d1/globalassets/vehicle-landing-pages/cx-6e/launch-vlp/assets/au41-p00005750_mazda_cx-6e_vlp_hero_1080x1920px_m.jpg",
+      "source": "www.mazda.com.au"
+    },
+    {
+      "url": "https://www.fdot.gov/home",
+      "title": "Home",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQT5NxjIKieePBVK1G__QUtHTVmM5hTlM5qeg&s",
+      "image": "https://fdotwww.blob.core.windows.net/sitefinity/images/default-source/main-page-carousel-images/img_9484.jpg",
+      "source": "www.fdot.gov"
+    },
+    {
+      "url": "https://www.instagram.com/p/DgWfwuyN70p/",
+      "title": "LOOK: This is the Xpeng L05, a compact SUV that's basically ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTi3BjWepKhm-qVEVWITBUxEnaiRH0nBNyBJg&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=4037843165373164670",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.chevrolet.com/",
+      "title": "Chevrolet Cars, Trucks, SUVs, Crossovers and Vans",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkSyTzsEFv6nnRtKXFNQDZSwG_o-tDPVmS5g&s",
+      "image": "https://www.chevrolet.com/content/dam/chevrolet/na/us/english/index/index-sub-content/rotator/01-images/25-ch-perf-stingray-rotator-v02.jpg?imwidth=1920",
+      "source": "www.chevrolet.com"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "search_type": "all",
+    "recorded_at": "2026-12-01T19:43:23",
+    "query_sha256": "544bafbcdd7d204a4becea96e4241fa4ee73c577e05a213eb6dcf6053e9cdc49",
+    "source_path": "D:/ai game creat/ad-sentry/fixtures/eval_blind/clean_real_ads/images/xiaopeng_p7_storefront.jpg",
+    "exact_matches": 0,
+    "visual_matches": 60,
+    "latency_s": 5.944
+  }
+}

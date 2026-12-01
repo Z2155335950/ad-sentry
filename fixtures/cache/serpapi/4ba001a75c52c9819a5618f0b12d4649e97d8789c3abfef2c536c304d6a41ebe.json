@@ -1,0 +1,528 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://www.coloros.com/brand/about/",
+      "title": "ColorOS 品牌- ColorOS 官方网站",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-eimG_G_LXRR7UX7Msmewfqdayc5YhFgFKA&s",
+      "image": "https://www.coloros.com/_ipx/_/images/brand/about/history/history-2026.png",
+      "source": "ColorOS 官网"
+    },
+    {
+      "url": "https://community.oppo.com/thread/2216429482238017541",
+      "title": "ColorOS 17: Silky Smooth. Flow with AI – Features & Rollout",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGrrkgQ6bwIXF8mwUILQNvsrbJcbiJkGE2DQ&s",
+      "image": "https://bbsstatic.oppo.com/upload/image/front/thread/20261010/5152939731925251511/2233148100447305735/2233148100447305735.png",
+      "source": "OPPO Community"
+    },
+    {
+      "url": "https://en.androidayuda.com/news/general/coloros-17-ia-agentica-lasting-fluidity-and-global-deployment/",
+      "title": "ColorOS 17: Agentic AI, lasting fluidity, and global rollout",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToYK04FOPkWndmXfac88z-EliBGmXdCJc_lA&s",
+      "image": "https://androidayuda.com/wp-content/uploads/2026/10/ColorOS-17.png",
+      "source": "AndroidAyuda"
+    },
+    {
+      "url": "https://qianqian.163.com/wallpaper-detail/6aad21ff9c0b1a095a8ddd5c",
+      "title": "313_文字电脑壁纸_4K动态壁纸下载-网易千千壁纸",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTulRfPckuweqNgZ48JUP5rk6qWuFB4fLI8ZA&s",
+      "image": "https://duoduowallpaper.fp.ps.netease.com/file/6aad2239e4fabdad2bb9b734ccoO9TLY07.png",
+      "source": "网易千千壁纸"
+    },
+    {
+      "url": "https://www.androidheadlines.com/2026/10/coloros-17-is-here-early-as-global-launch-is-next-week.html",
+      "title": "ColorOS 17 Is Here Early, as Global Launch Is Next Week",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrWLxjZbQ3NptcjvIDkO7bEQCJJy6jPUyjLg&s",
+      "image": "https://www.androidheadlines.com/wp-content/uploads/2026/10/ColorOS-17-image-834985-1420x799.webp",
+      "source": "Android Headlines"
+    },
+    {
+      "url": "https://androplus.jp/entry/coloros-17-update-schedule/",
+      "title": "ColorOS 17配信スケジュール｜10月29日から順次",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSamei_RGznT1_b-CcGa70pD6VP-8QUOo5Z6g&s",
+      "image": "https://androplus.jp/wp/wp-content/uploads/2026/10/coloros17.jpg",
+      "source": "AndroPlus"
+    },
+    {
+      "url": "https://today.line.me/tw/v3/article/XYp9qyk",
+      "title": "ColorOS 17台灣更新時間公布！這些OPPO手機、平板支援升級| 手機 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFhGuL-xWM8dVRsvwzPCrgpW8GhEeiyYR8Tw&s",
+      "image": "https://today-obs.line-scdn.net/0hQQB6bRLZDn5_TxMbestxKUcZAg9MKRR3XXoUGVtGWRkFY00vQyFdHQocVlJaLR4pXyxHG1tPBEoFfUktRA/w280",
+      "source": "LINE TODAY"
+    },
+    {
+      "url": "https://www.sohu.com/a/1085091833_115831",
+      "title": "ColorOS17正式版升级计划开启超130款机型将获更新_搜狐网",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6boEWaTHUdreil3_8di5GWZHt8grqWXOV5w&s",
+      "image": "https://q2.itc.cn/q_70/images03/20261008/d7800f6e80d14f14b25d96a2c6fb5e03.png",
+      "source": "搜狐"
+    },
+    {
+      "url": "https://www.oppo.com/en/events/find-x10-series-launch/",
+      "title": "OPPO Find X10 Series Global Launch | OPPO Global",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkbToSz2RamqqiPg9m7DLqL0Ts4Sqhe35ZBQ&s",
+      "image": "https://www.oppo.com/content/dam/oppo_com/oppo/event-page-asset/warm-up/find-x10-series-launch/en/v1/assets/images-mo-os-full-1-b3bef9.jpg.webp",
+      "source": "OPPO"
+    },
+    {
+      "url": "https://www.tuttoandroid.net/news/2026/09/17/oppo-coloros-17-ufficiale-novita-dispositivi-compatibili-1172973/",
+      "title": "ColorOS 17 è ufficiale con tantissime novità tra Fluid ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYQF9ffUaQVLuF93daom9ALFBr4HTHASPQ6w&s",
+      "image": "https://img.tuttoandroid.net/wp-content/uploads/2026/09/OPPO-ColorOS-17-Hero.jpg",
+      "source": "TuttoAndroid"
+    },
+    {
+      "url": "https://techguider.in/coloros-17-features-and-design/",
+      "title": "ColorOS 17 Features and Design: What's New, What Looks ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7AgLk4M1ny5z7zv2F-aARv3-qfb331n6wqg&s",
+      "image": "https://techguider.in/wp-content/uploads/2026/10/1000032642.jpg",
+      "source": "TechGuider"
+    },
+    {
+      "url": "https://www.gizbot.com/mobile/news/coloros-17-based-android-17-launch-september-17-alongside-oppo-find-x10-series-128321.html",
+      "title": "ColorOS 17 Based on Android 17 Launching on September 17 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdnkFmXjlya1S_X8nbKTaXStbj9QbwXHdUgw&s",
+      "image": "https://images.gizbot.com/webp/img/2026/09/coloros-17-launch-date-26591788471922.jpg",
+      "source": "Gizbot"
+    },
+    {
+      "url": "https://telecomtalk.info/oppo-launches-android-17-rolls-it-out/1011939/",
+      "title": "OPPO Launches Android 17, Rolls it Out Officially",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDW4Kd49zlCsWdP5TTaQDJaapGbT0EZwcosA&s",
+      "image": "https://telecomtalk.info/wp-content/uploads/2026/09/oppo-launches-android-17-rolls-it-out-1200x900.jpg",
+      "source": "TelecomTalk"
+    },
+    {
+      "url": "https://www.threads.com/@cyberstructor/post/DfEYEGJoPdR/one-plus-starts-rolling-out-color-os-early-based-on-android-one-plus-r-s-pad/",
+      "title": "🚨 OnePlus starts rolling out ColorOS 17 early ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIufONozZqMSmCVH34UL4Ja6_x4GQ43Ehf6Q&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/threads/DfEYEGJoPdR/0/image.jpg",
+      "source": "Threads"
+    },
+    {
+      "url": "https://bbs.oneplus.com/thread/2261340586877386754",
+      "title": "一加社区",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYAK4HaFCCQu6PDF7eKIuRHFzEy9UkaRRrkA&s",
+      "image": "https://bbsstatic.oneplus.com/upload/image/front/thread/20261118/0922758902774467121/2261336167448313860/2261336167448313860.png?x-ocs-process=image/format,webp/resize,w_1080",
+      "source": "一加社区"
+    },
+    {
+      "url": "https://x.com/TECHINFOSOCIALS/status/2125568164310487114",
+      "title": "TECH INFO on X: \"Do you guys think One UI 10 could compete ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ89Fq0AQzgo7SYzPDOAHGy69ufOIZjrl5qGg&s",
+      "image": "https://pbs.twimg.com/media/HX-I-DYbQAEt-_L?format=jpg&name=large",
+      "source": "X"
+    },
+    {
+      "url": "https://www.oppo.com/in/",
+      "title": "OPPO Official Site | OPPO India",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6XWkGLyd3TgGFylmauWnpk9GmkLmFw1EREQ&s",
+      "image": "https://www.oppo.com/content/dam/oppo_com/common/mkt/v2-2/coloros17-en/topbanner/5120-1280-v1.jpg",
+      "source": "OPPO"
+    },
+    {
+      "url": "https://vg24.gr/i-oppo-paroysiazei-pagkosmios-to-coloros-17-omali-empeiria-choris-oria-me-ti-dynami-tis-ai/",
+      "title": "Η OPPO παρουσιάζει παγκοσμίως το ColorOS 17",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGy8CEanydCoFU72aGYeEbCGXzNB2UcWV_zw&s",
+      "image": "https://vg24.gr/wp-content/uploads/2026/10/IMG_2269.jpg",
+      "source": "VG24"
+    },
+    {
+      "url": "https://techpp.app/explained/coloros-17-camera-icons-symbols",
+      "title": "ColorOS 17 Camera UI Explained: Every Camera Icon and Symbol ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLc-SRQNqryKiaJnvm1E2r_B4mhUMk1O5Xgg&s",
+      "image": "https://techpp.app/images/featured/coloros-17-camera-icons-symbols-featured.jpg",
+      "source": "TechPP Insights"
+    },
+    {
+      "url": "https://www.reddit.com/r/OppoFindN6/comments/1xke6v6/updated_singapore_model_to_thailand_color_os17/",
+      "title": "Updated Singapore model to Thailand color os17 : r/OppoFindN6",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQF8Cj2O52Oz9K3DPhVuiOfVAfTC23vsSe0TQ&s",
+      "image": "https://preview.redd.it/updated-singapore-model-to-thailand-color-os17-v0-m0hsf2fmutyh1.jpeg?width=1080&crop=smart&auto=webp&s=df03e6757c0ea2b61f2e800072eb54fb510a5729",
+      "source": "Reddit"
+    },
+    {
+      "url": "https://www.tiktok.com/discover/coloros-17-keyboard-on-android",
+      "title": "Coloros 17 Keyboard on Android | TikTok",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNqOhZTl6fUr80KsfjOirOSZtyKRlYGNsAqw&s",
+      "image": "https://www.tiktok.com/api/img/?itemId=7692353928129727757&location=0&aid=1988",
+      "source": "TikTok"
+    },
+    {
+      "url": "https://www.phonedroid.net/blog/coloros-17-oppo-eligible-devices/",
+      "title": "ColorOS 17 official: rollout schedule and eligible devices",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeISdc0SO4NxgBZc72pk9emEh9diWb8nSLxw&s",
+      "image": "https://www.phonedroid.net/blog/wp-content/uploads/2026/09/coloros-17-infographie-couverture-694x1024.jpg",
+      "source": "PhoneDroid"
+    },
+    {
+      "url": "https://m.sohu.com/a/1085181366_121784105?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+      "title": "ColorOS 17正式版来了，今日开启开推，OPPO、一加、真我全面覆盖 ...",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPL73dS_z4ANLIrkr_vlVwOLc3yxdHXfwRkQ&s",
+      "image": "https://q0.itc.cn/q_70/images03/20261008/38c58586252243108cc6c420786b3d00.jpeg",
+      "source": "搜狐"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=450hg5TXWtQ",
+      "title": "OPPO ColorOS 17 Launch and Developer Conference - YouTube",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsRMhzvsoJoHm5aGtp5r_7GFt-wjaGbvkuEQ&s",
+      "image": "https://i.ytimg.com/vi/450hg5TXWtQ/default.jpg",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://x.com/sondesix/status/2110240958071898413",
+      "title": "Alvin on X: \"OPPO's ColorOS 17 is the smoothest, most ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDdwNowWvMEtH69puYXKy0J2IRgZsP8l55uA&s",
+      "image": "https://pbs.twimg.com/media/HUfsGBebkAAAN3L?format=jpg&name=large",
+      "source": "X"
+    },
+    {
+      "url": "https://basic-tutorials.com/news/coloros-17-unveiled-oppos-new-operating-system-version-with-more-ai-and-speed/",
+      "title": "ColorOS 17 Unveiled: OPPO's New Operating System Version ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXQTuEa_Bcdy59Po-3rlOtMKvwYmgTADAKWA&s",
+      "image": "https://basic-tutorials.de/wp-content/uploads/2026/10/COS17-KV-scaled-1.jpg",
+      "source": "Basic Tutorials"
+    },
+    {
+      "url": "https://www.notebookcheck-cn.com/ColorOS-17-OnePlus.1444573.0.html",
+      "title": "ColorOS 17 现已登陆另外六款OnePlus 手机和平板电脑 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ916n8HGBX9FEncZRQDESPox00xuw_ZJ2-ng&s",
+      "image": "https://www.notebookcheck-cn.com/fileadmin/Notebooks/News/_nc5/OnePlus-ColorOS-17-November-rollout.webp",
+      "source": "Notebookcheck CN"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1AGto6zEaR/",
+      "title": "ColorOS17新增界面渐进式运动效果_哔哩哔哩_bilibili",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcw2kzjfhtra8Tb0Eta_clopRHwXm0MiqiBA&s",
+      "image": "https://i1.hdslb.com/bfs/archive/de5ad0023b577ac451af3dad2c3ebf440d34e94a.jpg@1200w_630h",
+      "source": "Bilibili"
+    },
+    {
+      "url": "https://www.google.com/chromebook/",
+      "title": "Google Chromebooks: Do More Everyday with Google AI",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5f1mKfptbNP9ULPPj6SdbnwVtlPASE2rUxQ&s",
+      "image": "https://lh3.googleusercontent.com/P4iJ6r4Is6rn97D707fMt4c21YlAeuecLZVq4d_abejAiWRXFwYgDcBFMRvrwcZ7TtFHj0YYSCtmmd-93uqrXRxLabUg1-13aRoYeUhQvRlzV2Lhz1c=w768-rwa-e365-v1",
+      "source": "Google"
+    },
+    {
+      "url": "https://nokiapoweruser.com/coloros-17-october-update-xiaobu-memory-notes-ai-features/",
+      "title": "ColorOS 17 October Update: Xiaobu Memory, Notes & New AI ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTC4Yc9qwrCbPQAU3_bv8EBz5RahdRijKi38w&s",
+      "image": "https://i0.wp.com/nokiapoweruser.com/wp-content/uploads/2026/10/coloros-4.jpeg?ssl=1",
+      "source": "NokiaPowerUser"
+    },
+    {
+      "url": "https://www.hpe.com/us/en/products/compute.html",
+      "title": "Compute Solutions | HPE",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoQ-s3zF0dYHWH39t55rMh7Q11Dj65K95aAw&s",
+      "image": "https://www.hpe.com/content/dam/hpe/shared-publishing/images-norend/bkg-wrappers/VisualLanguage-Backgrounds-B-Compute-16-9.jpg",
+      "source": "Hewlett Packard Enterprise (HPE)"
+    },
+    {
+      "url": "https://www.hdblog.it/smartphone/articoli/n670741/coloros-17-ufficiale-novita-oneplus-realme-cosa-cambia/",
+      "title": "Oppo presenta la ColorOS 17: app più rapide e fluidità per ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQs-Lmn6WJ93VqRQYAzvoFo2MskROnQWCTPZQ&s",
+      "image": "https://hd2.tudocdn.net/1371810?w=1920",
+      "source": "HDBlog"
+    },
+    {
+      "url": "https://support.apple.com/watch",
+      "title": "Apple Watch - Official Apple Support",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSXXd6Ezc19AQ2WMhxoQ6pwW8btzdGyCX7YA&s",
+      "image": "https://support.apple.com/content/dam/edam/applecare/images/en_US/psp/psp_heroes/watch-hero.image.large_2x.png",
+      "source": "Apple Support"
+    },
+    {
+      "url": "https://www.fraunhofer.de/en.html",
+      "title": "Fraunhofer-Gesellschaft Home Page",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTLiKj7s9DXMZPY8S0HWJbq1NSxPj7GWslxg&s",
+      "image": "https://www.fraunhofer.de/en/jcr:content/stage/stageParsys/stage_slide_12727480/image.img.jpg/1793778785705/Wissenschaftsjahr-2026-2048x1536.jpg",
+      "source": "Fraunhofer-Gesellschaft"
+    },
+    {
+      "url": "https://www.rockwellautomation.com/en-us.html",
+      "title": "Smart Manufacturing Industrial Automation | Rockwell ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTd0hjiQGGpvF0Nhn49Xw7ThhkfKkRuyJeqLg&s",
+      "image": "https://rockwellautomation.scene7.com/is/image/rockwellautomation/0226_000185_AF2026_WebGraphics_RA_herobanner_FINAL.4800.jpg",
+      "source": "www.rockwellautomation.com"
+    },
+    {
+      "url": "https://www.androidpure.com/oppo-ai-credits-india-price/",
+      "title": "OPPO's Paid AI Credits in India Reportedly Start at Rs 289 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9Bx5PL1UNcbi7rBzKqPKJSvXx0S-oqWUWTg&s",
+      "image": "https://i0.wp.com/www.androidpure.com/wp-content/uploads/2026/11/oppo-coloros-17-ai-credits-key-art.jpg?ssl=1",
+      "source": "AndroidPure"
+    },
+    {
+      "url": "https://www.hpe.com/us/en/products/private-cloud.html",
+      "title": "HPE Private Cloud Solutions | HPE",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToe5h2xvdeJDOsTS3TLeSlHwybRmffpwx8Xw&s",
+      "image": "https://www.hpe.com/content/dam/hpe/shared-publishing/images-norend/bkg-wrappers/Technical-backgrounds-15-1920x1056.jpg",
+      "source": "Hewlett Packard Enterprise (HPE)"
+    },
+    {
+      "url": "https://www.ibm.com/products/cognos-analytics",
+      "title": "IBM Cognos Analytics",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSG_Ngui6C2lCwE8_GxnoZL2fWWyHc76v6PA&s",
+      "image": "https://assets.ibm.com/adobe/assets/urn:aaid:aem:0ab409ef-7a1e-41e5-bc22-8b0f23ded1f6/as/2026 G2 Best Software Awars - Top 50 Analytics Products.png?fmt=png-alpha&smartcrop=1x1&dpr=on,2.625&width=256&height=256",
+      "source": "IBM"
+    },
+    {
+      "url": "https://pocketcasts.com/",
+      "title": "Listen to podcasts with the best free podcasting app - built ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiolFhxfjKnz3yneIu5ACXrwgPbpVdwUsJew&s",
+      "image": "https://static.pocketcasts.com/webplayer/assets/main-hero-small-BPqFi-n3.webp",
+      "source": "pocketcasts.com"
+    },
+    {
+      "url": "https://support.apple.com/en-us/102597",
+      "title": "Use an iPad as a second display for a Mac - Apple Support",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnxPMjKXo5Z_iBta54-_j1teCw7ZHqw6jrtw&s",
+      "image": "https://cdsassets.apple.com/live/7WUAS350/images/macos/sequoia/ipados-18-ipad-pro-11in-home-screen-dock-sidecar-app-icon.png",
+      "source": "Apple Support"
+    },
+    {
+      "url": "https://www.hfcu.org/",
+      "title": "Personal & Business Banking, Home Equity, Car Loans & More ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZ0n0qMcnDLPT-_QiUFhyBGNRUIfz85t2UwA&s",
+      "image": "https://www.hfcu.org/content/images/original/Fraud-Alert.jpg",
+      "source": "www.hfcu.org"
+    },
+    {
+      "url": "https://doh.wa.gov/",
+      "title": "Washington State Department of Health",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDUWU-AiuJSqzj9LvNNm_mADYpJoNlzeYPow&s",
+      "image": "https://doh.wa.gov/sites/default/files/styles/front_slideshow/public/2026-09-images/apple-health-homepage-slider.png?itok=RzmBNr5d&uid=6b0e11ea30e52",
+      "source": "doh.wa.gov"
+    },
+    {
+      "url": "https://www.orrstown.com/",
+      "title": "Personal, Business & Digital Banking | Orrstown Bank",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0IXo1IwsSmwKrjaEF5iwNdoVxkV6WzUQ8qw&s",
+      "image": "https://www.orrstown.com/getContentAsset/b23fe95d-7f6f-4564-9fe2-65512d5b955c/b55bbdea-2334-48e9-b311-630a57c52b90/feature_debit-card.jpg?language=en",
+      "source": "www.orrstown.com"
+    },
+    {
+      "url": "https://zhuanlan.zhihu.com/p/2094487545191178765",
+      "title": "2026年双十一换机，Find X10 E 携ColorOS 17登场- 知乎",
+      "match_type": "similar",
+      "domain_kind": "blog",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQANbCBTy1lmudUZWuCZmOaf7qh6UoJWPIMXw&s",
+      "image": "https://pic3.zhimg.com/v2-ce44a2722ae20f00984980431c553024_1440w.jpg",
+      "source": "知乎专栏"
+    },
+    {
+      "url": "https://www.crestron.com/",
+      "title": "Control Systems for Home Automation, Campus & Building ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrtAnMPNn_QTKcybGS6ddEjOcMnhbQjL_CzQ&s",
+      "image": "https://kenticoprod.azureedge.net/kenticoblob/crestron/media/crestron/generalsiteimages/homepage_not_logged_in/desktop/ccc-2x.png",
+      "source": "www.crestron.com"
+    },
+    {
+      "url": "https://www.kkr.com/",
+      "title": "KKR: A Leading Global Investment Firm | KKR",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEiNuY8vosY-MiUFtqvuUjr2MupyLHImFeZg&s",
+      "image": "https://www.kkr.com/_jcr_content/root/main-par/video_hero_banner/image.coreimg.svg/1787597802204/hero-mobile-390x700.svg",
+      "source": "www.kkr.com"
+    },
+    {
+      "url": "https://timeline.sohu.com/news/1KTYIAjV0j",
+      "title": "OPPO Find X10 体验：想得周到，拍得好看- 搜狐时间线",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzFuent7MXY88oPiFNjZ84_7C2uhG-UQy3JA&s",
+      "image": "https://n1.itc.cn/img7/adapt/wb/sohulife/2026/09/19/178978474699368628_664_2000.GIF",
+      "source": "时间线- 搜狐"
+    },
+    {
+      "url": "https://www.hologic.com/",
+      "title": "Hologic | Women's Health, Diagnostics & Medical Imaging",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQO_3wed3qs7rRzRAYW2pIHv--H_WN6OhYoUw&s",
+      "image": "https://www.hologic.com/sites/default/files/2026-11/RSNA homepage left side V3.jpg",
+      "source": "www.hologic.com"
+    },
+    {
+      "url": "https://www.ibm.com/products/watsonx",
+      "title": "IBM watsonx",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTP7f_JoEucr3PmgXWXHpbAj614gWQ2OOb69A&s",
+      "image": "https://assets.ibm.com/is/image/ibm/leadspace-data-integration?fmt=png-alpha",
+      "source": "IBM"
+    },
+    {
+      "url": "https://datatools.samhsa.gov/",
+      "title": "SAMHSA Data Tools",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsV5XZbaq8w_L0i-HW6VdhBCHUMUN6DaLrFg&s",
+      "image": "https://datatools.samhsa.gov/DataToolsHero.webp",
+      "source": "SAMHSA"
+    },
+    {
+      "url": "https://www.heartland.edu/",
+      "title": "Heartland Community College Home",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0jObq9EB3AfW2tLGO_b31yFZMriWbkDIOzQ&s",
+      "image": "https://www.heartland.edu/_assets/images/hexagon-royal-blue-overlay.webp",
+      "source": "www.heartland.edu"
+    },
+    {
+      "url": "https://healow.com/apps/jsp/webview/index.jsp",
+      "title": "healow - Book An Appointment",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUK91nnESKqm38fD_xu3htpRNCMhmW1E4Klg&s",
+      "image": "https://healow.com/apps/jsp/webview/img/book-an-appointment-landing-vector.png",
+      "source": "Healow"
+    },
+    {
+      "url": "https://www.mealsonwheelsamerica.org/",
+      "title": "Meals on Wheels America: Helping Seniors Nationwide",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwS3Jjx5L2lzNuPu-xh5KmG_0vSuatjPcJKQ&s",
+      "image": "https://www.mealsonwheelsamerica.org/wp-content/themes/meals-on-wheels/_html/source/assets/temp/decor1-img6.svg?size=753x785",
+      "source": "www.mealsonwheelsamerica.org"
+    },
+    {
+      "url": "https://www.epo.org/en",
+      "title": "Homepage | epo.org",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6ay4G7OFUz_UA5LrardCs1NHrLRh05xOIwQ&s",
+      "image": "https://www.epo.org/sites/default/files/styles/original_dimensions/public/2026-04/EPAC_1920x500px.jpg?itok=GUck2DQy",
+      "source": "www.epo.org"
+    },
+    {
+      "url": "https://www.brgeneral.org/",
+      "title": "Baton Rouge General | Healthcare Services in Baton Rouge, LA",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSq-xNsnxu-V5pvvKrobTJ2QNfwfY_TQHk5Ew&s",
+      "image": "https://www.brgeneral.org/sites/default/files/styles/max_325x325/public/2025-01/BRG-herobg-custom-01A.jpg?itok=NKN8nhcJ",
+      "source": "www.brgeneral.org"
+    },
+    {
+      "url": "https://www.techrepublic.com/article/news-oneplus-coloros-17-rollout-schedule/",
+      "title": "OnePlus ColorOS 17 Starts Oct. 29 — Some Phones Won't Get It ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyckpZYS9Sy1cW4SFQR08z0Cgnqq4evEpI_A&s",
+      "image": "https://assets.techrepublic.com/uploads/2026/10/oneplus-coloros-17-official-featured-1280.webp?w=1024",
+      "source": "TechRepublic"
+    },
+    {
+      "url": "https://www.uoc.edu/",
+      "title": "UOC (Universitat Oberta de Catalunya)",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9mgDycHT3NAVFEeBsISk2fwE8XpSJ2Mm_fQ&s",
+      "image": "https://www.uoc.edu/content/dam/portal-institucional/images/baners/baner_102026.png",
+      "source": "www.uoc.edu"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "search_type": "all",
+    "recorded_at": "2026-12-01T19:41:47",
+    "query_sha256": "4ba001a75c52c9819a5618f0b12d4649e97d8789c3abfef2c536c304d6a41ebe",
+    "source_path": "D:/ai game creat/ad-sentry/fixtures/eval_blind/clean_real_ads/images/oneplus_os17_hero.jpg",
+    "exact_matches": 0,
+    "visual_matches": 60,
+    "latency_s": 8.285
+  }
+}

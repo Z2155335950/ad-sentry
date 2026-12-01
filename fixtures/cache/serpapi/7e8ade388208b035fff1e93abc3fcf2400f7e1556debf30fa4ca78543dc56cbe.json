@@ -1,0 +1,501 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://communityin.oppo.com/thread/2045981872655171592",
+      "title": "ColorOS 16 on OPPO Find X9 Pro",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5ze-R7pLQmoikP8ixj_CtTr9Op-guw4ujmw&s",
+      "image": "https://bbs.oppo.com/upload/image/front/thread/20260126/6916981451871027621/2046369170945212419/2046369170945212419.jpg",
+      "source": "OPPO India Community"
+    },
+    {
+      "url": "https://www.coloros.com/brand/about/",
+      "title": "ColorOS 品牌- ColorOS 官方网站",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsmXxBrkVzlblbDT1GPcfZdH_-uDxLar1w-g&s",
+      "image": "https://www.coloros.com/_ipx/_/images/brand/about/history/history-2025.png",
+      "source": "ColorOS 官网"
+    },
+    {
+      "url": "https://www.icloudnews.net/a/112418.html",
+      "title": "灵动交互标杆：ColorOS 16如何重塑安卓最流畅动效-AI云资讯",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwclZ_fmG-6QybXBbV-fPrxtAsCps8bg9HcQ&s",
+      "image": "https://www.icloudnews.net/uploadfile/20260126/202601261231549612.webp",
+      "source": "AI云资讯"
+    },
+    {
+      "url": "https://cj.sina.cn/articles/view/1747383115/6826f34b020038mww",
+      "title": "2026公认高口碑的手机系统Top 6 ColorOS打造流畅天花板_新浪财经",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRd50YvOX_itpqxKNE327n7fMY4vHpb1gcZZg&s",
+      "image": "https://k.sinaimg.cn/n/sinakd20260226s/300/w720h380/20260226/5241-58700821619454042655093155f479ff.jpg/w700d1q75cms.jpg",
+      "source": "新浪财经"
+    },
+    {
+      "url": "https://baike.baidu.com/en/item/ColorOS/948065",
+      "title": "ColorOS（An intelligent terminal operating system deeply ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7l8iykzttvUJnv-RWuv5owycTMT7bna6lZw&s",
+      "image": "https://gbaike-image.cdn.bcebos.com/9345d688d43f8794a4c2a5ed0d4019f41bd5ac6e8ce6/9345d688d43f8794a4c2a5ed0d4019f41bd5ac6e8ce6_url?x-bce-process=image/format,f_auto/resize,m_lfit,h_1024,limit_1",
+      "source": "baike.baidu.com"
+    },
+    {
+      "url": "https://mi.fiime.cn/FiimePlan/477.html",
+      "title": "ColorOS 16 小米13移植ROM下载|代号fuxi 移植ROM-讨论和详情",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuOs6YeShV5BWhXBVMNDsIGCpLcptoYfafoA&s",
+      "image": "https://mi.fiime.cn/static/upload/2025/12/21/202512214737468acce67c8.jpg",
+      "source": "FiimeROM"
+    },
+    {
+      "url": "https://droidsans.com/oppo-confirm-roll-out-schedule-coloros-16-global-version/",
+      "title": "รวมรายชื่อมือถือ OPPO ที่ได้อัปเดต ColorOS 16 เวอร์ชันโกลบอล ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB7iS99scFpqs_isTHT3aSb4udT3l2FGo8gQ&s",
+      "image": "https://images.droidsans.com/wp-content/uploads/2025/10/ColorOS-16-Banner.jpg",
+      "source": "DroidSans"
+    },
+    {
+      "url": "https://www.cashify.in/news/coloros-16-rollout-for-oppo-devices-major-upgrade-awaits",
+      "title": "ColorOS 16 Rollout For OPPO Devices: Major Upgrade Awaits ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjTUK6vQe3J2pHxjsnAsEwF0PlNhi5Kt5Opw&s",
+      "image": "https://s3b.cashify.in/gpro/uploads/2025/11/09095610/1200x-600-4-5.png",
+      "source": "Cashify"
+    },
+    {
+      "url": "https://finance.yahoo.com/news/oppo-coloros-16-set-global-041900034.html",
+      "title": "OPPO ColorOS 16 Set for Global Unveil: A New Era of ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2aOd8zO7_AeOPeeGO52tYVU0hRjnHh09RKQ&s",
+      "image": "https://images.newsfilecorp.com/files/7958/270498_figure1.png",
+      "source": "Yahoo Finance"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=4a-9RnSFsD8",
+      "title": "OPPO ColorOS 16 - All New UI Design Colors + TOP New ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTi73PI0zRCrLPjQcvFm3Ih1SCqQ_jvdh4LFw&s",
+      "image": "https://i.ytimg.com/vi/4a-9RnSFsD8/sddefault.jpg",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://www.instagram.com/p/DRtqv__EY1k/",
+      "title": "Brand Story] ColorOS 16 is here and it's smoother, smarter ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyFIgDRRRRUT6CXYtbzihIu2wg738WIfnQPw&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3777863678906436964",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://natlawreview.com/press-releases/oppo-unveils-coloros-17-globally-silky-smooth-flow-ai",
+      "title": "OPPO Unveils ColorOS 17 Globally: Silky Smooth. Flow with AI ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQadJCCitOKNjMV_fnrph1PE9eqOe6ytB8DOw&s",
+      "image": "https://images.newsfilecorp.com/files/7958/318689_figure5.jpg",
+      "source": "The National Law Review"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=YHb2M07pl5Q",
+      "title": "OPPO ColorOS 16 OFFICIAL - FIRST LOOK Trailer and ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS78bQ1uPYSChxVt4ue_RvboYr4DI1jYcPnJQ&s",
+      "image": "https://i.ytimg.com/vi/YHb2M07pl5Q/hqdefault.jpg",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://baike.baidu.com/item/ColorOS/8919166",
+      "title": "ColorOS（OPPO（含一加、真我）基于Android深度定制的智能终端 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlYZukh0DBV0TuqA8RmHtIfXNDJ5Oth0Kj4Q&s",
+      "image": "https://bkimg.cdn.bcebos.com/pic/9345d688d43f8794a4c2a5ed0d4019f41bd5ac6e8ce6?x-bce-process=image/format,f_auto/resize,m_lfit,limit_1,w_600",
+      "source": "百度百科"
+    },
+    {
+      "url": "https://www.reddit.com/r/Oppo/comments/1nndre7/new_coloros16_official_announcement/",
+      "title": "New ColorOS16 official announcement : r/Oppo",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVZ-JKV1aq6J2kNzURDS6txOSZZ8ZxHuS8ow&s",
+      "image": "https://preview.redd.it/new-coloros16-official-announcement-v0-yv6xuyh6tlvf1.png?width=1876&format=png&auto=webp&s=54e21fffaaa35c0bac7599090e123e803c99d671",
+      "source": "Reddit"
+    },
+    {
+      "url": "https://www.facebook.com/OPPOIndia/posts/ready-for-the-next-evolution-of-coloros-tune-into-the-oppocoloros17-launch-event/1533159418846866/",
+      "title": "OPPO ColorOS 17 Launch Event Oct 13, 2026: Silky Smooth AI ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBIrk8XgFiJmzGvf0MTbbBzyGJt8lx5Gb8Bg&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=978141391216595",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://www.coloros.com/version/coloros16/",
+      "title": "ColorOS 16 超流畅更AI",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnwAO40941Q7KWXoqtl9IxE4JO9sFGmwvA0g&s",
+      "image": "https://coloros-website-cn.allawnfs.com/website-resource-20260421/os1611776774710000/images/module1/mob/mob_page3_img1.webp",
+      "source": "ColorOS 官网"
+    },
+    {
+      "url": "https://soyacincau.com/2025/10/23/oppo-introduces-coloros-16-on-the-find-x9-series-bringing-a-more-fluid-and-intelligent-user-experience/",
+      "title": "OPPO to debut ColorOS 16 on the flagship Find X9 Series",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmt-RLbyBgzYl4w70kQthF_bQaDuunRQBkNQ&s",
+      "image": "https://soyacincau.com/wp-content/uploads/2025/10/251023-oppo-coloros-16-find-x9-6.jpg",
+      "source": "SoyaCincau"
+    },
+    {
+      "url": "https://www.oppo.com/eg-en/coloros16/",
+      "title": "ColorOS 16: Smart & Smooth, AI-Powered Mobile OS | OPPO Egypt",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjXcl_ldZa5GzWyWEWvRRdMm5th8u1VK9RzQ&s",
+      "image": "https://www.oppo.com/content/dam/oppo/event-page-asset/coloros16/mkt/en/v1/assets/images-kv-logo-top-29d16e.png",
+      "source": "OPPO"
+    },
+    {
+      "url": "https://www.facebook.com/OPPONewZealand/videos/oppo-coloros-16-coming-soon/795888660026860/",
+      "title": "Smarter. Smoother. Coming soon. #OPPOColorOS16 | OPPO",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTf9ZIZcsLfwL9DvEJGFwCulEDJPP9DHJs-vQ&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=795888660026860&get_thumbnail=1",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://www.cashify.in/coloros-16-vs-coloros-17-whats-new-whats-better-should-you-upgrade",
+      "title": "ColorOS 16 vs ColorOS 17: What's New, What's Better, And ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSctZK_0ADFc5X9bn_MqxvtD0rZ0XJLBUgXbw&s",
+      "image": "https://s3b.cashify.in/gpro/uploads/2026/06/08143625/coloros-16-vs-coloros-17.jpg",
+      "source": "Cashify"
+    },
+    {
+      "url": "https://www.indiamart.com/proddetail/256-gb-oppo-reno15c-twilight-blue-smart-phone-2859386866512.html",
+      "title": "256 GB Oppo Reno15C Twilight Blue Smart Phone at ₹ 41999 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUxcVYceuwqcP2F3AC4dJB3ZTY-jbhPx64Aw&s",
+      "image": "https://5.imimg.com/data5/SELLER/Default/2026/6/616044570/IF/TW/YJ/266916809/256-gb-oppo-reno15c-twilight-blue-8-256.webp",
+      "source": "IndiaMART"
+    },
+    {
+      "url": "https://www.kitsapsun.com/press-release/story/810869/oppo-unveils-coloros-17-globally-silky-smooth-flow-with-ai/",
+      "title": "OPPO Unveils ColorOS 17 Globally: Silky Smooth. Flow with AI ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkw1aO5lb6YZTh0XBzOYpJV14IexJc_e_cgw&s",
+      "image": "https://images.media-outreach.com/release.php/Thumb/400x0/822740/822740-image-1-png-400x0.png",
+      "source": "Kitsap Sun"
+    },
+    {
+      "url": "https://www.sinchew.com.my/advertorial/20251023/coloros-16-当智能ai遇上极致流畅-oppo-find-x9系列让一切操作变得理",
+      "title": "ColorOS 16: 当智能AI遇上极致流畅OPPO Find X9系列让一切操作变 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQN4gXNrZpXwRbz-xzkKbHrdvPc6x2aGCMzjA&s",
+      "image": "https://cdn.sinchew.com.my/wp-content/uploads/2025/10/img_68f9b612a59a9.png",
+      "source": "星洲日报"
+    },
+    {
+      "url": "https://www.newsfilecorp.com/release/270498/OPPO-ColorOS-16-Set-for-Global-Unveil-A-New-Era-of-Smoothness-Intelligence-and-Seamless-Connectivity",
+      "title": "OPPO ColorOS 16 Set for Global Unveil: A New Era of ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnlwhVF9Zu3jCH4SgM_Vvw-eioC0r9sM94Cg&s",
+      "image": "https://images.newsfilecorp.com/files/7958/270498_figure2_3120_550.jpg",
+      "source": "Newsfile Corp."
+    },
+    {
+      "url": "https://www.oppo.com/uk/coloros16/",
+      "title": "ColorOS 16: Smart & Smooth, AI-Powered Mobile OS | OPPO ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRS13NR9t_HWPoVMXZl71UMOhItt0zFGfhz2Q&s",
+      "image": "https://www.oppo.com/content/dam/oppo/event-page-asset/coloros16/mkt/en/v1/assets/images-ai-mo-title-bg-1-d8719c.jpg.webp",
+      "source": "OPPO"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=gw3H73OzQMQ",
+      "title": "ColorOS 16 Update is HERE: Stunning New UI & BIG Changes ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwLP8nq4hhc3_xLtZNq0APdFTjsk3nBPzXvQ&s",
+      "image": "https://i.ytimg.com/vi/gw3H73OzQMQ/sddefault.jpg",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://cellphones.com.vn/sforum/oppo-coloros-16-co-gi-moi",
+      "title": "ColorOS 16 có gì mới? Tất tần tất các tính năng mới ấn tượng",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoF9uyxKE2qCyd4g2xtPiefpYO7q6xp4VlqQ&s",
+      "image": "https://cdn-media.sforum.vn/storage/app/media/trannghia/Ecovacs/oppo-coloros-16-co-gi-moi-cover.jpg",
+      "source": "CellphoneS"
+    },
+    {
+      "url": "https://www.facebook.com/YugaTech/posts/heres-a-quick-look-into-coloros-16-before-its-global-launch/1239900811516026/",
+      "title": "Here's a quick look into ColorOS 16 before its global launch!",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQG0AX1X656A1Kigj3OyEzk_Dd4dca-4HXVw&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=856007493658062",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/ColorOS",
+      "title": "ColorOS - Wikipedia",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPMgGANP4AoRIB5zxxOBxe2-7NXalXkuq42w&s",
+      "image": "https://upload.wikimedia.org/wikipedia/en/d/d8/ColorOS_15_Homescreen.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
+      "source": "Wikipedia"
+    },
+    {
+      "url": "https://www.eqs-news.com/news/corporate/oppo-unveils-coloros-17-globally-silky-smooth-flow-with-ai/bb37a2c9-3178-4009-84ad-83437345d77d_en",
+      "title": "OPPO Unveils ColorOS 17 Globally: Silky Smooth. Flow with AI ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtwSE3_q3s_cRHuIRSf4FtYOO_2268fQdBfA&s",
+      "image": "https://images.media-outreach.com/Images/Thumb/550x/822754/822754-image-3-jpeg-550x.jpeg",
+      "source": "EQS News"
+    },
+    {
+      "url": "https://www.threads.com/@iabout_tech/post/DbqkoHKF6EJ/apple-will-likely-announce-the-i-phone-pro-i-phone-pro-max-and-i-phone-ultra-on/",
+      "title": "Apple will likely announce the iPhone 18 Pro, iPhone 18 Pro ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReT1Oa_JEIAJUWLR5DZfFKYI0SxcfjKMV1MA&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/threads/Dfpga59jZqx/0/image.jpg",
+      "source": "Threads"
+    },
+    {
+      "url": "https://osxdaily.com/2024/09/26/ios-18-features-to-use/",
+      "title": "iOS 18 Features You Should Use - OS X Daily",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTacqUMzYN3xIUB_bU1tNKvlj3nrgJBb1TaQQ&s",
+      "image": "https://cdn.osxdaily.com/wp-content/uploads/2024/09/ios-18-splash.jpg",
+      "source": "OS X Daily"
+    },
+    {
+      "url": "https://www.macrumors.com/2024/09/15/ios-18-available-tomorrow/",
+      "title": "iOS 18 Available Now With These 8 New Features For Your ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7jQ2lDi1Kw8IvqGq7C6KjiDK7rjWy2EPqjQ&s",
+      "image": "https://images.macrumors.com/t/utrbesk5fyScJ3bEBHooVGxNjbE=/1600x0/article-new/2024/06/Generic-iOS-18-Feature-Real-Mock.jpg",
+      "source": "MacRumors"
+    },
+    {
+      "url": "https://9to5mac.com/2024/04/15/ios-18-ai-features-on-device/",
+      "title": "iOS 18: The latest on Apple's plans for on-device AI - 9to5Mac",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSO6w0LOLmqx6NZqIS7q4Gfprj-4gLSCpwSLw&s",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2024/02/ios-18-siri-ai.jpg?quality=82&strip=all&w=1600",
+      "source": "9to5Mac"
+    },
+    {
+      "url": "https://www.instagram.com/reel/Dfz5dNIoUWz/",
+      "title": "ColorOS 17 is more than just a visual refresh! From smarter ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaELk7JK4zgrNFygw7lI9OSDd-DfjBvT4xvA&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=4030642115863949239",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.shacknews.com/article/130734/ios-16-switch-controller-support-pro-joy-con",
+      "title": "iOS 16 beta testers discover Switch controller support ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLFBjV5sxlPwABp31y3YArmjhzmbGIMe5tBg&s",
+      "image": "https://d1lss44hh2trtw.cloudfront.net/resize?type=webp&url=https://shacknews-www.s3.amazonaws.com/assets/editorial/2022/06/ios-16-beta-testers-discover-switch-controller-support-pro-joycon.jpg&width=986&sign=baYXS5ltaJH8IyfbJ38EGvE8xM6S3P8AkDc53DfrKAo",
+      "source": "Shacknews"
+    },
+    {
+      "url": "https://www.media-outreach.com/news/china/2026/10/13/493488/oppo-unveils-coloros-17-globally-silky-smooth-flow-with-ai/",
+      "title": "OPPO Unveils ColorOS 17 Globally: Silky Smooth. Flow with AI ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSs54INZ8yZeiIt1G2Dc0CGBxIKgfq3V8aFjA&s",
+      "image": "https://images.media-outreach.com/Thumb/800x418/822740/image_1.png",
+      "source": "Media OutReach Newswire"
+    },
+    {
+      "url": "https://medium.com/macoclock/new-and-amazing-features-in-watchos-26-f8228e1319c5",
+      "title": "New and Amazing Features in watchOS 26. | by Saurabh ...",
+      "match_type": "similar",
+      "domain_kind": "blog",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUZhA7kpwzouB1vwCOjx-dWBp2PzRIwbo9Wg&s",
+      "image": "https://miro.medium.com/v2/resize:fit:1200/1*FTQLiGdwQR93gotQqAsplQ.jpeg",
+      "source": "Medium"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=ioslauncher.ilauncher.inoty.icenter.launcherios.iphone.iostheme.icontrol&hl=zh_CN",
+      "title": "启动器操作系统：16 - Google Play 上的应用",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3NcMCGinOsgbgR2pN4KSGS7dYDXkHjHsNYg&s",
+      "image": "https://play-lh.googleusercontent.com/ibqyhSCO2y93IlJ_wOFTSCjC-K-rrvyCmnb_WS9DfvHk-D_LKK6TR6kmgJbxd-AtJvfjrMaKqnN81afP-dZI",
+      "source": "Google Play"
+    },
+    {
+      "url": "https://cleanerone.trendmicro.com/blog/ios-16-release-date-supported-devices-major-features/",
+      "title": "iOS 16: Release Date, Supported Devices & Major Features ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRkrliXTz6oGTw07Agpb8zNt2oopO8fTlb5A&s",
+      "image": "https://cleanerone.trendmicro.com/blog/wp-content/uploads/2022/05/ios-16-mock.jpg",
+      "source": "Cleaner One Pro - Trend Micro"
+    },
+    {
+      "url": "https://fptshop.com.vn/tin-tuc/tin-moi/coloros-16-cap-nhat-moi-204069",
+      "title": "ColorOS 16 cập nhật mới, thêm quét virus, hỗ trợ đa hẹn giờ ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMtnKpjqHF4wBSSLlakrCoM82xMC60B59Y7A&s",
+      "image": "https://cdn2.fptshop.com.vn/unsafe/1920x0/filters:format(webp):quality(75)/coloros_16_cap_nhat_moi_204069_5_ed02c84f9e.jpg",
+      "source": "FPT Shop"
+    },
+    {
+      "url": "https://www.oppo.com/in/product/k14-lite.P.P1110181",
+      "title": "OPPO K14 Lite - OPPO (India)",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRc6wYx9gLy-ceQpoL8sLoWyzSWxGweYcTQmg&s",
+      "image": "https://opsg-img-cdn-gl.heytapimg.com/media/202609/11/eb430346e946b4a9150db59d6d19880b.jpg?x-amz-process=image/format,webp/quality,Q_80",
+      "source": "OPPO"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1CCawzCEHd/?spm_id_from=333.788.recommend_more_video.17",
+      "title": "ColorOS16终于来啦_哔哩哔哩_bilibili",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxhsKxCdxDMNtjKHEUFpCF6TGxjlM3UjLbVg&s",
+      "image": "https://i2.hdslb.com/bfs/archive/1c7f0a3b1e71c28ba8feffead35a972fb7360e3a.jpg@1280w_720h",
+      "source": "Bilibili"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=fp.vivo.x30.pro.phone.best.theme.app.produced.launcher.theme",
+      "title": "Xiaomi 17T Theme - Apps on Google Play",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAERhGcilvgX3z3FXzKmLi0F9u_ZbZQwMz_Q&s",
+      "image": "https://play-lh.googleusercontent.com/Y3YJlNyLcUxQ_MjgWVZePh3_6sR9M5RoVTLpDyHX697S8fwGI4UsFh901FaNhk01w1E026fkl9XHsGd3C9P-=w526-h296-rw",
+      "source": "Google Play"
+    },
+    {
+      "url": "https://www.coloros.com/",
+      "title": "ColorOS 17 超流畅更懂你",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxv3QiEk8PAYZJqO24MlDnkvIYFEpRrzM-SA&s",
+      "image": "https://coloros-website-cn.allawnfs.com/website-resource-20260917/os17/images/v6/module1/mobile/page1_img1.webp",
+      "source": "www.coloros.com"
+    },
+    {
+      "url": "https://www.idownloadblog.com/2023/08/01/ios-16-5-1-unsigned/",
+      "title": "Apple stops signing iOS 16.5.1 in bid to end downgrades from ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0-G2hCpqqfCjYLb3tEDi-sSA83hhMUP8fLA&s",
+      "image": "https://media.idownloadblog.com/wp-content/uploads/2022/09/iOS-16-Downgrade.jpg",
+      "source": "iDownloadBlog"
+    },
+    {
+      "url": "https://www.facebook.com/GizChina/posts/oppo-to-announce-coloros-16-based-on-android-16-in-october/1423259619806424/",
+      "title": "Oppo to Announce ColorOS 16 Based on Android 16 in October",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRG9myliH6GkjANtlMRrNynmlOOiscSHHXtQ&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1327847066033373",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://www.reddit.com/r/Oppo/comments/1wz4m05/coloros_17_just_makes_sense/",
+      "title": "ColorOS 17 just makes sense. 🔥 : r/Oppo",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSy3MCSVp2lLMiSnUVOWNSGSR02Rz_P0x_9Cg&s",
+      "image": "https://external-preview.redd.it/coloros-17-just-makes-sense-v0-d3VmNXFnamsxdnRoMd1BuYfHtIQkGpfHrHXsOV5dw-bgfbBmaaa_UWHmL7cJ.jpeg?format=pjpg&auto=webp&s=b59027529f85169ead705ccb8c15ddff256a3e4c",
+      "source": "Reddit"
+    },
+    {
+      "url": "https://www.engadget.com/apples-ios-18-ipados-18-macos-sequoia-and-watchos-11-public-betas-are-ready-to-download-202921608.html",
+      "title": "Apple's iOS 18, iPadOS 18, macOS Sequoia and watchOS 11 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9OUiWcVAmTMXg60-HOkye5Pl1mlgpHq0jHw&s",
+      "image": "https://www.engadget.com/engadget/apples-ios-18-ipados-18-macos-sequoia-and-watchos-11-public-betas-are-ready-to-download-202921608/1deb2fd0-38a0-11ef-97bb-5211438e769c.jpg",
+      "source": "Engadget"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=lW5L_N9lfeg",
+      "title": "OPPO | ColorOS 17 Global Launch Event - YouTube",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvNzS7CkIZ06N_x3WZqNrQQrYXyZU3-rASKA&s",
+      "image": "https://i.ytimg.com/vi/lW5L_N9lfeg/maxresdefault.jpg",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://wccftech.com/apple-ceo-tim-cook-on-ai-features-and-ios-18-launch/",
+      "title": "Apple Spent A 'Tremendous Amount Of Time And Effort' On AI ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlMJa1rPtNeaO7ZEb7xcefXWbDEstsrq4F3w&s",
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2024/02/iOS-18-scaled-e1706869663744.jpg",
+      "source": "Wccftech"
+    },
+    {
+      "url": "https://www.phonearena.com/news/ios-16-new-features-release-date_id140589",
+      "title": "Apple announces iOS 16: personalized lock screens, live ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYwZ9z6r84O5b2jKTJjr1Ze7iUWNhIBSSWMA&s",
+      "image": "https://m-cdn.phonearena.com/images/article/140589-wide-two_1200/Apple-announces-iOS-16-personalized-lock-screens-live-dictation-more-new-features.jpg",
+      "source": "PhoneArena"
+    },
+    {
+      "url": "https://www.gizchina.com/oppo-phones-2/discover-when-oppos-coloros-16-hits-your-device-globally",
+      "title": "Oppo's ColorOS 16 is Coming! Here's the Full Release Timeline",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPQ6-4kXAO_1yqqkd42xq55rhVGgSul9mqeg&s",
+      "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:900/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/gizchina.com/images/2025-10/coloros-16-ftr-6904f527bfb38.jpg@webp",
+      "source": "Gizchina.com"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "search_type": "all",
+    "recorded_at": "2026-12-01T19:42:12",
+    "query_sha256": "7e8ade388208b035fff1e93abc3fcf2400f7e1556debf30fa4ca78543dc56cbe",
+    "source_path": "D:/ai game creat/ad-sentry/fixtures/eval_blind/clean_real_ads/images/oneplus_os16_hero.jpg",
+    "exact_matches": 0,
+    "visual_matches": 60,
+    "latency_s": 8.053
+  }
+}

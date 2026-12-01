@@ -1,0 +1,483 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://www.gsmarena.com/oneplus_16t_is_already_in_the_works-news-73379.php",
+      "title": "A new compact OnePlus flagship is already in the works ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQw-hDxHokRKBZH2QhYGZK2CQ-ERwLR6hMcxQ&s",
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/06/oneplus-16t-in-the-works/inline/-1200/gsmarena_001.jpg",
+      "source": "GSMArena.com"
+    },
+    {
+      "url": "https://www.oneplus.com/cn",
+      "title": "一加(OnePlus)手机官网- 不将就| 一加Ace 7 系列性能直升，跨代之作",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT204Djs39YlxKAdGYwwwy_n1fJoycn2ZHkSA&s",
+      "image": "https://www.oneplus.com/content/dam/oneplus/2026/cn/home/fairlady/OnePlus15T_Mobile.jpg",
+      "source": "OnePlus"
+    },
+    {
+      "url": "https://tech.sportskeeda.com/mobiles/news-oneplus-ace-7-leak-hints-flagship-killer-185hz-display-200-mp-camera",
+      "title": "OnePlus Ace 7 leak hints at a flagship-killer with a 185Hz ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiLqXh_uEodSHIDocVI7Uc8QNnq6NBFaJ1Yg&s",
+      "image": "https://staticg.sportskeeda.com/editor/2026/09/08557-17885158372310-1920.jpg?w=640",
+      "source": "Sportskeeda Tech"
+    },
+    {
+      "url": "https://www.technice.com.tw/3c/215644/",
+      "title": "續航王換人當？OnePlus 15T輕巧登場實測：電力完勝iPhone 17",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXX8WimCX0ECW6nCJ8qBhpniutj4RUR1VaBQ&s",
+      "image": "https://www.technice.com.tw/wp-content/uploads/2026/05/螢幕擷取畫面-2026-05-04-151923.png",
+      "source": "科技島"
+    },
+    {
+      "url": "https://www.ebay.com/itm/188610839836",
+      "title": "OnePlus N6 5G 128GB Unlocked Fresh Mint Smartphone 8000mAh ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQP20hW5cShHXNENMPcVmapDxpz3_u3t60SaQ&s",
+      "image": "https://i.ebayimg.com/00/s/MTUwMFgxNTAw/z/88AAAeSwG7dqTKmj/$_57.JPG?set_id=880000500F",
+      "source": "eBay"
+    },
+    {
+      "url": "https://andro-news.com/en/oneplus-15t-successor-canceled-why-the-brand-is-pulling-the-plug-on-compact-phones/",
+      "title": "Compare phones online: smartphone specifications – Andro-News",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAkdOUbxemEquq6L267ePPGREcmdyI_ZU0dA&s",
+      "image": "https://andro-news.com/wp-content/uploads/2026/11/oneplus-15t.webp",
+      "source": "Compare phones online: smartphone specifications – Andro-News"
+    },
+    {
+      "url": "https://www.reddit.com/r/oneplus/comments/1rppeqa/a_closer_look_at_the_oneplus_15t_15s_in_all_its/?tl=zh-hans",
+      "title": "仔细看看OnePlus 15T（15s）的所有颜色: r/oneplus",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTs8oEfL8KsiX_JhXlwUft_UfLPhCeaq1Nt7g&s",
+      "image": "https://preview.redd.it/a-closer-look-at-the-oneplus-15t-15s-in-all-its-colours-v0-yy75zkwjv5og1.png?width=1080&crop=smart&auto=webp&s=15a8f73eaa8951ea1e75f8e865fffa366806b4cc",
+      "source": "Reddit"
+    },
+    {
+      "url": "https://mobiili.fi/2026/03/18/oneplus-vahvisti-julkistaa-kompaktin-15t-huippupuhelimen-24-maaliskuuta-kiinassa/",
+      "title": "OnePlus vahvisti: julkistaa kompaktin 15T-huippupuhelimen 24 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuNsKqQDpp2ydGaUeFYn6mUMXxTxTl1YgM8A&s",
+      "image": "https://mobiili.fi/wp-content/uploads/2026/03/oneplus_15t_colors_2.jpg",
+      "source": "Mobiili.fi"
+    },
+    {
+      "url": "https://cn.technave.com/gadget/oneplus-15t马来西亚价格功能与规格参数-45271/",
+      "title": "Oneplus 15t 马来西亚价格，功能与规格参数- TechNave 中文版",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGNcboOfWA7r97CI1CD7xM0EYysvcMeVsNMg&s",
+      "image": "https://technave.com/data/files/article/202603260625393614.jpg",
+      "source": "TechNave 中文版"
+    },
+    {
+      "url": "https://www.facebook.com/Techupdate3/posts/oneplus-16t-63-ultra-high-refresh-rate-flat-screen-snapdragon-8-elite-gen-6-peri/1500575922084806/",
+      "title": "OnePlus 16T ▫️ 6.3\" Ultra High Refresh Rate Flat Screen ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRz0Mn9z2y9CsCxf3vZy270GyRaucKsRO_JLA&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1500575648751500",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://www.oneplus.com/us/oneplus-15r?sku=5011118530",
+      "title": "Get the new OnePlus 15R | OnePlus United States",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQODg10gSDeHDbQIvjIDXHlG09uefrwnqfbLA&s",
+      "image": "https://image01.oneplus.net/media/202512/04/f17284b0388222c9240b760998836f6a.png?x-amz-process=image/format,webp/quality,Q_80",
+      "source": "OnePlus"
+    },
+    {
+      "url": "https://guangtao.taobao.com/product-c9d00980f4f45ead86db003efd9ce1e3d51d4646136ded7d18c1a47997d1fd49.html",
+      "title": "一加15T骁龙8至尊版-一加15T骁龙8至尊版促销价格、一加15T骁龙8 ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvf47WKYpq8TYfACmn6UuX8JWx9Y2A4KLTyQ&s",
+      "image": "https://g-search3.alicdn.com/img/bao/uploaded/i4/i1/687477230/O1CN0152m7LLSkvYH1chua_!!687477230.jpg_360x360q90.jpg_.webp",
+      "source": "淘宝逛一逛"
+    },
+    {
+      "url": "https://post.m.smzdm.com/p/a70nx8ed/",
+      "title": "9天6场开发布会、一加16要等过中秋：对完今晚流出的排期图，等16 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuzPcrZcC4FrIFKSzWKmFgyDfS2OacToVEUA&s",
+      "image": "https://a.zdmimg.com/202609/13/6aa597a99e7b91716.jpg_a320.jpg",
+      "source": "什么值得买"
+    },
+    {
+      "url": "https://www.ebay.com/itm/178290285612",
+      "title": "OnePlus N6 5G Unlocked 128GB 4GB RAM Midnight Green 8000mAh ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDqG6K-GTq3PXZfvjtZAu28kuDaDBNs-RSJA&s",
+      "image": "https://i.ebayimg.com/images/g/QK8AAeSwsUZqTLAA/s-l1200.jpg",
+      "source": "eBay"
+    },
+    {
+      "url": "https://www.digitaltrends.com/phones/oneplus-15t-finally-gets-a-launch-date-bringing-big-things-in-a-small-package/",
+      "title": "OnePlus 15T finally gets a launch date, bringing big things ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvLYvElDoMWluViPPrVP7j7Inl2WdsKbBXTw&s",
+      "image": "https://cdn.dtmg.xyz/uploads/2026/03/OnePlus-15T-Reveal1.jpg",
+      "source": "Digital Trends"
+    },
+    {
+      "url": "https://www.reddit.com/r/Android/comments/1rop5op/oneplus_15ts_design_officially_revealed/?tl=zh-hans",
+      "title": "OnePlus 15T的设计正式公布: r/Android",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ26Sfko3CVmiFwg3blWn_iMglxwlftss44vA&s",
+      "image": "https://external-preview.redd.it/oneplus-15ts-design-officially-revealed-v0-AedlQ_fHGJlBInX_jePcLQeAZET3VnZZjBkr5EJipQ4.png?auto=webp&s=966827482970294b9b7cbfbaed800c13dff538c0",
+      "source": "Reddit"
+    },
+    {
+      "url": "https://www.techradar.com/phones/oneplus-phones/weve-got-our-first-full-and-official-look-at-the-oneplus-15t-and-its-stretching-the-definition-of-small-screen-king",
+      "title": "We've got our first full and official look at the OnePlus ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYfBK-7ln9R5LnhXHn0Ix4jAUtSS8GW4Zx0w&s",
+      "image": "https://cdn.mos.cms.futurecdn.net/hwfppmvs2saT9zvkGTA9Ga.jpg",
+      "source": "TechRadar"
+    },
+    {
+      "url": "https://phandroid.com/2026/06/11/oneplus-has-a-new-budget-phone-series-in-the-works-and-its-called-the-n-series/",
+      "title": "OnePlus Has a New Budget Phone Series in the Works and It's ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAtW8V2icBEgOeexqBbbpdt1JqeYfAHfhsEw&s",
+      "image": "https://phandroid.com/wp-content/uploads/2026/03/oneplus-15t-2-800x400.jpeg",
+      "source": "Phandroid"
+    },
+    {
+      "url": "https://bludiode.com/en/phones-and-smartphones/oneplus-15t-12gb256gb-green-30646/",
+      "title": "OnePlus 15T 12GB/256GB Green – 165Hz, Snapdragon 8 Ultra",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRf9FefnbM-HiFPf0WVbltn4pQgPabmfqnGgQ&s",
+      "image": "https://www.oneplus.com/content/dam/oneplus/2026/product-station/15t/assets/images-color-big-1-pc-1-3347ec.jpg",
+      "source": "Bludiode.com"
+    },
+    {
+      "url": "https://www.gsmarena.com/oneplus_15t_5g-pictures-14385.php",
+      "title": "OnePlus 15T pictures, official photos",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0toYNRfaPqQm_CBOxGeDKTwpgLCeyCZCczA&s",
+      "image": "https://fdn2.gsmarena.com/vv/pics/oneplus/oneplus-15t-2.jpg",
+      "source": "GSMArena.com"
+    },
+    {
+      "url": "https://news.mydrivers.com/1/1110/1110738.htm",
+      "title": "小屏党的梦中情机！一加15T现身产品库：完整参数揭晓-快科技 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMHplIN6OoN1hvtFCHo6KlFNAGtAAbrQ-ixA&s",
+      "image": "https://img1.mydrivers.com/img/20260321/674e100e-f642-4168-815f-85bbe6c4e8ec.jpg",
+      "source": "快科技"
+    },
+    {
+      "url": "https://www.gizmochina.com/2026/03/11/oneplus-16-snapdragon-8-elite-gen-6-pro-200mp-periscope-leak/",
+      "title": "OnePlus 16 tipped to feature Snapdragon 8 Elite Gen 6 Pro ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_2nhxMXCHT3pkVPect8KhqOMq5xel592_xw&s",
+      "image": "https://www.gizmochina.com/wp-content/uploads/2026/03/OnePlus-15T-green.png",
+      "source": "Gizmochina"
+    },
+    {
+      "url": "https://post.smzdm.com/talk/p/ae6m656z/",
+      "title": "一加安卓手机怎么样1. 一加15T 全面分析：小屏旗舰，真的没短板 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1lJ0SU5oTCrXIscpzxJ7yIX3HW9V51kXBAA&s",
+      "image": "https://a.zdmimg.com/202603/14/69b496a2f172d6152.jpg_e1080.jpg",
+      "source": "什么值得买"
+    },
+    {
+      "url": "https://www.oneplus.com/ua/nord-6/specs",
+      "title": "OnePlus Nord 6 Specs",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTm7WZRs5hGhAgY5dXiwMv-9Id-qI9Ur8-mhQ&s",
+      "image": "https://www.oneplus.com/content/dam/oneplus/2026/product-station/oneplus-nord-6/specs/OnePlus_VW_Mint.png",
+      "source": "OnePlus"
+    },
+    {
+      "url": "https://guangtao.taobao.com/product-90cb28046d5bc35acef76bc23bf6ce351cbed97657763f4c2c57a11f64c35693.html",
+      "title": "一加15T旗舰机-一加15T旗舰机促销价格、一加15T旗舰机品牌- 淘宝",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjiETvEb4jWTQs-LDNhW8fRBcduGj9HtDpVw&s",
+      "image": "https://g-search3.alicdn.com/img/bao/uploaded/i4/i4/2221305862192/O1CN01NTuxet1S3zJFuk0BU_!!2221305862192.jpg_360x360q90.jpg_.webp",
+      "source": "淘宝逛一逛"
+    },
+    {
+      "url": "https://www.notebookcheck.net/This-mini-flagship-phone-is-better-than-iPhone-17-and-Galaxy-S26.1283938.0.html",
+      "title": "This mini flagship phone is better than iPhone 17 and Galaxy ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbCVz8ZeI4lttmKrkKSY_QLLQuIWvAQgTcIA&s",
+      "image": "https://www.notebookcheck.net/fileadmin/_processed_/webp/Notebooks/OnePlus/15T/OnePlus_15t_Test-Smartphone_120-q82-w2560-h.webp",
+      "source": "Notebookcheck"
+    },
+    {
+      "url": "https://www.business-standard.com/technology/gadgets/oneplus-15t-qualcomm-snapdragon-8-elite-gen-5-unveiled-china-launch-specs-126032500738_1.html",
+      "title": "OnePlus 15T with Qualcomm Snapdragon 8 Elite Gen 5 unveiled ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTbLCvQKuRGvYZ58vHjniZxO3ECx_FMlIKfw&s",
+      "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-03/25/full/1774434632-2606.png?im=FitAndFill=(382,233)",
+      "source": "Business Standard"
+    },
+    {
+      "url": "https://www.noypigeeks.com/android/oneplus-15t/",
+      "title": "OnePlus 15T: Snapdragon 8 Elite Gen 5 CPU, 7,500mAh battery ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSr1vdK-faj0vRW9_W_uEbtpy6M2S7Lc0vDnA&s",
+      "image": "https://noypigeeks.gumlet.io/wp-content/uploads/2026/03/OnePlus-15T-NoypiGeeks.jpg?compress=true&quality=80&w=376&dpr=2.6",
+      "source": "NoypiGeeks"
+    },
+    {
+      "url": "https://x.com/OnePlus_USA/status/2002469053131337747",
+      "title": "OnePlus_USA on X: \"💚 Mint Breeze | Charcoal Black 🖤 Pick ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9rm21mraJDmzb7T7wt4oalJ9S7clRISRJNQ&s",
+      "image": "https://pbs.twimg.com/media/G8jpmlyW4AABQBo?format=webp&name=large",
+      "source": "X"
+    },
+    {
+      "url": "https://www.facebook.com/groups/1357432617990104/posts/2706442013089151/",
+      "title": "一加15T小屏旗艦本月發表1 ONEPLUS 一加15T性能小屏曝光性能小屏 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfOYQVPRE_laeYGNnqKWqPXBF-YOhKVfy-ww&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=26417927351169955",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=evMBzwL_-vk",
+      "title": "一加15T 小屏大魔王新品发布会- YouTube",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbZa13_g4ZXZupEcFEmkQ0tu58w9jMzr2Zag&s",
+      "image": "https://i.ytimg.com/vi/evMBzwL_-vk/sddefault.jpg",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://timeline.sohu.com/news/rzdfxQXZSG",
+      "title": "2026年三款最值得买的1TB手机，性价比拉满，最低才2209元- 搜狐 ...",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTq1-wz1YGPciRCbN0TVhgRCerau88hDfoibQ&s",
+      "image": "https://n1.itc.cn/img7/adapt/wb/sohulife/2026/08/24/178753409294425865_664_2000.PNG",
+      "source": "时间线- 搜狐"
+    },
+    {
+      "url": "https://www.instagram.com/p/DdlH8f6Gila/",
+      "title": "📱 OnePlus 16 Teased With 1.15mm Bezels & Custom Shortcut ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS206lMfB2DAk9GKJS8d36QHfb5oKyVhS8Ptw&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=4007609271663263349",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.amazon.sa/-/en/ONEPLUS-Nord-128GB-Factory-Unlocked/dp/B0BY3LSV1J",
+      "title": "ONEPLUS Nord N20 SE 128GB | 4GB RAM Factory Unlocked | Dual ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3NOt_J05vAxOMTnq7DsH7uJDZHjyrPbvoJg&s",
+      "image": "https://m.media-amazon.com/images/I/71sYCF6gmEL._AC_UF350,350_QL80_.jpg",
+      "source": "www.amazon.sa"
+    },
+    {
+      "url": "https://technave.com/gadget/OnePlus-15T-Price-in-Malaysia-Spec-45271.html",
+      "title": "OnePlus 15T Price in Malaysia & Spec | TechNave",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToo2UwDaDyXSEwvyoQyr7PclgKZKchFt2kdg&s",
+      "image": "https://technave.com/data/files/article/small_202603260625393614.jpg",
+      "source": "TechNave"
+    },
+    {
+      "url": "https://myworldphone.com/products/op-nrd-ce3lite-5g-8-128-pl",
+      "title": "OnePlus Nord CE 3 Lite 5G 128GB 8GB RAM Dual SIM Unlocked ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTv4Uhsrejr6qLsqtslzPUkVJ1TIDhfiPnv-w&s",
+      "image": "https://myworldphone.com/cdn/shop/files/9043a307-2bd0-4cbe-8d64-4cc69507a4c0.png?v=1788291464",
+      "source": "MyWorldPhone.com"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1uGQBBnExp/",
+      "title": "小白」一加15T测评：旗舰小屏？_哔哩哔哩_bilibili",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSULaWW49Eh6XoC1uWr-X4fkz5dvL07Z_2qEA&s",
+      "image": "https://i1.hdslb.com/bfs/archive/d86b5550c187daf9d67e7b8c57e109b468989131.jpg@384w_216h_1c",
+      "source": "Bilibili"
+    },
+    {
+      "url": "https://store.google.com/category/phones?hl=en-US",
+      "title": "Explore the Google Pixel 11 Phones Family",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTk5Y7t0Hqk9ckO7ufiCJw5Ch858l3jgF5dOg&s",
+      "image": "https://lh3.googleusercontent.com/-hd7ag271kSqQF2WRn3jXV3S2jVt-_nFga3bAqmGPXWbb2l-2R3f36_nO9INClVqmB81BNGVN7XUHaifUFzzUcrpFwha7hTS3U4z=rj-sc0xffffffff",
+      "source": "Google Store"
+    },
+    {
+      "url": "https://bbs.oneplus.com/thread/2255488289765064708",
+      "title": "一加社区",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlkj4B1wdxB372MbjIUSyrrFLFdYJQmJgpmw&s",
+      "image": "https://bbsstatic.oneplus.com/upload/image/app/thread/20261110/1280711545389890041/2255484627802128390/2255484627802128390.jpg?x-ocs-process=image/format,webp/resize,w_1080",
+      "source": "一加社区"
+    },
+    {
+      "url": "https://post.m.smzdm.com/p/a706z70l/",
+      "title": "喜欢小屏手机的看过来",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjANn0pr5WMjC76VI_ldrCcpitD2hVvABKDg&s",
+      "image": "https://a.zdmimg.com/202604/10/69d89189d788b2086.jpg_fo742.jpg",
+      "source": "post.m.smzdm.com"
+    },
+    {
+      "url": "https://support.apple.com/iphone",
+      "title": "iPhone - Official Apple Support",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpMbR3bv6ov-7o4EskxIypGIm-QB8EDeV06Q&s",
+      "image": "https://support.apple.com/content/dam/edam/applecare/images/en_US/psp/psp_heroes/iphone-hero.image.large_2x.png",
+      "source": "Apple Support"
+    },
+    {
+      "url": "https://www.lazada.sg/products/global-romoneplus-15t-smartphoneoneplus-13tsnapdragon-8-elite-gen-5-7500mah-large-battery100w-fast-charge632inch-165hz-amoled-screen-dual-sim-oneplus-phone-i13691413339.html",
+      "title": "Global ROM】OnePlus 15T Smartphone/OnePlus 13T/Snapdragon 8 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQK4ROodKSat3Cia7blYyyShCXuQ4pyj0utdg&s",
+      "image": "https://filebroker-cdn.lazada.sg/kf/S10cafd8743ba48c6b6cbbaa17f3a98a1j.png",
+      "source": "Lazada Singapore"
+    },
+    {
+      "url": "https://www.ubergizmo.com/2026/07/oneplus-16-leaks-reveal-two-day-battery-life-and-185hz-display/",
+      "title": "OnePlus 16 Leaks Reveal Two Day Battery Life And 185Hz ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuwhHK7YlTaF-5RriaRwzwmGo0JllVA_IICA&s",
+      "image": "https://i0.wp.com/cdnbunny.ubergizmo.com/wp-content/uploads/2026/03/OnePlus-15T.jpg",
+      "source": "Ubergizmo"
+    },
+    {
+      "url": "https://www.theverge.com/news/648751/oneplus-small-phone-is-coming-this-month",
+      "title": "OnePlus' “small” phone is coming this month. | The Verge",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRT88gPTPfWfBaBnNklxAS6mKgdb3IfINrY0g&s",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/04/oneplus-13t.jpg?quality=90&strip=all&crop=0,0,100,100&w=2400",
+      "source": "The Verge"
+    },
+    {
+      "url": "https://www.jd.com/hprm/9987bc2a6d7e84f27c84.html",
+      "title": "OnePlus6T手机- 京东",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4mYK4byRM8PzFZzRsIuh7FE7j-SoUT-QJWg&s",
+      "image": "https://img12.360buyimg.com/n1/jfs/t1/582493/23/8727/224305/6afc1c18F2959bbaa/0083320320ebe2cb.png",
+      "source": "www.jd.com"
+    },
+    {
+      "url": "https://www.reddit.com/r/oneplus/comments/1rooykx/oneplus_15t_official_look/?tl=zh-hans",
+      "title": "一加15T官方外观: r/oneplus",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9sUfCv2j-8c8gedIkjwmrR9ZeBSxoHoaf3w&s",
+      "image": "https://i.redd.it/jx2xt29rrxng1.jpeg",
+      "source": "Reddit"
+    },
+    {
+      "url": "https://trulicity.lilly.com/savings-resources",
+      "title": "Trulicity Savings Card, Cost and Resources | Trulicity ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEaYAi7kYzW4lEXh4GVriV2oVAa5rskx6AVg&s",
+      "image": "https://trulicity.lilly.com/assets/images/how-to-use-savings-card.png",
+      "source": "Trulicity - Eli Lilly"
+    },
+    {
+      "url": "https://automobiles.honda.com/cr-v",
+      "title": "2027 Honda CR-V Hybrid - Compact SUV Crossover",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZ9StefuuM_aavxopmjGFNmL8jUnh6AFwTZA&s",
+      "image": "https://automobiles.honda.com/-/media/Honda-Automobiles/Vehicles/2027/CR-V/VLP/Colors-360/G-545M-Ash-Green-Metallic/Small/2027-honda-cr-v-exterior-ash-green-metallic-0001.png?sc_lang=en",
+      "source": "Honda Automobiles"
+    },
+    {
+      "url": "https://www.instagram.com/p/DZ5SRUksS3O/",
+      "title": "OnePlus 16T ▫️ 6.3\" Ultra High Refresh Rate Flat Screen ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvMFvvljU656-ALg1JjLmDPHfJn9t_0N8oMA&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=4023081256187286712",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://support.apple.com/ipad",
+      "title": "iPad - Official Apple Support",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBmEGBNGiCr9YDvMm-SJzu3IJaT-OseCBy0w&s",
+      "image": "https://support.apple.com/content/dam/edam/applecare/images/en_US/psp/psp_heroes/ipad-hero.image.large_2x.png",
+      "source": "Apple Support"
+    },
+    {
+      "url": "https://www.orrstown.com/",
+      "title": "Personal, Business & Digital Banking | Orrstown Bank",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTA4xguQwle5hTL3SPABfg57gnheykr3SRg8w&s",
+      "image": "https://www.orrstown.com/getContentAsset/25e40187-acdf-477e-a6b5-91b9cd2e659b/b55bbdea-2334-48e9-b311-630a57c52b90/feature_social-media.jpg?language=en",
+      "source": "www.orrstown.com"
+    },
+    {
+      "url": "https://www.androidheadlines.com/2026/06/oneplus-is-working-on-a-compact-flagship-for-next-year-here-are-the-first-details.html",
+      "title": "OnePlus Is Working on a Compact Flagship for Next Year ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJatj5S_2beDU3NwkLk6_thtir4lX1h--9iA&s",
+      "image": "https://www.androidheadlines.com/wp-content/uploads/2026/03/OnePlus-15T-official-image-11111-scaled.jpg",
+      "source": "Android Headlines"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "search_type": "all",
+    "recorded_at": "2026-12-01T19:42:30",
+    "query_sha256": "49349ad7632426f11408fbfcbed7c2ee83d425069f36921501f26f3bb1a46850",
+    "source_path": "D:/ai game creat/ad-sentry/fixtures/eval_blind/clean_real_ads/images/oneplus_15t_colors.jpg",
+    "exact_matches": 0,
+    "visual_matches": 60,
+    "latency_s": 6.054
+  }
+}

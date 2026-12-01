@@ -180,7 +180,7 @@ def verify(
         )
         if (
             signal["confidence"] >= 0.7
-            and signal.get("level") == "P2"
+            and signal.get("level") in {"P2", "P3"}
             and fuse.has_anchor_evidence(signal.get("evidence", []))
         ):
             signal["level"] = "P1"

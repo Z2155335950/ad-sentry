@@ -1,0 +1,528 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://www.elektrischeauto.be/fr/nouvelles/article/xpeng-amene-la-spectaculaire-nouvelle-p7-en-europe",
+      "title": "XPENG amène la spectaculaire nouvelle P7 en Europe ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3XG_hnE04CFJKYTgKeQ6rCFDfgKuFDaP7CA&s",
+      "image": "https://www.elektrischeauto.be/media/cache/resolve/photoswipe_max_size/src/Frontend/Files/MediaLibrary/07/xpeng-new-p7-europe-1.jpg",
+      "source": "www.elektrischeauto.be"
+    },
+    {
+      "url": "https://www.xiaopeng.com/",
+      "title": "小鹏汽车丨未来出行探索者",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzwjjVf4k5aRGhJbtySOi8RbmEypQ1DkK11w&s",
+      "image": "https://xps01.xiaopeng.com/cms/material/pic/2026/11-25/pic_20261125093657_13574.jpg",
+      "source": "www.xiaopeng.com"
+    },
+    {
+      "url": "https://post.m.smzdm.com/p/aqrk3krx/",
+      "title": "小鹏让机器人主持了车展，但下单前你得先查这三件事_新能源车_ ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSgVbtroZLAMn43KeQmEgyQPS_NIfF4Rm9vA&s",
+      "image": "https://a.zdmimg.com/202611/27/6b0904b5507106267.png_e600.jpg",
+      "source": "什么值得买"
+    },
+    {
+      "url": "https://bbs.xiaopeng.com/article/3991985?tidType=1",
+      "title": "小鹏P7全新配色正式上市，售价20.38 万元起| 小鹏汽车在线社区",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuAOCcTgT3RpbgpnmoExdsmeoHxnPdMzC2Jg&s",
+      "image": "https://s.xiaopeng.com/bbs/uploaded/v2/orig/20261127/media_20261127145857653_4649_file_w_1903@h_1523.jpg",
+      "source": "小鹏汽车在线社区"
+    },
+    {
+      "url": "https://www.sohu.com/a/764832108_100171664",
+      "title": "百公里最快加速达3秒级！领克首款电动车正式命名领克ZERO_搜狐网",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQs6P89wlD77a3T5Y6XkwwbSUAuOdN-YG9z3w&s",
+      "image": "https://q7.itc.cn/q_70/images03/20240317/c590fba0af464943b2ed335cbbd9d9fc.jpeg",
+      "source": "搜狐"
+    },
+    {
+      "url": "https://post.m.smzdm.com/p/aomqnr27/",
+      "title": "小鹏P7新上一款\"暮金灰\"：和现款微星灰差在哪，实车要等明天_新 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiuzswJEa87pJDt__x5FihvH-Kux8e54NGyw&s",
+      "image": "https://a.zdmimg.com/202611/24/6b05618ad953c5754.jpg_a320.jpg",
+      "source": "什么值得买"
+    },
+    {
+      "url": "https://xiaofei.tom.com/202508/1908012239.html",
+      "title": "全新小鹏P7将8月6日开启预售_TOM消费",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSs9Qz4vN2rGeKdWP55TmJ7pW30nMXjuErJrA&s",
+      "image": "https://imgs.tom.com/auto/202508/1908012239/CONTENTbb2de8e02a147d27.jpg",
+      "source": "TOM消费"
+    },
+    {
+      "url": "https://www.xiaopeng.com/appointment.html?fromto=GWDHSJ",
+      "title": "小鹏汽车预约咨询、体验丨小鹏汽车",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQfatsPP-iWGqm_b-2JjXNFequiNFTHd-APg&s",
+      "image": "https://xps01.xiaopeng.com/cms/material/pic/2026/11-25/pic_20261125103014_90364.jpg",
+      "source": "小鹏"
+    },
+    {
+      "url": "https://avatregypt.com/avatr-12/",
+      "title": "AVATR 12 - AVATR Egypt",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUk9vZmtFwpZD29Tl6A_zMrIxVxs0V8aGYvg&s",
+      "image": "https://avatregypt.com/img/avatr-12/exterior/1.png",
+      "source": "AVATR Egypt"
+    },
+    {
+      "url": "https://www.instagram.com/p/DbyBP6cAEvh/",
+      "title": "China's Xpeng To Launch In USA? [7-24-26 ] Xpeng is one of ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlYybE5tHlJqr0tcDTJka3UyCyrrqkV1O7pg&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3953784553964864105",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://cnevpost.com/2024/03/30/avatr-launches-updated-avatr-12/",
+      "title": "Changan's EV arm Avatr launches updated Avatr 12 electric ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROODaO9V-Fr4asU6TwuLsAXWP7iIwIIiBEig&s",
+      "image": "https://cnevpost.com/wp-content/uploads/2024/03/2024033012180690.jpg",
+      "source": "CnEVPost"
+    },
+    {
+      "url": "https://www.cieauto.com/products/2024-avatr-12-650-three-lidar-4wd-gt-edition",
+      "title": "2024 AVATR 12 650 GT Edition | 4WD | Three-Lidar Electric ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSswa6fyVnfB2g5nDepicVh-JUT2-E30drzsg&s",
+      "image": "http://img.staticdj.com/886b8d431c19af9d6ad126069e6d0285.png",
+      "source": "CIEAUTO"
+    },
+    {
+      "url": "https://cnevpost.com/2025/08/14/xpengs-new-p7-scissor-doors/",
+      "title": "Xpeng's new P7 will still feature its signature scissor ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpzB0ZxKQlJHoL2brcc6tohmAqd_56WsyCMA&s",
+      "image": "https://cnevpost.com/wp-content/uploads/2025/08/2025081406502549.jpg",
+      "source": "CnEVPost"
+    },
+    {
+      "url": "https://www.evearly.news/en/xpengs-next-gen-p7-electric-sedan-makes-european-premiere/",
+      "title": "Xpeng's next-gen P7 electric sedan makes European premiere ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0CPkC2-70sw4s0tihw6-MAnVgEyu6YBGlzg&s",
+      "image": "https://www.evearly.news/en/wp-content/uploads/sites/7/2025/09/xpengs-next-gen-p7-electric-sedan-makes-european-premiere.jpg",
+      "source": "evearly.news"
+    },
+    {
+      "url": "https://evcentral.com.au/xpeng-unveils-its-latest-ev-2026-xpeng-p7-is-an-ai-powered-porsche-taycan-fighter/",
+      "title": "XPeng unveils its latest EV! 2026 XPeng P7 is an AI-powered ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTx5_BT_dY-DxGwlP-c_70Nbec9MIVf6iXkhw&s",
+      "image": "https://evcentral.com.au/wp-content/uploads/2025/05/006erGLUgy1i1fxr67ivbj33341xg7wp-1024x582.webp",
+      "source": "EV Central"
+    },
+    {
+      "url": "https://dd-tuning.com/oglyad-xpeng-p7-drugogo-pokolinnya-2025-roku.html",
+      "title": "2025 Xpeng P7 Second Generation Review 🚗 – Tips and Answers ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThINM0M8HAanZVZI77xDUmrBPyOXkDUvSW3Q&s",
+      "image": "https://dd-tuning.com/assets/galleries/169582/1000/8961161547853.jpg",
+      "source": "DD Tuning"
+    },
+    {
+      "url": "https://xpeng.guru/lineup/xpeng-p7n/",
+      "title": "XPENG New P7 (E29) | Denmark 2027 and China Specs",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSx08QtYPTPiP4qAMOnRGlbTlRWtxxulIIrkw&s",
+      "image": "https://xpeng.guru/wp-content/uploads/news-164-2.jpg",
+      "source": "XPENG Guru"
+    },
+    {
+      "url": "https://interestingengineering.com/photo-story/xpeng-unveils-new-p7-ev",
+      "title": "Chinese Tesla' unveils EV sports sedan with bullet-like styling",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDixN4y12Og9A20-KxUpykpNWDyTyD-F5c7Q&s",
+      "image": "https://cms.interestingengineering.com/wp-content/uploads/2025/05/IE-Photo-44-1.jpg",
+      "source": "Interesting Engineering"
+    },
+    {
+      "url": "https://insideevs.com/news/708465/chrysler-halcyon-concept/",
+      "title": "The Chrysler Halcyon Concept Is A Sleek Cruiser With ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQikDg9zDT8U4CNOerJ9nh1eOlI0AcpoCv-Zw&s",
+      "image": "https://cdn.motor1.com/images/mgl/40N2OM/s3/chrysler-halcyon-top.jpg",
+      "source": "InsideEVs"
+    },
+    {
+      "url": "https://chinasyp.en.made-in-china.com/product/ZQHrnubPvzph/China-Changan-Huawei-Avatr-12-Electric-Cars-700km-Endurance-94kw-Battery-Wholesale.html",
+      "title": "Changan Huawei Avatr 12 Electric Cars 700km Endurance 94kw ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVvMjJoMHcgC5tjVGN3Ts-8bte3vTTRCclxA&s",
+      "image": "https://image.made-in-china.com/2f0j00auvbpFzgOKzr/Changan-Huawei-Avatr-12-Electric-Cars-700km-Endurance-94kw-Battery-Wholesale.webp",
+      "source": "Sichuan Zhongzhi Shenghe Performance Co., Ltd."
+    },
+    {
+      "url": "https://avatregypt.com/",
+      "title": "Home - AVATR Egypt",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWcBq3KbXibeiQPrzJjPoiKqD5J3xjtjYu5Q&s",
+      "image": "https://avatregypt.com/img/global/landing-hero-bg1-2-scaled.jpg",
+      "source": "avatregypt.com"
+    },
+    {
+      "url": "https://www.carsguide.com.au/car-news/up-to-820km-of-range-2026-xpeng-p7-debuts-in-china-as-the-brands-rival-to-the-tesla-model",
+      "title": "Up to 820km of range! 2026 XPeng P7 debuts in China as the ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFq1Fb5jE8eBZI9Mxbi6QYbkLYwRLxIfU9Uw&s",
+      "image": "https://images.carsguide.com.au/image/upload/c_fit,h_810,w_1215,f_auto,t_cg_base/v1/editorial/xpeng-p7-my26-reveal-1001x565-(3).jpg",
+      "source": "CarsGuide"
+    },
+    {
+      "url": "https://www.instagram.com/p/DNCdMRYygAW/",
+      "title": "Second-Gen Xpeng P7 Bows In – EV Saloon with Up to 586 HP ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvoTLil2_SKbyyvu0qaoaqRmIB0LpcyeLPUA&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3693643006277585918",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.topgear.com/car-news/electric/new-entry-level-porsche-taycan-rear-wheel-drive-costs-ps70k",
+      "title": "The new entry-level Porsche Taycan is rear-wheel drive, costs ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRM5V5GaJR4vHFLAnSPNMdNMFYJ1qNVwBocBA&s",
+      "image": "https://www.topgear.com/sites/default/files/images/news-article/2021/01/af6aa194e5664edff64d2a058659b936/img_22.jpeg?w=1280&h=720",
+      "source": "Top Gear"
+    },
+    {
+      "url": "https://autos.yahoo.com/ev-and-future-tech/articles/bentleys-first-ev-finally-name-122916607.html",
+      "title": "Bentley's First EV Finally Has A Name: Torcal",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTvN-XfDy-O3Jt2-Mfy2uKSIljkqlcp_F_6Q&s",
+      "image": "https://s.yimg.com/lo/mysterio/api/1094edcd9bcbfd15d7c39cf9c4b6bd9bb0e6010472bfbf39b331d4f85c7c3f84/lightyear_networkapi/resizefill_w1200;quality_80;format_webp/https://media.zenfs.com/en/motor1_com_articles_813/691d22637e2710ae0f792e45bc08e1a1",
+      "source": "Yahoo Autos"
+    },
+    {
+      "url": "https://carbuzz.com/xpeng-p7-redesign-ev-sedan-global-expansion/",
+      "title": "Xpeng P7 Looks Like A 4-Door Supercar",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtxU66ivJuoWT97_D5F3fisWknwIjvD-MeQw&s",
+      "image": "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/05/xpeng-p7-redesign-passenger-side-profile-cropped.jpg?w=1600&h=900&fit=crop",
+      "source": "CarBuzz"
+    },
+    {
+      "url": "https://lum-auto.com/products/2024-nio-et5ttouring-mid-size-luxury-electric-wagon",
+      "title": "2024 NIO ET5T(Touring) Mid-Size Luxury Electric Wagon",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLIx1pBeU8gSwwg-3bNwNZwkiHpcNQLlhlxQ&s",
+      "image": "https://lum-auto.com/cdn/shop/files/1700600805896-exteriorColors.colors.3.image.desktop-C465AE16028F6B50.jpg?v=1749808807&width=2560",
+      "source": "LUM Auto"
+    },
+    {
+      "url": "https://www.carsguide.com.au/car-news/mg-heads-upmarket-new-im5-sedan-and-im6-suv-arriving-in-australia-in-2025-to-take-on-tesla",
+      "title": "MG heads upmarket! New IM5 sedan and IM6 SUV arriving in ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvezllkJwYeVMLj3cbB61Lq1ZbL-IoW2f0tg&s",
+      "image": "https://images.carsguide.com.au/image/upload/c_fit,h_810,w_1215,f_auto,t_cg_base/v1/editorial/2025-IM5-Sedan-1001x565-(1).jpg",
+      "source": "CarsGuide"
+    },
+    {
+      "url": "https://www.motor1.com/news/765165/bentley-exp-15-concept/",
+      "title": "This Is What the Future of Bentley Will Look Like",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRR2Jd8EMlqBonTln9kdyzkWgSXuZHImLQJPQ&s",
+      "image": "https://cdn.motor1.com/images/mgl/VzvqWy/s1/3---exp-15-in-design-studio.jpg",
+      "source": "Motor1.com"
+    },
+    {
+      "url": "https://www.ifanr.com/1577450",
+      "title": "领克07 EM-P 亮相！对于价格战，领克给出了他们的答案| 爱范儿",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHyUePksVJoNUiKGTBmitBwjQpnBFuuECzLg&s",
+      "image": "https://s3.ifanr.com/wp-content/uploads/2024/03/ae.jpg!720",
+      "source": "爱范儿"
+    },
+    {
+      "url": "https://www.forbes.com/sites/samabuelsamid/2024/02/13/chrysler-aims-to-return-to-halcyon-days-with-new-ev-sedan-concept/",
+      "title": "Chrysler Aims To Return To Halcyon Days With New EV Sedan ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJegi_IDL5GHZ19-9FwgkloaE7BO5-Gv7w8w&s",
+      "image": "https://imageio.forbes.com/specials-images/imageserve/65cac4b9c5625c96547af215/CN024-027CH/0x0.jpg?height=406&width=480&fit=bounds",
+      "source": "Forbes"
+    },
+    {
+      "url": "https://www.autocango.com/carspecs-detail/Avatr-12-NYW7G4",
+      "title": "2025 Avatr 12 1.5T 156HP L4 REEV 39.05KWH 245km MSRP 299900 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlIxaN-PNm5yBucrK_1oHVI2EEEmkgFcwTcA&s",
+      "image": "https://m.tichetech.com/spec/ef6a3d8b3b8fd066dfa61321c4af7a7aff9cdfa4859270861074944426244146.webp/d?imageMogr2/thumbnail/x900/quality/80/format/webp/strip|imageSlim",
+      "source": "AutoCango"
+    },
+    {
+      "url": "https://www.caricos.com/cars/x/xiaomi/2027_xiaomi_su7/",
+      "title": "Xiaomi SU7 | 2027MY",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQUh8GwhDxLxRFr2V7eNlHOUP-jGBCvmwX5w&s",
+      "image": "https://images.caricos.com/x/xiaomi/2027_xiaomi_su7/images/2560x1440/2027_xiaomi_su7_8_2560x1440.jpg",
+      "source": "Caricos.com"
+    },
+    {
+      "url": "https://post.m.smzdm.com/p/a03vk059/",
+      "title": "双Orin车主狂喜，8155车主没等到：小鹏这轮OTA记住了谁",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlwxeODiYtlP0SAk2OjKCqoHTMddSu-Jkltg&s",
+      "image": "https://a.zdmimg.com/202611/26/6b075d8d6eee2241.png_e600.jpg",
+      "source": "post.m.smzdm.com"
+    },
+    {
+      "url": "https://topelectricsuv.com/news/tesla/tesla-cybercab-up-close/",
+      "title": "Tesla Cybercab up close at Auto Zurich as U.S. buyers get ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdZfpkCTtqORSgAjgK2Do9_L2qB1sJl0s0Rg&s",
+      "image": "https://topelectricsuv.com/wp-content/uploads/2026/11/Tesla-Cybercab-Robotaxi-front.jpg",
+      "source": "TopElectricSUV"
+    },
+    {
+      "url": "https://iot-automotive.news/future-unlocked-introducing-automobili-pininfarina-pura-vision/",
+      "title": "FUTURE UNLOCKED: INTRODUCING AUTOMOBILI PININFARINA PURA VISION",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGSslc-OE0yatr3umeWq20R9sJP7TMUMT0Kg&s",
+      "image": "https://iot-automotive.news/wp-content/uploads/2023/08/PURA-Vision_5_Small.jpg",
+      "source": "IoT Automotive News"
+    },
+    {
+      "url": "https://www.carscoops.com/2025/05/xpengs-updated-p7-ev-gets-lamborghini-doors/",
+      "title": "Xpeng's New Sports Sedan Unlocks Its Lamborghini Secret ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWxYlRGgu6TNuwPNbeBwzVb1GZbJnstFTirg&s",
+      "image": "https://www.carscoops.com/wp-content/uploads/2025/05/Xpeng-P7-Sedan-EV-0006.jpg",
+      "source": "CarScoops"
+    },
+    {
+      "url": "https://fromfolio.com/companies/69/avatr",
+      "title": "Avatr — Design Team, Studios and Jobs | FromFolio",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuybj29mdJBTHPZQO1yA7Nrp85De_MIaJjHQ&s",
+      "image": "https://fromfolio.fra1.digitaloceanspaces.com/static/companies/cover/dbe5d4b5-c2fa-40a3-8b61-7a825a7c5395.jpg",
+      "source": "FromFolio"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=d-9Ce8DcElU",
+      "title": "The Next P7 Starry Purple - YouTube",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgm6m0O5TGPWJ-uqRpB84kjZ9VpaW-l8-x9Q&s",
+      "image": "https://i.ytimg.com/vi/d-9Ce8DcElU/maxresdefault.jpg",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://www.cardesignnews.com/cars/ancient-chinese-philosophy-inspires-dongfengs-new-electric-coupe/468345",
+      "title": "Ancient Chinese philosophy inspires Dongfeng's new electric ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyWywEIW2qJGNuI5DaJ9rg5WDyUnmKav3ioA&s",
+      "image": "https://image.cardesignnews.com/?imageId=468459&width=1200",
+      "source": "Car Design News"
+    },
+    {
+      "url": "https://www.theautopian.com/how-porsche-could-build-the-affordable-sports-sedan-that-the-vw-group-desperately-needs/",
+      "title": "How Porsche Could Build The 'Affordable' Sports Sedan That ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZ2sESW_eta3C9khJY_d2_SB1S3BDFVedDKQ&s",
+      "image": "https://images-stag.jazelc.com/uploads/theautopian-m2en/Tenrife-7_24-1-scaled.jpg",
+      "source": "The Autopian"
+    },
+    {
+      "url": "https://thedriven.io/2025/08/06/xpeng-releases-new-details-of-its-upcoming-sleek-large-electric-sedan/",
+      "title": "Xpeng releases new details of its upcoming sleek large ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTms1WCGROgsdhh88AiJtsTA7e9RmobKbC6yQ&s",
+      "image": "https://thedriven.io/wp-content/uploads/2025/08/Xpeng-P7-Rear-Side-Silver.jpg",
+      "source": "The Driven"
+    },
+    {
+      "url": "https://vegnews.com/mercedes-benz-vegann-eqxx",
+      "title": "Why Mercedes-Benz's New Concept EV Is Made with Cactus ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLluZWiLmXh_dCZ9Wx1xp89XpLaoxUt5ldUA&s",
+      "image": "https://vegnews.com/media/W1siZiIsIjI3MjYzL1ZlZ05ld3MuTWVyY2VkZXNCZW56RVFYWC0xLmpwZyJdLFsicCIsImNyb3BfcmVzaXplZCIsIjE4NDl4MTg0OSs0NjgrMCIsIjk0Nng5NDZeIl0sWyJwIiwiZW5jb2RlIiwianBnIiwiIl0sWyJwIiwib3B0aW1pemUiXV0/VegNews.MercedesBenzEQXX-1.jpg?sha=84f7d81198ed184b",
+      "source": "VegNews.com"
+    },
+    {
+      "url": "https://www.carnews.com/newcars/news/391906",
+      "title": "四驅、純電新入列全新第八代Lexus ES全球首發亮相| 新聞快訊 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAEZIc4EhEzWw8PuSVYSX5tti2JXyED1H_lg&s",
+      "image": "https://www.carnews.com/wp-content/uploads/2025/05/1主圖_Lexus-ES_2025.05.jpg",
+      "source": "車訊網"
+    },
+    {
+      "url": "https://www.hyundaimotorgroup.com/en/story/CONT0000000000155708",
+      "title": "How About This Car? Value for Money or Full Option ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThHwTAFk5krlqi8Tc_OtDPXCp-RPtIXQXJMw&s",
+      "image": "https://www.hyundaimotorgroup.com/image/upload/asset_library/MDA00000000000050847/30710735e0e24ab5b7a65497c08f604d.jpg",
+      "source": "Hyundai Motor Group"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1JuydzSEPa/?spm_id_from=333.788.recommend_more_video.2",
+      "title": "小鹏P7全新配色晨曦粉| 暮金灰_哔哩哔哩_bilibili",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRU4jLi-iEHxE8ILx31ti6rIPRkviGVlIA3Yg&s",
+      "image": "https://i0.hdslb.com/bfs/archive/d75b7dd05165b0bf185789e988636e3a696beaca.jpg@1280w_720h",
+      "source": "Bilibili"
+    },
+    {
+      "url": "https://www.bitauto.com/is/news/100193102304.html",
+      "title": "Here are the mainstream liftback sedans you love, and the ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHkFJGddnps9UY97P8h_DmjjE_yxmiLEcBcQ&s",
+      "image": "https://global-img.bitauto.com/usercenter/yhzx/20240821/100/w1200_yichecar_424370010048462.jpeg.webp",
+      "source": "BitAuto"
+    },
+    {
+      "url": "https://www.motortrend.com/reviews/mercedes-benz-vision-eqxx-electric-car-first-ride-review",
+      "title": "Mercedes-Benz Vision EQXX First Ride Review: Riding in ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbA1pdNzuVg4hMtDsxw8NAXWhDkcbgz1eH_Q&s",
+      "image": "https://hips.hearstapps.com/mtg-prod/659fa297e584180008a959c7/mercedes-benz-vision-eqxx-73.png?w=768&width=768&q=75&format=webp",
+      "source": "MotorTrend"
+    },
+    {
+      "url": "https://www.marketwatch.com/story/the-2023-porsche-taycan-an-electrifying-drive-in-more-ways-than-one-32d090af",
+      "title": "The 2023 Porsche Taycan: an electrifying drive in more ways ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrJjptDnzJDW7OqCT4bk0LD2ZC7tVUQzGhdw&s",
+      "image": "https://images.mktw.net/im-745826?width=1260&height=709",
+      "source": "MarketWatch"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DZD17eOj-K6/",
+      "title": "Un auto que transforma cada kilómetro en una experiencia ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQN_sXUFbJCTsJAowy5yIhcTp3cvxVpL9SjeQ&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3910206084858503866",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://cnevpost.com/tag/avatr-11/",
+      "title": "Avatr 11: Luxury SUV News, Specs & Updates",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQC5Z7BLuE5JdJ-USZjwdrl4HnXHRYOfmy3gQ&s",
+      "image": "https://cnevpost.com/wp-content/uploads/2025/04/2025042709031694.jpg",
+      "source": "CnEVPost"
+    },
+    {
+      "url": "https://www.theverge.com/2022/1/3/22855555/mercedes-benz-vision-eqxx-ev-range-ces-2022",
+      "title": "Mercedes-Benz unveils sporty, ultra-long-range Vision EQXX ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlQhONJzBzUK9Ot_bQSen4f0qM0opxDW7-PA&s",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23141760/2021_12_07_Image_22C0001_150.jpg?quality=90&strip=all&crop=21.870590606733,0,56.258818786535,100&w=2400",
+      "source": "The Verge"
+    },
+    {
+      "url": "https://www.evspecifications.com/en/news/54278ca",
+      "title": "Karma Automotive debuted its first all-electric sedan - the ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKBBHOk6PICTID9Kl_N27EVTL_cvg_FyXeCQ&s",
+      "image": "https://www.evspecifications.com/images/news/54278ca/additional_1.jpg",
+      "source": "EVSpecifications"
+    },
+    {
+      "url": "https://www.axios.com/2022/01/04/mercedes-long-range-ev-concept",
+      "title": "Mercedes unveils buzzy long-range electric sedan",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR37psldn-8EkxZS9d0otcb5Fkp26KEbKOw8g&s",
+      "image": "https://images.axios.com/0w3EFqqzIQ6puxBiGP3FN3h3h-Y=/2022/01/04/1641303186753.jpg",
+      "source": "Axios"
+    },
+    {
+      "url": "https://www.autofutures.tv/topics/the-future-alpha-bets-of-new-magical-delorean-cars--ceo-joost-de-vries/s/0d3912d5-0426-4a98-b4fa-e84f6a47fb4b",
+      "title": "The Future Alpha-bets of New Magical DeLorean Cars: CEO ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzG6LV3hwluUiFLD2y1qRvRwMJcgzK0uhEWw&s",
+      "image": "https://preview.thenewsmarket.com/Previews/ATFR/StillAssets/640x480/620588.jpg",
+      "source": "Auto Futures"
+    },
+    {
+      "url": "https://www.edmunds.com/car-news/mercedes-benz-vision-eqxx-more-than-the-typical-concept-car.html",
+      "title": "Mercedes-Benz Vision EQXX: More Than the Typical Concept Car ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsiABwDb_MrxisdZ-lK4hLLR3CZr2JYqkjjg&s",
+      "image": "https://media.ed.edmunds-media.com/mercedes-benz/ns/mercedes-benz_ns_415221_1600.jpg",
+      "source": "Edmunds"
+    },
+    {
+      "url": "https://www.t3.com/auto/electric-vehicles/look-out-porsche-the-polestar-5-revealed-as-gorgeous-electric-grand-tourer",
+      "title": "Look out, Porsche! The Polestar 5 is a gorgeous electric ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTikCx9PaWFv7VZlsK86uf1vvNIwJaO3APDKw&s",
+      "image": "https://cdn.mos.cms.futurecdn.net/v2/t:0,l:240,cw:1440,ch:1080,q:80,w:1440/CoPU7eajDXTLYYiNGiXbJj.jpg",
+      "source": "T3"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "search_type": "all",
+    "recorded_at": "2026-12-01T19:42:44",
+    "query_sha256": "39df82e09f42ca93b2356acc2336cf9e94bd200e848acb3757ab916c300acae5",
+    "source_path": "D:/ai game creat/ad-sentry/fixtures/eval_blind/clean_real_ads/images/xiaopeng_p7_hero.jpg",
+    "exact_matches": 0,
+    "visual_matches": 59,
+    "latency_s": 12.43
+  }
+}

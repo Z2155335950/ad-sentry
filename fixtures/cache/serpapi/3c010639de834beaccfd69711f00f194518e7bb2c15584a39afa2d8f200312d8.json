@@ -1,0 +1,519 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://www.oneplus.com/cn",
+      "title": "一加(OnePlus)手机官网- 不将就| 一加Ace 7 系列性能直升，跨代之作",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSum8YBQFenLOVXwENFbC762bN5V8xd63CMaw&s",
+      "image": "https://www.oneplus.com/content/dam/oneplus/2026/cn/oneplus-ace-7-series/topbanner/mob-v4.jpg",
+      "source": "OnePlus"
+    },
+    {
+      "url": "https://www.sohu.com/a/1091363901_120803351",
+      "title": "10月最后一款新机官宣：10月29日，正式发布_搜狐网",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdUzNChZJAaxPBKRJfyIgRJxR4dLtKw96apA&s",
+      "image": "https://q2.itc.cn/images01/20261023/bccbcf4ec395447aa03b2678bf0413a1.jpeg",
+      "source": "搜狐"
+    },
+    {
+      "url": "https://www.mobiledokan.co/oneplus-ace-7-series-launching-on-october-29-official-images-revealed-colors-and-design/",
+      "title": "OnePlus Ace 7 series launching on October 29, official ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEEfT88mr1sEH1hBFrWH6_V8KiQvwcI2rNUw&s",
+      "image": "https://www.mobiledokan.co/wp-content/uploads/2026/10/OnePlus-Ace-7-series-launching-this-month-first-look-and-key-specs-emerge-online-1024x576.webp",
+      "source": "MobileDokan"
+    },
+    {
+      "url": "https://cj.sina.cn/articles/view/1747383115/6826f34b02003lz4w",
+      "title": "一加Ace 7系列图赏：风头正劲破长空，淬火之志越山海_新浪财经",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRd7YsY5VHcC80va4PKsRcANeEK3CP75t231Q&s",
+      "image": "https://k.sinaimg.cn/n/sinakd20261023s/75/w500h375/20261023/bf72-cac38725d637c153fa67ab68d336dae7.jpg/w700d1q75cms.jpg",
+      "source": "新浪财经"
+    },
+    {
+      "url": "https://www.notebookcheck.net/OnePlus-demonstrates-Ace-7-Pro-s-200-MP-camera-with-sample-photos.1434336.0.html",
+      "title": "OnePlus demonstrates Ace 7 Pro's 200 MP camera with sample ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKhAb1F-Ov8HHGpLPeZzmGmjNkzHgCXsXszw&s",
+      "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/OnePlus_Ace_7_Pro.jpg",
+      "source": "Notebookcheck"
+    },
+    {
+      "url": "https://post.m.smzdm.com/p871/",
+      "title": "什么值得买_社区频道_第871页| 笔记_购物攻略_消费主张分享",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCcUWHVxIt7MdcucNSjuR0meAjWii9hBb8oQ&s",
+      "image": "https://a.zdmimg.com/202610/23/6adb49f873ce54915.jpg_a200.jpg",
+      "source": "购物攻略- 什么值得买"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1wHns6ZEBQ/",
+      "title": "一加Ace 7 系列携全新「破风」「淬火」配色正式登场！_哔哩哔哩_ ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRY54n3a3Pa2wOVZPDVikuA0SAx-D8gNXydcA&s",
+      "image": "https://i0.hdslb.com/bfs/archive/42df39abe855a4ac98907c6b7e37e56e2471652c.jpg@1200w_630h",
+      "source": "Bilibili"
+    },
+    {
+      "url": "https://www.instagram.com/p/DfHG-q1AT1n/",
+      "title": "OnePlus Ace 7 Pro × 內置散熱風扇中國登場！今晚7 點揭曉售價 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmxfuo8wo6pSEbT8uYZJJebSXjT3f1zxd_Ew&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=4014251836392627396",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.reddit.com/r/oneplus/comments/1xii4ww/oneplus_ace_7_series_has_launched_in_china_specs/",
+      "title": "OnePlus Ace 7 Series Has Launched in China: Specs, Colours ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQ0srk7ea_V4rnl5ZpiVXodt5k1beD15wZFA&s",
+      "image": "https://i.redd.it/jmxqu9ax8eyh1.png",
+      "source": "Reddit"
+    },
+    {
+      "url": "https://tamil.gizbot.com/mobile/oneplus-ace-7-pro-images-and-specifications-leaked-online-check-details-here-073921.html",
+      "title": "இதுதான் புதிய ஒன்பிளஸ் 5ஜி போன் ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5cEUwrXigGtEAKaq8CipICKzFlzxnXz7Tcw&s",
+      "image": "https://images.gizbot.com/ta/img/2026/10/oneplus-ace-7-pro1-88091792321970.jpg",
+      "source": "Gizbot Tamil"
+    },
+    {
+      "url": "https://voi.id/zh/teknologi/598851/oneplus-ace-7-pro-bakal-punya-kamera-200-mp-dan-baterai-9-000-mah",
+      "title": "OnePlus Ace 7 Pro将拥有200 MP相机和9,000 mAh电池",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3THa2W89THxxKcwmWZAqiJe3iEzrI21xAJQ&s",
+      "image": "https://imgsrv2.voi.id/uFU5ZCHTCEXro8ByKrjhxH5S_ePufHQLe4mivxNdjg4/auto/400/688/sm/1/bG9jYWw6Ly8vcHVibGlzaGVycy81OTg4NTEvMjAyNjEwMTcxODU4LW1haW4uY3JvcHBlZF8xNzkyMjM4MzM0LmpwZw.jpg",
+      "source": "VOI"
+    },
+    {
+      "url": "https://world.taobao.com/lang/en-us/item/VDVrQmg1ZkpIRzF0TDYxQTVQelNhdz09.htm",
+      "title": "world.taobao.com: 【手机政府补贴】OPPO 一加Turbo 6 电竞三芯 ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7HZZ-uIQgoyHAfaBP9kruHR8rNeHL9sOOkw&s",
+      "image": "https://img.alicdn.com/imgextra/i3/2256022143/O1CN01CCQrkSrmVeB145UK_!!2256022143.png",
+      "source": "Taobao"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=0uecEnL_-SQ",
+      "title": "iQOO15T新品发布会- YouTube",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSKvcchKGoI3_jlqihJ-nOr6Udy40OF2STXg&s",
+      "image": "https://i.ytimg.com/vi/y68CqElCLo8/sddefault.jpg",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://post.m.smzdm.com/p/ak8lqpqk/",
+      "title": "K100、Neo12、Ace7接连定档：三天三台，各押一个方向",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1z8_p-4l8j4SXlmoJaAlf4-cOrnpn1ugHmw&s",
+      "image": "https://a.zdmimg.com/202610/23/6ada3ff08a0942639.png_fo742.jpg",
+      "source": "post.m.smzdm.com"
+    },
+    {
+      "url": "http://www.zhlcj.com.cn/srpt/2026/171394.html",
+      "title": "屏幕影像大升级！一加Ace 7系列搭载旗舰东方屏及2亿像素主摄_中 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHEyhpAjuAIMPzmipyOYESDVoh54a4vqRe6Q&s",
+      "image": "https://mjpicpri.oss-cn-hangzhou.aliyuncs.com/Uploadfiles/20261026/6392860672675737045076772.png",
+      "source": "中联财经网"
+    },
+    {
+      "url": "https://www.oppo.com/cn/smartphones/series-k/k15-pro-plus/",
+      "title": "OPPO K15 Pro+ 超感玩家驭风登场| OPPO 官方网站",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrmYdZ89y8AoUuNj4EVef1isq3W805Y9TEmg&s",
+      "image": "https://www.oppo.com/content/dam/oppo_com/oppo/product-asset-library/series-k/k15-pro-series-cn/k15-pro-plus/v1/assets/images-kv-mo-bg-h-1-0cca44.jpg.webp",
+      "source": "OPPO"
+    },
+    {
+      "url": "https://feng.ifeng.com/c/8xipUrBmHmP",
+      "title": "一加Ace 7系列发布：全系标配双路冰河风冷，Pro版国补后3149元起 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7q_BNl10zqjYDfrHsUT-RL8Ac8xDrDRn2Iw&s",
+      "image": "https://x0.ifengimg.com/res/2026/2BB8E6A8FC0C5CC517D17595A187CD48016BA9F7_size44_w700_h466.jpg",
+      "source": "凤凰网"
+    },
+    {
+      "url": "https://www.sohu.com/a/1090993499_114760",
+      "title": "一加Ace 7/Pro手机官宣10月29日发布：定位“性能直升”的双旗舰_搜狐网",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTs2VQ0XcqdoXyFUrxVqMCfP2nIMIe-EaGFtA&s",
+      "image": "https://q0.itc.cn/q_70/images03/20261022/73573c821fe44300b3125c0ddbf96670.jpeg",
+      "source": "搜狐"
+    },
+    {
+      "url": "https://cj.sina.cn/articles/view/5928354032/1615b80f000101bdly",
+      "title": "首发价相差900元，一文看懂iQOO Neo10系列标准版和Pro版该咋选_ ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQD6bGCY96QBY9jmF5b_l6BQ_GW58n5SLAwYQ&s",
+      "image": "https://k.sinaimg.cn/n/sinakd20120/215/w640h375/20241202/5ba7-ab767a3d39354f74357ef808872502b7.jpg/w700d1q75cms.jpg",
+      "source": "新浪财经"
+    },
+    {
+      "url": "https://news.mydrivers.com/1/1161/1161857.htm",
+      "title": "小米18 Pro系列打游戏、用AI 到底好不好用-快科技-科技改变生活",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQETWDIP10I8f6Gupas4wYSga_fSyqgyZ5kg&s",
+      "image": "https://img1.mydrivers.com/img/20261030/d84c3f23-197c-41b3-b654-46b5e19ef01c.png",
+      "source": "快科技"
+    },
+    {
+      "url": "https://www.honor.com/cn/m/product/10086335655033.html",
+      "title": "荣耀400】价格_参数_图片_怎么样",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMsxLAJCx76ahAkPYfH1K89PQ9s57z5Jn1jg&s",
+      "image": "https://hshop.honorfile.com/pimages/detailImg/2025/05/28//680081B0AE73653B8BE0DBE39AD78AFAA3C603DC2657B68D.jpg",
+      "source": "HONOR"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1Fx411Z7Pt/",
+      "title": "玩转摄影，快来领取这份#一加7 Pro#趣味拍照指南_哔哩哔哩_bilibili",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvkFuD6YrKjdGYGsX1rGLcnQ5p1r3iVXokyg&s",
+      "image": "https://i2.hdslb.com/bfs/archive/31b23431147a37c341c98c6c8764c1b898592ed5.jpg@384w_216h_1c",
+      "source": "Bilibili"
+    },
+    {
+      "url": "https://today.line.me/tw/v3/article/2DVwo56",
+      "title": "realme GT 8 Pro旗艦手機11/20印度發表！規格特色持續公布| 手機 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6EPCuQ0C4z6M68aekB_SddiU4f0del-8iCA&s",
+      "image": "https://today-obs.line-scdn.net/0hMjlwkS4-EkVRDg0sPM9tEmlYHjRiaAhMczwNKnNdHiV1IgETb2tBJndaHGl0OlcUcThVJCAGTSIoaVcQaw/w280",
+      "source": "LINE TODAY"
+    },
+    {
+      "url": "https://detail.zol.com.cn/cell_phone/index2181151.shtml",
+      "title": "iQOO Neo12】报价_参数_图片_iQOO Neo12手机报价-ZOL中关村在线",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmxwqz0ldEyTtlZsrxiKm7Bq_XxwwTyh2Vgw&s",
+      "image": "https://cgs-fd.zol-img.com.cn/t_s1120x600c5/g8/M00/02/06/ChMkLWri4uCIZRwjAARbLEK2TTEAAKI2gBpj1oABFtE229.jpg.webp",
+      "source": "ZOL报价- 中关村在线"
+    },
+    {
+      "url": "https://www.leikeji.com/article/80586",
+      "title": "荣耀700系列大剧透：骁龙「双8」旗舰芯，背屏体验大超预期- 雷科技",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRiiK9EJYgDIWcc5e18x53WgfE3sHR65ODsg&s",
+      "image": "https://img.leikeji.com/resource/img/e482e74b8c0a4f10ba2fe67a9fad230c.webp",
+      "source": "雷科技"
+    },
+    {
+      "url": "https://droidsans.com/oneplus-ace-7-series-launch-in-china/",
+      "title": "เปิดตัว OnePlus Ace 7 และ OnePlus Ace 7 Pro กล้อง 200MP ชิป ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSv2mO8F3cZOubmpXooH88oQHgr02FA_d1-dQ&s",
+      "image": "https://images.droidsans.com/wp-content/uploads/2026/11/OnePlus-Ace-7-Series-scaled.jpg",
+      "source": "DroidSans"
+    },
+    {
+      "url": "https://today.line.me/tw/v3/article/OpyqNBB",
+      "title": "OPPO Reno15系列國際版台灣首發上市！價格、購機優惠與規格一次 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3MtWRb2QBytB87C1uBpuB95bhKUwwx6Ha9A&s",
+      "image": "https://today-obs.line-scdn.net/0hpE9aa6kDL2oEGDBZNrNQPTxOIxs3fjVjJn1mDXRPJlwhNGw0On98CSVNcEYhKmtvJH9mWyBPdVh7fT0-MA/w580",
+      "source": "LINE TODAY"
+    },
+    {
+      "url": "https://www.pingwest.com/w/318890",
+      "title": "新一代冰穹风冷散热系统携手旗舰双芯iQOO Neo12正式发布-品玩",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQq3gkX47ar9bwWk4YvxVQUQRY1wqQcrX1ItQ&s",
+      "image": "https://cdn.pingwest.com/portal/2026/10/28/portal/2026/10/28/_4M5mBPfJpE1y9F81w_j1J4jEd4Gw9Q1.png?x-oss-process=style/article-body",
+      "source": "品玩"
+    },
+    {
+      "url": "https://m.igao7.com/news/202610/nd1ZDXV80SjX8VUs.html",
+      "title": "国补3149元，荣耀WIN 2/RT 2/WIN平板发布：双风扇、12070mAh电池 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT64Q8pduCsEC5Bj8af35g3Usdu4JUed3IhcQ&s",
+      "image": "https://static.leiphone.com/uploads/new/article/pic/202610/6ad8816250e61.png?imageMogr2/thumbnail/1920x>/format/jpg/quality/90",
+      "source": "爱搞机"
+    },
+    {
+      "url": "https://www.zaeke.com/Details/21074",
+      "title": "潮趣影像轻旗舰”荣耀700系列发布：全系大换代首销国补价2899元起",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFdB0XsPKC1n0l5z1wK0cMnoWpGKnxba1Fcw&s",
+      "image": "http://pic.zaeke.com/tinymce/video/ea571676ce9b75b0730a5d56350ae93e6b040df6a975d.jpeg",
+      "source": "ZAEKE | 知客"
+    },
+    {
+      "url": "https://news.17173.com/content/10222026/100343273.shtml",
+      "title": "一加Ace 7/Pro 手机官宣10 月29 日发布：定位“性能直升”的双旗舰",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5z-fIM9CXwJxT5Fh1N3wio8hFLyd2rWRY6g&s",
+      "image": "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/xmxdJEbufqvtejE.jpg",
+      "source": "新闻- 17173"
+    },
+    {
+      "url": "https://bbs.nga.cn/read.php?tid=47809720",
+      "title": "性能直升，跨代之作，一加Ace 7 系列国补到手价2761.65元起NGA ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-KABhAOWUL_Pg6Lfl629eIPB4cJl10tLbmA&s",
+      "image": "https://img.nga.cn/attachments/mon_202610/29/c4Q94-ba7xZpT3cSz8-ni.jpg",
+      "source": "N G A"
+    },
+    {
+      "url": "http://m.dixintong.com/shop/show.aspx?pid=20143&c=202",
+      "title": "荣耀200 Pro 旗舰级青海湖电池绿洲护眼屏5000万雅顾光影主摄拍照 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSQeOJ4adJ8VFtxDZ33nR7BNgFMd2074LTuA&s",
+      "image": "http://img.dixintong.com/InUpImg/ProImg/2024-05-31/240531165128546729.jpg",
+      "source": "迪信通商城"
+    },
+    {
+      "url": "http://m.intozgc.com/diy/160/160249649.html",
+      "title": "一加16 外观首曝，「星际探索美学」设计打造顶级旗舰质感_走进中关村",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRT8GsXXOsQurv6C404KFnND0JGDJTYwSXAvg&s",
+      "image": "https://mjpicpri.oss-cn-hangzhou.aliyuncs.com/Uploadfiles/20260921/6392558143779312217236938.png",
+      "source": "m.intozgc.com"
+    },
+    {
+      "url": "https://www.androidpolice.com/honor-robot-phone-hands-on/",
+      "title": "I used the Honor Robot Phone. It proves that daring phone ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdrRKTXgK357YXwegpbnlgn2okiyyPsXsf1A&s",
+      "image": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/08/honor-robot-phone-camera-folded.JPG?q=49&fit=crop&w=825&dpr=2",
+      "source": "Android Police"
+    },
+    {
+      "url": "https://m.36kr.com/p/3123120383891462",
+      "title": "现在的旗舰机，其实已经不配被叫“旗舰”了-36氪",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgIs9CLI6dOfvxUa0lua_mSJ__emdy32XenA&s",
+      "image": "https://img.36krcdn.com/hsossms/20250115/v2_7c09ba69aa664fd4b034d6a463173194@5091053_oswg40753oswg1080oswg811_img_000?x-oss-process=image/format,jpg/interlace,1",
+      "source": "36氪"
+    },
+    {
+      "url": "https://www.samsung.com/ca/smartphones/all-smartphones/",
+      "title": "Samsung Phones | Shop All Galaxy Phones | Samsung Canada",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7WaeyDJeIRA3jj3mXawElE1BM4iakp136Ww&s",
+      "image": "https://images.samsung.com/is/image/samsung/p6pim/ca/f2607/gallery/ca-galaxy-z-fold8-f971-599199-sm-f971wzgexac-thumb-553736686",
+      "source": "Samsung"
+    },
+    {
+      "url": "https://www.google.com/chromebook/",
+      "title": "Google Chromebooks: Do More Everyday with Google AI",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVX0VOLlsnKPKPeMk4G5tUAn2ecavvRgm35w&s",
+      "image": "https://lh3.googleusercontent.com/E1EPX3vM4uCQVYgE1Z858h67zWC9Osin_F3b6W5PxvjXCwj5Vomf2tXcre6X9eDdoCO961AwE8QQUCHPW5iBOUoO0KToPeJr6mKVi1-IEFokY9uHjw=w768-rwa-e365-v1",
+      "source": "Google"
+    },
+    {
+      "url": "https://www.xbox.com/en-US/promotions/sales/sales-and-specials",
+      "title": "XBOX Sales and Specials | XBOX",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeR6rbFDH24Bvl8cjjxgN9AhWVwsSuFXyapQ&s",
+      "image": "https://store-images.s-microsoft.com/image/apps.60342.13547047233571036.013c5ec3-a5d7-4e8a-83e7-470299116376.2346f664-c01a-4b06-a92c-4819a43e8f75?q=90&w=553&h=818",
+      "source": "XBOX"
+    },
+    {
+      "url": "https://www.huashangtop.com/topi/1/452261.html",
+      "title": "华商头条",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbRLc5g7d0OJbmoXB94S2gYYKxmGMztMPUsg&s",
+      "image": "https://img5.myhsw.cn/2026-11-24/8V9w4cZDAdSum7zg.jpg",
+      "source": "华商头条"
+    },
+    {
+      "url": "https://www.lexusofsilverspring.com/",
+      "title": "Lexus Dealership In Silver Spring, MD",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNxi7unP_HpowOmWkUyrnmEjEJ51qpsvl4Pw&s",
+      "image": "https://images.app.ridemotive.com/kzlj9prxtzaoptbz0mk8bf902z3j",
+      "source": "www.lexusofsilverspring.com"
+    },
+    {
+      "url": "https://www.dyson.com/en",
+      "title": "Dyson US | Hair care, vacuums, air treatment & more",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlzuUc5GbRjlYyqhU1TdcUQQhWXUSwUsqH2Q&s",
+      "image": "https://dyson-h.assetsadobe2.com/is/image/content/dam/dyson/products/cross-category/peak-2026/cyber-monday/Web_Signposting-P2-Halfwidth_PEAK_CM_FC.jpg?cropPathE=mobile&fit=stretch,1&fmt=webp&wid=640",
+      "source": "www.dyson.com"
+    },
+    {
+      "url": "https://www.zhonghongwang.com/show-140-474834-1.html",
+      "title": "一加16正式开售，斩获2026年安卓旗舰首销同期销量TOP1-中宏网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyHpW_iqhooJ2czUpdBtARq7XZfvPRSSNmng&s",
+      "image": "https://mjpicpri.oss-cn-hangzhou.aliyuncs.com/Uploadfiles/20261013/6392751532990086549403265.png",
+      "source": "中宏网"
+    },
+    {
+      "url": "https://www.yankodesign.com/2025/10/28/blu-bold-n4-sub-300-phone-with-a-rear-oled-display-and-120hz-screen/",
+      "title": "BLU Bold N4: Sub-$300 Phone With a Rear OLED Display and ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfOgBVCbvhBEuCQtcQ6xQDliW0LBUnRn_Juw&s",
+      "image": "https://www.yankodesign.com/images/design_news/2025/10/blu-bold-n4-sub-300-phone-with-a-rear-oled-display-and-120hz-screen/blu-products-bold-n4-07.jpg",
+      "source": "Yanko Design"
+    },
+    {
+      "url": "https://news.qq.com/rain/a/20260213A05H2K00",
+      "title": "红魔11 Pro+对比iQOO 15 Ultra：游戏手机还有存在的必要么？",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdMt3UYd5dRIQtM2m98odHZ9RV33o4z8qekw&s",
+      "image": "https://inews.gtimg.com/om_bt/O8EuUx7_3MDnRUsVSe3oORgRjzI6Talxau0j8tPfSRIZgAA/641",
+      "source": "腾讯新闻"
+    },
+    {
+      "url": "https://www.garmin.com/en-US/p/1989182/pn/010-04675-02/",
+      "title": "CIRQA Smart Band | Screenless Health & Fitness Tracker",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQineRn7O18qlxBS_vagOu4yXvPjB6z_o9sYw&s",
+      "image": "https://res.garmin.com/transform/image/upload/b_rgb:FFFFFF,c_pad,dpr_2.0,f_auto,h_400,q_auto,w_400/c_pad,h_400,w_400/v1/Product_Images/en/products/010-04675-02/v/cf-xl?pgw=1",
+      "source": "CIRQA Smart Band | Screenless Health & Fitness Tracker"
+    },
+    {
+      "url": "https://phone-simulator.com/devices/apple-iphone-6",
+      "title": "Apple iPhone 6 Simulator & Emulator — Viewport, Resolution ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQXkWQlRFnxnHkyxkAEhfHnSI8xU8VV5o1rg&s",
+      "image": "https://admin.phone-simulator.com/uploads/realme_gt_8_pro_thumb_55b122cdb9.jpg",
+      "source": "Phone Simulator"
+    },
+    {
+      "url": "https://www.infineon.com/",
+      "title": "Semiconductor & System Solutions | Infineon Technologies",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeHPcdo72lKbV1aa7puCGYSBD-L41Oqc8rrQ&s",
+      "image": "https://assets.infineon.com/is/image/infineon/infineon-pg-sso-2-1-vig-png-package-en.png",
+      "source": "www.infineon.com"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DJbmhIsTrJm/",
+      "title": "Lunar Grey 的HONOR 400 Pro 开箱📦! 这次HONOR 400系列加入不少 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS49UsEXlk9yfJ2KLGdXt3b1yOTCkfroNC4cg&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=4029207496085806288",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://x.com/Gadgetsdata/status/2112058345037443093",
+      "title": "Debayan Roy (Gadgetsdata) on X: \"iQOO Neo 12 official first ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToJiD1d8lkYqVau48q_eUWToyc_do2HqSJVQ&s",
+      "image": "https://jf.x.com/images/media-preview/2112058345037443093",
+      "source": "X"
+    },
+    {
+      "url": "https://support.apple.com/en-us/118259",
+      "title": "Restart your iPhone - Apple Support",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIAKkcAn8xZdG2pq7YkyyGpLQkgSDmsVCi4w&s",
+      "image": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-x-and-later-restart.png",
+      "source": "Apple Support"
+    },
+    {
+      "url": "https://www.corning.com/optical-communications/worldwide/en/home.html",
+      "title": "Corning Optical Communications | Fiber Optic Connectivity ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhDScWb4rKYSSjfsjwuVJNKWOnzUKVBFKiuA&s",
+      "image": "https://www.corning.com/microsites/coc/optical-communications/images/2B-2564100_PRIZM_Web-2048x683_v2.jpg.transform/mobile-480/img.jpg",
+      "source": "Corning"
+    },
+    {
+      "url": "https://www.honor.com/cn/m/product/10086284836044.html",
+      "title": "荣耀700 Pro】价格_参数_图片_怎么样",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPn98jbqMvT3pfUOplhGeKU6Je9H5b2d63PA&s",
+      "image": "https://hshop.honorfile.com/pimages/product/6942785123984/800_800_F289F05DE550EA668DA1A7AD1115293F1C1DD6A13280AB5Fmp.webp",
+      "source": "HONOR"
+    },
+    {
+      "url": "https://www.rei.com/",
+      "title": "REI: A Life Outdoors is a Life Well Lived | REI Co-op",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwsQIxmi4xM45NWvpiQfnEn3W2_iEyfGZU4g&s",
+      "image": "https://www.rei.com/dam/27273186_wk48-hp-rail-outlet-flash-deals_web_lg.jpeg",
+      "source": "www.rei.com"
+    },
+    {
+      "url": "https://www.meta.com/quest/setup/",
+      "title": "Set up your Meta Quest | Meta Store",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxpaD_qBaGduUfQqvZx0ghA5g4LqzYdpAKYA&s",
+      "image": "https://lookaside.fbsbx.com/elementpath/media/?media_id=1401705207520033&version=1766570807&transcode_extension=webp",
+      "source": "Meta"
+    },
+    {
+      "url": "https://www.uis.edu/",
+      "title": "University of Illinois Springfield",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyopxVm9Db4wWbw7Vp6xeLfjof3wl9BCPrgA&s",
+      "image": "https://www.uis.edu/sites/default/files/styles/webp_400_x_520_/public/2026-11/Engineering Tech 450.jpg.webp?itok=47nQDwWS",
+      "source": "www.uis.edu"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "search_type": "all",
+    "recorded_at": "2026-12-01T19:41:38",
+    "query_sha256": "3c010639de834beaccfd69711f00f194518e7bb2c15584a39afa2d8f200312d8",
+    "source_path": "D:/ai game creat/ad-sentry/fixtures/eval_blind/clean_real_ads/images/oneplus_ace7_hero.jpg",
+    "exact_matches": 0,
+    "visual_matches": 60,
+    "latency_s": 5.39
+  }
+}

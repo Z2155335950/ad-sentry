@@ -21,6 +21,9 @@ def websearch_signals(result: base.ToolResult, *, frame: dict) -> list[dict]:
     level = assessed["level"]
     if not level:
         return []
+    # 整图只有 visually similar 时只算「待确认」线索：Finding 落 P3，
+    # 元素风险链再映射为 review；不要用 P2 直接抬成中风险。
+    finding_level = "P3" if level == "P2" else level
 
     matches = assessed["matches"]
     best = matches[0]
@@ -66,7 +69,7 @@ def websearch_signals(result: base.ToolResult, *, frame: dict) -> list[dict]:
         {
             "tool": "image_search",
             "category": "copyright_image",
-            "level": level,
+            "level": finding_level,
             "confidence": assessed["confidence"],
             "suggestion": suggestion,
             "dedupe_key": f"copyright_image:{best['url']}",

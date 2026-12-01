@@ -1,0 +1,510 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://www.oneplus.com/cn",
+      "title": "一加(OnePlus)手机官网- 不将就| 一加Ace 7 系列性能直升，跨代之作",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCE5LkxvD8xfS-2O5X3ioX_CTJiq7rFaBrIA&s",
+      "image": "https://www.oneplus.com/content/dam/oneplus/2026/cn/launch/roadster/kv/HeroBanner_ace6zhizun_Desktop.jpg",
+      "source": "OnePlus"
+    },
+    {
+      "url": "https://www.androidauthority.com/oneplus-ace-6-ultra-gaming-handheld-3658845/",
+      "title": "OnePlus just turned its next phone into an Android gaming ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsiHm3JdrEhkPx2urKOKTu2ipufwmAo8brew&s",
+      "image": "https://www.androidauthority.com/wp-content/uploads/2026/04/OnePlus-Ace-6-Ultra-gaming-handheld.jpg",
+      "source": "Android Authority"
+    },
+    {
+      "url": "https://www.digitaltrends.com/gaming/this-oneplus-controller-turns-your-phone-into-a-handheld-if-you-can-actually-get-it/",
+      "title": "This OnePlus controller turns your phone into a handheld, if ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKzfqhm4LyIhcBlcLh7bGHbKFWdlMXBixwnA&s",
+      "image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/04/OnePlus-Ace-6-Ultra-Gaming-Controller-scaled.jpg?resize=1200,720&ssl=1",
+      "source": "Digital Trends"
+    },
+    {
+      "url": "https://retrohandhelds.gg/oneplus-set-to-release-its-first-controller-alongside-ace-6-ultra/",
+      "title": "OnePlus Set to Release its First Controller Alongside Ace 6 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEkJ2evZJ4MsDhWVl3CI3MTWvvwDgDOJzPuw&s",
+      "image": "https://rh-handhelds-content.nyc3.cdn.digitaloceanspaces.com/2026/04/OnePlus-Gaming-Controller-Hero-Render.jpg",
+      "source": "Retro Handhelds"
+    },
+    {
+      "url": "https://mobile.pconline.com.cn/2000/20001732.html",
+      "title": "一加15 与一加Ace 6 官宣定档10 月27 日，双舰齐发打造最强性能 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXGvLutaLQeLEZ05q9hRZxEI3UsAGccLhH1w&s",
+      "image": "https://img0.pconline.com.cn/pconline/2604/28/g__1777356320635.jpg",
+      "source": "手机- 太平洋电脑"
+    },
+    {
+      "url": "https://www.giztop.com/oneplus-ace-6-ultra.html",
+      "title": "Buy OnePlus Ace 6 Ultra at Giztop",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1-WxxJWzy9KoHI8EHmjFhUqcxOOsBw_DrJw&s",
+      "image": "https://static.giztop.com/catalog/product/o/n/oneplus_gun_god_game_controller-3.jpg?eo-img.resize=w/240/h/240&eo-img.format=webp",
+      "source": "Giztop"
+    },
+    {
+      "url": "https://mt.today/anons_oneplus_ace_6_ultra__igrofon_s_chehlom_gejmpadom_i_derzkoj_cenoj!r2e7et",
+      "title": "Анонс OnePlus Ace 6 Ultra – игрофон с чехлом-геймпадом и ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1HU0Dvk_KeEygYk_M0-2LjjbzcZ9NrltpEA&s",
+      "image": "https://storage.yandexcloud.net/mobiltelefon/april26/28/anons_oneplus_ace_6_ultra__igrofon_s_chehlom_gejmpadom_i_derzkoj_cenoj_preview.jpg",
+      "source": "MT Today"
+    },
+    {
+      "url": "https://www.tweaktown.com/news/111156/the-oneplus-ace-6-ultra-gets-a-snap-on-gamepad-that-turns-it-into-a-handheld/index.html",
+      "title": "The OnePlus Ace 6 Ultra gets a snap-on gamepad that turns it ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-Qnn_EV1HV6ykYn37lNR3LYruSUgcFSIDow&s",
+      "image": "https://static.tweaktown.com/news/1x1/111156_oneplus-turns-its-next-phone-into-gaming-handheld.png",
+      "source": "TweakTown"
+    },
+    {
+      "url": "https://lifehacker.com/tech/oneplus-gun-god-controller-ace-6-ultra-smartphone",
+      "title": "The 'Gun God' Controller Turns One Plus' New Smartphone Into ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCW3paZqwqCkCE7DFbhZGpoCLLSm29A4k20A&s",
+      "image": "https://lifehacker.com/imagery/articles/01KPP3AH7RK6ZQ6MV5H43AYMGC/hero-image.jpg",
+      "source": "Lifehacker"
+    },
+    {
+      "url": "https://liliputing.com/tag/gaming-phone/",
+      "title": "gaming phone Archives - Liliputing",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTj_Tv65aoOHOZAbGtpPN2T0x03Os_jwpnsgQ&s",
+      "image": "https://liliputing.com/wp-content/uploads/2026/04/ace-6-ultra_01.jpg",
+      "source": "Liliputing"
+    },
+    {
+      "url": "https://www.sina.cn/news/detail/5292767578425100.html",
+      "title": "一加Ace6至尊版#搭载天玑9500旗舰芯片，8600mAh「冰川电池」+ ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEh4BOGbMNJbPt3Do6iXSy4RAZCqEx1EGx_Q&s",
+      "image": "http://wx1.sinaimg.cn/middle/0071nci4gy1icmqw9m4sjj30zk0ihtah.jpg",
+      "source": "新浪网"
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/04/23/the-oneplus-ace-6-ultra-finally-fixes-the-thumbs-on-screen-problem/",
+      "title": "The OnePlus Ace 6 Ultra Finally Fixes the Thumbs-on-Screen ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvStLT5T0pce9QKzDsc8OM6Z67VdNLGDcVkw&s",
+      "image": "https://www.yankodesign.com/images/design_news/2026/04/the-oneplus-ace-6-ultra-finally-fixes-the-thumbs-on-screen-problem/oneplus-ace-6-ultra-01.jpg",
+      "source": "Yanko Design"
+    },
+    {
+      "url": "https://www.aliexpress.com/item/1005012205490584.html",
+      "title": "OnePlus Gun God Mobile Gaming Controller Ultra Fast Response ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6n1MQtR2ZUTdvmrIM2chElEKoc29BihdrJw&s",
+      "image": "https://ae-pic-a1.aliexpress-media.com/kf/Se91032042740461aacb8419d375de8fdW.png",
+      "source": "AliExpress"
+    },
+    {
+      "url": "https://mezha.ua/en/news/oneplus-ace-6-ultra-handheld-case-310477/",
+      "title": "OnePlus Ace 6 Ultra gaming smartphone will turn into a ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1TRiOB_uWDJbDy2LJLVDx-V6h5Qh5kTxIgA&s",
+      "image": "https://img.mezha.ua/mezha/system/MediaPhoto/photo_gallery/9/4/305185/9445fe4771ab384d116afaf5c98978291776674436.jpeg?w=1920&q=90&f=webp",
+      "source": "mezha.ua"
+    },
+    {
+      "url": "https://www.notebookcheck.net/OnePlus-turns-its-new-flagship-phone-into-gaming-handheld-with-controller-add-on.1278207.0.html",
+      "title": "OnePlus turns its new flagship phone into gaming handheld ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXwNU90X5K8OLn1ifBe7pPM7aG4M3eFrDlSg&s",
+      "image": "https://www.notebookcheck.net/fileadmin/_processed_/8/c/csm_OnePlus-introduces-new-gaming-controller-for-Ace-6-Ultra_684aabf7b9.jpg",
+      "source": "Notebookcheck"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1H196BpEfo/",
+      "title": "大家测】一加Ace6 至尊版开箱测试| 手柄加持一抢封神搭载天玑 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJ4t93sa0UiXJ75ujt9_Pvx_fM6ZwJUW1D_A&s",
+      "image": "https://i0.hdslb.com/bfs/archive/58ed805265466cda1353b5459185adee944873f2.jpg@1200w_630h",
+      "source": "Bilibili"
+    },
+    {
+      "url": "https://www.facebook.com/groups/1005778496594307/posts/2406198269885649/",
+      "title": "Oneplus ace 6 ultra features and specs",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSORlua9X_jS04px_FcVyb8u8dWSmMmcQWbxg&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=122146558316921634",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://news.qq.com/rain/a/20260428A07SNI00",
+      "title": "一加Ace 6 至尊版评测：用它玩FPS游戏，总感觉自己开挂了",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqIBVwtBVnf2CIvN_UbI5RUanZv0z8SVR6jA&s",
+      "image": "https://inews.gtimg.com/om_bt/Op-NcLpGM6uDMNL8HdkUnc9YyHYV6TERwEX9AqztCIdvsAA/641",
+      "source": "腾讯新闻"
+    },
+    {
+      "url": "https://i.ifeng.com/c/8t3jNgVpHaJ",
+      "title": "想轻松玩转165超高帧游戏？只认准一加Ace 6至尊版_凤凰网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJI2-x3A2-pqoWdezz9YDoyyp2YZ_5VQToLg&s",
+      "image": "https://x0.ifengimg.com/res/2026/D45F45739E1CDE4141ECDE251BACF273CD81A7B2_size151_w600_h279.png",
+      "source": "凤凰网"
+    },
+    {
+      "url": "https://www.gizmochina.com/2026/04/29/everything-you-need-to-know-about-oneplus-first-gaming-controller/",
+      "title": "Everything You Need to Know About OnePlus' First Gaming ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSerr0gkQdRdlWfZ6WpEeZWUdwkMWKyc7_GZA&s",
+      "image": "https://www.gizmochina.com/wp-content/uploads/2026/04/OnePlus-Strix-Gaming-Controller-2-1.png",
+      "source": "Gizmochina"
+    },
+    {
+      "url": "https://finance.sina.com.cn/tech/digi/2026-04-28/doc-inhwaicu8423509.shtml",
+      "title": "3499 元起一加Ace 6 至尊版手机正式发布：“枪神游戏手柄”专属外 ...",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxIN_TRxJrTEvvzTQsMj12tY1bFJoNTZ9x3A&s",
+      "image": "https://n.sinaimg.cn/spider20260428/335/w1440h495/20260428/67e0-da04ffd31486022637d174487ace1a6e.png",
+      "source": "新浪财经"
+    },
+    {
+      "url": "https://www.pcdemano.com/sc/android/41875/",
+      "title": "OnePlus Ace 6 Ultra: el móvil que quiere convertirse en ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRU08x1Hp5giq4rmq-SvIuGVvDYuKGpr5bkpg&s",
+      "image": "https://www.pcdemano.com/wp-content/uploads/2026/04/IMG_5110.jpeg",
+      "source": "PcDeMaNo"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=eq7HiwMIy7Y",
+      "title": "OnePlus Ace 6 Ultra + Gaming Controller Unboxing & Full ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-o2SY3QdEKguWdLqFjbj3pq2GgnaPIo2I5g&s",
+      "image": "https://i.ytimg.com/vi/eq7HiwMIy7Y/hqdefault.jpg",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://www.androidheadlines.com/2026/05/the-oneplus-game-controller-now-works-with-several-new-phones.html",
+      "title": "The OnePlus game controller now works with several new phones",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbL7DPsEFBuT_McoFhV3tg5cFrQANmg0FM0A&s",
+      "image": "https://www.androidheadlines.com/wp-content/uploads/2026/04/OnePlus-Gaming-Controller-image-11.jpg",
+      "source": "Android Headlines"
+    },
+    {
+      "url": "https://www.gizchina.com/oneplus-phones/oneplus-gun-god-controller-targets-mobile-gamers-with-low-latency-and-custom-controls",
+      "title": "OnePlus Gun God Controller Targets Mobile Gamers With Low ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMrI1uBwp2oH7iDTH4EJLo3_BVdV6paBKc1A&s",
+      "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fit/width:1080/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/gizchina.com/images/2026-04/image-2026-04-30-000152426-69f2c64371b61.png@webp",
+      "source": "Gizchina.com"
+    },
+    {
+      "url": "https://www.techeblog.com/oneplus-ace-6-ultra-smartphone-god-gun-gaming-controller-add-on/",
+      "title": "OnePlus Ace 6 Ultra Pairs a Strong Phone With a Snap-On ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvJHYUrNtChJ9WmPgv-OiH9CeFTS688wHrOg&s",
+      "image": "https://images.techeblog.com/wp-content/uploads/2026/04/20115911/oneplus-ace-6-ultra-smartphone-god-gun-gaming-controller-add-on.jpg",
+      "source": "TechEBlog -"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=sKfdAVfu8MA",
+      "title": "OnePlus Strix G15 Review – First Look, and Full Specs - YouTube",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSam7TMc8cywENlZXte3B6sQ8ogDW7c0IGJw&s",
+      "image": "https://i.ytimg.com/vi/sKfdAVfu8MA/maxresdefault.jpg",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://www.stheadline.com/shop/3567266/OnePlus-Ace-6-Ultra雙形態打機槍神手掣秒變掌上遊戲機-RedmiiQOO電競手機加裝風冷散熱",
+      "title": "OnePlus Ace 6 Ultra雙形態打機！槍神手掣秒變掌上遊戲機Redmi ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSB6WADa0AfebTummuzsmH2KtJTpSb--V-UOg&s",
+      "image": "https://image.hkhl.hk/f/1024p0/0x0/100/none/119219238510d9ae81fbe6db5eef28a9/2026-04/HeadlifeDigiOneplusAce6UltraP08.jpg",
+      "source": "星島頭條"
+    },
+    {
+      "url": "https://www.jagran.com/technology/tech-news-oneplus-ace-6-ultra-launching-in-china-today-check-specifications-8600-mah-battery-phone-with-50mp-camera-40220706.html",
+      "title": "OnePlus का 8,600 mAh बैटरी वाला 5G फोन आज ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSMkpekd8rcdT9avtvJkqqhijIwdiRltbXzw&s",
+      "image": "https://www.jagranimages.com/images/2026/04/27/article/image/onpls-1777299612773_m.webp",
+      "source": "Jagran"
+    },
+    {
+      "url": "https://i.ifeng.com/c/8tIfnHadVrP",
+      "title": "手游玩家别只看性能这四款旗舰才是真正的上分神器_凤凰网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEKXsMIwdofJSG3QSBZuqbqzrOkkw8Or34Jw&s",
+      "image": "https://x0.ifengimg.com/res/2026/86DBC7DF09F4D53C4AF8676F6C5544D581360037_size141_w600_h270.png",
+      "source": "凤凰网"
+    },
+    {
+      "url": "https://x.com/yabhishekhd/status/2046053260285657221",
+      "title": "Abhishek Yadav on X: \"OnePlus Strix G15 handheld gaming ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQh6CUtcfp3oxt-Mbz4rMsyFoV0CehpYZfFtA&s",
+      "image": "https://jf.x.com/images/media-preview/2046053260285657221",
+      "source": "X"
+    },
+    {
+      "url": "https://9to5mac.com/2026/08/09/hands-on-this-modular-controller-slides-open-to-transform-your-iphone-into-a-mobile-game-console-video/",
+      "title": "This sliding controller transforms your iPhone into a game ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWSfrwoffaOi4bXRMweR_zM44UTtilsFtNrA&s",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/controller.jpg?quality=82&strip=all&w=1600",
+      "source": "9to5Mac"
+    },
+    {
+      "url": "https://www.vopmart.com/honor-win-gamepad.html",
+      "title": "HONOR WIN Gamepad｜4‑Key Mapping｜Millisecond Response｜60W ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDNwbklWJUPmVDApkPzNrvkygFgOs6LZe7rw&s",
+      "image": "https://www.vopmart.com/media/mf_webp/jpg/media/wysiwyg/2026/202609/honor/HONOR_WIN_Mobile_Gaming_Gamepad_9.webp",
+      "source": "Vopmart.com"
+    },
+    {
+      "url": "https://www.instagram.com/p/DXWEoP4Gb0i/",
+      "title": "OnePlus Ace 6 Ultra and OnePlus Gun God Gaming Controller ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPHSZCBknYZkNXAdiTxcviShpsmXkO8PVlbQ&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3879308473482724572",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.igao7.com/news/202604/yC8SFg6EEze4S4rv.html",
+      "title": "3499元起，一加Ace 6至尊版发布：天玑9500+8600mAh电池+120W快充 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkb0-PXEVhSv5ddamohbt0g8SvOnOnfNRtFw&s",
+      "image": "https://static.leiphone.com/uploads/new/article/pic/202604/69f0a5cfec4a3.jpg?watermark/1/image/aHR0cHM6Ly93d3cuaWdhbzcuY29tL3Jlc1dlYi9pbWFnZXMvc2h1aXlpbjEucG5n/dissolve/80/gravity/South/dx/20/dy/20",
+      "source": "爱搞机"
+    },
+    {
+      "url": "https://www.gameapps.hk/news/69511/oneplus-ace-7-leak-chipset-cooling/",
+      "title": "OnePlus Ace 7 早期規格流出或第四季推出- 香港手機遊戲網 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOLf4gY7T7983CSSciR3Fz5iuG-4itSdtYlg&s",
+      "image": "https://image.gameapps.hk/images/202604/20/321321.jpg",
+      "source": "GameApps.hk"
+    },
+    {
+      "url": "https://www.gsmarena.com/oneplus_ace_6_ultra_key_specs_and_launch_date_revealed_will_get_a_dedicated_gaming_controller-news-72444.php",
+      "title": "OnePlus Ace 6 Ultra key specs and launch date revealed, will ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTM6VTgk7BrWNuQHF7wDxKKD4nxwL0f9mIP9g&s",
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/04/oneplus-ace-6-ultra-specs-gaming-controller/-728x314/gsmarena_000.jpg",
+      "source": "GSMArena.com"
+    },
+    {
+      "url": "https://www.xbox.com/en-US/accessories/controllers/xbox-elite-wireless-controller-series-2-core",
+      "title": "XBOX Elite Wireless Controller Series 2 – Core | XBOX",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQ1AA24g6JFd9Ae4m1xlUYVwzwO5gBzx4TBg&s",
+      "image": "https://cms-assets.xboxservices.com/assets/6a/9f/6a9faae3-5ea8-4e13-8d86-83e6c26de47e.jpg?n=XEWC-Series-2_Hero-Image-1084_White_1920x831.jpg",
+      "source": "XBOX"
+    },
+    {
+      "url": "https://www.xda-developers.com/how-i-turned-my-smartphone-into-a-fantastic-gaming-handheld/",
+      "title": "How I turned my smartphone into a fantastic gaming handheld ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBTqlrMFZKX8XP5YvmSXuR1JzhXdDCFX3QzQ&s",
+      "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2024/03/gamesir-x2s-17.png?q=49&fit=contain&w=750&h=422&dpr=2",
+      "source": "XDA Developers"
+    },
+    {
+      "url": "https://www.windowscentral.com/gaming/pc-gaming/laptop-vs-handheld",
+      "title": "Laptop vs. handheld: Which portable device should you choose ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKNZB6P_Z8RPivB1uCf-rgMDj5VwsAcFv3cQ&s",
+      "image": "https://cdn.mos.cms.futurecdn.net/aGx7Po5SaYEqiL9PxQbz99.jpg",
+      "source": "Windows Central"
+    },
+    {
+      "url": "https://www.tiktok.com/@techmarkgaming/video/7419476021503741227",
+      "title": "Every Playstation Portal Gamer NEED this Travel Router ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoNpWAUHOLB0EJ0B-Bse-ul_vuSMDf6aNjfw&s",
+      "image": "https://www.tiktok.com/api/img/?itemId=7419476021503741227&location=0&aid=1988",
+      "source": "TikTok"
+    },
+    {
+      "url": "https://www.digitaltrends.com/gaming/oneplus-gaming-controller-for-phones-has-a-neat-little-charging-trick-that-youll-love/",
+      "title": "OnePlus' gaming controller for phones has a neat little ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfogiP8mjC57mt8JtTTCzZp0WzUI8Bhvu_aQ&s",
+      "image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/04/oneplus-controller.jpg?fit=1500,1117&ssl=1",
+      "source": "Digital Trends"
+    },
+    {
+      "url": "https://www.aajtak.in/technology/tech-news/story/oneplus-ace-7-pro-launch-9000mah-battery-200mp-camera-ttecm-dskc-2683623-2026-10-29",
+      "title": "OnePlus Ace 7 और Ace 7 Pro लॉन्च, किस फोन ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJAHVULATtgYnqqapoq78D8tOMe0coAd7Mgw&s",
+      "image": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202610/6ad9a4b0956fa-oneplus-phone-225247664-16x9.jpg?size=170:96",
+      "source": "AajTak"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=ufr_8IYkUcI",
+      "title": "OnePlus Strix G15 Handheld Gaming Controller Launched ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIj53T-KZAiQBbIDdoJLHDnYD4LasIgos97A&s",
+      "image": "https://i.ytimg.com/vi/ufr_8IYkUcI/maxresdefault.jpg",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://www.yankodesign.com/2024/05/13/this-handheld-console-for-disabled-gamers-has-modular-control-pods-for-better-ergonomics/",
+      "title": "This handheld console for disabled gamers has modular ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSi0Ctw-JwDIr6oYmxjGLo2vZ-uQeJOSJxTKQ&s",
+      "image": "https://www.yankodesign.com/images/design_news/2024/05/this-handheld-console-for-disabled-gamers-has-modular-control-pods-for-better-control-and-adaptable-ergonomics/Fre-Play-Gaming-Controller-26.jpg",
+      "source": "Yanko Design"
+    },
+    {
+      "url": "https://www.tomsguide.com/phones/iphones/i-tried-this-magsafe-game-controller-and-it-puts-other-bluetooth-gamepads-to-shame-plus-its-usd20-off-right-now",
+      "title": "I tried this MagSafe game controller and it puts other ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrP_upzlInnCB0nbKg3MJkpoPrsYzotFr8OQ&s",
+      "image": "https://cdn.mos.cms.futurecdn.net/hug9ZTZ7pCS2JtZKDjt49K.jpg",
+      "source": "Tom's Guide"
+    },
+    {
+      "url": "https://www.bigbadtoystore.com/product/atari-gamestation-pro-gaming-system-atari-pocket-player-bundle-197605",
+      "title": "Atari Gamestation Pro Gaming System + Atari Pocket Player Bundle",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSChSDvEfKPFnz4a8pj4pgH9n7o6WHq5eeHA&s",
+      "image": "https://images.bigbadtoystore.com/images/product/197605/3459258b-e769-49ed-93ee-884d23b7824a/original.png",
+      "source": "BigBadToyStore"
+    },
+    {
+      "url": "https://www.lg.com/us/gaming-monitors",
+      "title": "Gaming Monitors | Best 4K, Curved & OLED Gaming Monitors ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTl6u37TxscJsTwhFGYGbXeUhGrPSy0WulYw&s",
+      "image": "https://www.lg.com/us/images/MN/features/laptop_monitor_optimization_hero_ultraGear.jpg",
+      "source": "LG Electronics"
+    },
+    {
+      "url": "https://stoneagegamer.com/evercade-vs-r.html",
+      "title": "Evercade VS-R - Stone Age Gamer",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZ8tnCBwB6-IoZYkhGyT2vQgBTnRA-6EkUQQ&s",
+      "image": "https://cdn11.bigcommerce.com/s-ez2sytmqce/images/stencil/500x659/products/36353/46959/51_lBE6aluL._SL1500___47838.1765918574.jpg?c=2",
+      "source": "Stone Age Gamer"
+    },
+    {
+      "url": "https://www.amazon.com/clp/B0FJ3S78NR",
+      "title": "Amazon.com: Toniebox 2 Audio Player Starter Set for Kids 1+",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5bqmrWBw2ervO-0KJaaPZTxbOLPHCReRagg&s",
+      "image": "https://m.media-amazon.com/images/I/71ypLe3BDhL._AC_UL450_SY450_QL70_.jpg",
+      "source": "Amazon.com"
+    },
+    {
+      "url": "https://www.cbr.com/retro-gaming-consoles-not-classic-minis/",
+      "title": "10 Retro Gaming Consoles That Aren't Classic Minis",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQluJX0YxlLiA--ZEiq6XGa-cWvFxQcPD6BTg&s",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2022/06/evercade-vs-1.jpg?q=50&fit=crop&w=825&dpr=1.5",
+      "source": "CBR"
+    },
+    {
+      "url": "https://makerworld.com/en/models/2361466-mcon-custom-parts",
+      "title": "MCON Custom Parts - Free 3D Print Model - MakerWorld",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2RrGE7r6FgzeclEdRz0psldTBjUA4s5wAkQ&s",
+      "image": "https://makerworld.bblmw.com/makerworld/model/USdde3a76e8a9fe5/design/85580cc44fa3cf68.jpeg?x-oss-process=image/resize,w_1000/format,webp",
+      "source": "MakerWorld"
+    },
+    {
+      "url": "https://store.google.com/category/phones?hl=en-US",
+      "title": "Explore the Google Pixel 11 Phones Family",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsqhbNRl6ZPgziTLLr8LNZacFKcXNYUWyi_w&s",
+      "image": "https://lh3.googleusercontent.com/RGX9_AwRIFvwbOGCCEpRJ811TOpDf-qWNk2jfFIcf6bla0ykhhUWwvUA4gdTXLsZ1m-fPOjHOilCZ-y-cSjW9YALlmJ9fqbTZLY",
+      "source": "Google Store"
+    },
+    {
+      "url": "https://www.creativebloq.com/design/product-design/sonys-retro-ps5-proves-weve-reached-peak-tech-nostalgia",
+      "title": "Sony's retro PS5 design proves we've reached peak tech ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6GG_6_2n1DkjAPvNzQYngdjff7G1XvjK2iA&s",
+      "image": "https://cdn.mos.cms.futurecdn.net/eJQqt3x4aws7sj6W8Bqqx5.jpg",
+      "source": "Creative Bloq"
+    },
+    {
+      "url": "https://www.apple.com/apple-watch-for-your-kids/",
+      "title": "Apple Watch For Your Kids - Apple",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuVTG0RJWIbiYimH2dRwGXNzMZlLwI1y4-Rw&s",
+      "image": "https://www.apple.com/v/apple-watch-for-your-kids/g/images/meta/apple-watch-for-your-kids__bzqbypyi7d2a_og.png?202609291712",
+      "source": "Apple"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "search_type": "all",
+    "recorded_at": "2026-12-01T19:42:03",
+    "query_sha256": "a3e55b17dc2e9124c94c523960b58237f3f6b1ef29c779122e4d92820e001c1b",
+    "source_path": "D:/ai game creat/ad-sentry/fixtures/eval_blind/clean_real_ads/images/oneplus_ace6_handheld.jpg",
+    "exact_matches": 0,
+    "visual_matches": 60,
+    "latency_s": 5.395
+  }
+}
