@@ -171,7 +171,7 @@ app 与 worker 拆成两个容器，共用 `./data` 目录。目前只支持单�
 - **元信息线索只作辅助**：EXIF / XMP / PNG 文本可被编辑、清空或继承自模板，命中图库/版权或 AI 关键词只给 P2 供人工核对，不单独定高风险；目前只解析图片，视频容器标签尚未纳入。
 - **元素级本地检索只匹配图库条目**：默认 `local_library` 只有 `lib_001`；真实外部图需切 `IMAGE_SEARCH_PROVIDER=google` 并用凭证验证，mock 模式没有元素级 fixture，不会伪造命中。
 - **默认真实链路是本地平替**：`CELEBRITY_PROVIDER=local` 只检测“有人脸”，不识别身份；`IMAGE_SEARCH_PROVIDER=local_library` 只匹配 `fixtures/library/index.json` 里登记过的图，不是全网反查。`TOOLS_MODE=mock` 仍用于 fixture replay。
-- **Google Vision / AWS Rekognition 仍未用真实凭证验证**：需要时把 provider 切回 `google` / `aws`，并按 `make eval-live` 跑真实对照。SerpAPI Google Lens 已接通但只录了一条样例：默认 `SERPAPI_CACHE_ONLY=true` 只回放 `fixtures/cache/serpapi/` 里的录制结果，未录制返回不可用、不消耗额度；录制用 `python scripts/record_serpapi_sample.py <图片> --live`（每张 1 次额度，`--check` 只查余额），当前样例 `digitaling_01` 为 0 exact / 59 visual → 51 条来源、P2，元素级裁剪图需单独录制。
+- **Google Vision / AWS Rekognition 仍未用真实凭证验证**：需要时把 provider 切回 `google` / `aws`，并按 `make eval-live` 跑真实对照。SerpAPI Google Lens 已接通并录了 4 条样例（digitaling_01 整图 + digitaling_20 产品/人物/logo 元素，累计消耗 4 次、剩余 246）：默认 `SERPAPI_CACHE_ONLY=true` 只回放 `fixtures/cache/serpapi/` 里的录制结果，未录制返回不可用、不消耗额度；录制用 `python scripts/record_serpapi_sample.py <图片> --live`（每张 1 次额度，`--check` 只查余额）。样例均为 visual → P2，没有伪造 P0/P1；元素裁剪图与流水线复现的 sha256 一致。
 - **本地图库需要你提供图片与来源**：把原图放进 `fixtures/library/images/`，在 `fixtures/library/index.json` 写标题/来源页/许可/类型，再运行 `python scripts/make_local_library.py` 重算指纹。
 - **离线评测是 fixture replay**：`make eval` 只验证管线接线，报告不代表模型能力；真实评测用 `make eval-live`。默认 local provider 可离线跑；provider 切到 `google` / `aws` 且缺凭证时输出 BLOCKED，而不是伪造指标。
 - **fixture 评测集 20 条**（6 条植入 + 14 条干净），达到 `PROMPT` 的 P0 下限，但仍低于 §15 的 40–60 条目标；它只验证管线接线，不代表模型能力，真实质量看 live 评测。

@@ -1,0 +1,350 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://www.amazon.com/Medmest-Columbia-Sportswear/dp/B017Z39C2G",
+      "title": "Columbia Sportswear - App on Amazon Appstore",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXV9QvmKYBwbKGMD-cDe8DxN5nuwBnyJ7Z9A&s",
+      "source": "Amazon.com"
+    },
+    {
+      "url": "https://zh.wikipedia.org/zh-cn/File:Columbia_Sportswear_Co_logo.svg",
+      "title": "File:Columbia Sportswear Co logo.svg - 维基百科，自由的 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqqfyY0w0stClnnV4_PS074hEJv0zHZZLBaw&s",
+      "source": "维基百科- Wikipedia"
+    },
+    {
+      "url": "https://www.amazon.com/stores/Columbia/page/B1BA382C-42BE-4840-8249-6A06890083D9",
+      "title": "Amazon.com: Columbia: ALL MEN'S JACKETS",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzNYbJ31IeA6vqoN9QxtRmdoAh1Znm8_j7tA&s",
+      "source": "Amazon.com"
+    },
+    {
+      "url": "https://www.coastalcountry.com/brands/clothing-footwear/columbia",
+      "title": "Columbia | Clothing & Footwear | Coastal Country",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTh5ecptnWEB7HRetSSIL3V1wvgOc6oScYHGw&s",
+      "source": "Coastal Country"
+    },
+    {
+      "url": "https://citycenterdoha.com/columbia/",
+      "title": "Columbia: Outdoor Gear & Wear | City Center Doha",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfAy5zfnAv1Z8Am14nzia8ntTcr5TXYjKggQ&s",
+      "source": "City Center Doha"
+    },
+    {
+      "url": "https://militarymakeover.tv/brands/columbia-sportswear/",
+      "title": "Columbia Sportswear - Military Makeover",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6VoksQaK2NNhksoosV9PpFMVawfX4lJXIiA&s",
+      "source": "Military Makeover"
+    },
+    {
+      "url": "https://onme.com/extreme-sports-gift-cards",
+      "title": "Extreme sports On Me Gift Card | On Me",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjIZj_u9OsPAhHk8daewHLDL5JnZHtWBlenA&s",
+      "source": "On Me gift"
+    },
+    {
+      "url": "https://www.instagram.com/p/DfsByPBF6X0/",
+      "title": "NOW OPEN! 🎉 Columbia Factory Store has arrived. Shop ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdirnK4c8WQoOCqgnpFqkaCFzJbHhaACyCpA&s",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://highlandhiker.com/columbia/",
+      "title": "Columbia - Highland Hiker",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCDVLDTe_IMLclvP7BdG4KrOGDx5Dq6Y8Hbg&s",
+      "source": "Highland Hiker"
+    },
+    {
+      "url": "https://www.integritysq.com/wp-content/uploads/2021/04/Wellness-Industry-Deck_Approved.pdf",
+      "title": "Credit Suisse Headline font 40 pt Add title line 2 Add subtitle",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrEULlnCLW0X_STk_HtkK1iClYlsdRH-JPGA&s",
+      "source": "Integrity Square"
+    },
+    {
+      "url": "https://www.corporatespecialties.com/brands",
+      "title": "Brands | Corporate Specialties",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6jgtK_g-Yq090swEARWCPk5SDf2Ej8PWJmg&s",
+      "source": "Corporate Specialties"
+    },
+    {
+      "url": "https://familyeyecare.com/brands/frames-and-lenses/",
+      "title": "Designer Eyeglass Frames | Total Vision Campbell",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROKia788MvmXA_x6zRkFI5XtUhw6jbGxegTQ&s",
+      "source": "Total Vision Campbell"
+    },
+    {
+      "url": "https://theparkwholesale.com/products/columbia-147667-steens-mountain™-fleece-2-0-full-zip-jacket",
+      "title": "Columbia 147667 Steens Mountain™ Fleece 2.0 Full-Zip Jacket ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCRoV7Ds0gQuoAYtemelpThzVffMw4W9HwwA&s",
+      "source": "The Park Wholesale"
+    },
+    {
+      "url": "https://www.recruitercentral.io/",
+      "title": "RecruiterCentral.io - Technical Recruiting and Talent Sourcing",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5-RkNoaJ-Sv7RkrgQr8a08VXHOyslksMI3A&s",
+      "source": "www.recruitercentral.io"
+    },
+    {
+      "url": "https://gcards.online/columbia-gift-cards/",
+      "title": "Columbia Gift Cards - Gift Cards Online - to give a surprise",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQi7Q-HrXesNVr5Z3f31MytaKctky7GFdEDNQ&s",
+      "source": "Gift Cards Online"
+    },
+    {
+      "url": "https://gottadeal.com/deals/columbia-sportswear-winter-sale-at-columbia-sportswear-up-to-70-off-select-gear-for-276395",
+      "title": "Deal: Winter Sale at Columbia Sportswear: Up to 70% off ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLqKvhEYVeSldcKeF7eFgelivnamski3CUvg&s",
+      "source": "GottaDEAL"
+    },
+    {
+      "url": "https://www.columbia.com/",
+      "title": "Outerwear, Sportswear & Footwear | Columbia Sportswear",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbN9UY7X_W3RD8E47TjSjm6k5-Z8Cdk8IbGg&s",
+      "source": "www.columbia.com"
+    },
+    {
+      "url": "https://www.opb.org/article/2025/07/24/columbia-sportswear-sues-columbia-university/",
+      "title": "Columbia Sportswear sees double, sues Columbia University ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRi6hU4h_UlyAS4XGo9qG2QrXUaKyWlGAEg2Q&s",
+      "source": "OPB"
+    },
+    {
+      "url": "https://outletcollectionseattle.com/stores/columbia-factory-store/",
+      "title": "Columbia Factory Store | Auburn | The Outlet Collection Seattle",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8KYGKVrbEBDh-JQFKKGJ8hVHSnqHWLf5BSQ&s",
+      "source": "The Outlet Collection Seattle"
+    },
+    {
+      "url": "http://www.chaoliunews.com/wangdian/huwaiwangdian/16280.html",
+      "title": "博主收藏！哥伦比亚Columbia线上商店入口",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-bqbnBb0atAdPAL-a1UGI0_UhkyS3wUtUUQ&s",
+      "source": "潮流情报"
+    },
+    {
+      "url": "https://theparkwholesale.com/products/columbia-whirlibird™-watch-cap-118518",
+      "title": "Columbia 118518 Whirlibird™ Watch Cap Beanie – The Park ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwsQQSxz0c5nbr9_Lpu8y2lu9jKLdmLG_XIA&s",
+      "source": "The Park Wholesale"
+    },
+    {
+      "url": "https://columbia.spirit.bncollege.com/columbia-university/t-1448?pageSize=24",
+      "title": "Columbia University Apparel, T-Shirts, Hats and Lions Fan ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdQMZPUmbXwpqJod5sKecSKV_PDG4k93t0qQ&s",
+      "source": "Columbia University Apparel & Spirit Store"
+    },
+    {
+      "url": "https://www.mensjournal.com/shopping/castle-dale-full-zip-fleece-jacket-columbia-sale-cyber-monday",
+      "title": "The Columbia Castle Dale Full-Zip Fleece Jacket Is 50% Off ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSc-hRl98YVRBwW-287vp-xgpY1v9fUuzddcA&s",
+      "source": "Men's Journal"
+    },
+    {
+      "url": "https://ca.style.yahoo.com/columbias-massive-cyber-monday-sale-includes-a-warm-windproof-and-solid-coat-for-40-off--plus-19-more-deals-on-sweaters-boots-jackets-and-more-for-men-and-women-220540295.html",
+      "title": "Columbia's massive Cyber Monday sale includes a 'warm ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCZ0_FEljzQKNmdBEAaAFYJ2L6H-f_HyNF-g&s",
+      "source": "Yahoo Lifestyle Canada"
+    },
+    {
+      "url": "https://columbia.spirit.bncollege.com/columbia-university/sweatshirts/t-1448+d-8019",
+      "title": "Columbia University Sweatshirts, Columbia University Hoodies ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUz3_tev1JtzGORwNLDzrpX-YhdN-GGMUC1A&s",
+      "source": "Columbia University Apparel & Spirit Store"
+    },
+    {
+      "url": "https://www.facebook.com/ColumbiaCollege1754/",
+      "title": "Columbia College | New York NY",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSl4-n7as46iy02PhKsgdkFWkzsviub1ZLvEw&s",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://oceanconservancy.org/corporate-supporter/columbia-sportswear/",
+      "title": "Columbia Sportswear - Ocean Conservancy",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzzekw1MZfKA8yCykkA8uEajoRgASub-K-Dg&s",
+      "source": "Ocean Conservancy"
+    },
+    {
+      "url": "https://www.studentbeans.com/student-discount/uk/cats/activewear",
+      "title": "Student Discounts | Activewear | Student Beans",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNcY5uCxi2I0-7oHw2Su4v5_gI9XyNFKqQGw&s",
+      "source": "Student Beans"
+    },
+    {
+      "url": "https://www.rosebros.com/departments/childrens/",
+      "title": "Children's | Rose Bros",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTogVSCIk9TZv7wBUEfTIDR68fhoZAf8FpdUQ&s",
+      "source": "Rose Bros"
+    },
+    {
+      "url": "https://www.instagram.com/columbia/",
+      "title": "Columbia University (@columbia) · New York, NY",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgsRtE8NerF-lHvX9mbtbDwBLRgilaeLtuQw&s",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.walmart.com/c/kp/columbia-university-products",
+      "title": "Columbia University Products Sports Fan Apparel and Gear",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZ4qLL1lG_c6qchzyWenh0dbkqtLCBtuE2bg&s",
+      "source": "Walmart"
+    },
+    {
+      "url": "https://www.forbes.com/colleges/columbia-university-in-the-city-of-new-york/",
+      "title": "Columbia University",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOYEyFl7hLRz_X35QNPyYPTeferfF_Qib3JQ&s",
+      "source": "Forbes"
+    },
+    {
+      "url": "https://oceanfdn.org/?supporter=columbia-sportswear",
+      "title": "Columbia Sportswear - The Ocean Foundation",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4RcrT_DCZVFkGkApMnzP7P1aN1n8aDO9EbQ&s",
+      "source": "The Ocean Foundation"
+    },
+    {
+      "url": "https://columbia.spirit.bncollege.com/columbia-university/performance-gear/t-23601564+c-13592988+z-910-1631012782",
+      "title": "Columbia University Lions Performance Gear, Columbia ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJ-nurOnCohxvZoeMU4ZDm-d0UcDIFwfwvbA&s",
+      "source": "Columbia University Apparel & Spirit Store"
+    },
+    {
+      "url": "https://baike.baidu.com/en/item/Columbia Sportswear/1444418",
+      "title": "Columbia Sportswear（American outdoor apparel and sportswear ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4WMiOuB40ux3cvF-6Lw4PMw26qk6mjoO9Qg&s",
+      "source": "baike.baidu.com"
+    },
+    {
+      "url": "https://us.amazon.com/Columbia-Unisex-adult-Mountain-Medium-Weight/dp/B0DGTZDXP3",
+      "title": "Amazon.com: Columbia Unisex Omni Heat Ski Over The Calf ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmJ8lGsM5ZL_n0pNHhmkC8n0JRocb4ljIlkw&s",
+      "source": "Amazon"
+    },
+    {
+      "url": "https://hotzillas.com/work",
+      "title": "Work - Andrew Leon",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTst-0L5yI1V0jnGh1a1oenHH5CMPEA3VJ8Q&s",
+      "source": "Andrew Leon"
+    },
+    {
+      "url": "https://columbia.spirit.bncollege.com/columbia-university-mens-columbia-blk-columbia-university-powder-lite-jacket/t-23931597+p-234445606683121+z-9-865214993",
+      "title": "Mens Columbia BLK Columbia University Powder Lite Jacket",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzzcwn36tzfYfMuqwlq_mza1FnGbV4BL-Odw&s",
+      "source": "Columbia University Apparel & Spirit Store"
+    },
+    {
+      "url": "https://www.visitvacaville.com/directory/columbia-sportswear/",
+      "title": "Columbia Sportswear | Visit Vacaville",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhFFBuDO4sO45G-IPeU8YdjbtaarcV1gfBtw&s",
+      "source": "Visit Vacaville"
+    },
+    {
+      "url": "https://www.natsoutdoor.com/columbia",
+      "title": "Shop Columbia — Nat's Outdoor Sports",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQey3aPVckk6q8tbJqizC_BBcmtD0_yCByQqA&s",
+      "source": "Nat's Outdoor Sports"
+    },
+    {
+      "url": "https://columbia.spirit.bncollege.com/columbia-university/women-jackets/t-12716031+ga-68+d-31331266+z-91-2923700039",
+      "title": "Columbia University Apparel & Spirit Store Ladies Jackets ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfqglSQF0p39nG-ngH2iWp8ZUjsCb7pK4ocA&s",
+      "source": "Columbia University Apparel & Spirit Store"
+    },
+    {
+      "url": "https://climbinggearreviews.com/2019/05/29/columbia-fkt-trail-running-kit-review/",
+      "title": "Columbia FKT Trail Running Kit Review – Climbing Gear Reviews",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2yEG-VH_etjc9juX1l0ry1f7y0SBiMqAFaQ&s",
+      "source": "Climbing Gear Reviews"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "recorded_at": "2026-12-01T08:04:53",
+    "query_sha256": "6bf5603bb464b2e189e68502187f8c45770a6671f1ea0d9fdfcba028b5768518",
+    "source_path": "data/serpapi_samples/digitaling_20_logo.png",
+    "exact_matches": 0,
+    "visual_matches": 60,
+    "latency_s": 5.548
+  }
+}

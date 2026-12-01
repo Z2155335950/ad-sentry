@@ -1,0 +1,494 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://www.deezer.com/us/album/460265885",
+      "title": "汪睿- 我太偏執，但我喜歡| Deezer",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRm5wX2l1UV9qZ9TuBYf7XQUDCMZUGRo2dcOw&s",
+      "source": "Deezer"
+    },
+    {
+      "url": "https://www.youtube.com/shorts/IrfpL_Vzp4U",
+      "title": "It's been 5 years since 'Blue Escape'… - YouTube",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtaxULkGFfwdh8FaOA291SCtwXCwrgT15NbQ&s",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://open.spotify.com/intl-ko/track/6LOMNkN91JRA2UfJ2XZx1y",
+      "title": "Creo Que Estaré Bien - Soulanuit의 곡 및 가사 | Spotify",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBCNycxPwtrsJW0NR-J6mC3G-GTwv4jwIrmQ&s",
+      "source": "Spotify"
+    },
+    {
+      "url": "https://www.instagram.com/reel/Dan5CbBPySR/",
+      "title": "BASKETCASE | A Fool's Errand by @_justinsegura , website is ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSF2V1mxjZB5loCCkvH-b17xe6UJ5gNEo_I8g&s",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.pinterest.com/smilie183/aesthetic-dpz/",
+      "title": "39 Aesthetic dpz ideas | beautiful profile pictures, disney ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFX3uU1oGZ-pNm14IUlV4FJRDzA6MeE6mQ0w&s",
+      "source": "Pinterest"
+    },
+    {
+      "url": "https://www.shazam.com/song/6769463818/this-feeling-feat-bby-nabe",
+      "title": "this feeling (feat. BBY NABE) - RIVA: Song Lyrics, Music ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSn_MGaCjxvjFfW-pc5L0-xrHY1QOevsMKiDQ&s",
+      "source": "Shazam"
+    },
+    {
+      "url": "https://genius.com/Alex-crichton-stuck-on-you-lyrics/q/writer",
+      "title": "Who wrote “Stuck on You” by Alex Crichton?",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRH4vEbGbXB47u1f3DDPybodOhQSWmK5yDbkA&s",
+      "source": "Genius"
+    },
+    {
+      "url": "https://open.spotify.com/playlist/7nuTXgAvy6r2O0rZSh3nwI",
+      "title": "the soul two point O - playlist by Junior Mesa | Spotify",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1ixcwR9bQpKGzYQDDXgEInbYt7A6U53NAGw&s",
+      "source": "Spotify"
+    },
+    {
+      "url": "https://soundcloud.com/siobhan-watson-3",
+      "title": "Stream Siobhan music | Listen to songs, albums, playlists ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSW_hTUJsAOstv8IzxBuWjVPPUa14_vC4aYUg&s",
+      "source": "SoundCloud"
+    },
+    {
+      "url": "https://genius.com/Benji-chh-have-faith-lyrics",
+      "title": "Benji (CHH) – Have Faith Lyrics | Genius Lyrics",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKTpremXaPJMxAUzRt8KCsxIUnb0LXkHMOgw&s",
+      "source": "Genius"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV11LsM6hEWT",
+      "title": "陆游- 逆境v2-Suno-ass-16x9_哔哩哔哩_bilibili",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQq1f4RTdYZgVy3i5K2dZzUGIoPFg-B19_PFw&s",
+      "source": "Bilibili"
+    },
+    {
+      "url": "https://www.instagram.com/slowrosestudio/",
+      "title": "Slow Rose Studio (@slowrosestudio) • Instagram photos and videos",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLjuEyB9RZrgPDyysXGSMkqeQchzqi1ji19g&s",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=MGiUwU_sDpM",
+      "title": "吹旷野的风喝自由的酒- YouTube",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSo1nQnGaTHZQmK3r7mHFr_LG6ezhqUDrqaXA&s",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1JGaw6REZC/",
+      "title": "不再犹豫| Beyond | 曾是青春热血的印记_哔哩哔哩_bilibili",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbGucUGmjIATsI5xHXu40iUWUMh4Zsn95tFg&s",
+      "source": "Bilibili"
+    },
+    {
+      "url": "https://vimeo.com/548987706",
+      "title": "but i&#039;m here too | Videos & Movies on Vimeo",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDpHjTx7BxI1M7iBLkEmAkizmg_3vjUrS_Fw&s",
+      "source": "Vimeo"
+    },
+    {
+      "url": "https://www.tiktok.com/@saintbutsanti",
+      "title": "Santi De Luca (@saintbutsanti) | TikTok",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmbjgF_2LOaheXSsAbY0lijwS8bU71doABLA&s",
+      "source": "TikTok"
+    },
+    {
+      "url": "https://www.threads.com/@tobey_ooo/post/DV3u38JE6zR/演算法聽到的寶藏樂團希望聽到這首歌的人-都能得到平靜-每天發一首歌-直到我刮刮樂刮中-day-272",
+      "title": "演算法聽到的寶藏樂團希望聽到這首歌的人都能得到平靜- 每天發一 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHYbTN-Mzky7W_6DJHFlXxjSnDBLWzqsc6tQ&s",
+      "source": "Threads"
+    },
+    {
+      "url": "https://m-2.duitang.com/album?id=82073275",
+      "title": "MIKKO PUTTONEN - 堆糖",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNlq7IVgzDqfC0Fd_uA_oIUS4RNEtlnWcpRg&s",
+      "source": "堆糖"
+    },
+    {
+      "url": "https://www.pinterest.com/pin/936608053787439576/",
+      "title": "NOWNESS on Instagram: “NEW! Explore the Japanese concept of ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1LRNIfK0zLU5KrSt8CLd8TWjuCQNli_6EMw&s",
+      "source": "Pinterest"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DXJBI3ggphb/",
+      "title": "Orange",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdrJrIwixyIutlfCR3wXZ7wtYiFLZhqevHkg&s",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=mcMEK3R7LWc",
+      "title": "我来人间一趟- YouTube",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdWrl0H8tPlo9cHPNMsSHTuZ66azGBA9deBQ&s",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://weibo.com/tv/show/1034:5356556946964489",
+      "title": "一个人旅行真的会孤... - @少年云尘的视频- 微博",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIdeAilpwjVPUtMugyjaTBvUb6PH1Gh5Bl8w&s",
+      "source": "微博"
+    },
+    {
+      "url": "https://www.imdb.com/title/tt15727242/",
+      "title": "But I'm Here Too (Short 2021) - IMDb",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4aAhunJHjBS2IrCWbEG8yk9bJ8b0LSLh7uA&s",
+      "source": "IMDb"
+    },
+    {
+      "url": "https://www.tiktok.com/@gabbyplante_photography/photo/7694368839978585374",
+      "title": "Oregon Couple Photoshoot | TikTok",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwLrtots9mbAVo0o8yUf96NCpZaJGRY03CXg&s",
+      "source": "TikTok"
+    },
+    {
+      "url": "https://www.instagram.com/reel/Dd4CGk0szBg/",
+      "title": "Out FRIDAY XX🤎",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScyOjULDupdI91QRslEtayXlTXBhRQQ2Dftg&s",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.imdb.com/title/tt14293072/mediaindex/",
+      "title": "Blueberry (2021) - Photos - IMDb",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaZCjfAO0bLbiNVGjs8u1Dulv0vzV5qgcZTA&s",
+      "source": "IMDb"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1XM4m1y73P/",
+      "title": "1080P/番剧延伸】大叔新人冒险者被最强小队拼死锻炼后无敌了 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZBORsz2AYl5lSD9mm_KVKDIbFkPq5ZCn6gQ&s",
+      "source": "Bilibili"
+    },
+    {
+      "url": "https://www.goodreads.com/book/show/31296674-i-want-you-to-be",
+      "title": "I Want You to Be: On the God of Love by Tomáš Halík | Goodreads",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ36RWfcZplV2m7vmgjWlqsEZG3cfbllfAdAw&s",
+      "source": "Goodreads"
+    },
+    {
+      "url": "https://www.pinterest.com/ideas/autumns-glamour/929582507138/",
+      "title": "Autumns Glamour",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7sG8qdOJ-ATnSBiIqqcYJbLpDvaL80GKBNQ&s",
+      "source": "Pinterest"
+    },
+    {
+      "url": "https://www.shazam.com/artist/sletta/1590864471",
+      "title": "Sletta - Shazam",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDIWt6XewyVh7nCfjJ9S2oPfI_1QBvsckIhQ&s",
+      "source": "Shazam"
+    },
+    {
+      "url": "https://www.youtube.com/@KarenAllen-c8g",
+      "title": "Karen Allen - YouTube",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT49Xqb6AYPU2iZWzXfTvZExMs3n1dB-P1clw&s",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://www.instagram.com/popular/aurelie-anglares/",
+      "title": "Aurelie Anglares",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRy1fHep0v7AtE2VkHTI_Nki1h9lGNjVR9-MA&s",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://zhuanlan.zhihu.com/p/404788426",
+      "title": "女人突然不发朋友圈了，往往是这几种心态- 知乎",
+      "match_type": "similar",
+      "domain_kind": "blog",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvaZ7hGaOPnIbXRgYqNOm2uNPk_NDZwxl1pQ&s",
+      "source": "知乎专栏"
+    },
+    {
+      "url": "https://open.spotify.com/artist/7qrGrDelmmUat3cPpHtUW0",
+      "title": "Listen to Joel Stewart Songs | Spotify",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQc_ECBTCOk30gKDrvWhk9Ors3zeGSbFQduMw&s",
+      "source": "Spotify"
+    },
+    {
+      "url": "https://www.youtube.com/shorts/6BY-zmwpbWI",
+      "title": "一個關於做夢特別有意思的說法- YouTube",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToQy20AXNNT4hKDM-MuojNgLYmfsRvMxg5VQ&s",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://news.sina.cn/2018-04-10/detail-ifyuwqez8028759.d.html?vt=4",
+      "title": "我为什么支持男朋友打游戏？”_手机新浪网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWMUiUoZNNrVKDU4aWdn5DxqqgfWAojlG9-g&s",
+      "source": "新浪新闻"
+    },
+    {
+      "url": "https://www.tiktok.com/@bonganimomoti/video/7384946612008652037",
+      "title": "Wanga uThixo namanyange asekhaya ahambe nam kulendlela yobu ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNBGhYfVmI1R6W6O00132RoTGlIYWVDReodw&s",
+      "source": "TikTok"
+    },
+    {
+      "url": "https://www.sohu.com/a/330393223_100211790",
+      "title": "情侣聊天记录：爱你的人，从不这样发微信_搜狐网",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVAvQwMyC0dZdSKoayyFL1qfK1It5nu1toxA&s",
+      "source": "搜狐"
+    },
+    {
+      "url": "https://www.tiktok.com/discover/noahri読み方",
+      "title": "Noahri読み方 | TikTok",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScRdNteDmMutqhUPpvYaojzuLskfKRYdAaIQ&s",
+      "source": "TikTok"
+    },
+    {
+      "url": "https://www.facebook.com/Little.House.Cast/posts/1836704241001019/",
+      "title": "Little House on the Prairie Cast Filmography: Happy birthday ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyCVUJ9ihpmdmRfBdprmLnp1uame1wHvMN3A&s",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=WTBPyp5SsAY",
+      "title": "乡野低频- 爸爸妈妈『那天你再次为我悄悄流下泪，你可知道它已化 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7DW2NoFxObq5441W_67-TtipNRRZaTKISWA&s",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://www.pinterest.com/pin/vsco-photo-video-editor-app-app-store--333407178672955630/",
+      "title": "VSCO: Photo & Video Editor App - App Store",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6kRvlMDnlx2qC-3H15h_a2D0zmWpXEjqVaw&s",
+      "source": "Pinterest"
+    },
+    {
+      "url": "https://www.imdb.com/title/tt29773145/",
+      "title": "Everything is Quiet Now (Short 2023) - IMDb",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_Z4MxHC9O1hM8OkVKQwsukD_AyFNq3XWmpA&s",
+      "source": "IMDb"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DR3CYGqkVbB/",
+      "title": "Never Drinking Again (feat. @joenoto )” out everywhere ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ04y48-8-uAcBO8k38OLO2YwAzPmYb8l7c7A&s",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=s922L46p5ik",
+      "title": "The Legend of Hell's Gate: An American Conspiracy - Official ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvyYTkx2KVzTNX9PfDq2QSm4ona72KnDVqjQ&s",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://forum.blu-ray.com/showthread.php?t=242767&page=3291",
+      "title": "Name the Last Movie You Watched in Your Home Theater - Page ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHE9sjYb7MFVfot7f3W4sqT-pekEOo7uWVcA&s",
+      "source": "Blu-ray Forum"
+    },
+    {
+      "url": "https://lumyna.es/servicios",
+      "title": "Servicios",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTi-ycPNSlP5KcmrGr51X-8AMTQpU49dFK1_A&s",
+      "source": "Lumyna"
+    },
+    {
+      "url": "https://www.sohu.com/a/773363130_121119344",
+      "title": "内心阴暗藏不住”：人性扭曲的人，都有这些突出之处_搜狐网",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqzYAL5OKGrlQjRGXYlUFrDKqxa0L6hDUnvQ&s",
+      "source": "搜狐"
+    },
+    {
+      "url": "https://www.themirror.com/entertainment/tv/western-series-1923-netflix-streaming-1456785",
+      "title": "Western series with stellar cast hailed as 'best ever made ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS28iASgb3Q4NvJDLGB6WYwiWqZ1PlfLNVbXw&s",
+      "source": "The Mirror US"
+    },
+    {
+      "url": "https://www.vanityfair.com/hollywood/2018/04/chloe-zhaos-the-rider-review",
+      "title": "Review: Chloé Zhao's The Rider Is a Beautiful, Longing Look ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-9onICvSFDWrqIRBgF7OFtnYJCe8ORP4qow&s",
+      "source": "Vanity Fair"
+    },
+    {
+      "url": "https://www.youtube.com/shorts/_YT1GkhV8SU",
+      "title": "Thanks for all the love on “Fatal” Listen to “Fatal” and the ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDJQsAAzhif2M8cEzbSU7DSwztSlLWD31xTQ&s",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://www.amazon.de/-/en/Branson-Craft-Leather-Urbane-Shoes/dp/B0G522K4FZ",
+      "title": "Heydude Branson Classic Men's Slip-On Shoes Ankle Boots ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHVpLpx2Ug675St_c6ge6RP3vOqehuIJtSdg&s",
+      "source": "Amazon.de"
+    },
+    {
+      "url": "https://www.linkedin.com/in/anastasia-savacool-b2a3576",
+      "title": "Anastasia Savacool - Senior Director, Patient Support ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSO01uWElpTTCOsT4HIcrm9ENyKHHtFs5lblA&s",
+      "source": "LinkedIn"
+    },
+    {
+      "url": "https://www.dailymotion.com/video/xc0po62",
+      "title": "MY FARMER HUSBAND - FULL MOVIE ENGLISH SUB - video Dailymotion",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1YQBM2W-7d8taLxyitAxoSzNExIG7_47QEw&s",
+      "source": "Dailymotion"
+    },
+    {
+      "url": "https://www.out.com/armond-white/2016/5/13/director-terence-davies-makes-his-most-profoundly-gay-film",
+      "title": "Director Terence Davies Makes His Most Profoundly Gay Film ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQULb-Mitj8llu94QWjJGh1PQXLU3S_E-9YWw&s",
+      "source": "Out Magazine"
+    },
+    {
+      "url": "https://www.netflix.com/gb/title/81467007",
+      "title": "Watch Beads on One String | Netflix",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRASBATYBadhDbS-Jkl42yPcXcuCMrJY7yQHg&s",
+      "source": "Netflix"
+    },
+    {
+      "url": "https://open.spotify.com/track/5LHYCQ3ZGyqHwJLaito4MR",
+      "title": "Vendetta - song and lyrics by Santi De Luca | Spotify",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRova0fxvQ-n4xJQtP_fWeBxbY5jOx_siL8hA&s",
+      "source": "Spotify"
+    },
+    {
+      "url": "https://www.nwaonline.com/news/2018/may/25/the-rider-20180525/",
+      "title": "The Rider | Northwest Arkansas Democrat-Gazette",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRicKM54jAP-lHPJOQm1BI1APQJSYj2hyqeig&s",
+      "source": "Northwest Arkansas Democrat-Gazette"
+    },
+    {
+      "url": "https://www.shutterstock.com/video/clip-29550943-romantic-girlfriend-vintage-style-running-wheat-field-sunset",
+      "title": "Romantic Girlfriend Vintage Style Running Wheat-field Stock ...",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRU44BSoajAzfhs0t08ifgQXdcS6D52A24fzw&s",
+      "source": "Shutterstock"
+    },
+    {
+      "url": "https://x.com/armgxxx/status/2127115690012254595",
+      "title": "腫腫腫腫怎麼了🐻‍❄️ on X: \"时隔十多年又看了李安导演的断背 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRheRWKZkH6IFgDgcBmjm-qmb_FhHPzhJHf3A&s",
+      "source": "X"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "recorded_at": "2026-12-01T08:04:46",
+    "query_sha256": "0df002f922fc850ab886924736b0bf87212b8f89ff832fdcc573fa95a44e3ea3",
+    "source_path": "data/serpapi_samples/digitaling_20_person.png",
+    "exact_matches": 0,
+    "visual_matches": 60,
+    "latency_s": 5.06
+  }
+}

@@ -13,10 +13,11 @@
 - 原因：免费额度 250 次/月，开发和演示不能反复消耗；录制一次可无限回放，离线评测与现场
   演示可复现。Google Lens 的 visual match 只是「看起来像」，按 similar 定级为 P2，不能
   伪造 P0/P1。
-- 影响：首条样例 `digitaling_01.jpg` 消耗 1 次（剩余 249）：59 条 visual、0 exact，归一化
-  51 条来源（social/news 等），6.68s；整图回放已验证不联网。元素级裁剪图未录制时返回
-  unavailable；要真实查询需 `SERPAPI_CACHE_ONLY=false`。未做 10–20 张盲测，检索覆盖率
-  评分暂不提高。
+- 影响：首条样例 `digitaling_01.jpg` 消耗 1 次；随后按元素裁剪录制 `digitaling_20` 的产品/人物/logo
+  三条（各 1 次），合计 4 次、剩余 246：整图 0 exact / 59 visual → 51 条来源（6.68s），
+  三个元素分别为 58 / 60 / 42 条 visual（0 exact，5.1–7.8s）。元素裁剪用同一套
+  `split_frame` + `_crop` 复现，重跑后字节一致、缓存可命中。visual 只能定 P2，不伪造 P0/P1。
+  未做 10–20 张盲测，检索覆盖率评分暂不提高。
 
 ## D058 拆分补两条「提案 + 归类」逻辑：HOG 行人提案、CLIP 类型纠正
 

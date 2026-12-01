@@ -1,0 +1,478 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://m.adquan.com/creative/detail/364901",
+      "title": "中好× Columbia｜蒋奇明：计划不如现挂| 广告门",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQve0x8QOtXCcO12iRQOrL35jBBfeDc-lgJaw&s",
+      "source": "广告门"
+    },
+    {
+      "url": "https://www.instagram.com/p/DcM1CB_k0K6/",
+      "title": "Eson演說家｜故事行銷獲客| 你害怕死亡嗎？ 我們總以為， 死亡離 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9biutpUzhGX57_pXJqe5yZnJXP5xe-eHurQ&s",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.instagram.com/p/DdWKnfQDGCX/",
+      "title": "長大後的我們習慣了克制。 不再輕易對誰敞開心扉， 也不再隨便 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSF6xC_3Ia0juE5ZsoctG03UZgBFAuaBqkwqQ&s",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.threads.com/@gina.landycoo.bha3193/post/DbVjC_XH3VK/很通透的一段话活得通透的人话题-给自己的鸡汤话题-一些人生道理话题-说到心坎里的话话题-很治愈我的话话题/",
+      "title": "很通透的一段话|||#活得通透的人[话题]# #给自己的鸡汤[话题 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIZiyjMVE_aUgTBzn709-UX-OsB7-ZK2Syqg&s",
+      "source": "Threads"
+    },
+    {
+      "url": "https://www.threads.com/@gina.landycoo.bha3193/post/DZMtY31ku3G/这段话真的很通透当你学会了装傻懂得了扮哑突然间就会发现心知肚明的事其实不必言说言不由衷的人也没必要去拆穿勿在别人心中修行自己勿在自己心中强求别人往后余生惜我者我/",
+      "title": "这段话真的很通透。。。|||  ： 当你学会了装傻懂得了扮哑突然 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThyYNfgawCDnU70TeWb6c4OWn34tsRnORhXA&s",
+      "source": "Threads"
+    },
+    {
+      "url": "https://www.facebook.com/nlpemr/photos/不要告诉我为什么做不到告诉我如何做得到因为那才是你存在的原因-dont-tell-me-why-it-cannot-be-done-tell-me-how-i/10154620787940043/",
+      "title": "EMR - -不要告诉我为什么做不到；告诉我如何做得到因为那才是你 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUoJ5ZFUX3IkEePubsDuBQpq7xwtW6T_EVag&s",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://www.youtube.com/shorts/2obysCNeVDU",
+      "title": "这旅途的风景真的是美不胜收#電影#movie #film#小萝莉的猴神大叔 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnsO9Ih3lTSOIXXSmbvjO_I-RgTYg--DRmVw&s",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://www.instagram.com/p/Dddukkfk2ym/",
+      "title": "有时候，困住我们的， 不是生活，而是自己的眼界。 走出去一步 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJEAeVp5qWi9138ipeDEzAHcTBYvY4nZPljw&s",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.youtube.com/post/UgkxKWpN32C_UOSx-Xxn4JQhEt020X6n2AeJ",
+      "title": "怎样让自己不要偏不要错？ 常思己过，以戒为本，克服愚痴。 三步 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTS-z2LtnqpDXk5ry6bRUpTMl_ULT8tUyHzHA&s",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://www.instagram.com/p/DXWXDCdjCiJ/",
+      "title": "₅₉₃𝘗𝘏𝘖𝘛𝘖𝘎𝘙𝘈𝘗𝘏𝘠 鏡頭下的鳥取沙丘｜植田正治帶著一份 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwd7IF1vFCAFGqGpiuNKIemLBBCcwbB0wtKw&s",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.facebook.com/groups/readexcellentbooktogether/posts/1881356365694171/",
+      "title": "很喜欢村上春树的一段话： I like this quote from Haruki ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStWgvwjdRwV5gV4-a_06_m2LWBDpQt6gunaQ&s",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://www.scribd.com/document/760099709/赛斯让你成为命运的创造者",
+      "title": "赛斯让你成为命运的创造者| PDF",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoUgwTycrP4DBxMZo1pUvrNeE93jOQZisX3Q&s",
+      "source": "Scribd"
+    },
+    {
+      "url": "https://www.facebook.com/61554876488698/posts/未来我可以一事无成人生是一场体验话题允许一切话题想到什么就去做吧话题/122270356400162549/",
+      "title": "未来我可以一事无成|||#人生是一场体验[话题]##允许一切[话题 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmSNK9FTQCNU92D4yH5esQWtfzYGLAQAWzYA&s",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://www.threads.com/@ryu420420_/post/DWb7ZZiE0sg/人这一生其实只是来走一趟",
+      "title": "人这一生，其实只是来走一趟",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEUTnmBPrLbm0dlEjO6JdGI198x_V0SXUAoA&s",
+      "source": "Threads"
+    },
+    {
+      "url": "https://www.sina.cn/news/detail/5362889931096315.html",
+      "title": "事情悬而未决时，你感到的烦躁其实是秩序感在作怪|事情悬而未决 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQ5qcR7l72mKtyXKIkR2zjr0nHCxD3UY9aug&s",
+      "source": "新浪"
+    },
+    {
+      "url": "https://zhuanlan.zhihu.com/p/16079546085",
+      "title": "成为自己的码头-2024 - 知乎",
+      "match_type": "similar",
+      "domain_kind": "blog",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJ7z-MuQBalylhjJHinH8i336Di-1HhKT3aA&s",
+      "source": "知乎专栏"
+    },
+    {
+      "url": "https://www.instagram.com/p/DVqkdUumgkJ/",
+      "title": "96年，30岁，平静到可以失去任何人以前的我，喜欢和朋友待在一起 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtBB1nGH-mt7eLU-gYH2S1eunjTBjB84eAnw&s",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://open.spotify.com/episode/1XID5yLabMCwvSbpJIm0Kq",
+      "title": "Vol 44-优势挖掘术｜如何找到你的天命工作？人生弯路少走20年 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHsONZo4xCzMS_zrb_vmmcTjvPTqlAuuT0PQ&s",
+      "source": "Spotify"
+    },
+    {
+      "url": "https://www.tiktok.com/@lariisana/photo/7707824879722188052",
+      "title": "Khi nhìn thấy dáng vẻ bình thản của một ai đó, tôi liền có ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeOCuEQbBeTZRH2ZJIq9FME0DR85-jO3s0RA&s",
+      "source": "TikTok"
+    },
+    {
+      "url": "https://www.instagram.com/p/DOC3yQ8Ekwn/",
+      "title": "顺其自然，解锁人生坦然允许自己做自己允许别人做别人",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTID_mAI2t0_ani4MyKDOnllJmacsItcGzaFw&s",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.facebook.com/Shangquotess/posts/最近被这段话治愈了/1198223855002186/",
+      "title": "最近被这段话治愈了🤍”",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjDehpMZaKXF4PCxCXjXG7SfLQcHb97wtP8Q&s",
+      "source": "Facebook"
+    },
+    {
+      "url": "http://www.eccicoach.com/2020/05/08/不需要听无数的道理，便可过好后疫情时代/",
+      "title": "不需要听无数的道理，便可过好“后疫情时代” – 拓思顾问与教练 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTa1_fHo2ml53Ft9oShlBBtPOz8MSehgq_8SA&s",
+      "source": "拓思顾问与教练机构拓思领导力学院"
+    },
+    {
+      "url": "https://www.sohu.com/a/991200421_100071965",
+      "title": "6月20日开跑2026稻城亚丁天空跑越野赛官宣报名即将开启_搜狐网",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGVhUgIT2KwIEV4H5D8RoXWqpTZj8qNrx5nA&s",
+      "source": "搜狐"
+    },
+    {
+      "url": "https://www.instagram.com/p/DdBoyCHmFws/",
+      "title": "長大後彌補小時候的自己#童年#願望",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHUpPG46cIV5Z66F-kNrul1i0-wC3EOl-xeg&s",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.facebook.com/siewlan.thang/posts/取之与网络人生就是一场体验请你尽兴我们只是来体验生命的到最后什么都拥有不了什么都留不住既然如此那就大胆些洒脱些尽情体验不断尝试收获感受然后放下从此放下执念释怀过/3618145291698288/",
+      "title": "取之与网络人生就是一场体验，请你尽兴！ 我们只是来体验生命的 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQap09jBultvSGMqUb6e42JjjnPRwcZowZyKQ&s",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://m.duitang.com/blogs/tag/?name=撒野文字",
+      "title": "撒野文字- 高清图片，堆糖，美图壁纸兴趣社区",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYJYau3Ej0Dx_RyriG9YEVr-gyo_M5_NMasg&s",
+      "source": "m.duitang.com"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1MZMX6XEzC/",
+      "title": "山林野餐意外不断与付星河进山野餐，追松鼠不慎摔倒，还突遇险情 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnangMaayhIn0I2ijjSCpcp8VTMGZbvnAOTg&s",
+      "source": "Bilibili"
+    },
+    {
+      "url": "https://www.threads.com/@qqq20140110/post/Db4VHW8D_cH/別讓任何人輕易拿走你的時間與注意力/",
+      "title": "別讓任何人，輕易拿走你的時間與注意力。",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTG5Gny_QCkgZVEq0C3wUBmSdeggHaww2P5zQ&s",
+      "source": "Threads"
+    },
+    {
+      "url": "https://www.sohu.com/a/197025313_795694",
+      "title": "努力是一种生活态度，与年龄无关！_搜狐网",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHT0iCGh3gR8NL8p5M0-u5tzglGHR4LWnBpg&s",
+      "source": "搜狐"
+    },
+    {
+      "url": "https://www.sucaijishi.com/font-37-4717-1.html",
+      "title": "24款治愈又松弛宋体标题字体- 素材集市",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1ExTVd4biEADIG_Ty25x3GMrAvry-xdvaRQ&s",
+      "source": "素材集市"
+    },
+    {
+      "url": "https://www.sohu.com/a/479430291_120407355",
+      "title": "微博最火短句，简短精辟，越看越爱_搜狐网",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVHRGDjWyM-zWqpXAKWZAjOYiAB8916-CMgw&s",
+      "source": "搜狐"
+    },
+    {
+      "url": "https://www.instagram.com/p/DUZaQ3VEnE6/",
+      "title": "我越来越发现，成长到一定阶段，真正的成熟不是“说服别人”， 而 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuNbW0hG4WU5vFeT_469OQjhupX9qqq9dplA&s",
+      "source": "Instagram"
+    },
+    {
+      "url": "http://www.zannadu.net/hangye/dianshang/10076.html",
+      "title": "从天猫3月上新季，看2024年度消费新趋势_大众消费网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQI1FIqxNfCuwHIlgImKJWglsEX5G97bYUx6w&s",
+      "source": "大众消费网"
+    },
+    {
+      "url": "https://www.facebook.com/Shangquotess/posts/别为难自己这个世界上谁也不是谁的永远/1342925780531992/",
+      "title": "别为难自己，这个世界上，谁也不是谁的永远。”",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQek_pgnliOaXrXxrQdA_9jJbCdQKy2EhuYUA&s",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://www.biede.com/shitanding/",
+      "title": "世界崩塌了我们要干嘛？该干嘛干嘛。 – BIE 别的",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVJTVRdssaiPMHwSN0W1UPZgzxSY69a3wcNQ&s",
+      "source": "BIE 别的"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV11f4y1h7hd/",
+      "title": "邰正宵Samuel Tai《问》 Offical Music Video_哔哩哔哩_bilibili",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSH0o8QtHpin7cYY8FRvyrc9RwisoSoDeAUCw&s",
+      "source": "Bilibili"
+    },
+    {
+      "url": "https://www.threads.com/@sheenapicks/post/DbYF6dfmGPu/越长大越明白人能走得长远靠的不是脾气而是分寸规矩-1-少说话多倾听2-说话做事留三分余地3-守时守信用4-不轻易与人结怨5-不轻易流露自身情绪6-有实力不必四处/",
+      "title": "越长大越明白，人能走得长远，靠的不是脾气，而是分寸规矩。 1 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZPVRRcPf9VrQi61OElMDvXkvUHUKS8mU5dw&s",
+      "source": "Threads"
+    },
+    {
+      "url": "http://news.cntgol.com/dyzd/2024/1104/265921.shtml",
+      "title": "现世探享家”野草寮乐队用音乐探索文化交融的边界，击中每个异乡 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQg_QYGYzBBn4URQ-523aLy46culNhSZOoaqQ&s",
+      "source": "资讯快递- 国家旅游地理"
+    },
+    {
+      "url": "https://yayu.net/5242.html",
+      "title": "行走的哲学：去有风的旷野，自由和答案都在风里· 雅余· 茶余饭后 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQt5j8CeZFy-AVFItKhaA9EXHKQHZ1PIhtUmA&s",
+      "source": "雅余"
+    },
+    {
+      "url": "https://k.sina.cn/article_6618707265_18a81754100101depe.html",
+      "title": "旅行+一切”，综艺的伪创新|旅行任意门|正大综艺|魏大勋|跳进地理 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmFDgPReJu9PQoOeEsRK3QUyTq0njojAwFYw&s",
+      "source": "新浪"
+    },
+    {
+      "url": "https://vocus.cc/article/692a54effd89780001e2d8ae",
+      "title": "給習慣沉默的人，一片屬於自己的宇宙",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyv3cNPJcX8mppatjQYaThpb9WKgvvkkQGRA&s",
+      "source": "方格子"
+    },
+    {
+      "url": "https://www.sohu.com/a/240707428_212860",
+      "title": "奔日子的人——第六届创业戈壁行，8月出发！_搜狐网",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQf9wsn_0N-arSvwO6_PzLdJyx_KfqVpe8wjQ&s",
+      "source": "搜狐"
+    },
+    {
+      "url": "https://www.facebook.com/DragonPalaceKKBHomestay/posts/人生的意义是什么很多人总会觉得人生就是要不停地跑不停地去追自己所想要的但试问自己现在已经得到了多少你所想要的结果呢也许很多人已经做到了也有人还在路上更多人是在寻/122111615060271691/",
+      "title": "人生的意义是什么】 很多人总会觉得人生就是要不停地跑，不停地 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQp7ZTgHtxYQuS3Z1xp3b6k1YOVM3wjN5gtgA&s",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://www.instagram.com/p/Desp_QFD8cs/",
+      "title": "沟通的目的， 不是证明谁对谁错， 而是让彼此理解对方的感受 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHaqkyIPoc3_8la7A-4Tb2B-G4T4euYOfYbQ&s",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://m.popmart.com/us",
+      "title": "POP MART US Official | Designer Art Toys & Blind Box ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvwQdO_aeLDog8JnZayh2SmkSosI6RN0WptA&s",
+      "source": "Pop Mart"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=YwzBv7-bBxs",
+      "title": "0101【中国爷爷讲故事】人生渴求的是什么？很多中国人追求的人生 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbwT-m6-_AdALIiyzrxVadPSjaJEoGAnEG6Q&s",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://www.sohu.com/a/323824186_161057",
+      "title": "人生草帽图】99%的人看完都跑去买保险了_搜狐网",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQT87wPAArTSRkkRUP4MfB8UWzV8k5eeZ2kQA&s",
+      "source": "搜狐"
+    },
+    {
+      "url": "https://www.facebook.com/iime.org/posts/人生是曠野不是軌跡走出他人設限的路徑用雙腳踏出自己的人生風景才能活出不被束縛的自己/943176771176117/",
+      "title": "人生是曠野，不是軌跡」 走出他人設限的路徑， 用雙腳踏出自己的 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWmAtVUTjrL-gOjgBHrvQwUV7VXAF7TNMJmA&s",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://www.instagram.com/p/DcKSb5KD7Lm/?img_index=2",
+      "title": "如果今天是人生的最后一天， 你还会选择做你今天本该做的事情吗 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsbbkml34WSKONSyGeGZ7HVPqDI9v0HO4RxQ&s",
+      "source": "Instagram"
+    },
+    {
+      "url": "http://www.bilibili.com/video/BV1w4m2YZE68",
+      "title": "网络舆论的特点：热点事件为何一夜爆红？_哔哩哔哩_bilibili",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvNVN3Ow8e-j0aI06XLBzuTDzEE1MZIjhq6Q&s",
+      "source": "Bilibili"
+    },
+    {
+      "url": "https://music.youtube.com/watch?v=O3mCBIWpxrc&list=OLAK5uy_mQtanZoIT0V9IWcZ3GVyAVm-St8lz6SJE",
+      "title": "But U - Nineone 赵馨玥【我许不了你承诺但许你做我底线】",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTc_tIsw1j-ij7nXPiypkQw2meqY20N3Zbd8Q&s",
+      "source": "YouTube Music"
+    },
+    {
+      "url": "https://zhuanlan.zhihu.com/p/671015344",
+      "title": "如何通过说话判断一个人- 知乎",
+      "match_type": "similar",
+      "domain_kind": "blog",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuSyBy4BxDmtcCmtyZXVpQIuhy3px5T_6AJw&s",
+      "source": "知乎专栏"
+    },
+    {
+      "url": "https://m.yami.com/zh/p/wilderness-secret-realm-aromatherapy-diffuser-stone-gift-set-premium-crystal-decorative-piece-for-men-and-women-home-decor-velvet-oriental-crystal-incense-gift-set-with-incense-holder-1-box/3028718941/detail",
+      "title": "中国直邮】 CITTA 西苔旷野秘境香薰扩香石礼盒高级晶石摆件女生 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsjKEbRXYhxERtwO0NT9mRlqEpN2Q_792k4w&s",
+      "source": "Yami"
+    },
+    {
+      "url": "https://socialbeta.com/campaign/26775",
+      "title": "NIKE 祝你新年「闯」开新局面｜SocialBeta",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQkAMa5qDQ5e9vbU3legJkObFuudDdisLxfw&s",
+      "source": "SocialBeta"
+    },
+    {
+      "url": "https://www.facebook.com/david.tham.5/posts/允许自己不如人-才是真正的强大-为什么总觉得自己比不上别人你看别人发的旅行照片却看不到他们赶车时的狼狈你看别人晒的精致早餐却看不见厨房里的手忙脚乱-世界是个巨大/10236616349922294/",
+      "title": "允许自己不如人才是真正的强大） 为什么总觉得自己比不上别人 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiXwJX6vqR1GyQHbSGAJ7XUg9PxJYoLEHrkw&s",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://www.letaohuo.com/kuwa/kecheng/3487.html",
+      "title": "内蒙古亲子」2025腾格里《沙漠勇士》远征夏令营（5天）激情划沙 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlRL3N7PbHcxlIEGGfU65Gsh4g80JORhwBZQ&s",
+      "source": "夏令营"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1t94y1K7TE/",
+      "title": "撒野》语录“我要拿一壶酒，拿来娶你”猫丞丞兔飞飞之间双向救赎的 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_gNQMp54fXgvtbOAMakCs7MuainWKCcY2Ug&s",
+      "source": "Bilibili"
+    },
+    {
+      "url": "https://base64.qt86.com/lizhi/gs/4805.html",
+      "title": "将“我”抽出来- QT86",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnWqfsIS88ohLS6RL9AoKhFaDlKmInZlj_zA&s",
+      "source": "艺术字体"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "recorded_at": "2026-12-01T08:04:40",
+    "query_sha256": "88c5866c15e9dbf153437b0f7c9bc758544628b96a5ae20402ba3413dddffe79",
+    "source_path": "data/serpapi_samples/digitaling_20_product.png",
+    "exact_matches": 0,
+    "visual_matches": 60,
+    "latency_s": 7.813
+  }
+}
