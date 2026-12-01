@@ -172,6 +172,9 @@ class Settings(BaseSettings):
     element_max_per_frame: int = 12
     element_search_enabled: bool = True
     element_search_top_k: int = 10
+    # 元素框占画面比例超过阈值时不再独立检索：裁剪已接近整图，结果会和整图重复。
+    element_person_max_search_area: float = 0.50
+    element_product_max_search_area: float = 0.70
     # GrabCut 工作分辨率上限；只影响拆分速度，不改变落盘原图
     element_cutout_max_side: int = 640
     element_grabcut_side: int = 512

@@ -2259,6 +2259,13 @@ def _store_matches(
     return rows
 
 
+def _bbox_area_ratio(value: str | None) -> float:
+    bbox = parse_bbox(value)
+    if bbox is None:
+        return 0.0
+    return max(0.0, bbox[2] - bbox[0]) * max(0.0, bbox[3] - bbox[1])
+
+
 def search_element(
     session: Session,
     element: Element,
@@ -2268,7 +2275,33 @@ def search_element(
 ) -> Element:
     if on_stage:
         on_stage("search")
-    session.execute(delete(ElementMatch).where(ElementMatch.element_id == element.id))
+    area = _bbox_area_ratio(element.bbox)
+    limit = None
+    if element.kind == ElementKind.person.value:
+        limit = settings.element_person_max_search_area
+    elif element.kind == ElementKind.product.value:
+        limit = settings.element_product_max_search_area
+    if limit is not None and area > limit:
+        session.execute(
+            delete(ElementMatch).where(
+                ElementMatch.element_id == element.id,
+                ElementMatch.provider != "official_site",
+            )
+        )
+        element.search_status = "whole"
+        element.search_note = (
+            f"元素框占画面 {area:.0%}，接近整图，已跳过独立检索；请参考整图来源"
+        )
+        element.updated_at = utcnow()
+        session.add(element)
+        session.commit()
+        return element
+    session.execute(
+        delete(ElementMatch).where(
+            ElementMatch.element_id == element.id,
+            ElementMatch.provider != "official_site",
+        )
+    )
     mode = element_search_mode()
     if mode in {"off", "unavailable"}:
         element.search_status = mode

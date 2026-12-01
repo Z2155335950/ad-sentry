@@ -938,6 +938,108 @@ def test_auto_official_check_runs_for_detected_brand(monkeypatch):
         assert "整图官网复核" in (row.note or "")
 
 
+def test_search_element_marks_large_person_box_as_whole_image():
+    init_db()
+    with Session(engine) as session:
+        asset = Asset(
+            sha256="1a" * 32,
+            media_type="image",
+            path=str(COMPOSITE_IMAGE),
+            width=640,
+            height=480,
+        )
+        session.add(asset)
+        session.commit()
+        session.refresh(asset)
+        person = Element(
+            asset_id=asset.id,
+            kind="person",
+            bbox="0.1816,0.0977,0.875,0.9248",
+            label="人物",
+            crop_path=str(COMPOSITE_IMAGE),
+        )
+        session.add(person)
+        session.commit()
+        session.refresh(person)
+        result = elements.search_element(session, person)
+        assert result.search_status == "whole"
+        assert "接近整图" in (result.search_note or "")
+        assert session.exec(
+            select(ElementMatch).where(ElementMatch.element_id == person.id)
+        ).first() is None
+
+
+def test_search_element_does_not_skip_small_person_box():
+    init_db()
+    with Session(engine) as session:
+        asset = Asset(
+            sha256="2b" * 32,
+            media_type="image",
+            path=str(COMPOSITE_IMAGE),
+            width=640,
+            height=480,
+        )
+        session.add(asset)
+        session.commit()
+        session.refresh(asset)
+        person = Element(
+            asset_id=asset.id,
+            kind="person",
+            bbox="0.40,0.10,0.60,0.60",
+            label="人物",
+            crop_path=str(COMPOSITE_IMAGE),
+        )
+        session.add(person)
+        session.commit()
+        session.refresh(person)
+        result = elements.search_element(session, person)
+        assert result.search_status != "whole"
+
+
+def test_search_element_whole_guard_keeps_official_match():
+    init_db()
+    with Session(engine) as session:
+        asset = Asset(
+            sha256="4d" * 32,
+            media_type="image",
+            path=str(COMPOSITE_IMAGE),
+            width=640,
+            height=480,
+        )
+        session.add(asset)
+        session.commit()
+        session.refresh(asset)
+        person = Element(
+            asset_id=asset.id,
+            kind="person",
+            bbox="0.1816,0.0977,0.875,0.9248",
+            label="人物",
+            crop_path=str(COMPOSITE_IMAGE),
+        )
+        session.add(person)
+        session.commit()
+        session.refresh(person)
+        session.add(
+            ElementMatch(
+                element_id=person.id,
+                provider="official_site",
+                url="https://www.chagee.com.sg/zh-sg/product/fresh-milk-tea-series",
+                title="霸王茶姬官网",
+                domain_kind="official",
+                match_type="full",
+                similarity=0.90,
+            )
+        )
+        session.commit()
+        result = elements.search_element(session, person)
+        assert result.search_status == "whole"
+        rows = session.exec(
+            select(ElementMatch).where(ElementMatch.element_id == person.id)
+        ).all()
+        assert len(rows) == 1
+        assert rows[0].provider == "official_site"
+
+
 def test_match_visual_endpoint(monkeypatch):
     from app.api import elements as elements_api
 
