@@ -172,6 +172,21 @@ class Settings(BaseSettings):
     element_max_per_frame: int = 12
     element_search_enabled: bool = True
     element_search_top_k: int = 10
+    # live 元素检索并发数；local/mock 仍串行（pHash 已足够快）。并发时每个元素
+    # 使用独立 Session，避免跨线程共享 SQLAlchemy Session。
+    element_search_concurrency: int = 4
+    # 快速模式（附录 C）：整图反查 1 次 → 本地 ORB 把来源归属到元素 → 只对
+    # 没归属上的产品/人物/logo 补搜最多 N 个。element=每个元素独立外部检索。
+    element_search_strategy: str = "fast"  # fast | element
+    element_fast_candidates: int = 8
+    element_fast_attribute_top: int = 3
+    element_fast_targeted: int = 2
+    element_fast_target_kinds: str = "product,person,logo"
+    element_fast_fetch_timeout: float = 4.0
+    # 候选图 URL 不可达（gstatic 等）时，从来源页抽 og:image/<img> 兜底；
+    # 只对前 N 条候选做，避免把快速模式拖成官网文本通道。
+    element_fast_page_fallback: int = 4
+    element_fast_page_images: int = 2
     # 元素框占画面比例超过阈值时不再独立检索：裁剪已接近整图，结果会和整图重复。
     element_person_max_search_area: float = 0.50
     element_product_max_search_area: float = 0.70

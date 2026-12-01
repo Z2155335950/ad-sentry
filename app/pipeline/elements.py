@@ -27,6 +27,7 @@ from __future__ import annotations
 import logging
 import re
 import uuid
+from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
@@ -49,7 +50,15 @@ from app.models import (
     utcnow,
 )
 from app.pipeline import element_risk, extract, fastsam, ffmpeg, logo_clip, logo_text, matting
-from app.tools import brand_domains, celebrity, imagelib, qwen_vl, trademark, websearch
+from app.tools import (
+    brand_domains,
+    celebrity,
+    features,
+    imagelib,
+    qwen_vl,
+    trademark,
+    websearch,
+)
 from app.tools.base import ToolRuntime, file_sha256
 
 logger = logging.getLogger(__name__)
@@ -2324,7 +2333,11 @@ def search_element(
         session.commit()
         return element
 
-    runtime = runtime or ToolRuntime(session, element.job_id)
+    job_id = element.job_id
+    # 先提交删除旧命中的事务：WAL 仍只有一个写者，占着写锁等 6–9s 外部请求
+    # 会让并发元素检索互相阻塞（busy_timeout 5s）。
+    session.commit()
+    runtime = runtime or ToolRuntime(session, job_id)
     exact = websearch.exact_pass_enabled("element")
 
     def run() -> dict | None:
@@ -2342,7 +2355,7 @@ def search_element(
         fn=run,
         cost_usd=0.0 if mode == "local" else websearch.search_cost_usd(exact=exact),
         mode=mode,
-        timeout=settings.timeout_image_search + 2,
+        timeout=websearch.search_timeout(),
     )
     if result.status in {"skipped", "unavailable", "error"}:
         element.search_status = "unavailable" if result.status != "error" else "error"
@@ -2356,6 +2369,210 @@ def search_element(
     session.add(element)
     session.commit()
     return element
+
+
+def _search_elements_full(
+    session: Session,
+    elements: list[Element],
+    runtime: ToolRuntime | None = None,
+    *,
+    on_stage=None,
+) -> None:
+    """逐元素检索：live 下并发，local/mock 保持串行。
+
+    串行沿用调用方的 runtime；并发时每个元素在自己的 Session 里检索，避免
+    SQLAlchemy Session 跨线程共享。``search_element`` 在发外部请求前已提交
+    删除旧命中的事务，不会占着 SQLite 写锁等 HTTP。
+    """
+    if not elements:
+        return
+    concurrency = max(1, int(settings.element_search_concurrency or 1))
+    if concurrency <= 1 or element_search_mode() != "live" or len(elements) <= 1:
+        job_id = next(
+            (element.job_id for element in elements if element.job_id is not None),
+            None,
+        )
+        runtime = runtime or ToolRuntime(session, job_id)
+        for element in elements:
+            search_element(session, element, runtime, on_stage=on_stage)
+        return
+
+    # 结束调用方可能持有的只读事务；并发线程各自写库（WAL + busy_timeout）。
+    session.commit()
+    bind = session.get_bind()
+    element_ids = [element.id for element in elements if element.id is not None]
+    if not element_ids:
+        return
+
+    def _one(element_id: int) -> None:
+        with Session(bind) as worker_session:
+            element = worker_session.get(Element, element_id)
+            if element is None:
+                return
+            try:
+                search_element(worker_session, element, on_stage=None)
+            except Exception:  # noqa: BLE001 - 单个元素失败不拖垮整批
+                logger.warning("元素 %s 检索失败", element_id, exc_info=True)
+
+    if on_stage:
+        on_stage("search")
+    with ThreadPoolExecutor(max_workers=min(concurrency, len(element_ids))) as pool:
+        list(pool.map(_one, element_ids))
+    session.expire_all()
+
+
+def _fast_mode() -> bool:
+    strategy = (settings.element_search_strategy or "element").lower()
+    return strategy == "fast" and element_search_mode() == "live"
+
+
+def _fast_targets(elements: list[Element]) -> list[Element]:
+    """快速模式补搜对象：未归属的关键元素，按类型优先级取前 N 个。"""
+    allowed = {
+        kind.strip()
+        for kind in (settings.element_fast_target_kinds or "").split(",")
+        if kind.strip()
+    }
+    pool: list[Element] = []
+    for element in elements:
+        if allowed and element.kind not in allowed:
+            continue
+        area = _bbox_area_ratio(element.bbox)
+        if (
+            element.kind == ElementKind.person.value
+            and area > settings.element_person_max_search_area
+        ):
+            continue
+        if (
+            element.kind == ElementKind.product.value
+            and area > settings.element_product_max_search_area
+        ):
+            continue
+        pool.append(element)
+    priority = {"product": 0, "person": 1, "logo": 2}
+    pool.sort(key=lambda item: (priority.get(item.kind, 9), -_bbox_area_ratio(item.bbox)))
+    return pool[: max(0, int(settings.element_fast_targeted or 0))]
+
+
+def _search_elements_fast(
+    session: Session,
+    elements: list[Element],
+    runtime: ToolRuntime | None = None,
+    *,
+    on_stage=None,
+    asset: Asset,
+) -> None:
+    """快速模式：整图反查 1 次 → 本地 ORB 归属 → 只补搜少量关键元素。
+
+    外部调用从「每元素 1 次」降到「每图 1 次整图 + 最多 N 次补搜」；整图
+    结果优先复用工具层已经写入的 ToolCache / SerpAPI 样例缓存。
+    """
+    if on_stage:
+        on_stage("search")
+    frame_path, frame_meta = frame_info_for_asset(asset, 0)
+    job_id = next(
+        (element.job_id for element in elements if element.job_id is not None),
+        None,
+    )
+    runtime = runtime or ToolRuntime(session, job_id)
+
+    whole: dict = {}
+    try:
+        result = websearch.search_image(
+            runtime,
+            frame_path,
+            asset_sha256=asset.sha256,
+            scene_index=int(frame_meta.get("scene_index") or 0),
+            timestamp=float(frame_meta.get("timestamp") or 0.0),
+        )
+        if result.usable:
+            whole = result.data or {}
+    except Exception:  # noqa: BLE001 - 整图检索不可用时仍走补搜
+        logger.info("快速模式整图检索不可用", exc_info=True)
+
+    matches = [match for match in (whole.get("matches") or []) if isinstance(match, dict)]
+    crops: dict[int, Path] = {}
+    for element in elements:
+        if element.id is None:
+            continue
+        path = stored_path(element.crop_path)
+        if path.exists():
+            crops[element.id] = path
+
+    attributed: dict[int, list[dict]] = {}
+    if matches and crops:
+        try:
+            attributed = features.attribute_to_queries(
+                crops,
+                matches,
+                candidate_limit=settings.element_fast_candidates,
+                top_per_query=settings.element_fast_attribute_top,
+                fetch_timeout=settings.element_fast_fetch_timeout,
+            )
+        except Exception:  # noqa: BLE001 - 归属失败降级为补搜
+            logger.warning("快速模式 ORB 归属失败，降级补搜", exc_info=True)
+
+    element_ids = [element.id for element in elements if element.id is not None]
+    if element_ids:
+        session.execute(
+            delete(ElementMatch).where(
+                ElementMatch.element_id.in_(element_ids),
+                ElementMatch.provider != "official_site",
+            )
+        )
+        session.commit()
+
+    needs: list[Element] = []
+    for element in elements:
+        hits = attributed.get(element.id) or []
+        if hits:
+            _store_matches(
+                session,
+                element,
+                {
+                    "provider": "whole_image_orb",
+                    "matches": hits,
+                    "best_guess_labels": whole.get("best_guess_labels") or [],
+                },
+                "live",
+            )
+            element.search_note = (
+                f"快速模式：整图反查 {len(matches)} 条候选，"
+                f"ORB 归属 {len(hits)} 条（未单独调用元素图搜）"
+            )
+            element.updated_at = utcnow()
+            session.add(element)
+            session.commit()
+        else:
+            element.search_status = "empty"
+            element.search_note = "快速模式：整图候选未归属到该元素，未单独检索"
+            element.updated_at = utcnow()
+            session.add(element)
+            session.commit()
+            needs.append(element)
+
+    targets = _fast_targets(needs)
+    if targets:
+        _search_elements_full(session, targets, runtime, on_stage=None)
+
+
+def _search_elements(
+    session: Session,
+    elements: list[Element],
+    runtime: ToolRuntime | None = None,
+    *,
+    on_stage=None,
+    asset: Asset | None = None,
+) -> None:
+    """元素检索入口：live 且 strategy=fast 时走快速模式，否则逐元素检索。"""
+    if not elements:
+        return
+    if asset is not None and _fast_mode():
+        _search_elements_fast(
+            session, elements, runtime, on_stage=on_stage, asset=asset
+        )
+        return
+    _search_elements_full(session, elements, runtime, on_stage=on_stage)
 
 
 def list_elements(session: Session, asset_id: int) -> list[Element]:
@@ -2460,9 +2677,7 @@ def _build(
         )
     session.commit()
     if search and settings.element_search_enabled:
-        runtime = runtime or ToolRuntime(session, job_id)
-        for element in elements:
-            search_element(session, element, runtime, on_stage=on_stage)
+        _search_elements(session, elements, runtime, on_stage=on_stage, asset=asset)
     return elements
 
 
@@ -2781,11 +2996,7 @@ def search_all(
     on_stage=None,
 ) -> list[Element]:
     elements = list_elements(session, asset.id)
-    runtime = runtime or (
-        ToolRuntime(session, elements[0].job_id) if elements else None
-    )
-    for element in elements:
-        search_element(session, element, runtime, on_stage=on_stage)
+    _search_elements(session, elements, runtime, on_stage=on_stage, asset=asset)
     if elements and settings.official_site_auto_check:
         from app.pipeline import official_check
 

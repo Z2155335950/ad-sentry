@@ -1,5 +1,6 @@
 """反向图搜：域名分类、Vision 响应归一化与定级规则（PROMPT §8.1）。"""
 
+from app.config import settings
 from app.tools import websearch
 
 
@@ -156,3 +157,13 @@ def test_finding_level_matches_element_risk_chain():
         == "P3"
     )
     assert websearch.finding_level({"matches": []}) is None
+
+
+def test_search_timeout_follows_provider(monkeypatch):
+    monkeypatch.setattr(settings, "image_search_provider", "serpapi")
+    monkeypatch.setattr(settings, "serpapi_timeout", 20.0)
+    assert websearch.search_timeout() == 22.0
+
+    monkeypatch.setattr(settings, "image_search_provider", "google")
+    monkeypatch.setattr(settings, "timeout_image_search", 8.0)
+    assert websearch.search_timeout() == 10.0

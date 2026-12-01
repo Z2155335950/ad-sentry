@@ -287,6 +287,21 @@ def orb_enabled() -> bool:
     return features.enabled()
 
 
+def search_timeout() -> float:
+    """单次图搜在 runtime 里的等待上限，按 provider 对齐自己的 httpx 超时。
+
+    SerpAPI 整图实测 p50 8.07s / p90 12.43s（最大 16.8s）；原先共用
+    ``timeout_image_search + 2 = 10s`` 会在现场错杀约 20% 的请求。
+    """
+    provider = (settings.image_search_provider or "").lower()
+    base = (
+        settings.serpapi_timeout
+        if provider == "serpapi"
+        else settings.timeout_image_search
+    )
+    return float(base) + 2.0
+
+
 def search_cost_usd(*, exact: bool = False) -> float:
     if (settings.image_search_provider or "").lower() == "serpapi":
         from app.tools import serpapi
@@ -344,5 +359,5 @@ def search_image(
         fn=run,
         cost_usd=0.0 if mode == "local" else search_cost_usd(exact=exact),
         mode=mode,
-        timeout=settings.timeout_image_search + 2,
+        timeout=search_timeout(),
     )

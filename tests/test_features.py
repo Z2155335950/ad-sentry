@@ -123,3 +123,38 @@ def test_match_visualization_draws_side_by_side(tmp_path):
     assert query_gray is not None and candidate_gray is not None
     assert canvas.shape[1] == query_gray.shape[1] + candidate_gray.shape[1]
     assert canvas.shape[0] == max(query_gray.shape[0], candidate_gray.shape[0])
+
+
+def test_attribute_to_queries_assigns_matching_crop(monkeypatch, tmp_path):
+    base = _texture(tmp_path / "base.jpg", seed=11)
+    with Image.open(base) as raw:
+        crop = raw.convert("RGB").crop((120, 90, 420, 330))
+    query = tmp_path / "crop.jpg"
+    crop.save(query, format="JPEG", quality=95)
+    other = _texture(tmp_path / "other.jpg", seed=77)
+
+    payload = base.read_bytes()
+    monkeypatch.setattr(features, "_load_candidate", lambda _url, _timeout: payload)
+    # 合成纹理的关键点有限，放宽阈值，只验证归属与升级流程
+    monkeypatch.setattr(features, "PARTIAL_INLIERS", 5)
+    monkeypatch.setattr(features, "PARTIAL_RATIO", 0.05)
+    monkeypatch.setattr(features, "FULL_INLIERS", 5)
+    monkeypatch.setattr(features, "FULL_RATIO", 0.05)
+    matches = [
+        {
+            "url": "https://example.com/page",
+            "image": "https://example.com/base.jpg",
+            "match_type": "similar",
+            "similarity": 0.5,
+            "domain_kind": "stock",
+        }
+    ]
+
+    result = features.attribute_to_queries({1: query, 2: other}, matches)
+
+    assert result[1]
+    assert result[1][0]["match_type"] in {"full", "partial"}
+    assert result[1][0]["similarity"] >= 0.8
+    assert "整图候选归属" in result[1][0]["note"]
+    assert result[1][0]["orb"]["inliers"] >= 5
+    assert not result.get(2)

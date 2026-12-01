@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+import threading
+import time
 from io import BytesIO
 from pathlib import Path
 
@@ -11,7 +13,7 @@ from app.db import engine, init_db
 from app.main import app
 from app.models import Asset, Element, ElementMatch, Job
 from app.pipeline import elements, logo_clip, official_check
-from app.tools import official_site, qwen_vl, serpapi
+from app.tools import base, official_site, qwen_vl, serpapi
 from fastapi.testclient import TestClient
 from PIL import Image, ImageDraw
 from sqlmodel import Session, select
@@ -1174,3 +1176,240 @@ def test_match_visual_resolves_images_from_source_page(monkeypatch):
         )
     assert response.status_code == 200
     assert response.headers["content-type"] == "image/png"
+
+
+def test_search_elements_runs_live_searches_concurrently(monkeypatch):
+    init_db()
+    with Session(engine) as session:
+        asset = Asset(
+            sha256="5e" * 32,
+            media_type="image",
+            path=str(COMPOSITE_IMAGE),
+            width=640,
+            height=480,
+        )
+        session.add(asset)
+        session.commit()
+        session.refresh(asset)
+        items = [
+            Element(
+                asset_id=asset.id,
+                kind="text",
+                bbox=f"0.10,{0.05 * index:.2f},0.30,{0.05 * index + 0.04:.2f}",
+                label=f"文案{index}",
+                crop_path=str(COMPOSITE_IMAGE),
+            )
+            for index in range(6)
+        ]
+        session.add_all(items)
+        session.commit()
+        for item in items:
+            session.refresh(item)
+
+        calls: list[tuple[int, float, int]] = []
+
+        def fake_search(_session, element, runtime=None, *, on_stage=None):
+            calls.append((element.id, time.perf_counter(), threading.get_ident()))
+            time.sleep(0.2)
+            return element
+
+        monkeypatch.setattr(elements, "search_element", fake_search)
+        monkeypatch.setattr(elements, "element_search_mode", lambda: "live")
+        monkeypatch.setattr(settings, "element_search_concurrency", 4)
+        started = time.perf_counter()
+        elements._search_elements(session, items)
+        elapsed = time.perf_counter() - started
+
+    assert len(calls) == 6
+    assert elapsed < 0.9  # 串行需 1.2s；4 并发约两轮 0.4s
+    assert len({call[2] for call in calls}) > 1
+
+
+def test_search_element_commits_before_remote_call(monkeypatch):
+    init_db()
+    with Session(engine) as session:
+        asset = Asset(
+            sha256="6f" * 32,
+            media_type="image",
+            path=str(COMPOSITE_IMAGE),
+            width=640,
+            height=480,
+        )
+        session.add(asset)
+        session.commit()
+        session.refresh(asset)
+        element = Element(
+            asset_id=asset.id,
+            kind="text",
+            bbox="0.10,0.10,0.30,0.20",
+            label="标题",
+            crop_path=str(COMPOSITE_IMAGE),
+        )
+        session.add(element)
+        session.commit()
+        session.refresh(element)
+        session.add(
+            ElementMatch(
+                element_id=element.id,
+                provider="serpapi",
+                url="https://old.example/x",
+                match_type="similar",
+                domain_kind="unknown",
+                similarity=0.5,
+            )
+        )
+        session.commit()
+
+        written: dict[str, float] = {}
+
+        def fake_live_search(_path):
+            started = time.perf_counter()
+            with Session(engine) as other:
+                other.add(
+                    Asset(
+                        sha256="70" * 32,
+                        media_type="image",
+                        path=str(COMPOSITE_IMAGE),
+                    )
+                )
+                other.commit()
+            written["ms"] = (time.perf_counter() - started) * 1000
+            return {
+                "provider": "fake",
+                "matches": [
+                    {
+                        "url": "https://new.example/x",
+                        "title": "new",
+                        "match_type": "similar",
+                        "domain_kind": "unknown",
+                    }
+                ],
+            }
+
+        monkeypatch.setattr(elements, "element_search_mode", lambda: "live")
+        monkeypatch.setattr(elements.websearch, "live_search", fake_live_search)
+        started = time.perf_counter()
+        result = elements.search_element(session, element)
+        elapsed = time.perf_counter() - started
+
+        assert written.get("ms") is not None
+        assert elapsed < 2.0  # 未先提交删除事务时会卡到 busy_timeout 5s
+        assert result.search_status == "ok"
+        urls = {
+            row.url
+            for row in session.exec(
+                select(ElementMatch).where(ElementMatch.element_id == element.id)
+            ).all()
+        }
+        assert "https://new.example/x" in urls
+        assert "https://old.example/x" not in urls
+
+
+def test_fast_mode_attributes_whole_image_and_targets_key_element(monkeypatch):
+    init_db()
+    with Session(engine) as session:
+        asset = Asset(
+            sha256="8a" * 32,
+            media_type="image",
+            path=str(COMPOSITE_IMAGE),
+            width=640,
+            height=480,
+        )
+        session.add(asset)
+        session.commit()
+        session.refresh(asset)
+        product = Element(
+            asset_id=asset.id,
+            kind="product",
+            bbox="0.20,0.20,0.80,0.80",
+            label="产品主体",
+            crop_path=str(COMPOSITE_IMAGE),
+            frame_path=str(COMPOSITE_IMAGE),
+        )
+        logo = Element(
+            asset_id=asset.id,
+            kind="logo",
+            bbox="0.05,0.05,0.20,0.12",
+            label="品牌标识",
+            crop_path=str(COMPOSITE_IMAGE),
+            frame_path=str(COMPOSITE_IMAGE),
+        )
+        text = Element(
+            asset_id=asset.id,
+            kind="text",
+            bbox="0.10,0.80,0.90,0.90",
+            label="文案",
+            crop_path=str(COMPOSITE_IMAGE),
+            frame_path=str(COMPOSITE_IMAGE),
+        )
+        session.add_all([product, logo, text])
+        session.commit()
+        for item in (product, logo, text):
+            session.refresh(item)
+
+        search_calls: list[tuple] = []
+
+        def fake_search_image(_runtime, path, *, asset_sha256, scene_index, timestamp):
+            search_calls.append((path, asset_sha256, scene_index, timestamp))
+            return base.ToolResult(
+                tool="image_search",
+                status="ok",
+                data={
+                    "provider": "fake",
+                    "matches": [
+                        {
+                            "url": "https://stock.example/source",
+                            "title": "source",
+                            "match_type": "similar",
+                            "domain_kind": "stock",
+                            "image": "https://stock.example/img.jpg",
+                        }
+                    ],
+                    "best_guess_labels": [],
+                },
+                mode="live",
+            )
+
+        attributed = {
+            "url": "https://stock.example/source",
+            "title": "source",
+            "match_type": "full",
+            "domain_kind": "stock",
+            "similarity": 0.9,
+            "note": "整图候选归属；ORB 复核：内点 40/50（80%），判定同图",
+        }
+        targeted: list[int | None] = []
+
+        def fake_search_element(_session, element, runtime=None, *, on_stage=None):
+            targeted.append(element.id)
+            return element
+
+        monkeypatch.setattr(elements.websearch, "search_image", fake_search_image)
+        monkeypatch.setattr(elements, "element_search_mode", lambda: "live")
+        monkeypatch.setattr(elements, "search_element", fake_search_element)
+        monkeypatch.setattr(
+            elements.features,
+            "attribute_to_queries",
+            lambda queries, matches, **kwargs: {product.id: [attributed]},
+        )
+        monkeypatch.setattr(settings, "element_search_strategy", "fast")
+        monkeypatch.setattr(settings, "element_fast_targeted", 1)
+        monkeypatch.setattr(
+            settings, "element_fast_target_kinds", "product,person,logo"
+        )
+
+        elements._search_elements(session, [product, logo, text], asset=asset)
+
+        assert len(search_calls) == 1
+        assert targeted == [logo.id]
+        rows = session.exec(
+            select(ElementMatch).where(ElementMatch.element_id == product.id)
+        ).all()
+        assert len(rows) == 1
+        assert rows[0].provider == "whole_image_orb"
+        assert rows[0].match_type == "full"
+        assert "快速模式" in (product.search_note or "")
+        session.refresh(logo)
+        session.refresh(text)
+        assert logo.search_status == "empty"
+        assert text.search_status == "empty"
