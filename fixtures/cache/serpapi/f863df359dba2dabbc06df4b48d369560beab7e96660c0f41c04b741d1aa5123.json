@@ -1,0 +1,494 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://consumer.huawei.com/cn/press/events/2026/huawei-double-eleven-renewal-season-and-all-scenario-new-product-launch-event/",
+      "title": "华为双十一焕新季·全场景新品发布会",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFGYrSEcgg5Wlwj5ja2VhwmPBBNQQVkFRqwQ&s",
+      "source": "HUAWEI Global"
+    },
+    {
+      "url": "https://consumer.huawei.com/cn/press/",
+      "title": "华为终端新闻中心- 华为官网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7t_8h_FVEW9Z_ZYUuSDe0ijrmCHgwzNEXlQ&s",
+      "source": "HUAWEI Global"
+    },
+    {
+      "url": "https://www.reddit.com/r/iphonewallpapers/comments/1pu0ay7/does_anyone_have_the_hd_version_of_this/",
+      "title": "Does anyone have the HD version of this? : r/iphonewallpapers",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnvcC1SlcEx7r_8AUaJNrJQf80GjWog28IWw&s",
+      "source": "Reddit"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=lYRHPywqRLI",
+      "title": "华为nova 11系列及全场景新品发布会全程回顾- YouTube",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0ZsUHjL8xiQCoF_dd0tJJ6saNaXQDtzNpTA&s",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://consumer.huawei.com/cn/press/events/",
+      "title": "华为发布会- 华为官网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqVd1Y8FRtyz37S3my65lSA6bCOrDlvJvaSQ&s",
+      "source": "HUAWEI Global"
+    },
+    {
+      "url": "https://www.pinterest.com/pin/colorful-abstract-shapes--240661173832149734/",
+      "title": "Colorful Abstract Shapes | Manifesti grafici, Flyers ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9ICfXScqzotauF36DTEmTiRzR3C2aIcD5jA&s",
+      "source": "Pinterest"
+    },
+    {
+      "url": "https://betaprofiles.com/wallpaper/ipad-mini-a20-pro-wallpapers/",
+      "title": "Download iPad mini (A20 Pro) Wallpapers | Beta Profiles",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTaC68KLzPikeMAr3SocIIZZkcOZkwvJa_oA&s",
+      "source": "Beta Profiles"
+    },
+    {
+      "url": "https://www.behance.net/gallery/125691505/Printmaking-Challenge-V10",
+      "title": "Printmaking Challenge V10 :: Behance",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlGA3y9RvWsf6L5b29p7DhWx_NUBbDgwTw1Q&s",
+      "source": "Behance"
+    },
+    {
+      "url": "https://4kwallpapers.com/abstract/huawei-gradient-26687.html",
+      "title": "Huawei Wallpaper 4K, Gradient background, Stock",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRi4CkhnqVyvpFQy_NRM_7gFo6LdTmtfoEJkQ&s",
+      "source": "4K Wallpapers"
+    },
+    {
+      "url": "https://www.rama-realty.com/b/e1963980691",
+      "title": "客之坊】華為MA5626H-24FEGPON遠端光接入單員H83｜Www.rama ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-ISEwg9uhbJP57RjZzympItW4wZw98i4yYg&s",
+      "source": "Rama-realty.com"
+    },
+    {
+      "url": "https://hdqwalls.com/ribbon-multicolor-abstract-waves-on-white-wallpaper",
+      "title": "Ribbon Multicolor Abstract Waves On White Wallpaper,HD ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJZimg-ZYVyGDxHFY71oeyBybQMFS3_kH7Iw&s",
+      "source": "hdqwalls"
+    },
+    {
+      "url": "https://9techeleven.com/blog/2024/10/20/ipad-mini-7-wallpapers-download-ipad-and-iphone-optimised-versions",
+      "title": "iPad mini 7 Wallpapers: Download iPad and iPhone-optimised ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkT3PhxHSxb5lE-tsPvyMR0R3i9WovNPwjqQ&s",
+      "source": "9 Tech Eleven"
+    },
+    {
+      "url": "https://www.cxodigitalpulse.com/imperagen-raises-5-million-to-reinvent-enzyme-engineering-with-ai/",
+      "title": "Imperagen Raises $5 Million to Reinvent Enzyme Engineering ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEmLoEbgpF4gvDUZxBl3IM7309DYIKgUc-ug&s",
+      "source": "CXO Digital Pulse"
+    },
+    {
+      "url": "https://4kwallpapers.com/technology/mini-gradient-text-12250.html",
+      "title": "iPad Mini Colorful Aesthetic 4K Wallpaper",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8XO_w0uXrLWn8pwWqlNK9lf0KQWqrYTQ7MA&s",
+      "source": "4K Wallpapers"
+    },
+    {
+      "url": "https://www.behance.net/gallery/169546365/Honor-Magic-VS-wallpaper",
+      "title": "Honor Magic VS wallpaper :: Behance",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-9pV4_rbmg8ts-3va2tYtjSK5V-KNlvH9zQ&s",
+      "source": "Behance"
+    },
+    {
+      "url": "https://www.magnific.com/free-photos-vectors/ribbon-3d/23",
+      "title": "Page 23 | Ribbon 3d Images - Free Download on Magnific ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSp171PKmFx6hyTce3GoCLewG-iNSP25EA86w&s",
+      "source": "Magnific"
+    },
+    {
+      "url": "https://wallpics.app/wallpaper/vibrant-fluid-shape-wallpaper-31474/apple-1080x1920",
+      "title": "Vibrant Fluid Shape Wallpaper 1080x1920 Wallpaper for iPhone ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRb5rZqfesgs-MP3P51p_Y_9PaFhZxe_qMWog&s",
+      "source": "Wallpics"
+    },
+    {
+      "url": "https://apps.microsoft.com/detail/9npl38v7h915",
+      "title": "Wallpapers for Windows Desktop - Desktop Backgrounds ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCMI6UP44R-eM3YTDV1ZMWvanixt7--CowYA&s",
+      "source": "Microsoft Store"
+    },
+    {
+      "url": "https://www.idownloadblog.com/2021/09/20/ipad-mini-6-wallpapers/",
+      "title": "Download the official iPad mini 6 wallpapers",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKyr1t39UTeDVE6bGZy7eOtEIjPqt33q9lrA&s",
+      "source": "iDownloadBlog"
+    },
+    {
+      "url": "https://www.reddit.com/r/mac/comments/mxgl1n/gotta_share_appreciation_with_this_detail_on_the/",
+      "title": "Gotta share appreciation with this detail on the new ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxt2D03qHPauLVTxo1xeLrVVzBK_mcuJE8Nw&s",
+      "source": "Reddit"
+    },
+    {
+      "url": "https://de.pinterest.com/lda0025/图形设计/",
+      "title": "2026 的16 个图形设计点子| 紋身, 纹身, 品牌设计",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQe1r28JkX1TS0gNKU7pRlM0yY98EfJ7D4IgQ&s",
+      "source": "Pinterest"
+    },
+    {
+      "url": "https://mwm.ai/apps/tangolive-ai-character-studio/6751061643",
+      "title": "ТаngоLivе AI: Character Studio - Utilities App | MWM",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSirhj7SvF3DMLzWdnRwEaKMMW52oSxihKfyg&s",
+      "source": "MWM"
+    },
+    {
+      "url": "https://supply.family/shop/blender-gradient-blends-collection/",
+      "title": "Blender: Gradient Blends Collection, Graphic | Supply Family",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwbkl_C6ZkJiiOfFzSVt2d7DKH8anXVQxjyw&s",
+      "source": "Supply Family"
+    },
+    {
+      "url": "https://es.linkedin.com/pulse/por-qué-11-es-el-número-mágico-de-copilot-digipar-yiadf?trk=public_post",
+      "title": "Por qué 11 es el número mágico de Copilot?",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCITwjNNppa_ffTKebL-dgGnYlEm7DJgRXEA&s",
+      "source": "LinkedIn"
+    },
+    {
+      "url": "https://www.istockphoto.com/illustrations/abstract-background-with-rainbow-paint-splashes",
+      "title": "1,100+ Abstract Background With Rainbow Paint Splashes ...",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjWvW7l9LdLdIS0ExAN9hpAZxWcK41HxOtUQ&s",
+      "source": "iStock"
+    },
+    {
+      "url": "https://www.facebook.com/groups/2082885535384984/posts/2807226036284260/",
+      "title": "3D/4k Wallpaper    ",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLFSXndhThwRbjqEdP6cbsK4AqnuxQCF1KNg&s",
+      "source": "3D/4k Wallpaper    "
+    },
+    {
+      "url": "https://4kwallpapers.com/lifestyle/hello-typography-gradient-background-colorful-white-5956.html",
+      "title": "Hello Wallpaper 4K, Typography, Gradient background",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQj4KaUF9jNqVs7YsCoOZbwc02NNFlkpXrRZA&s",
+      "source": "4K Wallpapers"
+    },
+    {
+      "url": "https://www.magnific.com/photos/color-gradient-illustrations/7",
+      "title": "Page 7 | Color gradient illustrations Photos - Download Free ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYJkUnhssvVPBoQt84WXxiJNlr9_6nncoBSw&s",
+      "source": "Magnific"
+    },
+    {
+      "url": "https://purewall.fr/en/wallpaper/minimalist-pink-and-purple-gradient-abstract/",
+      "title": "Minimalist pink and purple gradient abstract | Wallpaper 4k",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQ47StwXfgsUwH-lIBj_RTYRVvsqxZ5zm_iw&s",
+      "source": "Purewall"
+    },
+    {
+      "url": "https://www.teepublic.com/t-shirt/15893440-curly-m",
+      "title": "Curly M - M - T-Shirt | TeePublic",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTviuslhhXUruUFKq8GI0tgRWYJ7JmTJvBfcg&s",
+      "source": "TeePublic"
+    },
+    {
+      "url": "https://hdqwalls.com/wallpaper/750x1334/ribbon-multicolor-abstract-waves-on-white",
+      "title": "750x1334 Ribbon Multicolor Abstract Waves On White iPhone 6 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSY08Bd9F9jpu57MALw8eLexSAXIKEWnlsulg&s",
+      "source": "hdqwalls"
+    },
+    {
+      "url": "https://wave.co/zh/desktop",
+      "title": "Wave AI — 录制Mac、Windows 和Linux 上的一切",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAZOBtp9zX4a9XOLOyPKl4fPb-QU0iqzYOsg&s",
+      "source": "Wave AI"
+    },
+    {
+      "url": "https://www.voicesinyourhead.org/music",
+      "title": "Albums — Voices in Your Head",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBmwwGTJUsX1igbFH1_9pFo2Tp2oAfDtA9KA&s",
+      "source": "Voices in Your Head"
+    },
+    {
+      "url": "https://www.vecteezy.com/free-vector/shaded-square?page=3",
+      "title": "Page 3 | Shaded Square Vector Art, Icons, and Graphics for ...",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQO3DO9m6Qta--KJ1hUXgPeeOlcbUlBsncX6g&s",
+      "source": "Vecteezy"
+    },
+    {
+      "url": "https://pngtree.com/free-backgrounds-photos/minimal-aesthetic",
+      "title": "Minimal Aesthetic Background Images, HD Pictures and ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRICsnjPBqJ_UsYZvXUA4Ru8RbYo-5l0MyyIg&s",
+      "source": "Pngtree"
+    },
+    {
+      "url": "https://bph-storage.s3.us-west-1.amazonaws.com/wp-content/uploads/2023/05/BPH-Commencement23-digital.pdf",
+      "title": "BPH - Commencement 2023-MAY4-workfile-FINAL",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROBILHtSswkP_OhpAaPb-S9h_smwgy7pQypQ&s",
+      "source": "AWS"
+    },
+    {
+      "url": "https://products.ls.graphics/splaaashes/",
+      "title": "Splaaashes. Design Elements",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOI90Dly0ArwfRdY0wfqmVF4WgyWhXB1c5og&s",
+      "source": "LS Graphics"
+    },
+    {
+      "url": "https://www.shutterstock.com/image-vector/3d-gradient-lettering-font-set-letter-720380299",
+      "title": "3d Gradient Lettering Font Set Letter Stock Vector (Royalty ...",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlcyvVGI05TRbR8p9mKjOqRAdD0SfOTJWuiQ&s",
+      "source": "Shutterstock"
+    },
+    {
+      "url": "https://www.threads.com/@pinpin_wallpaper/post/DIc-UjhSJOM/4k-hd-phone-wallpaper-background-abstract-style-wallpapers-for-iphone-and-androi",
+      "title": "4K HD Phone Wallpaper Background -Abstract style Wallpapers ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSl7dYP8ambSiUosr7EKq-4III229XwviPy-w&s",
+      "source": "Threads"
+    },
+    {
+      "url": "https://www.kimovil.com/en/where-to-buy-apple-ipad-mini-6",
+      "title": "Apple iPad mini 6: Price (from 573.81$) and specifications ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTP1Pj1NaU7zZpintwA0r1Y-bO3KMpiNApytA&s",
+      "source": "Kimovil"
+    },
+    {
+      "url": "https://www.vecteezy.com/free-vector/modern-color-background?page=31",
+      "title": "Page 31 | Modern Color Background Vector Art, Icons, and ...",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4jjVLUR51s4gzwkwp54iqKBrgEg-HUy7nXw&s",
+      "source": "Vecteezy"
+    },
+    {
+      "url": "https://www.dialpad.com/features/local-phone-numbers/415-area-code/",
+      "title": "415 Area Code Numbers: Get a Local Presence in SF | Dialpad",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwX6_lkeXAVotnuAKV_BBFxOm9R2-oIJvubA&s",
+      "source": "Dialpad"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=XPZfAF73ztw",
+      "title": "Francisco Allendes - Post Sweat - YouTube",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsoidIIQw_dMs1aKmokTB5uxa2hhJesfaGiw&s",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://www.printmag.com/branding-identity-design/this-sustainable-plastics-company-announces-new-branding-with-one-beautiful-letter/",
+      "title": "This Sustainable Plastics Company Announces New Branding ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTJlv2r994F0QNcmfYCoRaGngK85zzf-nrgg&s",
+      "source": "PRINT Magazine"
+    },
+    {
+      "url": "https://www.reddit.com/r/ipad/comments/pqxoua/ipad_mini_6_wallpapers/",
+      "title": "iPad Mini 6 Wallpapers : r/ipad",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQv-vG5X8I07vCFm_n1eFs-b8GCsINehYB9gg&s",
+      "source": "Reddit"
+    },
+    {
+      "url": "https://www.slsolutions.io/en/solutions-finance/operations",
+      "title": "Operations",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvcY_o5p905iGf6WfX1vS58V_aQEy4kzD_7Q&s",
+      "source": "Self Learning Solutions"
+    },
+    {
+      "url": "https://www.shutterstock.com/image-vector/3d-gradient-shape-beautiful-abstract-liquid-2667335617",
+      "title": "3d Gradient Shape Beautiful Abstract Liquid Stock Vector ...",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSLuFpO0ki9RES7s8PMoAO6acO2g6tmbpRHA&s",
+      "source": "Shutterstock"
+    },
+    {
+      "url": "https://www.instagram.com/p/DgV0czMEuHP/",
+      "title": "Most of San Francisco's newly permitted homes have been ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYc4YZE7UNnhpNvFTJslf2-EXs33M40Mz4CQ&s",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://es.pinterest.com/pin/786018941305065046/",
+      "title": "Glassy Glow 4K Wallpapers",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTltBDvLV3UyjZ8nT2xl5RkezjLPkYrdV_OQw&s",
+      "source": "Pinterest"
+    },
+    {
+      "url": "https://www.istockphoto.com/photos/red-blue-gradient-paper-texture-background",
+      "title": "5,900+ Red Blue Gradient Paper Texture Background ...",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzPVWWI93rztv7fDkDwy2wqBUtttsvG2N0TQ&s",
+      "source": "iStock"
+    },
+    {
+      "url": "https://www.sjsu.edu/",
+      "title": "San José State University",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQq5dg0bDsa3LIdjGRLIP9ohi0Dyeea8VnMyQ&s",
+      "source": "www.sjsu.edu"
+    },
+    {
+      "url": "https://imperagen.com/",
+      "title": "Imperagen — AI-Guided Enzyme Engineering",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2JHOTwf1iBLdbCg_f0uKS4-3UuCyO_OtSsA&s",
+      "source": "imperagen.com"
+    },
+    {
+      "url": "https://www.allareacodes.com/415",
+      "title": "415 Area Code - Location map, time zone, and phone lookup",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5l1oblbao96pxWcv4eOria3dT_gX1jpluRA&s",
+      "source": "Area Codes"
+    },
+    {
+      "url": "https://www.uliteshop.com/aboutulite",
+      "title": "Aboutulite - uliteshop.com",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqNGZUJAFkZ8yXaiYogzQ2WetIWCEbfDI5Xg&s",
+      "source": "Ulite"
+    },
+    {
+      "url": "https://www.sfgate.com/bayarea/article/415-area-code-near-full-628-on-the-way-4117497.php",
+      "title": "415 area code near full; 628 on the way",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnQrdiAo3piv1xS9bd6aZvEijDUR3zPB_lbg&s",
+      "source": "SFGATE"
+    },
+    {
+      "url": "https://www.kcra.com/article/san-francisco-bay-region-415-area-code-nearly-full/6400903",
+      "title": "San Francisco Bay region 415 area code nearly full - KCRA",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRm5UL8g0vaADZzhzEDx67lhVdjV_-1F3rJHA&s",
+      "source": "KCRA"
+    },
+    {
+      "url": "https://www.omnivoice.ai/local-phone-numbers/415-area-code/",
+      "title": "Get a 415 Area Code Phone Number [San Francisco, California ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROqA5vZhAgi_81VEsNZUVWb06ULoH8hLTNug&s",
+      "source": "Omnivoice"
+    },
+    {
+      "url": "https://www.nsf.gov/mps",
+      "title": "Directorate for Mathematical and Physical Sciences (MPS ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0lpCNBj34Ri6y2-bBAyploKzKDOxV_hOzYg&s",
+      "source": "NSF"
+    },
+    {
+      "url": "https://www.magnific.com/free-photos-vectors/ribbon-animation-gradient",
+      "title": "Ribbon animation gradient Images - Free Download on Magnific ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWs6LDZo0biRMK2jyRwXWyWOuWPTYYaAsIeQ&s",
+      "source": "Magnific"
+    },
+    {
+      "url": "https://www.panterranetworks.com/san-francisco-ca-local-phone-numbers-area-code-415",
+      "title": "San Francisco, CA Code 415",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLq2ODHsfJyeLi3BoetBpFWrVdqeCFUHfyCg&s",
+      "source": "PanTerra Networks"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "recorded_at": "2026-12-01T09:27:05",
+    "query_sha256": "f863df359dba2dabbc06df4b48d369560beab7e96660c0f41c04b741d1aa5123",
+    "source_path": "D:/ai game creat/ad-sentry/fixtures/eval_blind/china_public_ads/images/huawei_1111_hero.png",
+    "exact_matches": 0,
+    "visual_matches": 60,
+    "latency_s": 8.871
+  }
+}

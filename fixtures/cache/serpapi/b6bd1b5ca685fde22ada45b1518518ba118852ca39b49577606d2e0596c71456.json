@@ -1,0 +1,430 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://www.ebay.com/itm/167914733804",
+      "title": "Oppo Find X9 Pro 5G 512GB 16GB CN Model w/Google Play ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTF3wZ3CK4Ad62D3FoBKBwp5sMAGUR8Gs89OA&s",
+      "source": "eBay"
+    },
+    {
+      "url": "https://www.amazon.com.be/-/en/OPPO-Android-Type-C-7500mAh-Titanium/dp/B0FY6ZM5JH",
+      "title": "OPPO Find X9 Pro 17.2 cm (6.78\") Dual SIM Android 16.0 5G ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQand7Ak7YKSfjfA6BSP0wAOyXdjQfFRE4gwg&s",
+      "source": "Amazon.com.be"
+    },
+    {
+      "url": "https://www.powerplanetonline.com/fr/oppo-find-x9s-5g-12go-512go-gris",
+      "title": "Oppo Find X9S 5G 12Go/512Go Gris - Batterie 7025 mAh IP68+IP69",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-w5f69Wa4PVQTwjKX4zBgh2bZ7lTp5_78gA&s",
+      "source": "Powerplanet"
+    },
+    {
+      "url": "https://www.klarna.com/us/shopping/cl/cl1/Mobile-Phones/?attr_60501678=60525300",
+      "title": "Oppo Find X Mobile Phones (42 products) compare prices today »",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCTZRvB8KMdZeo2zKoaNovlb2Wftj5ieghuw&s",
+      "source": "Klarna"
+    },
+    {
+      "url": "https://www.elesen.lt/en/phones/smartphones/smartphones/110010132719/oppo-find-x10-12-gb-256-gb-mist-grey-smartphone",
+      "title": "OPPO Find X10, 12 GB, 256 GB, mist grey - Smartphone ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTo69MpDAwgf9jQsETxpnyiABS4fnbQ3cDFkg&s",
+      "source": "Elesen"
+    },
+    {
+      "url": "https://www.amazon.sg/Oppo-CPH2791-512GB-Titanium-Charcoal/dp/B0FX3F3QBD",
+      "title": "Oppo Find X9 Pro 5G CPH2791 Dual Sim 512GB Titanium Charcoal ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXbAqjMZ0iKU00fEnoHbp3-YXsK7i0sWogGA&s",
+      "source": "Amazon.sg"
+    },
+    {
+      "url": "https://www.oppo.com/lu/smartphones/series-find-x/find-x10/specs/",
+      "title": "OPPO Find X10 - Specifications| OPPO Luxembourg",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnxefYUylmISBa_d-GAlNKSYieAOwmDZWVag&s",
+      "source": "OPPO"
+    },
+    {
+      "url": "https://www.teltarif.de/en/oppo-deutschland-comeback-rueckkehr-smartphones/news/101651.html",
+      "title": "Oppo comeback: back in Germany with cool mobile phones ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVGdWx2iGPWSNB7vdwEBy6-5OWiV-4YrZcdw&s",
+      "source": "Teltarif"
+    },
+    {
+      "url": "https://bludiode.com/en/oppo/oppo-find-x9-pro-12gb256gb-titanium-29794/",
+      "title": "OPPO FIND X9 Pro 12GB+256GB Titanium",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzcSMIUP3SKNJM27FdBH7e8kxmcNq0mLfHIA&s",
+      "source": "Bludiode.com"
+    },
+    {
+      "url": "https://tw.buy.yahoo.com/gdsale/OPPO-Find-X9-Pro-5G-16G-512G-6-78吋八核心智慧型手機-12052917.html",
+      "title": "OPPO Find X9 Pro 5G (16G/512G) 6.78吋八核心智慧型手機| Find ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTx1nxL9ZIC2Hqcpf8kDtj0IKAOT-dsXd9gyA&s",
+      "source": "Yahoo購物中心"
+    },
+    {
+      "url": "https://www.instagram.com/p/DW8cHMpgKkM/",
+      "title": "OPPO Find X9s Pro 🌈Colour Variants Revealed: 🩵 Wind Rider ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-M8SUKXd--b_abdYXyzrWkKLXTAX4U-t1-Q&s",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.jarir.com/ae-en/oppo-find-x9-pro-smartphones-671217.html",
+      "title": "OPPO Find X9 Pro 512 GB Titanium Charcoal - Jarir Bookstore UAE",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlogXhMhAyvWq7tW78recp5D3p0HSbQB4wqw&s",
+      "source": "مكتبة جرير"
+    },
+    {
+      "url": "https://www.notebookcheck-cn.com/Oppo-Find-X9-OnePlus-15.1121987.0.html",
+      "title": "Oppo Find X9 系列全面曝光，设计与泄露的OnePlus 15 相似 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXOcxggt0l5MXLbwUChhtOpHkzq69gQoOuhw&s",
+      "source": "Notebookcheck CN"
+    },
+    {
+      "url": "https://www.themobilemarvel.com/products/oppo-find-x10-global-version",
+      "title": "Oppo Find X10 Global version – The Mobile Marvel",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNjFciP_9iFLGuB4zBnXFo3qJ8KGZ7AteBLA&s",
+      "source": "The Mobile Marvel"
+    },
+    {
+      "url": "https://www.facebook.com/vicombrunei/posts/first-sales-oppo-find-x9s-12gb512gb-bnd1209-original-price-bnd1279-rebate-bnd70-/1488671613055105/",
+      "title": "First Sales - OPPO Find X9s ✨ 🛍 12GB+512GB | BND1209 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStmKTHGMFkdC57LdofyxR1ppihm6mYxnnDgw&s",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://www.techjuice.pk/oppo-find-x10-pro-main-specs-leak-reveals-massive-camera-upgrade/",
+      "title": "Oppo Find X10 Pro Main Specs Leak Reveals Massive Camera Upgrade",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDJeN4dPqcaJ38NQvKYshPW8o-Z1ugwI6QLg&s",
+      "source": "TechJuice"
+    },
+    {
+      "url": "https://www.techinthebasket.com/oppo-find-x9-pro-pplg110-cn-12-512gb-titanium.html",
+      "title": "Buy Oppo Find X9 Pro PPLG110 CN 12+512GB Titanium ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQklw7hTIi_O-Tlkw47fTXGviF7zjveb0sDSQ&s",
+      "source": "Techinthebasket"
+    },
+    {
+      "url": "https://www.amazon.co.za/OPPO-FindX-eSIM-Titanium-Charcoal/dp/B0GXWWP1HM",
+      "title": "OPPO FindX 9 Pro (eSIM) Titanium Charcoal : Amazon.co.za ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRz7Wea0R-EzzjwVT2vj7YdkL4fFgug9f5xkg&s",
+      "source": "Amazon.co.za"
+    },
+    {
+      "url": "https://nokiapoweruser.com/oppo-find-x10-pro-max-8000mah-battery-200mp-camera-specs/",
+      "title": "Oppo Find X10 & Pro Max Confirmed: 8000mAh Battery & 200MP ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQxUDF0nY4ql62Akmxl_tF9BfeJ7-H-Ybovw&s",
+      "source": "NokiaPowerUser"
+    },
+    {
+      "url": "https://timeline.sohu.com/news/PS1rZTVtyH",
+      "title": "OPPO智慧云加速曝光Find X10系列“三杯”机型命名- 搜狐时间线",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRq8veoI24RuhO7yjN5mDEZrOI7t48qeVoSiw&s",
+      "source": "时间线- 搜狐"
+    },
+    {
+      "url": "https://www.oppo.com/dk/smartphones/series-find-x/find-x9/",
+      "title": "OPPO Find X9 - Hasselblad Telephoto, Zoom into Detail | OPPO ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHIofhs1kJtLAQKe4do1c-GQ1jZXGsPHTQvQ&s",
+      "source": "OPPO"
+    },
+    {
+      "url": "https://www.chineseherald.co.nz/news/lifestyle/oppo-targets-nz/",
+      "title": "OPPO强势抢滩新西兰市场，绿厂旗舰新手机来了！ | 新西兰中文先驱网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVbunriIOV23Ywdb19PSndaiH-iAJ916wplw&s",
+      "source": "新西兰中文先驱网"
+    },
+    {
+      "url": "https://shop.halan.com/Oppo-Find-X9-Pro-Dual-Sim-512GB-16GB-Ram5G-Titanium-Charcoal/695fa69f65b5faac1f535b9b/p/Dubai-Phone",
+      "title": "سعر أوبو فايند إكس 9 برو ثنائي الشريحة، 512 جيجابايت، 16 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAtKUiN7j9ZiLTi1BLv87BnynCp0AYz83Zng&s",
+      "source": "Halan"
+    },
+    {
+      "url": "https://www.tiktok.com/@imparkerburton/video/7566339165147745567",
+      "title": "Oppo Find X9 Pro With External Camera Lens Unboxing | TikTok",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRY0nRzy_cCWEI7ovan9lCza8kgUMTZbZATIA&s",
+      "source": "TikTok"
+    },
+    {
+      "url": "https://www.instagram.com/p/DW07I_PDgE5/",
+      "title": "Exclusive: OPPO is testing three 200MP sensors for the Find ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoZ1wPlP03ie4xSPr9J0IATNKw3YHgdglcoA&s",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.sogi.com.tw/articles/oppo-finf-x10/6268911",
+      "title": "OPPO Find X10主鏡頭改用2億畫素？相機規格傳出有這些調整- SOGI ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_-rkRxU2jdSCJUec4zQnsHD1lQkWTd5_b0w&s",
+      "source": "SOGI手機王"
+    },
+    {
+      "url": "https://tradingshenzhen.com/en/oppo-find-x9-series/oppo-find-x9-pro-16gb512gb",
+      "title": "Oppo Find X9 Pro - 16GB/512GB - best price",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7hSYfCMJCYzK0rlIt1_xCpfTr0BrKLkmrQw&s",
+      "source": "TradingShenzhen"
+    },
+    {
+      "url": "https://nasilemaktech.com/oppo-find-x9-pro-review/",
+      "title": "OPPO Find X9 Pro review - refinements and improvements ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSf8NmGeZOLkfWzm0VARqLcAi9AjpScoqu6Cw&s",
+      "source": "Nasi Lemak Tech"
+    },
+    {
+      "url": "https://timeline.sohu.com/news/rzeGFo5ZSG",
+      "title": "vivo X500与OPPO Find X10：接连登场，配置也已清晰！ - 搜狐时间线",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdcPTiiLFrDh0w2xPTdvnXv14zRkfXU3zd4A&s",
+      "source": "时间线- 搜狐"
+    },
+    {
+      "url": "https://www.digitalcameraworld.com/tech/android-phones/oppo-is-teasing-a-sequel-to-my-favorite-camera-phone-of-the-year-and-its-getting-a-hasselblad-teleconverter",
+      "title": "Oppo is teasing a sequel to my favorite camera phone of the ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmQh6fmq8JJBoootcCSaBB-wo8r5hLrwAIDw&s",
+      "source": "Digital Camera World"
+    },
+    {
+      "url": "https://www.threads.com/@zinggadget/post/DP3xH-FEw6w/oppo-find-x9-系列外观抢先看确认会来大马市场find-x9-的配色有velvet-redspace-blacktitanium-greyfind-x",
+      "title": "OPPO Find X9 系列外观抢先看！确认会来大马市场✓🇲🇾 Find X9 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9ohJ1qMMgOAPQvJmPq4TVfJXWn8Lk19qLSQ&s",
+      "source": "Threads"
+    },
+    {
+      "url": "https://revendo.ch/en/products/oppo-find-x9-pro-512-gb-titanium-chrcoal",
+      "title": "Buy OPPO Find X9 Pro 512 GB 5G in Titanium Charcoal – Revendo",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReBeL-jVql7qWaxeA24iSeYmMxYWlTLMPGEA&s",
+      "source": "Revendo"
+    },
+    {
+      "url": "https://store.google.com/category/phones?hl=en-US",
+      "title": "Explore the Google Pixel 11 Phones Family",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTk5Y7t0Hqk9ckO7ufiCJw5Ch858l3jgF5dOg&s",
+      "source": "Google Store"
+    },
+    {
+      "url": "https://post.m.smzdm.com/p/ax627wq4/",
+      "title": "差价495！OPPO Find X9和Reno15 Pro到底怎么选？看完这篇 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5PhthGCg_bS9mDkq1sajwBkf1Xl_f1uho0A&s",
+      "source": "post.m.smzdm.com"
+    },
+    {
+      "url": "https://support.apple.com/iphone",
+      "title": "iPhone - Official Apple Support",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpMbR3bv6ov-7o4EskxIypGIm-QB8EDeV06Q&s",
+      "source": "Apple Support"
+    },
+    {
+      "url": "https://www.oppo.com/ch/product/oppo-find-x9-pro.P.P1100559",
+      "title": "OPPO Find X9 Pro - OPPO (Switzerland)",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfpWTTc7OrKGv3f6Ww2MWD_m-fAtIQGy_6-w&s",
+      "source": "OPPO"
+    },
+    {
+      "url": "https://www.mirrormedia.mg/external/setn_1736708",
+      "title": "2億畫素旅拍神機OPPO Find X9正式發表- 鏡週刊Mirror Media",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPb_5JK5TComwKHYzDjENORtFvqRmiMk7Ukg&s",
+      "source": "鏡週刊"
+    },
+    {
+      "url": "https://www.reddit.com/r/Oppo/comments/1o0g0n2/oppo_find_x9_pro_colours/",
+      "title": "Oppo Find X9 Pro Colours : r/Oppo",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvcCsk7AOOgdMfHFP9IfzZaUyBAJXpR44nVw&s",
+      "source": "Reddit"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=eFq-5ZbhNlE",
+      "title": "6200mAh… in THIS Size?! OPPO Reno15 Pro Full Review! - YouTube",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiiJOk-0AB_QmRJrgrjePqpj15s0HCYzwyyQ&s",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://www.ebay.com/itm/297290493065",
+      "title": "Oppo A5 Pro 5G Mocha Brown 256GB + 8GB Dual-SIM Factory ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSD2hJvp08RsA5QLPdTIwKXE3J_bvGvrmTL0g&s",
+      "source": "eBay"
+    },
+    {
+      "url": "https://cn.technave.com/2026/05/23/oppo-find-x10-pro-max的未来可能并不太乐观！/",
+      "title": "OPPO Find X10 Pro Max的未来可能并不太乐观！ - TechNave 中文版",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeoN1lHmpg0r84SO3f9mDP8o2AtrbMm4MXsQ&s",
+      "source": "TechNave - 马来西亚手机网"
+    },
+    {
+      "url": "https://www.skroutz.mt/s/64141796/oppo-find-x9-pro-5g-dual-sim-16gb-512gb-titanium-charcoal.html",
+      "title": "Oppo Find X9 Pro 5G Dual SIM (16GB/512GB) Titanium Charcoal ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRj4UH4rwTP4DetaXRfM4JPg_fnRZYrDPCSLQ&s",
+      "source": "Skroutz.mt"
+    },
+    {
+      "url": "https://tech.yahoo.com/phones/articles/oppo-reno-13-pro-review-150000052.html",
+      "title": "Oppo Reno 13 Pro review: an almost-flagship packed with AI ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSH8IvEBy97y5yOzH3OlEtQrleD7MyNOx1DRA&s",
+      "source": "Yahoo Tech"
+    },
+    {
+      "url": "https://www.gizbot.com/mobile/news/oppo-find-x10-camera-specs-leaked-ahead-of-launch-could-feature-64mp-periscope-telephoto-sensor-125273.html",
+      "title": "OPPO Find X10 Camera Specs Leaked Ahead Of Launch ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSe8eGF3hYYvV-ZSlFMtSnO8vwwCBum9I1_cw&s",
+      "source": "Gizbot"
+    },
+    {
+      "url": "https://www.orrstown.com/",
+      "title": "Personal, Business & Digital Banking | Orrstown Bank",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTA4xguQwle5hTL3SPABfg57gnheykr3SRg8w&s",
+      "source": "www.orrstown.com"
+    },
+    {
+      "url": "https://www.instagram.com/p/DQRXaZSATCL/",
+      "title": "OPPOFindX9Series, powered by MediaTek Dimensity 9500. Tune ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSD_84OhAmRlxPfQUQkBoS4DXIVuTfLaZ_oaw&s",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.facebook.com/OPPOPhilippines/posts/say-hello-to-the-latest-oppofindx9s-pre-order-now-available-in-select-oppo-brand/976932394711584/",
+      "title": "Say hello to the latest #OPPOFindX9s ✨ Pre-order now ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWv5c1192t9-IEe7EU2QimXZxrE_bFsSZduQ&s",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://timeline.sohu.com/news/vBXX0fAEp2",
+      "title": "2026公认“最耐用”的4款手机，几乎无短板，用六年不卡不是问题 ...",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKaCut1ovFhg8MdGH9NrijF6eYPlzEUyIWbg&s",
+      "source": "时间线- 搜狐"
+    },
+    {
+      "url": "https://csmobiles.com/gb/Mobile/222254-smartphone-oppo-find-x9-pro-5g-16gb-512gb-678-amoled-7500mah-titanium-6932169382700.html",
+      "title": "Oppo Find X9 Pro 5G - 16GB RAM, 512GB, 6.78 AMOLED, 7500mAh",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpUu5_ISwvBBL_B_SEO-XnCdwEJVvUC-AGQQ&s",
+      "source": "CSMobiles"
+    },
+    {
+      "url": "https://www.instagram.com/p/DT9tIz7AEsw/",
+      "title": "OPPO Find X9s is expected to launch 🚀 soon in China ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_lrg5QnYjW3dP4QJVQQNYyw3pva5jMRlqgA&s",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://timeline.sohu.com/news/vBDq6vnEp2",
+      "title": "OPPO手机购买避坑！2026年OPPO手机真实排名：Find X9 Ultra影像 ...",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRt3JoJ0NQzQbJJRr22fok6gsrz6zmtr87xwQ&s",
+      "source": "时间线- 搜狐"
+    },
+    {
+      "url": "https://www.data-systems.fi/tuote/oppo-find-x9-pro-cph2791-europe-512gb-110010132060/",
+      "title": "OPPO Find X9 Pro CPH2791 Europe 512GB (110010132060) | Oppo ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXekjeydNUXVH8UtgJUrl_KXeDqrbWd27Bmg&s",
+      "source": "Data-Systems"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "recorded_at": "2026-12-01T09:28:49",
+    "query_sha256": "b6bd1b5ca685fde22ada45b1518518ba118852ca39b49577606d2e0596c71456",
+    "source_path": "D:/ai game creat/ad-sentry/fixtures/eval_blind/china_public_ads/images/oppo_findx9_a.webp",
+    "exact_matches": 0,
+    "visual_matches": 60,
+    "latency_s": 6.041
+  }
+}

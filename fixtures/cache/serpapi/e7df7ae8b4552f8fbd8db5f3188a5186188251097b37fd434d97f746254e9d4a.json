@@ -1,0 +1,422 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://consumer.huawei.com/cn/phones/",
+      "title": "华为手机- 华为官网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHBZCkZdPaefUTNlE3O3uNLU8RG0t43zCn4g&s",
+      "source": "HUAWEI Global"
+    },
+    {
+      "url": "https://android.tgbus.com/news/246957",
+      "title": "为Mate X8 现身官网，11 月24 日发布，最高16GB+1TB 典藏",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOs_xS_OXH1sdccgj9EnzHiBCh3-9ym0SEBQ&s",
+      "source": "安卓中文网"
+    },
+    {
+      "url": "https://www.youtube.com/post/UgkxHWHYqOpDhCBumSWJiyRvgGnRHxp6PfK4",
+      "title": "新一代大折叠华为MateX8 ，这次设计工艺大焕新！织金云锦背板 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfjA80Tchh_kDy55uNkL9B87e3IoN6jjs_IA&s",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://www.huawei.com/cn/",
+      "title": "华为- 构建万物互联的智能世界",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTozcXgmvb2vMqzNDSNf5xAxs-K-iioo3Zddw&s",
+      "source": "www.huawei.com"
+    },
+    {
+      "url": "https://www.phonearena.com/news/the-huawei-mate-x8-is-official_id185067",
+      "title": "The Huawei Mate X8 is official: none of that iPhone Duo ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQk7m54KTp4PlnjXYhkVKPyR6JYSj7jaUtBEA&s",
+      "source": "PhoneArena"
+    },
+    {
+      "url": "https://www.instagram.com/p/DfzUiaWDzhg/",
+      "title": "Huawei Mate X8 is bringing some stunning colour options ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnR1zuzSIHNy6kJkmxYyay62ddSezI0FdevA&s",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://consumer.huawei.com/cn/phones/mate-x8/",
+      "title": "HUAWEI Mate X8 - 华为官网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwYqDnYyYpufmG6rcarNgEIVNQUwSrjoSk_w&s",
+      "source": "HUAWEI Global"
+    },
+    {
+      "url": "https://www.vopmart.com/huawei-mate-x8.html",
+      "title": "HUAWEI Mate X8 Unlocked Foldable Smartphone, 6.5\" Outer ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSr8b2ShSquoa37gVijglEBh1D4eKBUI23LsQ&s",
+      "source": "Vopmart.com"
+    },
+    {
+      "url": "https://feng.ifeng.com/c/8y80XgYyrQs",
+      "title": "华为最强大折叠Mate X8核心配置汇总：麒麟9050 Pro芯片、支持10X ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmhrgpDZmnDNXtDl1HdSIR1GQXpJqupu-myw&s",
+      "source": "凤凰网"
+    },
+    {
+      "url": "https://wiki.smzdm.com/p/3x8e554/",
+      "title": "HUAWEI 华为Mate X8 典藏版手机16GB+512GB 紫金锦【报价价格评测 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRK2YQ4tP4dUvxI73q4rYeEvUCKBHUJcYILMw&s",
+      "source": "百科- 什么值得买"
+    },
+    {
+      "url": "https://www.vmall.com/cart",
+      "title": "购物车",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRYwgeFeFLxKsEBU1Yi7gg4wpxy_knfZqINg&s",
+      "source": "www.vmall.com"
+    },
+    {
+      "url": "https://m.vmall.com/portal/activity/index.html?pageId=401110736",
+      "title": "华为商城VMALL",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuOMt75Fz1-6ZwzWAgc2I17LShVBrrzgpgxQ&s",
+      "source": "华为商城VMALL"
+    },
+    {
+      "url": "https://www.dcfever.com/news/readnews.php?id=42526",
+      "title": "HUAWEI Mate X8 售價高達HK$28,830！3 代紅楓三攝、9050 Pro ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXGxRtVsO-S3zdmb1x1a_BT6G6wV6x9O3PcQ&s",
+      "source": "DCFever.com"
+    },
+    {
+      "url": "https://www.sohu.com/a/1107964896_121213129",
+      "title": "华为Mate X8价格怎么选，13999元档更值得看_搜狐网",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPcNg4zzshgABKLs2gurmEgA9wgmTxAqlLiw&s",
+      "source": "搜狐"
+    },
+    {
+      "url": "https://k.sina.cn/article_1747383115_6826f34b02003n9ty.html?from=digit",
+      "title": "华为官宣Mate X8及全场景新品，发布会定档11月24日|华为mate x ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSj53DYwiYZQF2xI8ljOGE1QOiIrayl_63Gg&s",
+      "source": "新浪"
+    },
+    {
+      "url": "https://andro-news.com/en/devices/huawei-mate-x8-2/",
+      "title": "Huawei Mate X8: specifications, price & review — Andro-News",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB_7IDKoZapnX9_0yC6cD5hoflbghcr9HLfg&s",
+      "source": "Andro-News"
+    },
+    {
+      "url": "https://www.instagram.com/p/DcxZ8aiSdpT/",
+      "title": "Open. Unfold. Experience the extraordinary. ✨ Andy Lau ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGbeZ0cdQrWr-DaIeJ2JuZHyE1odNmOSoCGQ&s",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://mobile.yesky.com/156/384156.shtml",
+      "title": "华为Mate X8迎来史上最大焕新，大折叠下一阶段的答案即将揭晓！_ ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSO5pDxZ_l6Xhl8-8c09yxLpkfAwZzj0PnD5Q&s",
+      "source": "手机频道_天极网"
+    },
+    {
+      "url": "http://digi.hsw.cn/system/2026/1116/178581.shtml",
+      "title": "华为Mate X8大折叠手机现身官网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfrOYcfJp9tL6B9EdTMYbtJyt_I9C8RQqa3w&s",
+      "source": "digi.hsw.cn"
+    },
+    {
+      "url": "https://consumer.huawei.com/cn/accessories/",
+      "title": "华为配件- 华为官网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_KYG-edeXYyhV7rGZSUE-yRbpmlLLyw4lwg&s",
+      "source": "HUAWEI Global"
+    },
+    {
+      "url": "https://www.kalvo.com/en/huawei-mate-x8-256033.html",
+      "title": "Huawei Mate X8 - Full specifications, price and reviews | Kalvo",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNWdWvE3FclRd3eYGkq07zVGn9ofwPi7asXw&s",
+      "source": "Kalvo"
+    },
+    {
+      "url": "https://news.qq.com/rain/a/20261115A06UIT00",
+      "title": "华为Mate X8外观公布：紫色纹理机身性能影像再升级",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTD9JTwVWoTj9cXLhl_iNkOMeX1CmZDLlcQ-w&s",
+      "source": "腾讯新闻"
+    },
+    {
+      "url": "https://miphone.com.mx/producto/huawei-mate-x8/",
+      "title": "HUAWEI Mate X8 en México — Plegable de 8.2″ | Miphone",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXJaLRF_QhPNDuv21W6-qUccZYJTM9dhxTMw&s",
+      "source": "Miphone"
+    },
+    {
+      "url": "https://www.instagram.com/p/DgKDR3Tl7x0/",
+      "title": "华为智能折叠屏手机，定义非凡美学。✨其织金云锦工艺纹理与鎏光 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTF3v-Ed6rcBqwzC6xGgep2dAc6lQIjfp44ug&s",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.thinkchina.sg/technology/how-huawei-steers-chinas-chip-ecosystem-without-stifling-it",
+      "title": "How Huawei steers China's chip ecosystem without stifling it ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStcszPrdj1m4zrUq3ke1zVefexFwRZ6ukLJQ&s",
+      "source": "ThinkChina.sg"
+    },
+    {
+      "url": "https://www.gsmarena.com/huawei_mate_x8_launches_with_a_magnetic_controlled_flattening_hinge_system_-news-75620.php",
+      "title": "Huawei Mate X8 launches with a magnetic controlled ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSb5ujuN-rSDJY7nBJ2gps4YL2ymnVSnSJ9CA&s",
+      "source": "GSMArena.com"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=BOsNmjsV_Rk",
+      "title": "After Seven Years of U.S. Blockade, Huawei Launches a Major ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_maSqOOwu6ErvX1Kf7bzjBKi1XFbCUfdZww&s",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://arzuw.news/en/huawei-unveils-foldable-mate-x8-priced-from-1-950",
+      "title": "Huawei unveils foldable Mate X8 priced from $1,950",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTo6nISWIODBuZaAhOlHYGc0tLkpJRSrv6HfQ&s",
+      "source": "Новости Туркменистана от Arzuw.news"
+    },
+    {
+      "url": "https://www.wjhl.com/news/international/new-huawei-phone-comes-at-crucial-time-for-chinese-company/",
+      "title": "New Huawei phone comes at crucial time for Chinese company ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPyRDud_lOcj7vJjAEo3G9o6aQ2OXhu7Eo7g&s",
+      "source": "WJHL"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Huawei",
+      "title": "Huawei - Wikipedia",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9K2M0ek0RQ9uSSu96t4nbMwvXwttZNKPgyA&s",
+      "source": "Wikipedia"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DdAre1xgLhV/",
+      "title": "华为最新三折叠手机价格公布，19999元起！",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvljMwLvXcBWwlXcnrlmdKV1pM6kwG4Pc-WA&s",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://finance.yahoo.com/news/huawei-phone-comes-crucial-time-133958429.html",
+      "title": "New Huawei phone comes at crucial time for Chinese company",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEUwsijGRosJeCg8BnxqIiMS_uZjY0uHa1YA&s",
+      "source": "Yahoo Finance"
+    },
+    {
+      "url": "https://www.kalvo.com/zh/huawei-mate-x8-256033.html",
+      "title": "Huawei Mate X8 - 全面参数、价格与评测| Kalvo",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLO7R0sT48ngFa_uniw9FCIxnQgKTCXh1iYA&s",
+      "source": "Kalvo"
+    },
+    {
+      "url": "https://www.wsj.com/articles/chinas-huawei-hopes-to-connect-with-u-s-smartphone-market-1450294200",
+      "title": "China's Huawei Hopes to Connect With U.S. Smartphone Market ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQ_e1PYd55NndywIXZNFOMYDmwFXQLby2Z5Q&s",
+      "source": "WSJ"
+    },
+    {
+      "url": "https://www.reuters.com/company/huawei-technologies-co-ltd/",
+      "title": "Huawei Technologies Co Ltd | Reuters",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSd_T-Pd3YXFAPn9CbB4j33lLOvWkJ6lWoLRQ&s",
+      "source": "Reuters"
+    },
+    {
+      "url": "https://www.facebook.com/huawei/videos/the-intelligent-world-takes-more-than-smart-devices-from-ai-powered-experiences/1574724024698275/",
+      "title": "Huawei Brings Digital to Every Person, Home and Organization ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDvj5WbV0J2fV9OEbVc7hHbytMj5qOGCEXYQ&s",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://www.gsmarena.com/huawei_mate_x8_ram_and_storage_options_revealed_as_reservations_open-news-75490.php",
+      "title": "Huawei Mate X8 RAM and storage options revealed as ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_9Y0HYG2hz1woW_CKPfy6Q8WZz2buiji6uQ&s",
+      "source": "GSMArena.com"
+    },
+    {
+      "url": "https://www.lawfaremedia.org/article/huawei-is-betting-on-the-future-with-harmonyos",
+      "title": "Huawei Is Betting on the Future with HarmonyOS | Lawfare",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQapz7ISoV0X-N8MsLbYDz2u7JhVjzJfeF6aQ&s",
+      "source": "Lawfare"
+    },
+    {
+      "url": "https://www.nytimes.com/2019/04/25/technology/who-owns-huawei.html",
+      "title": "Who Owns Huawei? The Company Tried to Explain. It Got ...",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyNqKRBXCDCZUlCDEw8-unFEHpRFhI1F3Kew&s",
+      "source": "The New York Times"
+    },
+    {
+      "url": "https://www.supplychainbrain.com/15876300",
+      "title": "China State Media Declares Huawei Phone a Victory in U.S. ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTt1CUcLp7KWAMxJ7kRUU_brGDSbt0MfcIaVA&s",
+      "source": "SupplyChainBrain"
+    },
+    {
+      "url": "https://www.reuters.com/technology/artificial-intelligence/huawei-says-it-has-made-huge-strides-operating-systems-ai-2024-06-21/",
+      "title": "Huawei says it has made huge strides, from operating systems ...",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTT-Et7kqrxzkYH42Db9_tvHlh8fqFqTsQa0w&s",
+      "source": "Reuters"
+    },
+    {
+      "url": "https://www.foxbusiness.com/fox-news-world/chinas-huawei-discusses-rapid-advances-operating-systems-ai-technology",
+      "title": "China's Huawei discusses rapid advances in operating systems ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSX-w-sPtZfpYm120IVR8Cjh_mBpKUzyW6Ylg&s",
+      "source": "Fox Business"
+    },
+    {
+      "url": "https://www.nbcnews.com/world/china/huawei-unveils-new-chip-technologies-chinese-firm-steps-ai-race-nvidia-rcna598288",
+      "title": "Huawei unveils new chip technologies as Chinese firm steps ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSdSICbSr_tQr4ljSxtDH4JExAZW1JstKxyQ&s",
+      "source": "NBC News"
+    },
+    {
+      "url": "https://www.yicaiglobal.com/news/huawei-sees-ai-as-major-growth-opportunity-supervisory-board-chief-says",
+      "title": "AI Is Huawei's 'Biggest Growth Opportunity,' Supervisory ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnF6tkverJTScwJim-rEi83B9OxgliIe0gPQ&s",
+      "source": "Yicai"
+    },
+    {
+      "url": "https://www.courthousenews.com/chinas-huawei-unveils-milestone-smartphone-with-homegrown-os/",
+      "title": "China's Huawei unveils 'milestone' smartphone with homegrown ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6jLn5L83px12M0ff_ecqUePT-hkh4-IQ88g&s",
+      "source": "Courthouse News Service"
+    },
+    {
+      "url": "https://market.us/statistics/smartphone-brands/huawei/",
+      "title": "Huawei Technologies Statistics and Facts by Telecommunication",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOydQB_l13Fefj4Em3x2f_shLGl--oiFGAwg&s",
+      "source": "Market.us"
+    },
+    {
+      "url": "https://www.nytimes.com/topic/huawei-technologies-co-ltd",
+      "title": "Huawei Technologies Co Ltd - The New York Times",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcuS0BkQl8PnaBmo3gJ0uxfbk_VbkaRq23zg&s",
+      "source": "The New York Times"
+    },
+    {
+      "url": "https://miphone.com.mx/",
+      "title": "Miphone | Celulares importados en México — VIVO, Xiaomi, OPPO",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThHKrp-PiVRk92lqkkyXHKqJqvOA2DekvGfQ&s",
+      "source": "miphone.com.mx"
+    },
+    {
+      "url": "https://finance.yahoo.com/news/huawei-plans-drop-android-entirely-085639895.html",
+      "title": "Huawei plans to drop Android entirely in gadgets from 2025",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlcm9xh8JzwDev2fa_q-n14iAaLco5THNW_Q&s",
+      "source": "Yahoo Finance"
+    },
+    {
+      "url": "https://www.instagram.com/p/DXWaWdCDSxQ/",
+      "title": "🟠⚫横着展开的新物种！HUAWEI Pura X Max 中国发布：√2 比例屏 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6gfKa7ydOgViIHPp95YMbYClhsXEmeeghHw&s",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.facebook.com/HuaweiEnterprise/videos/see-how-industries-are-transforming-with-huawei/398192856679191/",
+      "title": "See how industries are transforming with Huawei | Huawei ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRdUxpsKgl9niTQDwCDMmZc1csSiMe--GKPA&s",
+      "source": "Facebook"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "recorded_at": "2026-12-01T09:27:15",
+    "query_sha256": "e7df7ae8b4552f8fbd8db5f3188a5186188251097b37fd434d97f746254e9d4a",
+    "source_path": "D:/ai game creat/ad-sentry/fixtures/eval_blind/china_public_ads/images/huawei_x8_product.png",
+    "exact_matches": 0,
+    "visual_matches": 60,
+    "latency_s": 9.05
+  }
+}

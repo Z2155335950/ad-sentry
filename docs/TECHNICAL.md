@@ -53,8 +53,13 @@ Laplacian 清晰度优先）→ `ocr`（逐帧）。
   （每张 1 次额度），`--check` 只查剩余额度。上传图自动压到 ≤500KB、最长边 1024。
   首条样例：digitaling_01 整图，0 exact / 59 visual → 归一化 51 条来源，6.68s；
   digitaling_20 的产品/人物/logo 三个元素裁剪各录一条（58/60/42 条 visual，0 exact），
-  裁剪图由同一套 `split_frame` + `_crop` 复现后字节一致、缓存可命中；累计消耗 4 次额度，
-  剩余 246。回放不联网；元素级未录制裁剪图返回不可用。
+  裁剪图由同一套 `split_frame` + `_crop` 复现后字节一致、缓存可命中；累计前 4 次额度。
+  2026-12-01 公开图盲测（`app/eval/serpapi_blind.py` + `scripts/eval_serpapi_blind.py`）：
+  china_public_ads 15 张全部录成（首轮 10 + 补录 5），Top-5 官方来源主机命中
+  **6/15（40%）**、页面 4/15（27%）、命中全部第 1；exact 0 / visual 899，
+  p50 8.4s / p90 10.69s；首轮 5 张因 8s 客户端超时失败（仍计费），把超时独立为
+  `SERPAPI_TIMEOUT=20` 后补录成功。项目累计消耗 24 次、剩余 226。回放不联网；
+  元素级未录制裁剪图返回不可用。
 - **BGM**：头 / 中 / 尾各 10s 窗口送 ACRCloud；识别到曲目 → P2「请核对授权」；全窗口无匹配 →
   P2「未知音乐」；未配置凭证时不产出。
 - **人脸提示**：默认 `CELEBRITY_PROVIDER=local`，OpenCV 检测人脸 → P2「画面出现人脸，

@@ -32,6 +32,126 @@
       "matches": 42,
       "exact_matches": 0,
       "visual_matches": 60
+    },
+    {
+      "sha256": "75dfbc5055af54e7fd48864218f534a3c65d9d0137ccb7dc126680934e75b4e3",
+      "image": "fixtures/eval_blind/china_public_ads/images/huawei_mate80_hero.jpg",
+      "recorded_at": "2026-12-01T09:26:38",
+      "matches": 50,
+      "exact_matches": 0,
+      "visual_matches": 60
+    },
+    {
+      "sha256": "980e3278534fb8472ba25839a54e342cae913238d4c91f211563e677d082a29a",
+      "image": "fixtures/eval_blind/china_public_ads/images/huawei_mate90_hero.jpg",
+      "recorded_at": "2026-12-01T09:26:47",
+      "matches": 50,
+      "exact_matches": 0,
+      "visual_matches": 60
+    },
+    {
+      "sha256": "4ffc477dbe8be6298a3cc2bbd9e9c17f1683807233b2c638d7b6e8db9f918d65",
+      "image": "fixtures/eval_blind/china_public_ads/images/huawei_mate90_product.jpg",
+      "recorded_at": "2026-12-01T09:26:55",
+      "matches": 51,
+      "exact_matches": 0,
+      "visual_matches": 60
+    },
+    {
+      "sha256": "f863df359dba2dabbc06df4b48d369560beab7e96660c0f41c04b741d1aa5123",
+      "image": "fixtures/eval_blind/china_public_ads/images/huawei_1111_hero.png",
+      "recorded_at": "2026-12-01T09:27:05",
+      "matches": 60,
+      "exact_matches": 0,
+      "visual_matches": 60
+    },
+    {
+      "sha256": "e7df7ae8b4552f8fbd8db5f3188a5186188251097b37fd434d97f746254e9d4a",
+      "image": "fixtures/eval_blind/china_public_ads/images/huawei_x8_product.png",
+      "recorded_at": "2026-12-01T09:27:15",
+      "matches": 51,
+      "exact_matches": 0,
+      "visual_matches": 60
+    },
+    {
+      "sha256": "02f2c84461166c0fd6f821671dd16aa5c3728603f42f9d9e5fb3b79581802045",
+      "image": "fixtures/eval_blind/china_public_ads/images/xiaomi17_hero.png",
+      "recorded_at": "2026-12-01T09:27:25",
+      "matches": 51,
+      "exact_matches": 0,
+      "visual_matches": 60
+    },
+    {
+      "sha256": "74637077a9f6699663855bcd905bc541f04137f02363f4f86ff9880b6b0068bf",
+      "image": "fixtures/eval_blind/china_public_ads/images/xiaomi17_detail.jpg",
+      "recorded_at": "2026-12-01T09:27:47",
+      "matches": 55,
+      "exact_matches": 0,
+      "visual_matches": 60
+    },
+    {
+      "sha256": "6fd20da26c0a19d241a77812930184d2ca693f5d6dd204173fe2b66205e71ab1",
+      "image": "fixtures/eval_blind/china_public_ads/images/chagee_product_b.jpg",
+      "recorded_at": "2026-12-01T09:28:22",
+      "matches": 56,
+      "exact_matches": 0,
+      "visual_matches": 59
+    },
+    {
+      "sha256": "95c238f47e769ac5c12f954f405ff794b02cfbd76fbf9a695c03ce06782cb54a",
+      "image": "fixtures/eval_blind/china_public_ads/images/anta_shoe_a.png",
+      "recorded_at": "2026-12-01T09:28:30",
+      "matches": 59,
+      "exact_matches": 0,
+      "visual_matches": 60
+    },
+    {
+      "sha256": "b6bd1b5ca685fde22ada45b1518518ba118852ca39b49577606d2e0596c71456",
+      "image": "fixtures/eval_blind/china_public_ads/images/oppo_findx9_a.webp",
+      "recorded_at": "2026-12-01T09:28:49",
+      "matches": 52,
+      "exact_matches": 0,
+      "visual_matches": 60
+    },
+    {
+      "sha256": "bf410afa342524923d59aa62b155d7ffc12d8c0827ef1ae832f7fde1060bce4b",
+      "image": "fixtures/eval_blind/china_public_ads/images/xiaomi17_visual.jpg",
+      "recorded_at": "2026-12-01T09:34:27",
+      "matches": 53,
+      "exact_matches": 0,
+      "visual_matches": 60
+    },
+    {
+      "sha256": "fba5b82264d0eb18a5c2ae58375779edda62dcf61e1df66632e36508e2414f6d",
+      "image": "fixtures/eval_blind/china_public_ads/images/chagee_hero.png",
+      "recorded_at": "2026-12-01T09:34:35",
+      "matches": 59,
+      "exact_matches": 0,
+      "visual_matches": 60
+    },
+    {
+      "sha256": "33e112932859c4509f62e2597171d12d3f16aa034e7675dab2fd32dad8393bbe",
+      "image": "fixtures/eval_blind/china_public_ads/images/chagee_product_a.jpg",
+      "recorded_at": "2026-12-01T09:34:47",
+      "matches": 50,
+      "exact_matches": 0,
+      "visual_matches": 60
+    },
+    {
+      "sha256": "f07de9a7fe82c5874d3c6c377d6541b1b44a0b8d186e20ef83659b9085b33606",
+      "image": "fixtures/eval_blind/china_public_ads/images/anta_shoe_b.png",
+      "recorded_at": "2026-12-01T09:35:01",
+      "matches": 59,
+      "exact_matches": 0,
+      "visual_matches": 60
+    },
+    {
+      "sha256": "e330eeaa8f1c2c8482545ae4244a7ef2e48a1ad03090931f9f83d222c360afe0",
+      "image": "fixtures/eval_blind/china_public_ads/images/oppo_findx9_b.webp",
+      "recorded_at": "2026-12-01T09:35:12",
+      "matches": 60,
+      "exact_matches": 0,
+      "visual_matches": 60
     }
   ]
 }

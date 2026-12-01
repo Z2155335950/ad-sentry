@@ -1,0 +1,438 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://www.ebay.com/itm/406337819195",
+      "title": "Original Xiaomi 17 Smartphone 5G Phone 6.3'' OLED 100W ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrYqAzWnIiJyyzAzpgB9vAJRK3YxGfc5RA4A&s",
+      "source": "eBay"
+    },
+    {
+      "url": "https://www.instagram.com/p/DWgLWuJDRLh/",
+      "title": "Triple force! Με την κύρια κάμερα Leica 50MP του Xiaomi 17 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4piseMdZpI71FzqrNFLL9sSxOfTnHYPjy5A&s",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://eupoupo.com/en-lt/products/xia48208-xiaomi-smartphone-17-12-512-preto-mzb0mmmeu",
+      "title": "Xiaomi Smartphone 17 12+512 Black - MZB0MMMEU | Eupoupo",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8piFbWyksZLE0E1gMd17qu5XeW3OttTb7Ag&s",
+      "source": "Eupoupo"
+    },
+    {
+      "url": "https://bozon.uz/product/xiaomi-17/",
+      "title": "Xiaomi 17 - price, specs, buy | BOZON.uz",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHH1zDlhxzOiSp9p0aAB2RlUT5eVPmkWRkJg&s",
+      "source": "BOZON.uz"
+    },
+    {
+      "url": "https://www.euro.com.pl/telefony-komorkowe/xiaomi-17-12-512gb-6-3-120hz-50mpix-rozowy.bhtml",
+      "title": "Smartfon Xiaomi 17 12/512GB 6,3\" 120Hz 50Mpix Różowy ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwpaCY8uG_z_hhV9BkT2hXFE7YEJviv-KWHQ&s",
+      "source": "RTV Euro AGD"
+    },
+    {
+      "url": "https://jabko.ua/product/bu-xiaomi-17-16512gb-alpine-pink-yak-novyi",
+      "title": "б/у Xiaomi 17 16/512GB (Alpine Pink) (Як Новий) — купити в ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSahu-J7bQKG-qRvdcUKRsI7ZxVV26rHPVAvw&s",
+      "source": "Ябко"
+    },
+    {
+      "url": "https://post.m.smzdm.com/p/al4devqo/",
+      "title": "小米17评测：轻盈设计与强大性能的完美结合",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_zSXp_EBYJBujYMYMfj40D_jo08hHNx4VsQ&s",
+      "source": "post.m.smzdm.com"
+    },
+    {
+      "url": "https://www.notebookcheck.com/Xiaomi-17-startet-als-kompaktes-Flaggschiff-mit-7-000-mAh-Akku-und-Snapdragon-8-Elite-Gen-5.1123928.0.html",
+      "title": "Xiaomi 17 startet als kompaktes Flaggschiff mit 7.000 mAh ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnmdJMBBUVJMKffHlND4WbWQIaFhRCVzGIGA&s",
+      "source": "Notebookcheck"
+    },
+    {
+      "url": "https://catalog.onliner.by/mobile/xiaomi/xiaomi1712256cpk",
+      "title": "Xiaomi 17 12GB/256GB китайская версия (розовый) телефон ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNYb2lbNdbgtO_bBfFn6AkVbmWSrM2V6hLeA&s",
+      "source": "Каталог Onlíner - Онлайнер"
+    },
+    {
+      "url": "https://www.instagram.com/p/DVdbQfEkgVZ/",
+      "title": "Xiaomi 17 Simple but Powerful 🔥 #xiaomi #xiaomi17 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdmZb5n9GWWKIEUMDU0gVVVMMPzFQ5PriktA&s",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://bludiode.com/en/phones-and-smartphones/xiaomi-17-16gb1tb-black-31829/",
+      "title": "Xiaomi 17 16GB+1TB Black Rom Original (English + Chinese ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmNNDmmF4EIhclh-oVLeZhp6Mf3Nxv_IGa3w&s",
+      "source": "Bludiode.com"
+    },
+    {
+      "url": "https://gadgets.beebom.com/news/early-xiaomi-18-render-reveals-a-familiar-inspired-look",
+      "title": "Early Xiaomi 18 Render Reveals a Familiar \"Inspired\" Look ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVKiXTnksXlpMvSRnjgCg1DkpquN47x2wyzw&s",
+      "source": "Beebom Gadgets"
+    },
+    {
+      "url": "https://www.al.to/p/1580467-smartfon-telefon-xiaomi-17-5g-12-256gb-black-eu.html",
+      "title": "Xiaomi 17 5G 12/256GB Black EU - Smartfon / Telefon - Sklep ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRC9VnmE-Bcv8GByqHgk8ojqtOng7cygyyq-g&s",
+      "source": "al.to"
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/03/28/xiaomi-17-review-the-compact-flagship-with-a-6330mah-battery/",
+      "title": "Xiaomi 17 Review: The Compact Flagship With a 6330mAh ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeg3uU3j29O6Q--NbwDEDOMK-QCcEC5RrGqA&s",
+      "source": "Yanko Design"
+    },
+    {
+      "url": "https://celulareslainez.com/producto/xiaomi-17",
+      "title": "Xiaomi 17 | Celulares Lainez Solution",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRL1HkHy34vqS-kTmeelR3xsJxvmq5uWzI_Bg&s",
+      "source": "Celulares Lainez Solution"
+    },
+    {
+      "url": "https://simplybuy.pl/products/smartfon-xiaomi-17?variant=56414177821058",
+      "title": "Xiaomi 17",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRaAsa6_uxfB23U3mRWPGgjmkmmqLnaNc9sg&s",
+      "source": "SimplyBuy.pl"
+    },
+    {
+      "url": "https://today.line.me/tw/v3/article/Za89507",
+      "title": "電量降10%！國際版小米17規格表疑洩傳改用6330mAh電池| 手機王 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlJJk4l5s5Bbj5flb5PXyCw0_H4VKlTKi61A&s",
+      "source": "LINE TODAY"
+    },
+    {
+      "url": "https://www.notebookcheck.net/Xiaomi-launches-new-flagship-phone-with-new-Snapdragon-SoC-and-185Hz-display.1365815.0.html",
+      "title": "Xiaomi launches new flagship phone with new Snapdragon SoC ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQ2hjMAU1Bk7mmDEPf1JgzeFq6bvDHrLDUrA&s",
+      "source": "Notebookcheck"
+    },
+    {
+      "url": "https://timeline.sohu.com/news/yTAcbpcJfH",
+      "title": "国产手机品牌排行：全维无短板旗舰实测盘点- 搜狐时间线",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRywkvcwB2vUKndg4Uq0pEd2VtgAAKD-zIrJw&s",
+      "source": "时间线- 搜狐"
+    },
+    {
+      "url": "https://www.instagram.com/p/DVOWMmJDS7K/",
+      "title": "Pro performance in a compact form factor, with a hue for ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9irXjSJBRGifawVXvkb11kZBqen7HtbcXFw&s",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.honor.com/cn/m/product/10086444457657.html",
+      "title": "荣耀700】价格_参数_图片_怎么样",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhkRgTMeeMDRkY7E0UsEYjvZo0P3nPrsaYVQ&s",
+      "source": "HONOR"
+    },
+    {
+      "url": "https://www.themobilemarvel.com/products/oppo-find-x8-ultra-chinese-version",
+      "title": "Oppo Find X8 Ultra Chinese version – The Mobile Marvel",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-G6ZP9-tbTUnccd4-DZYMHsJmBqG9L76UpA&s",
+      "source": "The Mobile Marvel"
+    },
+    {
+      "url": "https://hamipoint.cht.com.tw/hamigo/catalog2?category_id_set=A1-B2-C5",
+      "title": "Hami Point點數商城",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlotxSleWCZkT0QHgNVU3Rl9MvHfBRoMa5_g&s",
+      "source": "Hami Point點數商城"
+    },
+    {
+      "url": "https://www.qiangqianggun3c.com/products/info.php?id=170243&title_id=5224",
+      "title": "二手小米17T 12+256G 紫色*37308(原廠保固）-強強滾3C QQG3C ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFxLiCwSGh3kCkch-jTWudE4a2NfzGE40rJg&s",
+      "source": "強強滾3C QQG3C-手機收購,台南手機收購,台南手機無卡分期,台南二 ..."
+    },
+    {
+      "url": "https://store.oppo.com/cn/app/product/index?skuId=36846",
+      "title": "商品详情",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRrovbDhHrTAEEmcodRXxsv2ldGfJE1Ks_uQ&s",
+      "source": "商品详情"
+    },
+    {
+      "url": "https://tech.yahoo.com/phones/articles/xiaomi-17t-targets-google-samsung-131537219.html",
+      "title": "Xiaomi 17T targets Google and Samsung with hastily refreshed ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBEkHEpYF87w45WwvH-HYjboKEslL-TNFSpg&s",
+      "source": "Yahoo Tech"
+    },
+    {
+      "url": "https://market.yandex.ru/card/smartfon-xiaomi-17-12256-gb-rozovyy-dual-sim-nanosim--nanosim/6189484197",
+      "title": "Xiaomi 17 12+256 ГБ, розовый, гарантия 12 мес, Dual nano SIM ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDbdkD0SvQDL63EjTar-yjtv5_-Uhp7ZiRzg&s",
+      "source": "Яндекс Маркет"
+    },
+    {
+      "url": "https://www.ifanr.com/1695371",
+      "title": "荣耀700 Pro 上手：4099 元起，主流价位档里的手机异类| 爱范儿",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAvQZcR12jXA_WzraUN2qFoWw_H0Fi2pUo8g&s",
+      "source": "爱范儿"
+    },
+    {
+      "url": "https://www.gsmarena.com/xiaomi_17t-review-2967p6.php",
+      "title": "Xiaomi 17T review: Final words, our verdict, pros and cons",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSL_uPSneZ0QvuDMD4H4daEJQQjdqxgtBgWjw&s",
+      "source": "GSMArena.com"
+    },
+    {
+      "url": "https://k.sina.com.cn/article_7880069140_1d5b05014068055e4d.html?from=digit",
+      "title": "女生拍照手机怎么挑？四款影像旗舰横评，OPPO Find X10自然肤色 ...",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6zLdggsUFfkAqRkh6AfcG93L7a7sx_penTw&s",
+      "source": "新浪"
+    },
+    {
+      "url": "http://news.zdwang.com/a/202611/27103499.html",
+      "title": "全新荣耀700系列，今日10:08正式开售！ - 智能手机- 智电网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTd9Y_Zzzj3C0GhW2-y54gV_dHCSPTxcZwZoQ&s",
+      "source": "新闻中心- 智电网"
+    },
+    {
+      "url": "https://www.mi.com/nl/product/xiaomi-17/",
+      "title": "Xiaomi 17 – Specificaties & Prijs | Officiële Xiaomi Winkel ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfbt2pQLZOUfF-baz5ocKSkiZiZGRcevMpSg&s",
+      "source": "Xiaomi"
+    },
+    {
+      "url": "https://www.yohohongkong.com/en-us/product/339214-Xiaomi-17-12GB-512GB-Smartphone-Black-73268",
+      "title": "Xiaomi 17 12GB/512GB Smartphone Black (73268) | YOHO",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbdQAoq8G2YsDX3QrI2cU39qUDt-WW9_qCsA&s",
+      "source": "友和 YOHO"
+    },
+    {
+      "url": "https://developer.apple.com/",
+      "title": "Apple Developer",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQty1JqnNV1U0VACRRYzVscKqmOoNQUvS-A5w&s",
+      "source": "Apple"
+    },
+    {
+      "url": "https://www.facebook.com/MattMoniz123/videos/poco-f9-ultra-looks-incredible-and-is-probably-one-of-the-most-stacked-phones-iv/1756397455400082/",
+      "title": "POCO F9 Ultra Review: 8000mAh Battery, 100W Charging ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJAvVOAi7AAYpzzXUFua86jXR-vLCzp3ZCiw&s",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://www.lg.com/us/laptops",
+      "title": "Laptop Computers & Notebooks | LG gram - Lightweight High ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoxqm13Gfzw82SOZ-BF0tvQTa0vmcGfSjdcA&s",
+      "source": "LG Electronics"
+    },
+    {
+      "url": "https://www.vopmart.com/xiaomi-17-17pro-17promax.html",
+      "title": "xiaomi 17",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT06foiQEAm6LY6RG7HETm19vLcDhv93KFHGQ&s",
+      "source": "Vopmart.com"
+    },
+    {
+      "url": "https://www.samsung.com/ca/",
+      "title": "Samsung Canada | Mobile | TV | Home Appliances",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ48FzuRbBUtc1c-aGR2tJgALzIz_3EyH2OWA&s",
+      "source": "www.samsung.com"
+    },
+    {
+      "url": "https://www.techadvisor.com/article/3127211/xiaomi-17t-release-date-price-and-specs-tipped.html",
+      "title": "Xiaomi 17T Release Date, Price and Specs Tipped – Tech Advisor",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQV-rorO8dKWRBdJDWcIaFvwOwHXD9M6Jo8pg&s",
+      "source": "Tech Advisor"
+    },
+    {
+      "url": "https://www.forbes.com/sites/prakharkhanna/2026/05/28/xiaomi-17t-series-brings-bigger-batteries-and-more-leica-magic/",
+      "title": "Xiaomi 17T Series Brings Bigger Batteries And More Leica ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_yjic_oqJctxvf0VtDicSkOMHcNIsgMwd_Q&s",
+      "source": "Forbes"
+    },
+    {
+      "url": "https://www.ebay.com/itm/267684300683",
+      "title": "Xiaomi 17T Pro 1TB 12GB GLOBAL VESION Blue Genuine 5g | eBay",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8-p24dkuULJjZyhTakmBaVUOPAycFRn_W3w&s",
+      "source": "eBay"
+    },
+    {
+      "url": "https://www.trustedreviews.com/reviews/xiaomi-17t",
+      "title": "Xiaomi 17T Review - Trusted Reviews",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRqUA41Fhb4yxdQWw5kbZf8cEiOtzh3pLW7g&s",
+      "source": "Trusted Reviews"
+    },
+    {
+      "url": "https://m.dealmoon.com/cn/649-motorola-razr-ultra-2025-512gb-unlocked-phone/6356585.html?target_sites=us",
+      "title": "Motorola razr ultra 2025 512GB 解锁版手机$649.99 张凌赫同款",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJd06fXBDlWkqUNmheJmhMi1QEMt9Sc6oyhA&s",
+      "source": "Dealmoon"
+    },
+    {
+      "url": "https://www.tiktok.com/@playfuldroid/video/7644989385661795605",
+      "title": "Xiaomi 17T Pro Deep Violet Colorway – Design & Color Look ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRlcWB5XhvtXTBOydAArCO6iRZ3N3S_d0Hpw&s",
+      "source": "TikTok"
+    },
+    {
+      "url": "https://www.youtube.com/shorts/xyeCawXv7ZM",
+      "title": "Xiaomi 17T Series comes in two sizes with 3 major upgrades ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7DkV0sjQJOYi3dM7xXeHh7Bj_FqR5E9v43w&s",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://www.pcdiga.com/mobilidade/smartphones-e-telemoveis/smartphones-android/smartphone-xiaomi-17-6-35-12gb-512gb-dual-sim-ice-blue-mzb0mlweu-6932554483418",
+      "title": "Smartphone Xiaomi 17 6.35\" 12GB/512GB Dual SIM Ice Blue | PCDIGA",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRORwdBjPEq0C99cRraFq3xsS2hEjR83x5nCg&s",
+      "source": "PCDIGA"
+    },
+    {
+      "url": "https://www.reddit.com/r/mobiles/comments/1su4n4v/redmi_note_17_pro_max_battery_camera_and_chipset/",
+      "title": "Redmi Note 17 Pro Max Battery, Camera and Chipset Details ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGiRKdT079-yKOe-m2yHUiY4ErU0zj-lMSCg&s",
+      "source": "Reddit"
+    },
+    {
+      "url": "https://finance.biggo.com/news/1fe74fe2-76ad-4125-9a14-b76ef50c2c19",
+      "title": "Xiaomi Launches New Flagship 'Xiaomi 18 Pro Max,' Betting on ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLjrq8iN_TTtRV_rG9e_Kj9mYE8p0GYjH9SA&s",
+      "source": "BigGo Finance"
+    },
+    {
+      "url": "https://www.kocpc.com.tw/archives/644201",
+      "title": "最平易近人的徠卡手機！Xiaomi 17T 實測：不用兩萬也能擁有真五 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJCsograM3l7LQvqZZnb-Di8v5dlFE4H6X5g&s",
+      "source": "電腦王阿達"
+    },
+    {
+      "url": "https://www.androidauthority.com/xiaomi-17t-and-17t-pro-debut-3672121/",
+      "title": "These Android phones could shake up the affordable flagship ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZ-LMIe5AMzXlmsnjg46hn9zsJZjKWU9BMvw&s",
+      "source": "Android Authority"
+    },
+    {
+      "url": "https://www.instagram.com/p/DYt5_eEGCPW/",
+      "title": "Look what just landed on our radar! 😚 The Xiaomi 17T Pro is ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdJwKy2ns7c_lFC6-FE5831ETZvMCqnMcz6A&s",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://k.sina.com.cn/article_7879996846_1d5af35ae06801xppd.html",
+      "title": "四款热门机型实拍横评：自拍不假白、直出不用修，女生拍照更值得 ...",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLneOQw40tfGpVnwgKNROzef2b2EfqlfpEYw&s",
+      "source": "新浪"
+    },
+    {
+      "url": "https://www.cia.gov/",
+      "title": "CIA",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUfqcJgRabj0Z6E4LkxRD82Ui8AXo2IVSZwg&s",
+      "source": "www.cia.gov"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "recorded_at": "2026-12-01T09:34:27",
+    "query_sha256": "bf410afa342524923d59aa62b155d7ffc12d8c0827ef1ae832f7fde1060bce4b",
+    "source_path": "D:/ai game creat/ad-sentry/fixtures/eval_blind/china_public_ads/images/xiaomi17_visual.jpg",
+    "exact_matches": 0,
+    "visual_matches": 60,
+    "latency_s": 8.068
+  }
+}

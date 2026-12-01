@@ -111,6 +111,8 @@ class Settings(BaseSettings):
     serpapi_cache_dir: Path = Path("./fixtures/cache/serpapi")
     serpapi_cache_only: bool = True
     serpapi_hl: str = "zh-cn"
+    # Google Lens 实测单图上传+搜索 6–9s；8s 的通用超时会误杀（盲测 15 张失败 5 张）
+    serpapi_timeout: float = 20.0
     tool_image_frames: int = 6
     tool_celebrity_frames: int = 3
     tool_music_windows: int = 3

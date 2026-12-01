@@ -1,0 +1,462 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://www.chagee.us/product/Tea Lattes?autoscroll=lists",
+      "title": "Menu",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQr2VBwbyYfdOZfAYTIP0WdR9JjgICCdsw6cA&s",
+      "source": "CHAGEE"
+    },
+    {
+      "url": "https://vn.chagee.com/vn/en/product",
+      "title": "CHAGEE official website-About Products",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPV0udvNAYWYn510uXAEM_RbElIixDkL6Bjw&s",
+      "source": "CHAGEE official website-Homepage"
+    },
+    {
+      "url": "https://www.yami.com/us/en/p/chagee-gardenia-green-milk-tea-series-tumbler/1029427261",
+      "title": "CHAGEE Gardenia Green Milk Tea Series Tumbler 13.52 fl oz ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEx8DH_EIyUqcbGIQDoKAEv_KvN2AguVyXDw&s",
+      "source": "Yami"
+    },
+    {
+      "url": "https://www.instagram.com/p/DZPwURUj95X/",
+      "title": "title ✨ New experiences are coming your way at Sengkang ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRO03bcPuTidOwNY05SQDFz00D3_ltNWrBk4Q&s",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.sohu.com/a/861607443_237556",
+      "title": "霸王茶姬香港再开分店，内地茶饮为何钟爱香港市场？_搜狐网",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQzbWdg734-uDydjpT3ntPbe1d7NQXq9J3ZQ&s",
+      "source": "搜狐"
+    },
+    {
+      "url": "https://vn.chagee.com/vn/en/product/fresh-milk-tea-series",
+      "title": "CHAGEE official website-About Products",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAuB_RX6FizVJhE8S3C_EeD8FPYHrinRaUAQ&s",
+      "source": "CHAGEE official website-About Products"
+    },
+    {
+      "url": "https://www.instagram.com/p/DcJGYjbEq5s/",
+      "title": "Set along one of George Town's iconic heritage streets ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSp7a-2dh9M7_aTFkbboduM4zfvsQe1k7LQgg&s",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://kvillagebangkok.com/portfolio-items/chagee/",
+      "title": "CHAGEE - K Village",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQb2fSHnlcJ4jb-jLYcK3-eFunjN2Hm7eZOkg&s",
+      "source": "K Village"
+    },
+    {
+      "url": "https://news.taiwannet.com.tw/news/186324/chagee-marks-8th-anniversary-with-a-renewed-vision-for-modern-tea-culture.html",
+      "title": "CHAGEE Marks 8th Anniversary with a Renewed Vision for ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_DY2k-QSfM6PsRcJPAN5HJDBlbFScXHB2hA&s",
+      "source": "台灣產經新聞網"
+    },
+    {
+      "url": "https://www.nckfhsm.com/en/products/xing-shi-chun-shan",
+      "title": "醒时春山Calories · CHAGEE · Coupons available",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZKwxZZ3IJKiDxYJ0uTWsGaMN0IT-yFwtH1Q&s",
+      "source": "www.nckfhsm.com"
+    },
+    {
+      "url": "https://www.teaandcoffee.net/news/40639/chagee-grows-to-eight-asia-pacific-markets-with-latest-tea-store-opening/",
+      "title": "CHAGEE grows to eight Asia Pacific Markets with latest tea ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpK9c9v0b5dERplViigKFysudRyEAPSlqoEg&s",
+      "source": "Tea & Coffee Trade Journal"
+    },
+    {
+      "url": "https://ai-customs.tw/result/chagee-tea-drink-cup-1a59458f80",
+      "title": "CHAGEE霸王茶姬手搖茶飲杯裝可以帶回台灣嗎？| 台灣入境AI放大鏡 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgIuzKneRaFPdooXr0SzhGxWZ98n24dPiAZA&s",
+      "source": "台灣入境AI放大鏡"
+    },
+    {
+      "url": "https://www.nckfhsm.com/en/products/bo-ya-jue-xian-42893",
+      "title": "伯牙绝弦Calories · CHAGEE NOW - Chinese Bubble Tea And Coffee",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_9yh1DhqTlR79niUIIF6tbYewJjia24rQQg&s",
+      "source": "www.nckfhsm.com"
+    },
+    {
+      "url": "https://www.yami.com/us/en/b/chagee/17057",
+      "title": "CHAGEE - Yami",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7vsZbaOsGyyzxzDXhM1ph_dWe50gNdpI1pw&s",
+      "source": "Yami"
+    },
+    {
+      "url": "https://www.hanchao.com/contents/food_detail.html?id=49121",
+      "title": "霸王茶姬(CHAGEE) 新村店_韩国美食_韩国旅游网-韩巢",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2w5ig8eGT4Whri2AZDHduktjwiZC0SGXMzg&s",
+      "source": "韩巢HANCHAO"
+    },
+    {
+      "url": "https://us.trip.com/moments/detail/chiang-mai-209-142698117/",
+      "title": "Chagee (ชาจี) is a world-class premium Chinese tea.\\|Trip ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9Wvggk6AUwXLiVIJnNmdPx7KcOfqGvUX8BA&s",
+      "source": "Trip.com"
+    },
+    {
+      "url": "https://www.shutterstock.com/search/chagee",
+      "title": "764 Chagee Royalty-Free Images, Stock Photos & Pictures ...",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBsWSBoI58pz7_nmwsm-KURSmU2-1PXf1r9w&s",
+      "source": "Shutterstock"
+    },
+    {
+      "url": "https://www.dealmoon.com/post/2507309",
+      "title": "广州15家奶茶合集｜血糖爆表的体验！ | 社区美食精选",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3uPpebo9Y2HemxtijJFlU3ZypcA0LfqAmkQ&s",
+      "source": "Dealmoon"
+    },
+    {
+      "url": "https://www.facebook.com/comecomeletstravel/posts/chagee新系列折扣20-霸王茶姬即将推出-绿茶-系列饮品啦-先买的人先享受咯霸王茶姬率先在lazada推出绿茶系列新饮品预售-还看到了新系列pin的设计呢各/947121387445204/",
+      "title": "✨CHAGEE新系列折扣20%‼ 霸王茶姬即将推出#绿茶🍵🌿 系列饮品啦 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOzkn-IjxW-Wnzl542f8518g_S2UzPZTmxaw&s",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://www.instagram.com/p/Dck1nqamrsM/",
+      "title": "Afternoons are made for catching up 🍵💙 A tea in hand, your ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRP0klXB-He0GFD-5HvpL78SJk5w7pvPdNZsg&s",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.chagee.us/about",
+      "title": "Introduction",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgTa2P6DYFXPpSs7plclOo04bCe2v1fLCJSQ&s",
+      "source": "CHAGEE"
+    },
+    {
+      "url": "https://ai-customs.tw/result/chagee-tea-cup",
+      "title": "CHAGEE霸王茶姬手搖茶飲杯裝可以帶回台灣嗎？| 台灣入境AI放大鏡 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQI8dP9i2sdzJvLGIfnZYKv1J7X_IBcdXm7IA&s",
+      "source": "台灣入境AI放大鏡"
+    },
+    {
+      "url": "https://stock.adobe.com/images/shanghai-china-may-17th-2025-chagee-tea-drink-and-brand-logo/1615702649",
+      "title": "Shanghai,China-May 17th 2025: Chagee tea drink and brand ...",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGGylaim7_JD7c81JjYSZvoN7dTvWdhEeuNw&s",
+      "source": "Adobe Stock"
+    },
+    {
+      "url": "https://www.nckfhsm.com/en/products/qing-mo-guan-yin-tie-guan-yin",
+      "title": "青沫观音（铁观音） Calories · CHAGEE · Coupons available",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4tvWorfm9XyiQ0fHFYn7IeSZBjdkrQ6ltIQ&s",
+      "source": "www.nckfhsm.com"
+    },
+    {
+      "url": "https://www.eastchinatrip.com/chagee-tea-shop-guide/",
+      "title": "CHAGEE Tea Shop Guide with Best Drinks to Try 2026",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpBoWRY4X0dDN43O_7OuAMRW9IWQr0yi3c_g&s",
+      "source": "Eastchinatrip"
+    },
+    {
+      "url": "https://www.walphs.com/2026/01/chagee-peach-oolong-milk-tea.html",
+      "title": "Peach, please: CHAGEE debuts 3rd int'l best-seller in PH",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTZ4exBH6NnMYHgI1xeKXdZwOHhSHYRFz4vA&s",
+      "source": "WALPHS"
+    },
+    {
+      "url": "https://www.reddit.com/r/tsaaph/comments/1wb7vj9/manila_trip_tea_dump_chagee/",
+      "title": "Manila Trip Tea Dump: Chagee : r/tsaaph",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlABvdqXAlo23QvYtB6bIbYJFF8NegaxYjHg&s",
+      "source": "Reddit"
+    },
+    {
+      "url": "https://www.linkedin.com/posts/simeng-li-9b6328322_yesterday-marked-chagees-8th-anniversary-activity-7396439746694225920-wetp",
+      "title": "Yesterday marked CHAGEE's 8th anniversary, a milestone that ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8Hjv-jqoV36e8UXMeFoROhAIp71GG9MakCQ&s",
+      "source": "LinkedIn"
+    },
+    {
+      "url": "https://www.giftly.com/gift-card/chagee-modern-teahouse-torrance-5",
+      "title": "Chagee Modern Teahouse Giftly - Beautiful Gift Card Alternative",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgmBBwAhgEKrb-TFmUWiXc6uzwljmAit1pMA&s",
+      "source": "Giftly"
+    },
+    {
+      "url": "https://www.flw.ph/thread-1368381-1-1.html",
+      "title": "霸王茶姬八周年狂欢！新杯身设计、集章活动超吸睛！ - 菲龙网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDHY1CsiXltVkXEr_HYGacDhXzEUXG4HfAFw&s",
+      "source": "菲龙网"
+    },
+    {
+      "url": "https://www.fantuanorder.com/en-US/storeGoods/boya-jasmine-green-tea-latte/us-1369913409/23378962",
+      "title": "Boya Jasmine Green Tea Latte - CHAGEE Modern Teahouse ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQncggOKiEXaT3JrBreariB0l_OogzkcGSfPA&s",
+      "source": "Fantuan"
+    },
+    {
+      "url": "https://www.tiktok.com/@mariajenevamiranda/photo/7643690793735146759",
+      "title": "Taste the Best Da Hong Pao Milk Tea at Chagee | TikTok",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6rkIYwGX8pCrRNq2jXBgayeEd8P-kjEvImg&s",
+      "source": "TikTok"
+    },
+    {
+      "url": "https://www.instagram.com/p/Dc9_Q3VGnOt/",
+      "title": "Same city or miles apart, some rituals keep us close. Share ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTWjt8BZYCrcrxjHu_-r9QPlM02eKjxyXfoQ&s",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://finance.yahoo.com/news/chagee-drives-growth-asia-pacific-063000992.html",
+      "title": "CHAGEE Drives Growth in Asia Pacific with Innovation and Health",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSKfUF94m6UMbURFBZx8NghO1-cZXAYnVinw&s",
+      "source": "Yahoo Finance"
+    },
+    {
+      "url": "https://www.trip.com/moments/detail/beijing-1-139244513/",
+      "title": "🧋 CHAGEE 霸王茶姬 (Beijing Wangfujing APM Store) — A ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQl35FrjilqIa9s56Qi06ckCCZIUrEHkxOF4Q&s",
+      "source": "Trip.com"
+    },
+    {
+      "url": "https://www.facebook.com/ashley.chong.1690/posts/²⁰²⁶₀₃₃₀ᵕ̈大家午安等的当儿必须来杯chagee-/26204529372501351/",
+      "title": "🛫²⁰²⁶/₀₃.₃₀ᵕ̈大家午安🔅🛫 等的当儿，必须来杯【CHAGEE 】",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9LdnwyvEBP5FKzwmazpmV8qDaedA8x9Cb7w&s",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://www.nckfhsm.com/en/products/feng-he-ying-yue-zhe-jiang-xian-ding",
+      "title": "风荷映月⎡浙江限定⎦ Calories · CHAGEE 浙江limited Drink ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRq7JjtyS3DDw_D1oh8OTpowodJ1XW-XvaCZQ&s",
+      "source": "www.nckfhsm.com"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=JRn4T9squVo",
+      "title": "Trying CHAGEE for the First Time – My Honest Thoughts - YouTube",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2ztyy4AQf_YCCIzPgeluzkd7PK9mJcYLuqw&s",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://global.chagee.com/th/en/product",
+      "title": "CHAGEE official website-About Products",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2zz8gg4F0D3qecouWNIGsRZfNTsCQX_zItQ&s",
+      "source": "Chagee"
+    },
+    {
+      "url": "https://asiafoodjournal.com/chagee-marks-8th-anniversary-with-a-renewed-vision-for-modern-tea-culture/",
+      "title": "CHAGEE marks 8th anniversary with a renewed vision for ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRe48yYZ-bYI-YctZgbKRwkHqoNpIAWghDhKg&s",
+      "source": "Asia Food Journal"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/2013649/000110465925034412/0001104659-25-034412-index.htm",
+      "title": "EDGAR Filing Documents for 0001104659-25-034412",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKSPmRsNfNMhZQKpyBTBm4zPjwMPD5Xhg_xQ&s",
+      "source": "SEC.gov"
+    },
+    {
+      "url": "https://www.reddit.com/r/boba/comments/1pcc0a3/my_goal_was_to_try_the_popular_bobatea_shops_in/",
+      "title": "My goal was to try the popular boba/tea shops in Zhongshan ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhMjUzhHSkN1ZyYRNz5yFWNjXFKM7gcM_UQQ&s",
+      "source": "Reddit"
+    },
+    {
+      "url": "https://www.tiktok.com/@chagee.global/video/7631790635758013717",
+      "title": "CHAGEE Fresh Milk Tea: Sippin' and Dropping the Tea | TikTok",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtplPxGHIU79VStvZr0FdAnP2rXRa3Wwwj4A&s",
+      "source": "TikTok"
+    },
+    {
+      "url": "https://mothership.sg/2025/06/chagee-buzz-boya-green-tea-find-out/",
+      "title": "What's the buzz with Chagee? I asked around to find out ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_YpNXYPqDe692RR689TnXV6llGnUJdJzsBw&s",
+      "source": "Mothership.SG"
+    },
+    {
+      "url": "https://www.instagram.com/p/DZgur8HAWQ2/",
+      "title": "Light, refreshing, and made to linger🍃✨ Inspired by the ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZYeHIUqNxSxGhCGkidU8PId2smGUtFkRCkA&s",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://chageemenus.com/drink/gardenia-green-milk-tea/",
+      "title": "Gardenia Green Milk Tea – chagee menu",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbwaVKzz4LY4mXs41cwsOKC70gC8IPpeZHjQ&s",
+      "source": "chagee menu"
+    },
+    {
+      "url": "https://www.facebook.com/penangfoodie/videos/chagee-my-霸王茶姬-just-dropped-new-gardenia-green-tea-series-infused-with-fragrant-/571916388833032/",
+      "title": "CHAGEE MY 霸王茶姬 just dropped NEW Gardenia Green Tea ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsAz001YN_blfrMuIec1yVjIHSaLDK077CtQ&s",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://chageemenus.com/",
+      "title": "Chagee Menu 2026: Prices, Drinks, Locations & Best Picks",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmaoqwEy3eAS0rx-fen1oYfygf6cMJ8M7C6w&s",
+      "source": "chageemenus.com"
+    },
+    {
+      "url": "https://www.instagram.com/p/DXJRasFAXDK/",
+      "title": "Chagee's Hojicha Genmai Milk Tea is roasted, light, and ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSL2sZKfSA5EGAJlRxD3CyxR7a7U4T_zUIi_A&s",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.trip.com/moments/detail/xiamen-21-123004310/",
+      "title": "Chagee Time : Zhongshan Pedestrian Street\\|Trip.com Xiamen ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNaOmNCCFVyttBiYc6QAL8rq0WyJuZ67SxcQ&s",
+      "source": "Trip.com"
+    },
+    {
+      "url": "https://qsrmedia.com/design/news/chagee-unveils-new-identity-it-hits-8-year-milestone",
+      "title": "CHAGEE unveils new identity as it hits 8-year milestone ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYbck5z9BO7ghIsFRRloE5vwzqEcBl2_6PwA&s",
+      "source": "QSR Media"
+    },
+    {
+      "url": "https://www.yami.com/us/en/p/chagee-large-thermal-cup-starry-blue/1029424051",
+      "title": "CHAGEE Large Thermal Cup Starry Blue 17.42 fl oz 【SUS316 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2ERubP-meVtuz4dsJ8olL4slzomgpe4orww&s",
+      "source": "Yami"
+    },
+    {
+      "url": "https://vn.chagee.com/",
+      "title": "CHAGEE official website-Homepage",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyVfXUO0cZv7NMm_ZHodT9IRTbkRsfexX9Uw&s",
+      "source": "Chagee"
+    },
+    {
+      "url": "https://www.nckfhsm.com/en/products/feng-qi-wu",
+      "title": "凤栖梧Calories · CHAGEE · Coupons available",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMerSw_hqDoOi8TTkhFVHu_dEWMvezd5Wi6g&s",
+      "source": "www.nckfhsm.com"
+    },
+    {
+      "url": "https://www.shutterstock.com/image-photo/shanghaichinaapril-5th-2024-chagee-milk-tea-2589209371",
+      "title": "Shanghaichina-april 5th 2024 Chagee Milk Tea Stock Photo ...",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQS45agcOlhweFtw9ATZ6VBUfS-nHeItpbYng&s",
+      "source": "Shutterstock"
+    },
+    {
+      "url": "https://www.foodpanda.my/chain/ct7zs/chagee",
+      "title": "CHAGEE delivery menu - order online | foodpanda",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgLGBZnXCSsMfIwD7sZbIioZiJbcN4lAKmNw&s",
+      "source": "Foodpanda"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "recorded_at": "2026-12-01T09:28:22",
+    "query_sha256": "6fd20da26c0a19d241a77812930184d2ca693f5d6dd204173fe2b66205e71ab1",
+    "source_path": "D:/ai game creat/ad-sentry/fixtures/eval_blind/china_public_ads/images/chagee_product_b.jpg",
+    "exact_matches": 0,
+    "visual_matches": 59,
+    "latency_s": 8.836
+  }
+}

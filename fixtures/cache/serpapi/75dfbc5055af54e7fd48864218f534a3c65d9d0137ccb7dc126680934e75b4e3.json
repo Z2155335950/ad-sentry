@@ -1,0 +1,414 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "http://m.21jingji.com/live/show/4997.html",
+      "title": "麒麟9030芯片一同亮相？华为Mate 80发布会来了",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbuNk4JtZpyl1mxTgTTTh2JfmLidud5dSb0g&s",
+      "source": "21财经"
+    },
+    {
+      "url": "https://zhuanlan.zhihu.com/p/1973858329207006362",
+      "title": "全新双环设计！华为Mate80系列及Mate X7定档11月25日发布- 知乎",
+      "match_type": "similar",
+      "domain_kind": "blog",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiCZFVBDgnMtwtLzyG3IuYreaMGhnO0n8Qow&s",
+      "source": "知乎专栏"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=UMQ1wqN7GxU",
+      "title": "完整版】华为Mate 80系列| Mate X7及全场景新品发布会- YouTube",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRA2xCJOz_o1KY9M-oOGEJupXpu2WypwLO-0A&s",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://www.leikeji.com/article/72893",
+      "title": "华为首款Pro Max来了！磁吸后盖设计成亮点，要正面刚苹果？ - 雷科技",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzwTcII_Fz4M25hNyws4VwqhgBsB6Qut-88w&s",
+      "source": "雷科技"
+    },
+    {
+      "url": "https://www.facebook.com/groups/1201603306673763/posts/3188793551288052/",
+      "title": "友情提示] 今天下午華為Mate 80系列|Mate X7及全場景新品發布會 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQisFi1glfWu1qEsAIGex7NiSQH4HByuU96cg&s",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://www.eeo.com.cn/2025/1124/768623.shtml",
+      "title": "华为Mate 80系列| Mate X7及全场景新品发布会_经济观察网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiO4LMF5DonVaZMQOEk68k5c9v-5UZDSutLg&s",
+      "source": "经济观察网"
+    },
+    {
+      "url": "https://consumer.huawei.com/cn/press/events/2025/huawei-mate-80-series-mate-x7-and-all-scenario-new-product-launch-event/",
+      "title": "华为Mate 80 系列| Mate X7 及全场景新品发布会- 华为官网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfPAqcH-4uCHTKJGkPIHwLVCTfv8g8qESrEw&s",
+      "source": "HUAWEI Global"
+    },
+    {
+      "url": "https://pages.iqiyi.com/p/marketing/1125HUAWEI.html",
+      "title": "华为Mate 80系列| Mate X7新品发布会",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjTsqhoDrPOohhApfgqe-1bAlWvh_SLwbcTA&s",
+      "source": "pages.iqiyi.com"
+    },
+    {
+      "url": "https://baike.baidu.com/en/item/Huawei Mate 80 Series/Mate X7 and All-Scenario New Product Launch Event/20714",
+      "title": "Huawei Mate 80 Series/Mate X7 and All-Scenario New Product ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMIE7EOQoOgpuYxHabfcot1We5mnfKdZQpcg&s",
+      "source": "baike.baidu.com"
+    },
+    {
+      "url": "https://zhuanlan.zhihu.com/p/1975524784151496356",
+      "title": "我们期待华为Mate 80系列，如期待绝壁上的火种- 知乎",
+      "match_type": "similar",
+      "domain_kind": "blog",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyuJnmFASxJ46PcBg8H9bxOIq4QihNJIfH8A&s",
+      "source": "知乎专栏"
+    },
+    {
+      "url": "https://www.hk01.com/大國小事/60297600/華為mate-80及mate-x7系列亮相-4大黑科技包括2代紅楓鏡頭引關注",
+      "title": "華為Mate 80及Mate X7系列亮相4大黑科技包括2代紅楓鏡頭引關注",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTP1TKGFp7kXVsW_CG43Qae5A_I6bCMmQ6tg&s",
+      "source": "香港01"
+    },
+    {
+      "url": "https://www.nbd.com.cn/articles/2025-11-17/4145693.html",
+      "title": "华为官宣！Mate 80新品来了| 每日经济新闻",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpkgcHFUFOQv1V6W30ALwO2ipHdRslOAfqDA&s",
+      "source": "每日经济新闻"
+    },
+    {
+      "url": "https://news.mydrivers.com/1/1086/1086931.htm",
+      "title": "余承东首晒华为Mate 80 Pro Max真机！双圆环设计外观史无前例-快 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0rjAtKCu3y9dWJhM3fzBY28SjN1wHALP9rw&s",
+      "source": "快科技"
+    },
+    {
+      "url": "https://3dnews.ru/1132492/huawei-raskrila-datu-anonsa-flagmanov-mate-80-i-skladnogo-mate-x7",
+      "title": "Huawei раскрыла дату анонса флагманов Mate 80 и складного ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0lch1N-60JdMykzzdKNaNO_5SNGMh_u74mQ&s",
+      "source": "3DNews"
+    },
+    {
+      "url": "https://www.jiemian.com/article/13644178.html",
+      "title": "华为Mate 80系列、Mate X7及全场景新品发布会将于11月25日举办 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzKE832QFNs1AtDURWIeJxl5CcEIPUArPXHw&s",
+      "source": "界面新闻"
+    },
+    {
+      "url": "https://www.donews.com/live/detail/1109.html",
+      "title": "华为Mate 80系列| Mate X7及全场景新品发布会- DoNews直播",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTX-K2360U-zu-NC1wkN5OaKWOTD2CU9E1gug&s",
+      "source": "DoNews"
+    },
+    {
+      "url": "https://www.3elife.net/Art/mobile/202511/17/105232.html",
+      "title": "华为Mate 80系列新机官宣，背部外观也被曝光—移动终端—三易生活 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSpOm3tyOSgZvF2ots22Ow-J0zMx_4E0jF_A&s",
+      "source": "三易生活"
+    },
+    {
+      "url": "https://www.huaweicentral.com/breaking-huawei-mate-80-series-launch-set-for-november-25/",
+      "title": "Huawei Mate 80 series launch set for November 25 - Huawei ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSy4Y7KCIREpUXwaZKiGy8Q-VeQGIRac8Jig&s",
+      "source": "Huawei Central"
+    },
+    {
+      "url": "https://news.mydrivers.com/1/1087/1087199.htm",
+      "title": "华为Mate80正式定档11月25日：鸿蒙版微信等常用应用现在怎么样了 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhGeFM4PSXKOvp90XQ39OGCd_Je-em15MrAw&s",
+      "source": "快科技"
+    },
+    {
+      "url": "https://www.newskj.org/shuma/195937.html",
+      "title": "史上最强Mate！华为Mate 80上架开启预约_数码_综合信息_每日科技 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVgbgkoa4BpmhU5e-yj3VZ30xm_1uHhaYeOw&s",
+      "source": "每日科技网"
+    },
+    {
+      "url": "https://www.jvniubi.com/live/8290.html",
+      "title": "华为Mate 80系列| Mate X7及全场景新品发布会，11月25日，不见不 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3yiKE0B4aZCLVWY1BOZW4rO4zhUag0U29Dw&s",
+      "source": "聚牛科技"
+    },
+    {
+      "url": "https://www.pingwest.com/a/309094",
+      "title": "华为Mate80 Pro Max 前瞻：新芯片、新材质、新影像-品玩",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMLCdcOZQeyDFnMOwT0I13mkL8Q9A2JVwiUQ&s",
+      "source": "品玩"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1zyUUB4E6y/",
+      "title": "全程回放】华为Mate80系列| Mate X7及全场景新品发布会_哔哩哔哩 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTvaoIS4FTPFey2yq8tVFa5RbAzmFP8F_TQA&s",
+      "source": "Bilibili"
+    },
+    {
+      "url": "https://www.ellechina.com/fashion/news/a69550838/huawei-new-launch-event/",
+      "title": "华为Mate 80系列| Mate X7及全场景新品发布会举行，重磅新品 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDL1cyo0ZvMHSJ_epEdSkxySh2gMOIPVwqMw&s",
+      "source": "ELLE China"
+    },
+    {
+      "url": "https://news.qq.com/rain/a/20251122A03C8Y00",
+      "title": "发布会前看懂华为Mate80系列：设计回归星环，影像与麒麟平台再进化",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmVUnM5oJhKDd4WwVpZTDHwOkO4lGQlIePXQ&s",
+      "source": "腾讯新闻"
+    },
+    {
+      "url": "https://m.keke289.com/news/26365.html",
+      "title": "华为Mate 80系列发布会官宣！新设计很特别，Pro Max致敬经典-科客网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9TLmbWjmL38JlMGGCKmf-RFjvek6hkN84RA&s",
+      "source": "科客"
+    },
+    {
+      "url": "https://4kwallpapers.com/abstract/glowing-rings-24778.html",
+      "title": "Glowing Wallpaper 4K, Rings, Symmetry, Dark background",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJRMxRoA-1YLSv7U-c57QJxublUMyq4AnDUQ&s",
+      "source": "4K Wallpapers"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=L2K3r353Ypk",
+      "title": "华为Mate 80 系列| Mate X7及全场景新品线上发布会。 - YouTube",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRL2zgXQeyHVmTlKEVVroG42J0_UG8WLpPG1g&s",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1QNUQBDEgb/",
+      "title": "华为Mate 80系列| Mate X7新品发布会全程回顾_哔哩哔哩_bilibili",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgh_SDawKi6IMNeN1j4xvOWKNpPbhhjWy99A&s",
+      "source": "Bilibili"
+    },
+    {
+      "url": "https://cn.technave.com/2025/11/17/huawei-mate-80-系列与-mate-x7-将于-11-月-25-日亮相：旗舰与折叠机同步/",
+      "title": "Huawei Mate 80 系列与Mate X7 将于11 月25 日亮相：旗舰与折叠 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1AeRztA021SOVnmks0DWQcEEXbg8mmFIIkw&s",
+      "source": "TechNave 中文版"
+    },
+    {
+      "url": "https://wallstreetcn.com/articles/3760080",
+      "title": "华为发布会直击：Mate 80系列4699元起、首搭载鸿蒙6系统，折叠屏 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTW9eP5FA0u51f7wmT1EkZAdgWdvuT9vpH8pg&s",
+      "source": "华尔街见闻"
+    },
+    {
+      "url": "https://www.huaweicentral.com/huawei-mate-x8-vs-mate-x7-4-reasons-to-upgrade-1-drawback/",
+      "title": "Huawei Mate X8 vs Mate X7: 4 reasons to upgrade, 1 drawback ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmQ9pKcK4quQQObECq7DzIcDnYEO2VNUBAhw&s",
+      "source": "Huawei Central"
+    },
+    {
+      "url": "https://xueqiu.com/1641995255/361932982",
+      "title": "华为发布会定档！Mate80超大杯吸睛，这回要正面硬刚苹果？ “它 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7L61UKJe1DDOIIMxFX2k9Q5Rb1f_WejNl6A&s",
+      "source": "雪球"
+    },
+    {
+      "url": "https://zinggadget.com/huawei-mate-80-系列中国发布/",
+      "title": "售约RM2736 起！HUAWEI Mate 80 系列中国发布：8000nits 灵珑屏 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdmEX3Can4JYO1ZPpJsF_V14XcHqAKDQU0FQ&s",
+      "source": "Zing Gadget"
+    },
+    {
+      "url": "https://www.ifanr.com/1644801",
+      "title": "华为官宣Mate 80 发布会，但看点不只有手机| 爱范儿",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVOGzlQ_JONIHRoYlfSv0Znw1-pECTiyiYyQ&s",
+      "source": "爱范儿"
+    },
+    {
+      "url": "https://m.c114.com.cn/w5917-1300559.html",
+      "title": "Mate 80来了！华为新品发布会官宣25日举行- C114通信网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmITFAS6drB1YZLdiy6FbNhDUpbzaiqjZv0w&s",
+      "source": "C114通信网"
+    },
+    {
+      "url": "https://post.m.smzdm.com/p/ako32eq9/",
+      "title": "华为11月25日新品发布会全解析：Mate 80系列与Mate X7领衔",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKOqqcSSbg9HHQeszIpQr6Y_igKTeeUYo-kA&s",
+      "source": "post.m.smzdm.com"
+    },
+    {
+      "url": "https://www.citylink.com.hk/locale/zh-CHT/product/HUAWEI-Mate-80-Pro-全網通-國行版-SGT-AL50-進口貨-AHUMate80P-CPro",
+      "title": "Huawei Mate 80 Pro 全網通(國行版) - Citylink",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRHqGqz7QKBsXBc5V6wn54JZBU88aSv73xdQ&s",
+      "source": "CityLink 領域"
+    },
+    {
+      "url": "https://www.eet-china.com/news/202511262287.html",
+      "title": "华为Mate 80与X7手机全解析：我们总结了以下看点…-电子工程专辑",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScysFKdRd6Sxk3Fc_MmqMWa4QQ3TDKAFqw8A&s",
+      "source": "电子工程专辑"
+    },
+    {
+      "url": "http://www.news.cn/tech/20251126/ead9580b8f7b43fe9b9e6c8bf80cff9d/c.html",
+      "title": "华为Mate 80系列| Mate X7及全场景新品发布会举行，新品悉数亮相 ...",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxdNQazpZ3hgSFhwvCyaOVeBW2tjDn7Tx8PQ&s",
+      "source": "新华网"
+    },
+    {
+      "url": "https://www.notebookcheck-cn.com/Mate-80-Mate-X7.1164671.0.html",
+      "title": "华为发布新一代Mate 80 系列和Mate X7 上市日期- Notebookcheck ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ832jCJKbArfwhTLoeutOytPW3BRUkdGQdKw&s",
+      "source": "Notebookcheck CN"
+    },
+    {
+      "url": "https://mc.gov.sa/en/mediacenter/Pages/cert.aspx",
+      "title": "Car dealership ratings 2026",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtpVYMGoYJXyUDtRwTrSszqQH28yNl3Dl5uQ&s",
+      "source": "mc.gov.sa"
+    },
+    {
+      "url": "https://www.facebook.com/technave/posts/another-big-launch-at-the-end-of-november-the-huawei-mate-80-series-and-mate-x7/1222972913211153/",
+      "title": "Another big launch at the end of November: the Huawei Mate ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiyjpbzc_WKopY5X-11Ofd-sn8AdFHYUMjwA&s",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://www.leikeji.com/article/73096",
+      "title": "4699元起！华为Mate 80发布：性能大提升，真香警告？ - 雷科技",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwnvBh7yT0B8c3JFucykOexf9ogRD4PX69iw&s",
+      "source": "雷科技"
+    },
+    {
+      "url": "https://mobile.pconline.com.cn/1965/19651672.html",
+      "title": "最高15999元！华为Mate 80系列与Mate X7系列售价曝光-太平洋科技",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3UTR0V4yFs-uwu_n1XRCIWTocoaBWVEsGQQ&s",
+      "source": "手机- 太平洋电脑"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=mvCQte3WaOI",
+      "title": "🔴LIVE：华为Mate 80系列| Mate X7及全场景新品发布会| Huawei ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0erm_fThNO03JZUeijIoluYqfd7-tMe1txA&s",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://www.notebookcheck.net/Huawei-reveals-next-gen-Mate-80-series-and-Mate-X7-launch-date.1164424.0.html",
+      "title": "Huawei reveals next-gen Mate 80 series and Mate X7 launch ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzY-FeiBhjlGZJc2PmjSiqf3W0mxoqNwfbLg&s",
+      "source": "Notebookcheck"
+    },
+    {
+      "url": "https://wap.eastmoney.com/a/202511263574572215.html",
+      "title": "多项“黑科技”首发华为Mate 80系列、X7正式发布",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRS4SBAbqs0OFsnZGz5TbTcDPTYm4cdXTdJSw&s",
+      "source": "东方财富网"
+    },
+    {
+      "url": "https://baike.baidu.com/item/华为Mate 80系列/Mate X7及全场景新品发布会/67000722",
+      "title": "华为Mate 80系列/Mate X7及全场景新品发布会_百度百科",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFqOJRk__AgCbK2ojzSIYJskGjrsvns-GV_Q&s",
+      "source": "百度百科"
+    },
+    {
+      "url": "https://www.fengkouapp.com/news.html?id=1190765329551462400&type=news",
+      "title": "华为Mate 80系列｜Mate X7及全场景新品发布会举行，重磅新品悉数 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkOWxrBBD8DhGp0o5ZXeYrr8I6eRyEqmPrVw&s",
+      "source": "风口财经"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "recorded_at": "2026-12-01T09:26:38",
+    "query_sha256": "75dfbc5055af54e7fd48864218f534a3c65d9d0137ccb7dc126680934e75b4e3",
+    "source_path": "D:/ai game creat/ad-sentry/fixtures/eval_blind/china_public_ads/images/huawei_mate80_hero.jpg",
+    "exact_matches": 0,
+    "visual_matches": 60,
+    "latency_s": 7.285
+  }
+}

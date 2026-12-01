@@ -1,0 +1,414 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://consumer.huawei.com/cn/press/events/2026/huawei-mate-90-series-and-all-scenario-new-product-launch-event/",
+      "title": "HUAWEI Mate90 系列及全场景新品发布会- 华为官网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgMpRxXmYjzkM0meS6r5dH8XcgfKT4-u1Hjw&s",
+      "source": "HUAWEI Global"
+    },
+    {
+      "url": "https://consumer.huawei.com/cn/phones/mate90-pro/",
+      "title": "HUAWEI Mate 90 Pro - 华为官网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmuswIT3HoMEFuVf8vNzBXABtQAEa-HHgylQ&s",
+      "source": "HUAWEI Global"
+    },
+    {
+      "url": "https://www.kalvo.com/zh/huawei-mate-90-pro-max-252881.html",
+      "title": "Huawei Mate 90 Pro Max - 全面参数、价格与评测| Kalvo",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMdmgs8XGlN0PgK_psmP7hZ2qcUf-FP5axmw&s",
+      "source": "Kalvo"
+    },
+    {
+      "url": "https://flive.ifeng.com/live/1017310.html",
+      "title": "华为Mate 90系列及全场景新品发布会",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwWYRd1ISnJ-Xx-u6w244NEb2pPrw8C3CDTQ&s",
+      "source": "风直播"
+    },
+    {
+      "url": "https://consumer.huawei.com/cn/phones/mate90-pro-max/specs/",
+      "title": "HUAWEI Mate 90 Pro Max 规格参数- 华为官网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQpdivcg-QodREdgPmj3bsPio60RCqdY5Szw&s",
+      "source": "HUAWEI Global"
+    },
+    {
+      "url": "https://averagedadofficial.com/products/huawei-mate-90-pro-max",
+      "title": "Huawei Mate 90 Pro Max – Average Dad Tech",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXXtRF-gDMjI4f_L4mxXwCmqIMDEMqHpehZA&s",
+      "source": "Average Dad Tech"
+    },
+    {
+      "url": "https://product.pconline.com.cn/pdlib/3001922_bigpicture17907080.html",
+      "title": "图】HUAWEI Mate 90 Pro Max典藏版图片( Mate 90 Pro Max 典藏版 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFQy7K0rNHvLbU8dco2OmmW5eVTNabBz7-Eg&s",
+      "source": "产品报价- 太平洋电脑"
+    },
+    {
+      "url": "https://item.m.jd.com/product/100425542208.html?ad_od=3",
+      "title": "华为Mate 90 Pro Max 12GB+512GB 翡冷翠【套装版】麒麟9 ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbdL2dxY7-ZQ6guy1JnDSGFpjopofcz3KO-Q&s",
+      "source": "京东"
+    },
+    {
+      "url": "https://www.androidheadlines.com/2026/10/huawei-mate-90-lineup-gets-five-phones-and-one-very-serious-camera-add-on.html",
+      "title": "Huawei Mate 90 Lineup Gets Five Phones and One Very Serious ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6QVmjBHqKP-tDOOCWWehP7zF7rizksXQprg&s",
+      "source": "Android Headlines"
+    },
+    {
+      "url": "https://www.themobilemarvel.com/products/huawei-mate-90-pro-max",
+      "title": "Huawei Mate 90 Pro Max – The Mobile Marvel",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4-hfdBKx8kW7h9tUW0dILgciN_QK-utzb1w&s",
+      "source": "The Mobile Marvel"
+    },
+    {
+      "url": "https://www.oled-info.com/huawei-mate-90-mate-90-pro-mate-90-max",
+      "title": "Huawei Mate 90 / Mate 90 Pro / Mate 90 Max | OLED-Info",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5XTCq7zP71US2Ex5CYm60JVj92spJkY19kA&s",
+      "source": "OLED-Info"
+    },
+    {
+      "url": "https://www.gsmarena.com/huawei_mate_90_pro_max_5g-14982.php",
+      "title": "Huawei Mate 90 Pro Max - Full phone specifications",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-hbjndbZDnTTrWd87g-3QbimFjNijIPGWTg&s",
+      "source": "GSMArena.com"
+    },
+    {
+      "url": "https://www.donews.com/live/detail/1317.html",
+      "title": "华为Mate 90系列及全场景新品发布会- DoNews直播",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTV5R3VZJ-bcI6M87cvSS42NPZO0W8cZ9sVnw&s",
+      "source": "DoNews"
+    },
+    {
+      "url": "https://timeline.sohu.com/news/ztVPnjjax7",
+      "title": "华为Mate 90系列推送HarmonyOS 7.0.0.115，新增AI快捷栏，拍照 ...",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReSWzF-aKIJN0vKHzIViDXbWXAbKvZ-MFcQQ&s",
+      "source": "时间线- 搜狐"
+    },
+    {
+      "url": "https://m.app.so.com/detail/index?pname=com.vmall.client&id=884592",
+      "title": "华为商城_360应用",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUrGP_QoJX0c1PLwchzw2kUlqAkFRW8u_xkg&s",
+      "source": "360手机助手"
+    },
+    {
+      "url": "https://www.yohohongkong.com/en-us/post/2535-華為-Mate-90-上市時間-規格",
+      "title": "華為Mate 90系列消息！Mate 90上市時間/陣容型號/規格/價錢統整 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhuUlSQf2NxjndtQ4g37Lgh56LETPV2Fs1JA&s",
+      "source": "友和YOHO"
+    },
+    {
+      "url": "https://news.mydrivers.com/1/1155/1155028.htm",
+      "title": "iPhone 18 Pro刚用上可变光圈余承东宣布华为Mate 90全系支持连续 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsM1reKGy9yJ5hy9DU0C_XamZWNNr8RS6Olw&s",
+      "source": "快科技"
+    },
+    {
+      "url": "https://pdaplaza.com/products/huawei-mate-90-pro-max-cn-version",
+      "title": "HUAWEI Mate 90 Pro Max (CN Version) | PDAPlaza",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQq5EFQJxBStdjQ4zXmWCgcS4EkL6pPhJXyKg&s",
+      "source": "PDAPlaza Store"
+    },
+    {
+      "url": "https://www.huaweicentral.com/huawei-kicks-off-mate-90-series-flagship-sale/",
+      "title": "Huawei kicks off Mate 90 series flagship sale - Huawei Central",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdGHYq9DdGZeOVcU4zIXXGX4RO_RD2sRsQhA&s",
+      "source": "Huawei Central"
+    },
+    {
+      "url": "https://www.facebook.com/MobilesByAbdelRahman/posts/huawei-mate-90-pro-max-mobiles/1590886706383556/",
+      "title": "Huawei Mate 90 Pro Max 🔥😍 #Mobiles",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqgDGibAXL1sBgRpxTZlOmQpDP_4tC_wgXog&s",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=global.solution.gss.mate70launcher",
+      "title": "Mate 90 Pro Wallpaper - Apps on Google Play",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqj3NjODQvp4NUwEpnhXBUhLVOZ2kHyPAxIA&s",
+      "source": "Google Play"
+    },
+    {
+      "url": "https://www.gsmchoice.com/en/news/8744/",
+      "title": "New Huawei Mate 90 Pro Max with a 12,000-nit screen and a ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSp4ZhdBZysovGjMAetApURzox7LXa9LUrvRg&s",
+      "source": "GSMchoice.com"
+    },
+    {
+      "url": "https://baike.baidu.com/en/item/Huawei Mate 90 Pro Max/1706694",
+      "title": "Huawei Mate 90 Pro Max（Huawei flagship smartphone）_Baiduwiki",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRopmeSEsW9DzhGB_568I_LJ9nfpW6JYziZIw&s",
+      "source": "baike.baidu.com"
+    },
+    {
+      "url": "https://www.instagram.com/p/Dd8j173E01R/",
+      "title": "HUAWEI Mate 90 系列正式登场！📱✨ 这次一口气带来5 款机型 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-E_DvCwB5K2SSKRItKcfeRLzTkb0kqoR3Eg&s",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://consumer.huawei.com/cn/phones/mate90-pro-max/",
+      "title": "HUAWEI Mate 90 Pro Max - 华为官网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQNba0Jjlia24KdxN4LWZ_Cym9cN3llZ2heQ&s",
+      "source": "HUAWEI Global"
+    },
+    {
+      "url": "https://www.citylink.com.hk/locale/zh-CHT/product/HUAWEI-Mate-90-Pro-Max-全網通-(國行版)",
+      "title": "HUAWEI Mate 90 Pro Max 全網通(國行版) - Citylink",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoZuAxJFp5QgEbpdUtZjMyvZa9l8K1C0OQcA&s",
+      "source": "CityLink 領域"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=LcD6Qn_pr3w",
+      "title": "Huawei Mate 90 Pro Max Unboxing - Hands on & First ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQA5sl7WpVassGXjdACURuXOZ-SbLUoKpLZaQ&s",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://www.facebook.com/laztechPinas/posts/huawei-mate-90-pro-max-is-now-official-what-are-your-thoughts-link-in-the-commen/1389681840009820/",
+      "title": "Huawei Mate 90 Pro Max specs and price in China",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQO_YAl9PUhx7ZjJkERsdcw0IKlVGrF5Qo-kA&s",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://m.voc.com.cn/news/detail/33873144",
+      "title": "华为官宣：Mate90系列10月1日10点正式发布，12点08开售",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHsyqYh2gkAy-87FBIyYZN5KjHsOqXZMq1Wg&s",
+      "source": "新湖南"
+    },
+    {
+      "url": "https://www.clickmxgadgets.com/productos/huawei-mate-90-pro-max/",
+      "title": "Huawei Mate 90 Pro Max: Precio y especificaciones en México",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQElnYj3hF6CKAhI92zc4u0K6wf_zcmZrVyJQ&s",
+      "source": "GADGETS"
+    },
+    {
+      "url": "https://www.jd.com/xinghao/99871cf07a35a7017869.html",
+      "title": "华为即将上市的手机型号规格- 京东",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAiolAp_zo4mZOrWFv6TBe4-Ydyh0w64cRDw&s",
+      "source": "www.jd.com"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=8PeWtyrkQzA",
+      "title": "Huawei Mate 90 Pro Max In-Depth Camera Review – 200MP ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6iECc1M3NZNSHcwMprBVY1vIyOPiYki_OVQ&s",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://baike.baidu.com/en/item/HUAWEI Mate 90 Pro Max/6459378",
+      "title": "HUAWEI Mate 90 Pro Max（HUAWEI smartphone released in 2026 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRh_QZ4ickEDmdV2docVBco-f3bCaqHj-F67w&s",
+      "source": "baike.baidu.com"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV13iaf6vE6L/",
+      "title": "强得没法低调，浑身黑科技！华为Mate 90 Pro Max 典藏版体验_哔 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZSzNovpzwZsZFuGPXVt-OSzTIZ75t6LGD9w&s",
+      "source": "Bilibili"
+    },
+    {
+      "url": "https://item.vmall.com/product/comdetail/index.html?prdId=10086384648661&sbomCode=2601010640927&cid=391446",
+      "title": "HUAWEI Mate 90 Pro Max",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeXqMj4KLoan5MajEJLLN0pUqoVdxMUwsmvQ&s",
+      "source": "item.vmall.com"
+    },
+    {
+      "url": "https://www.mobiledokan.com/mobile/huawei-mate-90-pro-max",
+      "title": "Huawei Mate 90 Pro Max Price in Bangladesh 2026, Specs ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1EJilprCTiy4fvZy-g2K8FsZgGgvAipnrSg&s",
+      "source": "MobileDokan"
+    },
+    {
+      "url": "https://timeline.sohu.com/news/rzWPwqiZSG",
+      "title": "华为Mate 90系列AI快捷栏交互实装与星芒OSTA O1 Pro走出差异化 ...",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStJG-ze5wlq5w7NCBIUK_QMjznCP-faSHGEQ&s",
+      "source": "时间线- 搜狐"
+    },
+    {
+      "url": "https://www.ifanr.com/1683673",
+      "title": "华为Mate 90 Pro Max 深度体验：Mate 系列新高峰| 爱范儿",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgJ25RWx02uM9aL0HJmtu9kNP4QdSwGfe_rg&s",
+      "source": "爱范儿"
+    },
+    {
+      "url": "https://www.giztop.com/huawei-mate-90-pro-max.html",
+      "title": "Buy Huawei Mate 90 Pro Max at Giztop",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSySrE7YNyAid9KjnGXkl4W-3sdxir-fMCMA&s",
+      "source": "Giztop"
+    },
+    {
+      "url": "https://www.gsmarena.com/huawei_mate_90_pro_max_debuts_with_a_1inch_modular_camera_12000nit_display_and_6800mah_battery-news-74850.php",
+      "title": "Huawei Mate 90 Pro Max debuts with a 1-inch modular camera ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrWbbke25ip73hQ5VKy6b532SfjbmTqOG_UQ&s",
+      "source": "GSMArena.com"
+    },
+    {
+      "url": "https://www.instagram.com/p/Dd6XffAjx0v/",
+      "title": "Huawei Mate 90 Pro Max is coming in some seriously eye ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXQ4mSfSbwqYphJ8JJ3Xur4bGe_TSshSaIYQ&s",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://consumer.huawei.com/cn/phones/mate90/",
+      "title": "HUAWEI Mate 90 - 华为官网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVcD8X856Kiu-DLzEgrAHMbv0VkJV7nDnlZA&s",
+      "source": "HUAWEI Global"
+    },
+    {
+      "url": "https://www.facebook.com/fb-answers/mate-90-pro-max-review/",
+      "title": "Huawei Mate 90 Pro Max Review",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuPwxcU1zDKQN6zp6NgpSCX25g7zR1YFSF1w&s",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://feng.ifeng.com/c/8xM0QwJxwg3",
+      "title": "华为Mate 90系列最新销量超43万部全系自研麒麟芯_凤凰网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyiSJymmUHW1GWFWCog-b4APUK3-6P9t9FZA&s",
+      "source": "凤凰网"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=MK0dw7SIwUI",
+      "title": "Huawei Mate 90 Pro Max Unboxing & In-Depth Review – The ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXNF_C_cLS_dPpo3wgJZAyYBP0SMvv-gepaw&s",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://product.pconline.com.cn/pdlib/3001922_bigpicture17907055.html",
+      "title": "图】HUAWEI Mate 90 Pro Max典藏版图片( Mate 90 Pro Max 典藏版 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzWarOQwyE99nsrml6uciITMTIXYeV-5ASKw&s",
+      "source": "产品报价- 太平洋电脑"
+    },
+    {
+      "url": "https://www.phonearena.com/phones/Huawei-Mate-90-Pro-Max_id13123",
+      "title": "Huawei Mate 90 Pro Max Full Specifications - PhoneArena",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQapKMnUGYSv9elFgj_fq5WVBWZQiXRvSzfbw&s",
+      "source": "PhoneArena"
+    },
+    {
+      "url": "https://xabcnews.com/gadgets/digital/mate-90-pro-max-5182ea8c",
+      "title": "Mate 90 Pro Max · 数码· News",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnWAnug9PCXwF-OOpQ6zp0lDSPqNFQCioo0g&s",
+      "source": "AI"
+    },
+    {
+      "url": "https://www.facebook.com/mrendonesa/posts/huawei-mate-90-pro-max-coming-soon-huawei-huaweimate-smartphone/1523891693090408/",
+      "title": "Huawei Mate 90 Pro Max coming soon 😍",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpqtaunm48B7eGRgx0g7-oLbDvIDjTyfD4cA&s",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=jUXbDvCq8VM",
+      "title": "Huawei MATE 90 PRO MAX - FULL REVIEW - YouTube",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRACXy6Z3waeK-qU0CHIQFfqRBDAsix4L0mqA&s",
+      "source": "YouTube"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "recorded_at": "2026-12-01T09:26:47",
+    "query_sha256": "980e3278534fb8472ba25839a54e342cae913238d4c91f211563e677d082a29a",
+    "source_path": "D:/ai game creat/ad-sentry/fixtures/eval_blind/china_public_ads/images/huawei_mate90_hero.jpg",
+    "exact_matches": 0,
+    "visual_matches": 60,
+    "latency_s": 8.561
+  }
+}

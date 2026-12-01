@@ -1,0 +1,422 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://www.mi.com/index.html",
+      "title": "Xiaomi官方网站| 以人为中心，构建“人车家全生态”",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCcEgI5v-HDt_6LyCSzxAuDeMP6rOf5tVIzw&s",
+      "source": "www.mi.com"
+    },
+    {
+      "url": "https://www.facebook.com/techmansionpage/posts/even-if-youre-not-a-fan-of-xiaomi-these-are-still-some-very-eye-catching-specs-c/122182182170391037/",
+      "title": "Xiaomi 17 smartphone specs and features",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbL-bpgQQYEe_1fmnKAZaqFv1Mlui1njVXHw&s",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://detail.zol.com.cn/cell_phone/index2143190.shtml",
+      "title": "小米17(12GB/512GB)】报价_参数_图片_论坛_小米小米17,xiaomi 17 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUH1zhyylsWTIB3lEEuqZ-D-CNyIcKSnfDuA&s",
+      "source": "ZOL报价- 中关村在线"
+    },
+    {
+      "url": "https://finance.sina.com.cn/tech/roll/2025-09-26/doc-infrvnmr4923249.shtml",
+      "title": "小米17标准版新增16GB+1TB版本：5299元！10月5日发售_新浪财经",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaSqo1MiVpfl-6AvZKNkeQwTfE4nKHxfUpzQ&s",
+      "source": "新浪财经"
+    },
+    {
+      "url": "https://mistore.se/en/blogs/artiklar/xiaomi-lanserar-xiaomi-17-serien",
+      "title": "Lei Jun Annual Speech: Xiaomi launches the Xiaomi 17 series ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9QVLK00FiYV9InIoADEilTpybHftWx6dsgw&s",
+      "source": "Mistore"
+    },
+    {
+      "url": "https://www.notebookcheck.net/Global-Xiaomi-17-and-Xiaomi-17-Ultra-All-colors-and-storage-options-leaked.1213487.0.html",
+      "title": "Global Xiaomi 17 and Xiaomi 17 Ultra: All colors and storage ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIXMNMBqP-Pl8rabOR5Ae5C4KrPmv1w8y-4w&s",
+      "source": "Notebookcheck"
+    },
+    {
+      "url": "https://www.amazon.com/XIAOMI-Compatible-Tmobile-Global-25113PN0EG/dp/B0GZPZF2ZX",
+      "title": "Amazon.com: XIAOMI 17 5G Ai (Compatible with Tmobile Mint ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQb4P8xDwKOD-Vzi_SfeV1H4Z5WyOX-yGrI9g&s",
+      "source": "Amazon.com"
+    },
+    {
+      "url": "https://news.qq.com/rain/a/20260113A0426A00",
+      "title": "骁龙8E5大屏机配置曝光：疑似小米17 Max 8000mAh大电池+极窄直屏",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfIm6801o57QA_dXJLUKfM9h-ZY6BshYhQfw&s",
+      "source": "腾讯新闻"
+    },
+    {
+      "url": "https://www.mi.com/global/discover/article?id=5471",
+      "title": "Discover - Xiaomi Global Home",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEtBrEay_ERGlhFBH0Z8Dhoo8KIKzG0FxDcA&s",
+      "source": "Discover - Xiaomi Global Home"
+    },
+    {
+      "url": "https://www.facebook.com/Techupdate3/posts/xiaomi-17-price-drop-in-china-4299-yuan-12gb-256gb-retail-price-4499-4499-12gb-5/1355099193299147/",
+      "title": "Xiaomi 17 price drop in China 4299 Yuan 12GB + 256GB ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5HIIkCDsrRbmVr_kEBjHicoAo5QJJBDlESw&s",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://www.ebay.com/itm/168293671212",
+      "title": "Xiaomi 17 Leica 5G 256/512GB 12GB Global Model Unlocked ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9GCq38UxBA-A5X_cFmVirn5JYNEukSGkrfg&s",
+      "source": "eBay"
+    },
+    {
+      "url": "https://post.m.smzdm.com/p/aomvw49n/",
+      "title": "新品选购指南",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4t3-yPia1UkW7E2aW-T5fW8nVfykn1kvPnw&s",
+      "source": "post.m.smzdm.com"
+    },
+    {
+      "url": "https://www.leikeji.com/article/74900",
+      "title": "对标苹果华为，小米2000亿押注芯片、AI、系统：雷军要买下未来十 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToTPLPFSRRlb9-BDHgxi0SpnA07iy_RNls2A&s",
+      "source": "雷科技"
+    },
+    {
+      "url": "https://telecomtalk.info/xiaomi-18-could-feature-200mp-periscope-telephoto/1004319/",
+      "title": "Xiaomi 18 Could Feature 200MP Periscope Telephoto Camera",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1xYlnr1WmXIPwgpFMFn0WOycsanAAAJyulQ&s",
+      "source": "TelecomTalk"
+    },
+    {
+      "url": "https://www.mobilemagazinehk.com/2025/12/xiaomi17-global-version-geekbench.html",
+      "title": "Xiaomi 17 國際版現身GeekBench 數據庫！傳最快2026 年1 月發佈 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQu8odc6QuVSNNiF_crRW3O3eX8_Yd_c97-6w&s",
+      "source": "MobileMagazine"
+    },
+    {
+      "url": "https://itronicmobile.com.my/product/xiaomi-17-5g-smartphone",
+      "title": "Xiaomi 17 5G Smartphone | Itronic Mobile Trading Sdn Bhd",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDjQ1cRHhJGdxWf_FuDoirWB6-SEyWIx_SNw&s",
+      "source": "Itronic Mobile Trading Sdn Bhd"
+    },
+    {
+      "url": "https://www.phonearena.com/phones/Xiaomi-17_id12857",
+      "title": "Xiaomi 17 Full Specifications - PhoneArena",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRI1rqx6XJFIakUFCOLMN049826OSeFkWQtdg&s",
+      "source": "PhoneArena"
+    },
+    {
+      "url": "https://www.mi.com/ae-en/product/xiaomi-17t/specs/",
+      "title": "Xiaomi 17T Specs, Features | Xiaomi United Arab Emirates",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXHpfRdgIuUlVPPrTw9aWi6Xo9z2uhPuNx4A&s",
+      "source": "Xiaomi"
+    },
+    {
+      "url": "https://android.tgbus.com/news/236796",
+      "title": "多一面更精彩Xiaomi 17系列发布4499元起",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTN4ikzH674I9PHxEONEG1N1ZfAwvpF6y3EsQ&s",
+      "source": "安卓中文网"
+    },
+    {
+      "url": "https://guangtao.taobao.com/product-05647eb8f4aeeb23a3879c9feed0a0d9feef523246ecea266b434c6bacd428ad.html",
+      "title": "小米17新品512GB-小米17新品512GB促销价格、小米17新品512GB品牌 ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRj69O0c185yoCXtwGzpO9-T1gFPd4wmzPyvw&s",
+      "source": "淘宝逛一逛"
+    },
+    {
+      "url": "https://www.electromall.net/en/product/xiaomi-17-smartphone-dual-sim-12512-gb-ram-crystalres-oled-120hz-display-50mp-leica-main-camera-6330mah-battery-snapdragon-8-elite-gen-5-100w-hypercharge",
+      "title": "Xiaomi 17 Smartphone Dual Sim - 12/512 GB Ram - CrystalRes ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfd-pNuSi5i7noQV2XfEiRQ3MJzeX2l0APlw&s",
+      "source": "ElectroMall"
+    },
+    {
+      "url": "https://qooah.com/2026/11/04/xiaomi-18-standard-edition-renderings-leaked/",
+      "title": "小米Xiaomi 18 標準版渲染圖曝光！無妙享背屏，8 Elite Gen6＋雙 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjSRoF_ocHG8u_vSpC4CCVqHSG5XdU_5pb4A&s",
+      "source": "Qooah"
+    },
+    {
+      "url": "https://www.leikeji.com/article/71946",
+      "title": "最大7500mAh！小米17系列震撼发布：背屏成最大亮点- 雷科技",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPNDBSIWqjwckvFQ74VPhfJLq05IdtBTXKzQ&s",
+      "source": "雷科技"
+    },
+    {
+      "url": "https://guangtao.taobao.com/product-8fec55bb49a823807aa57d2b9bdea481d05a0a16912579c468e8a941ad38719d.html",
+      "title": "小米17标准版-小米17标准版促销价格、小米17标准版品牌- 淘宝",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxgsyfaW3iPNdhLdEwsdeo48mKTv5S6hzY8w&s",
+      "source": "淘宝逛一逛"
+    },
+    {
+      "url": "https://news.mydrivers.com/1/1096/1096868.htm",
+      "title": "小米17 Max前瞻：全能大屏旗舰来了-快科技-科技改变生活",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStUszeXLhECuZDpv8gkiAPTDChGPDl9xRKfA&s",
+      "source": "快科技"
+    },
+    {
+      "url": "https://www.jyes.com.tw/news.php?act=view&id=13425",
+      "title": "快訊】小米17 系列：台灣上市時間、5大規格、價格一次看！|傑昇 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtM_Rk2BAd4pLCo0uGVLUCsWyWZ3hL_SyvfA&s",
+      "source": "傑昇通信"
+    },
+    {
+      "url": "https://www.ebay.com/b/Xiaomi-256-GB-Unlocked-Cell-Phones-Smartphones/9355/bn_86580209",
+      "title": "25+ Xiaomi 256 GB Unlocked Cell Phones & Smartphones for ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlsjJWTJDTifYLoyIWrfROm3KHNW9syP-U9g&s",
+      "source": "eBay"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=PPkDGy7iwcc",
+      "title": "小米17】标准版开箱评测：第五代骁龙8极速版售价约4499 - YouTube",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXkWeILWLJzohiaeNvjbOuCdDrVGFd0Qeq9g&s",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://www.reddit.com/r/XiaomiGlobal/comments/1ttqhqx/xiaomi_17t_series_will_launch_in_china_on_8_june/",
+      "title": "Xiaomi 17T series will launch in China on 8 June : r ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrNLvcV2WDEc8i4oyJ-b4fU1cy7c4RCkZ0_w&s",
+      "source": "Reddit"
+    },
+    {
+      "url": "https://phonedb.net/index.php?m=device&id=25199&c=xiaomi_mi_17_5g_standard_edition_dual_sim_td-lte_cn_512gb_25113pn0ec__xiaomi_pudding",
+      "title": "Xiaomi Mi 17 5G Standard Edition Dual SIM TD-LTE CN 512GB ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5FhIt-z50h1YsigtDuqtxbV5soHyUeR1xxg&s",
+      "source": "PhoneDB"
+    },
+    {
+      "url": "https://www.antutu.com/doc/135293",
+      "title": "雷军晒小米17系列外观，网友直呼太惊艳！_热点资讯_安兔兔",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT91LP9OxJL_OwQNPMO-WRqACpPBDKw_5Q4oA&s",
+      "source": "安兔兔"
+    },
+    {
+      "url": "https://www.sogi.com.tw/articles/xiaomi-17t-pro-sale/6270212",
+      "title": "小米17T Pro上市半年現在買省6千5！通路最低入手價格一次看 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJ8tzXu7-01D_U32qEhd6v7dX1S0jhTFPJiA&s",
+      "source": "SOGI手機王"
+    },
+    {
+      "url": "https://www.notebookcheck.net/Xiaomi-17-Xiaomi-redefines-compact-flagship-smartphones-with-Qualcomm-Snapdragon-8-Elite-Gen-5-quad-50-MP-cameras-and-7-000-mAh-battery.1123925.0.html",
+      "title": "Xiaomi 17: Xiaomi redefines compact flagship smartphones ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTow81enVSTXxrh88lH6tBQUQuauduI19aMnA&s",
+      "source": "Notebookcheck"
+    },
+    {
+      "url": "https://today.line.me/tw/v3/article/nXz1YN1",
+      "title": "小米17T Pro上市半年現在買省6千5！通路最低入手價格一次看 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPTj955U-Z8EWmN2oqce0kh_d45u2u_nLTjQ&s",
+      "source": "LINE TODAY"
+    },
+    {
+      "url": "https://www.reddit.com/r/XiaomiGlobal/comments/1uxhpau/which_tseries_color_do_you_think_looks_the_best/",
+      "title": "Which T-Series color, do you think looks the best? : r ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmkCZvzQJddN0JFpMMbB7C_EJSe1mlrFJ-jQ&s",
+      "source": "Reddit"
+    },
+    {
+      "url": "https://www.gsmarena.com/xiaomi_confirms_17_series_launch_date_and_key_specs_in_latest_teasers-news-69623.php",
+      "title": "Xiaomi confirms 17 series launch date and key specs in ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTIsuoygcsy1nwaL9kwk4ofYx7crsxZctdjA&s",
+      "source": "GSMArena.com"
+    },
+    {
+      "url": "https://www.notebookcheck-cn.com/Redmi-K100-Pro-Max.1365160.0.html",
+      "title": "小米新款红米旗舰机型以蓝色惊艳亮相- Notebookcheck-cn.com News",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTniTcWbmZz0gCGhMSa0zfYKWbC0VeYZ-BulA&s",
+      "source": "Notebookcheck CN"
+    },
+    {
+      "url": "https://guangtao.taobao.com/product-8fec55bb49a823807aa57d2b9bdea4815735ad0dc1e4fc33df7ff6db3d55ec2e.html",
+      "title": "小米17标准版手机-小米17标准版手机促销价格、小米17标准版手机 ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfxvDzyGrVCjcqpfG_eHHWHTLr5ygwnc4F0A&s",
+      "source": "淘宝逛一逛"
+    },
+    {
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000747477_L8I5L6Z36M4CKQ8EVDG4B",
+      "title": "小米17系列國際版亮相挑戰蘋果、三星高階市場",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWevSxDJ1nGXIwXsR0FLTZb-Hq16dOahMEsg&s",
+      "source": "DIGITIMES"
+    },
+    {
+      "url": "https://www.m1.com.sg/mobile/brands/xiaomi/xiaomi-17t-series",
+      "title": "Xiaomi 17T Series Singapore: 17T & 17T Pro Price & Specs",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS80NFJjAXxqxYswKCVM_Z61MUkOCVspaAkQQ&s",
+      "source": "M1 Singapore"
+    },
+    {
+      "url": "https://store.reach-tele.com/xiaomi-17t-series",
+      "title": "Reach E-Shop | Xiaomi 17T Series",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJdhf6u-NtogJ_m3-q2o1_Bnde8Z80U2XLPA&s",
+      "source": "Reach E-Shop"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=wAl3g_gRyXI",
+      "title": "Xiaomi 17 Global Edition - The BEST Compact Android Phone ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpdhurFfOnxgVrOaVIWY77XWe1X1Vy8lyY_g&s",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://www.giztop.com/xiaomi-17-pro-max.html",
+      "title": "Buy Xiaomi 17 Pro Max - Giztop",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqXEC-egSdWrrBHTK-d5ajDumK0Irreig4Lw&s",
+      "source": "Giztop"
+    },
+    {
+      "url": "https://www.adslzone.net/ofertas/tienda-oficial-xiaomi-smartphone-xiaomi-17-pro-1126/",
+      "title": "Estrena un gran móvil Xiaomi con 12 GB de RAM y pantalla ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRS_N5d1tlATreosjIRcjOE_V8stXz4FI9WkA&s",
+      "source": "ADSLZone"
+    },
+    {
+      "url": "https://www.wired.com/story/xiaomi-17-pro-max-hands-on/",
+      "title": "Xiaomi 17 Pro and 17 Pro Max: Specs, Release Date, Price ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5t25LJSbyL34zFfvH9is1tdhBmRPDuAWA2Q&s",
+      "source": "WIRED"
+    },
+    {
+      "url": "https://www.onion-net.com.tw/news_detail/xiaomi-17",
+      "title": "2026小米17懶人包！規格、價格、新機有什麼亮點？跟iPhone 17差 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTphn8jC7KvCLXnMEWmUXwzterv9PXhczzVhw&s",
+      "source": "洋蔥網通"
+    },
+    {
+      "url": "https://www.techadvisor.com/article/2575276/xiaomi-17-release-date-price-specs-ultimate-guide.html",
+      "title": "Xiaomi 17: Release Date, Price & Specs – Tech Advisor",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRiuZf4Y-7Aop-zpj3jI4_VQW4ZDZYBnAZkcQ&s",
+      "source": "Tech Advisor"
+    },
+    {
+      "url": "https://www.vopmart.com/xiaomi-17-17pro-17promax.html",
+      "title": "xiaomi 17",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjQhV_fIyk6a-4K9EBrVbpnHXnGsQtdzPQbw&s",
+      "source": "Vopmart.com"
+    },
+    {
+      "url": "https://www.nextbuying.com/xiaomi-17-pro-max-p000915.html",
+      "title": "Buy Xiaomi 17 Pro Max Smartphone Dual-Screen Design",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLi6qVwCgotAROD1R9Q-tk_jirHNpkmG2DJw&s",
+      "source": "NextBuying"
+    },
+    {
+      "url": "https://www.dba.dk/recommerce/forsale/item/27247332",
+      "title": "Xiaomi 17 Pro Max | DBA",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcaVmqmRRwH5wSmdlnwEAZdQRs4i2v50lALA&s",
+      "source": "DBA"
+    },
+    {
+      "url": "https://www.kalvo.com/ru/compare/xiaomi-17-vs-xiaomi-17t-pro/",
+      "title": "Xiaomi 17 vs Xiaomi 17T Pro: оценки, характеристики и ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSY__J2lUGKG-LDt8kKmQ2WkaJ9E8J0mL2_6w&s",
+      "source": "Kalvo"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "recorded_at": "2026-12-01T09:27:25",
+    "query_sha256": "02f2c84461166c0fd6f821671dd16aa5c3728603f42f9d9e5fb3b79581802045",
+    "source_path": "D:/ai game creat/ad-sentry/fixtures/eval_blind/china_public_ads/images/xiaomi17_hero.png",
+    "exact_matches": 0,
+    "visual_matches": 60,
+    "latency_s": 8.404
+  }
+}

@@ -139,7 +139,7 @@ def upload_image(data: bytes) -> str:
         UPLOAD_URL,
         data={"api_key": key},
         files={"image": ("query.jpg", data, "image/jpeg")},
-        timeout=settings.timeout_image_search,
+        timeout=settings.serpapi_timeout,
     )
     response.raise_for_status()
     payload = response.json()
@@ -160,7 +160,7 @@ def search_image_id(image_id: str) -> dict:
             "hl": settings.serpapi_hl or "zh-cn",
             "api_key": key,
         },
-        timeout=settings.timeout_image_search,
+        timeout=settings.serpapi_timeout,
     )
     response.raise_for_status()
     return response.json()
@@ -171,7 +171,7 @@ def account() -> dict:
     response = httpx.get(
         ACCOUNT_URL,
         params={"api_key": _api_key()},
-        timeout=settings.timeout_image_search,
+        timeout=settings.serpapi_timeout,
     )
     response.raise_for_status()
     return response.json()

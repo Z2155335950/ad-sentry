@@ -129,7 +129,7 @@ python -m uvicorn app.main:app --reload --port 8000
 
 没有外部凭证时，可以先跑 `make eval-live-offline` 验证本地图库、本地人脸、OCR、商标词与政策链路；有凭证后再跑 `make eval-live` 验证真实外部工具。
 
-想验证真实图搜但不消耗额度：把 `SERPAPI_API_KEY` 写进 `.env`，运行 `python scripts/record_serpapi_sample.py fixtures/eval_blind/digitaling_public_ads/images/digitaling_01.jpg --live` 录制一次（1 次额度），之后设 `IMAGE_SEARCH_PROVIDER=serpapi` 即只回放该样例；`--check` 可查剩余额度。
+想验证真实图搜但不消耗额度：把 `SERPAPI_API_KEY` 写进 `.env`，运行 `python scripts/record_serpapi_sample.py fixtures/eval_blind/digitaling_public_ads/images/digitaling_01.jpg --live` 录制一次（1 次额度），之后设 `IMAGE_SEARCH_PROVIDER=serpapi` 即只回放该样例；`--check` 可查剩余额度。公开图批量盲测用 `python scripts/eval_serpapi_blind.py --record`（默认 china_public_ads 15 张，每张 1 次额度），报告写 `serpapi_blind_report.md`。
 
 想单独验证元素拆分的边界/粒度，运行 `make eval-blind`：生成 12 条合成广告种子集，输出前景召回/精确与延迟报告 `eval_blind_report.md`。`make eval-blind-real` 会再跑 8 条 real-photo 合成图（运动鞋/精华/人像/海报），输出 `eval_blind_real_report.md`。这两组都不是客户广告；真实广告按 [fixtures/eval_blind/README.md](fixtures/eval_blind/README.md) 的格式追加 manifest 后重跑。
 
@@ -176,7 +176,7 @@ app 与 worker 拆成两个容器，共用 `./data` 目录。目前只支持单�
 - **元信息线索只作辅助**：EXIF / XMP / PNG 文本可被编辑、清空或继承自模板，命中图库/版权或 AI 关键词只给 P2 供人工核对，不单独定高风险；目前只解析图片，视频容器标签尚未纳入。
 - **元素级本地检索只匹配图库条目**：默认 `local_library` 只有 `lib_001`；真实外部图需切 `IMAGE_SEARCH_PROVIDER=google` 并用凭证验证，mock 模式没有元素级 fixture，不会伪造命中。
 - **默认真实链路是本地平替**：`CELEBRITY_PROVIDER=local` 只检测“有人脸”，不识别身份；`IMAGE_SEARCH_PROVIDER=local_library` 只匹配 `fixtures/library/index.json` 里登记过的图，不是全网反查。`TOOLS_MODE=mock` 仍用于 fixture replay。
-- **Google Vision / AWS Rekognition 仍未用真实凭证验证**：需要时把 provider 切回 `google` / `aws`，并按 `make eval-live` 跑真实对照。SerpAPI Google Lens 已接通并录了 4 条样例（digitaling_01 整图 + digitaling_20 产品/人物/logo 元素，累计消耗 4 次、剩余 246）：默认 `SERPAPI_CACHE_ONLY=true` 只回放 `fixtures/cache/serpapi/` 里的录制结果，未录制返回不可用、不消耗额度；录制用 `python scripts/record_serpapi_sample.py <图片> --live`（每张 1 次额度，`--check` 只查余额）。样例均为 visual → P2，没有伪造 P0/P1；元素裁剪图与流水线复现的 sha256 一致。
+- **Google Vision / AWS Rekognition 仍未用真实凭证验证**：需要时把 provider 切回 `google` / `aws`，并按 `make eval-live` 跑真实对照。SerpAPI Google Lens 已接通并录制 **19 条样例**（digitaling_01 整图 + digitaling_20 产品/人物/logo 元素，共 4 次；china 品牌公开图盲测 15 张，共 20 次；累计消耗 24 次、剩余 226）：默认 `SERPAPI_CACHE_ONLY=true` 只回放 `fixtures/cache/serpapi/` 里的录制结果，未录制返回不可用、不消耗额度；录制用 `python scripts/record_serpapi_sample.py <图片> --live`（每张 1 次额度，`--check` 只查余额），盲测用 `python scripts/eval_serpapi_blind.py --record`。盲测 Top-5 官方来源主机命中 **6/15（40%）**、页面 27%，低于 60% 建议线；命中时全部第 1 名；exact 0 / visual 899；p50 8.4s。样例均为 visual → P2，没有伪造 P0/P1；`SERPAPI_TIMEOUT=20`（实测 6–13s，8s 会误杀）。
 - **千问 VL 元素提案是可选的语义增强，不是分割模型**：`ELEMENT_VLM_MODE=supplement` 时才启用，大模型（默认 `qwen-vl-max`，专属工作空间实测 `qwen3-vl-plus`）看图输出人物/产品/纯图形 logo 等语义框；supplement 模式只收与现有元素 IoU < 0.3 的新框，避免重复。默认只采纳 `person,product,logo` 三类（`ELEMENT_VLM_KINDS`），文字/水印仍交给 OCR；VLM 新增框默认只给面积最大的 2 个做 GrabCut 贴边（`ELEMENT_VLM_REFINE_MAX=2`，设为 0 可再省约 0.6s）。默认 `off`，且默认 `ELEMENT_VLM_CACHE_ONLY=true` 只回放 `fixtures/cache/qwen_vl/` 里已录制的样例，未录制直接降级、不联网、不耗 token；录制用 `scripts/record_qwen_vl_sample.py --live`（按 token 计费）。17 条代理集（17 条全部录制后回放）：前景召回 **54.4%→64.1%**、精确 **47.1%→46.8%**，产品 4→7、人物 9→10、logo 10→16；回放 p50 7.4s，真实调用单图 4.5–11.6s。模型只出粗框，结果仍需人工复核。
 - **本地图库需要你提供图片与来源**：把原图放进 `fixtures/library/images/`，在 `fixtures/library/index.json` 写标题/来源页/许可/类型，再运行 `python scripts/make_local_library.py` 重算指纹。
 - **离线评测是 fixture replay**：`make eval` 只验证管线接线，报告不代表模型能力；真实评测用 `make eval-live`。默认 local provider 可离线跑；provider 切到 `google` / `aws` 且缺凭证时输出 BLOCKED，而不是伪造指标。

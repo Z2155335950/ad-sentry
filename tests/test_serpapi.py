@@ -119,3 +119,34 @@ def test_websearch_live_search_dispatches_to_serpapi(monkeypatch, tmp_path):
 def test_serpapi_cost_used_for_element_search(monkeypatch):
     monkeypatch.setattr(settings, "image_search_provider", "serpapi")
     assert websearch.search_cost_usd() == serpapi.COST_PER_SEARCH_USD
+
+
+def test_upload_and_search_use_serpapi_timeout(monkeypatch):
+    monkeypatch.setattr(settings, "serpapi_api_key", "test-key")
+    monkeypatch.setattr(settings, "serpapi_timeout", 20.0)
+    calls: dict[str, float | None] = {}
+
+    class FakeResponse:
+        def __init__(self, payload: dict) -> None:
+            self._payload = payload
+
+        def raise_for_status(self) -> None:
+            return None
+
+        def json(self) -> dict:
+            return self._payload
+
+    def fake_post(_url, **kwargs):
+        calls["post_timeout"] = kwargs.get("timeout")
+        return FakeResponse({"image_id": "img-1"})
+
+    def fake_get(_url, **kwargs):
+        calls["get_timeout"] = kwargs.get("timeout")
+        return FakeResponse({"visual_matches": []})
+
+    monkeypatch.setattr(serpapi.httpx, "post", fake_post)
+    monkeypatch.setattr(serpapi.httpx, "get", fake_get)
+
+    assert serpapi.upload_image(b"x") == "img-1"
+    assert serpapi.search_image_id("img-1") == {"visual_matches": []}
+    assert calls == {"post_timeout": 20.0, "get_timeout": 20.0}

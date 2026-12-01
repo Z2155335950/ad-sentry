@@ -18,6 +18,10 @@ eval_live_report.json
 batch_report.md
 batch_report.json
 data/batch_check_data/
+serpapi_blind_report.md
+serpapi_blind_report.json
+serpapi_blind_selftest.md
+serpapi_blind_selftest.json
 
 # 用户提供的真人素材：仅本地使用，不入库（见 fixtures/README.md）
 fixtures/media/hero.mp4

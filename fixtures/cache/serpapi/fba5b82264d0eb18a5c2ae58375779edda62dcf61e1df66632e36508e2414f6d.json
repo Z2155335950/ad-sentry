@@ -1,0 +1,486 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://blog.apaonline.org/2025/03/19/logic-and-critical-thinking-daniel-allen/",
+      "title": "Logic and Critical Thinking, Daniel Allen | Blog of the APA",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUZtVmTNCSgFO3C6S7n_ElTcSs7JwsS6Ut5Q&s",
+      "source": "Blog of the APA - American Philosophical Association"
+    },
+    {
+      "url": "https://www.rainforest-alliance.org/business/response-to-gender-based-violence-kenyan-tea-sector/",
+      "title": "The Rainforest Alliance Response to Violence in Kenya Tea",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNL8_eVi7O4kDExi8mhQC9xfZu5PrPmrh2zw&s",
+      "source": "Rainforest Alliance"
+    },
+    {
+      "url": "https://global.chagee.com/th/en/product/teaspresso-latte",
+      "title": "CHAGEE official website-About Products",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS95p9zLrh1em4f27eiArSs4SwAzdkuDVtyDw&s",
+      "source": "Chagee"
+    },
+    {
+      "url": "https://townwork.net/viewjob/jobid_1c449eae6e4f3f8c/",
+      "title": "日本プランニングスタッフ株式会社のアルバイト・バイト求人情報 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLdPoKIuSjX8DJ9OTui3gX5gT3F7z_8HX6_A&s",
+      "source": "タウンワーク"
+    },
+    {
+      "url": "https://leafhopper.substack.com/p/tea-adulteration-fraud-history",
+      "title": "A brief history of adulterated tea - by Max Falkowitz",
+      "match_type": "similar",
+      "domain_kind": "blog",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvfOnGmqCK6INMU_YG6ZkeebFmUq8QBaN-sA&s",
+      "source": "Leafhopper - Substack"
+    },
+    {
+      "url": "https://www.hansient.com.tw/product/green-tea-extract-cn/",
+      "title": "绿茶提取物| 汉馨科技集团‧ 上海泳健生物科技有限公司",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5YUFf7SrZbDfrHwOF1ZeAwGLRjEQE6zy_qg&s",
+      "source": "漢馨"
+    },
+    {
+      "url": "https://www.huitu.com/design/spec/show/611596.html",
+      "title": "茶叶图片元素-茶叶下载-HT230505084820924的专辑图库-汇图网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqGtPo3yB9ULkmSclUD4Fabd5S__KDneqi5A&s",
+      "source": "汇图网"
+    },
+    {
+      "url": "https://www.finlays.net/news/browns-plantations-kenya-action-plan-update-on-progress-in-2024/",
+      "title": "Browns Plantations Kenya Action Plan: Update on Progress in ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKKtZf0UMG4egJmrqM1d01k8TdnmHwb86Tfw&s",
+      "source": "Finlays"
+    },
+    {
+      "url": "https://pixabay.com/illustrations/search/tea leaves/",
+      "title": "Explore 17,578+ Free Tea Leaves Illustrations: Download Now ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFfhPnHzEQAaTxo2i5PvM_tvabmprbZylutQ&s",
+      "source": "Pixabay"
+    },
+    {
+      "url": "https://www.instagram.com/yugoto.jpg/",
+      "title": "Yu Goto (@yugoto.jpg) • Instagram photos and videos",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLRlYpxDhL1wNHYtzqxs3Kev4Ibf6JwI5K8Q&s",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.qichuntea.com/brand/",
+      "title": "品牌介绍– 厦门七春茶业有限公司",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS69CXJOctcIa0kOF9yePnhGSBCi8nkedtx5Q&s",
+      "source": "厦门七春茶业有限公司"
+    },
+    {
+      "url": "https://www.ooopic.com/subjectinfo-206796/",
+      "title": "养眼的桌面图片大全-养眼的桌面背景图片-我图网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXgJiCTBj3ioH-LLJ_MhoYyP5Kg_WHbJRtEg&s",
+      "source": "我图网"
+    },
+    {
+      "url": "https://www.istockphoto.com/photos/green-tea-extract",
+      "title": "18,900+ Green Tea Extract Stock Photos and Royalty-Free ...",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT95JS2gAWpoVdYzrgvWOkEoPSMx3eu0VX0Tg&s",
+      "source": "iStock"
+    },
+    {
+      "url": "https://midorimatcha.co.uk/pages/contact-midori-matcha",
+      "title": "Contact Midori Matcha – Midori Matcha",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWc9G9VLkdRCajxUzaL_ysaXSDARK2abtToA&s",
+      "source": "Midori Matcha"
+    },
+    {
+      "url": "https://www.lsh-ag.de/en/familienunternehmen/product-areas/tea",
+      "title": "Tea: LSH",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3pY31073M_YMvzIqFA36o0RszQc42C5pQ2A&s",
+      "source": "lsh-ag.de"
+    },
+    {
+      "url": "https://ru.biowayorganicinc.com/info/fuel-your-health-with-black-tea-theaflavins-87307044.html",
+      "title": "Укрепите свое здоровье теафлавинами черного чая — доступны в ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSaH24kB8WWo5OSn77OVH0zzLyF8F9p2zv7w&s",
+      "source": "BIOWAY"
+    },
+    {
+      "url": "https://www.teamagichand.com.tw/en/about/ins.php?index_id=29",
+      "title": "Selected Quality-茶之魔手",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1prj0Dyysi-weMmv4dP14FR1eLcQrZIxIdg&s",
+      "source": "茶之魔手"
+    },
+    {
+      "url": "https://www.ooopic.com/subjectinfo-956165/",
+      "title": "植物农业图片大全-植物农业背景图片-我图网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRi4lTdCGLxyxUgv9zfpMWmdOQzGEvezhPu1A&s",
+      "source": "我图网"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Green_tea_leaf_1.jpg",
+      "title": "File:Green tea leaf 1.jpg - Wikimedia Commons",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQacY46w2SPbcs0HMMzzAuOr5TSGK2FrK2oiA&s",
+      "source": "Wikimedia Commons - Wikimedia.org"
+    },
+    {
+      "url": "https://pixabay.com/images/search/tea-leaf/",
+      "title": "300,000+ Free Tea-Leaf & Tea Images - Pixabay",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNvboIMgj6l7GC5ehPnL82InMjlssTvjAB-Q&s",
+      "source": "Pixabay"
+    },
+    {
+      "url": "https://www.shutterstock.com/image-photo/green-tea-leaves-plantation-morning-closeup-1230417415",
+      "title": "Green Tea Leaves Tea Plantation Morning Stock Photo ...",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjk7fG5bIKpNxbC6fmhwokBzNF00jlQ1qs7w&s",
+      "source": "Shutterstock"
+    },
+    {
+      "url": "https://www.pinterest.com/minaye2011/green-tea-leaf/",
+      "title": "200 Green Tea Leaf ideas | green tea plant closeup, green ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRP2DZWLWEl9mVaR--OMmHznMscvpdHrqYSUA&s",
+      "source": "Pinterest"
+    },
+    {
+      "url": "https://www.soundofhope.org/post/244181?lang=b5",
+      "title": "茶中蘊五行，解讀茶的五行能量！ | 茶葉| 茶中蘊五行| 茶的五行 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxvi4ystKMNXPTXTQj7Div-_BGu3o2E-9U3Q&s",
+      "source": "www.soundofhope.org"
+    },
+    {
+      "url": "https://www.pexels.com/photo/tea-plant-in-close-up-photography-11669658/",
+      "title": "Tea Plant in Close-up Photography · Free Stock Photo",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5gniY_OfU6_MeFuw-0mXWgkHR71thF486qg&s",
+      "source": "Pexels"
+    },
+    {
+      "url": "https://www.faedah-collection.ch/en/fukujuen",
+      "title": "Fukujuen - Japanese green tea",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3WK_oEdpBY-xbI4D9G5miyRYSHAtMRiMQyg&s",
+      "source": "Faedah Collection"
+    },
+    {
+      "url": "https://homestaykerala.org/test/",
+      "title": "Test – Home Stay Kerala | Hats | Kerala State Homestay and ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrGAKbVtYReSZ0qM41ztk008U9mKj3wU4X7Q&s",
+      "source": "Home Stay Kerala | Hats"
+    },
+    {
+      "url": "https://audiomack.com/dan-tony-6a461013e9311/song/water-condensing-slowly-on-cold-glass-windows-0378433",
+      "title": "Water condensing slowly on cold glass windows by DAN TONY ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8jGHSZXTKKIRtQCHTUQtE6Pr27Amz51roSQ&s",
+      "source": "Audiomack"
+    },
+    {
+      "url": "https://www.shutterstock.com/image-photo/close-tea-plant-green-nature-young-2624447983",
+      "title": "Close Tea Plant Green Nature Green Stock Photo 2624447983 ...",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqioCuAXoLanU4gRoMba0rYQxlASs-XPFr-g&s",
+      "source": "Shutterstock"
+    },
+    {
+      "url": "https://www.shizuokatea.com/blogs/green-tea-merchant/tea-packaging-requirements-from-the-fda",
+      "title": "Tea Packaging Requirements from the FDA - Shizuokatea",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9dsWQgw8O-922vx6shFYou60k1-S13TUEgA&s",
+      "source": "Shizuokatea"
+    },
+    {
+      "url": "https://zhuanlan.zhihu.com/p/17275791031",
+      "title": "延寿23.3%的绿茶菌？自然子刊：唤醒线粒体，告别老年低能量！ - 知乎",
+      "match_type": "similar",
+      "domain_kind": "blog",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfmJJoQJjv_jYAIrT3oB3FiJBCnQm4AjxBoA&s",
+      "source": "知乎专栏"
+    },
+    {
+      "url": "https://fullleafteacompany.com/blogs/news/organic-brain-health-tea-tea-of-the-week",
+      "title": "Herbs for Brain Health and Focus | Organic Brain Health Tea ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMiXS3QuySJF4n4BJGLL8LtbcZnjKFq_8MzA&s",
+      "source": "Full Leaf Tea Company"
+    },
+    {
+      "url": "https://www.istockphoto.com/videos/green-tea",
+      "title": "19,300+ Green Tea Videos and Royalty-Free Stock Footage - iStock",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbesYFGvYgzlIEZa66lDQEvFjKMqXG6cx5Ig&s",
+      "source": "iStock"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Tea_Plant.jpg",
+      "title": "File:Tea Plant.jpg - Wikimedia Commons",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5QM4hJYBUpCjMAqrpzks-AUa1nKpGF1SM4g&s",
+      "source": "Wikimedia Commons"
+    },
+    {
+      "url": "https://shingcheonghongcoffee.weeblysite.com/",
+      "title": "咖啡紅茶批發| 盛昌行咖啡有限公司Shing Cheong Hong",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQszaGljkk6wSFx3_RQqmeZx--d0TVoMmZFoQ&s",
+      "source": "shingcheonghongcoffee.weeblysite.com"
+    },
+    {
+      "url": "https://stock.adobe.com/search?k=tea+banner",
+      "title": "Tea Banner Images – Browse 178,355 Stock Photos, Vectors ...",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjZ8C2flByXKbYM8mZyg9pfRTV6_jL5geuJA&s",
+      "source": "Adobe Stock"
+    },
+    {
+      "url": "https://www.vecteezy.com/photo/1741301-green-tea-plant",
+      "title": "Green tea plant 1741301 Stock Photo at Vecteezy",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRn1BUKGEMS54QaW3ABQvBJ9nRr82kAE_xFcw&s",
+      "source": "Vecteezy"
+    },
+    {
+      "url": "https://zh.wikipedia.org/zh-cn/File:Tea,_two_leaves_and_a_bud.jpg",
+      "title": "File:Tea, two leaves and a bud.jpg - 维基百科，自由的百科全书",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdstGpW3IcDZIkpsOts02ltx8Gum97xocF5g&s",
+      "source": "维基百科- Wikipedia"
+    },
+    {
+      "url": "https://haowallpaper.com/homeViewLook/16794727350914432",
+      "title": "3k清新植物壁纸｜护眼背景图片- 自然绿意「哲风壁纸」",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzsUIJNX-quHS6V9RMZ6XU0aTmMjC79UAVqA&s",
+      "source": "哲风壁纸"
+    },
+    {
+      "url": "https://unsplash.com/photos/a-field-full-of-green-leaves-with-a-blurry-background-XNRM_aaDJrc",
+      "title": "A field full of green leaves with a blurry background - Free ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSo2p3CT2vnyTz8CMwz5rQk4eHwQUL7xVUFEw&s",
+      "source": "Unsplash"
+    },
+    {
+      "url": "http://www.daimg.com/psd/202003/psd_169286.html",
+      "title": "茶叶主题广告背景设计PSD素材_大图网图片素材",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeHmslZCxfwc3etwH05IOnG1kcwdJuQSpBLg&s",
+      "source": "大图网"
+    },
+    {
+      "url": "https://www.chagee.us/privacy",
+      "title": "Sustainability",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUfEGkQZoOJz_Fwle0EGC6YaQ9cvhhhPuUKw&s",
+      "source": "CHAGEE"
+    },
+    {
+      "url": "https://mouldgone.com/how-to-eliminate-mould/",
+      "title": "How to Eliminate Mould | Comprehensive Mould Removal Guide ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMO15ZIYP4Q9p_h3aNmIpZDTKQBx7huefHVw&s",
+      "source": "Mouldgone"
+    },
+    {
+      "url": "https://lifeseasons.com/products/metabolism-weight-management",
+      "title": "Metabolism | Metabolism support for steady energy and ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7XfNebF-xlbRkoxZpNd_MXlnq5mcDzAWl2Q&s",
+      "source": "LifeSeasons"
+    },
+    {
+      "url": "https://bjad.com.cn/Html/News/Articles/3029.html",
+      "title": "科普｜精神分裂症患者如何进行饮食调护健康教育-北京安定医院",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRFQpgOUP_xhC6p44JsD15IdeqmW6L5nISMQ&s",
+      "source": "北京安定医院"
+    },
+    {
+      "url": "https://baike.baidu.com/item/龙神茶/465835",
+      "title": "龙神茶_百度百科",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxVCqHtNtDZ2exTttpiNOoB9b2EDyknOvN1w&s",
+      "source": "百度百科"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DZtXtTKAQ67/",
+      "title": "Have you ever seen a tea plant growing in person? 🍃👀 Most ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwz474Ps3k2ZhJY0SuzPNT1Uorn-Bm9BG9fQ&s",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.magnific.com/premium-photo/fresh-tea-leaves-plantation-malaysia_2743846.htm",
+      "title": "Fresh tea leaves at a plantation in malaysia | Premium Photo",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCUYxZFJs8fKHWYiVV0ywJ1bIeTrp9b04yEQ&s",
+      "source": "Magnific"
+    },
+    {
+      "url": "https://sco.wikipedia.org/wiki/File:Tea_Bud.jpg",
+      "title": "File:Tea Bud.jpg - Wikipedia",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfZX73woYSkwGziNEbiEA9NyjOcqlAcv2uSw&s",
+      "source": "Wikipedia"
+    },
+    {
+      "url": "https://www.infineon.com/",
+      "title": "Semiconductor & System Solutions | Infineon Technologies",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1ufuBqriKMsk9V1ZDwaqlV376T5JbEYTGgQ&s",
+      "source": "www.infineon.com"
+    },
+    {
+      "url": "https://www.pexels.com/photo/green-leaf-plant-in-close-up-shot-6876724/",
+      "title": "Green Leaf Plant in Close Up Shot · Free Stock Photo",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzgW0rl70GfNamwb90pSXDKG-zoOBjc1fR-g&s",
+      "source": "Pexels"
+    },
+    {
+      "url": "https://cireko.se/klimatmotet-i-santa-marta-fardplan-och-konstruktiva-samtal/",
+      "title": "Klimatmötet i Santa Marta – färdplan och konstruktiva samtal ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWZyjVUiT29WyU4Qd0oRJimorNOMDsjl2oFA&s",
+      "source": "CirEko"
+    },
+    {
+      "url": "https://k.sina.cn/article_5101905246_13018e55e0010184yv.html",
+      "title": "知三当三”的女人，大都逃不出2种结局，别不信|感情|情感|小三 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQo_y8v_3yruovKxHHTnrZ_YvVucKG_a6f6Pg&s",
+      "source": "新浪"
+    },
+    {
+      "url": "https://mdteashop.co.uk/blogs/tea-blog/tea-leaf-theory-a-brief-history-of-tea",
+      "title": "Tea Leaf Theory: A Brief History of Tea – MDTea",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiBnpyEz_QT1IWkF_0tHOxF4DMhMEpUQ5voQ&s",
+      "source": "MDTea"
+    },
+    {
+      "url": "http://www.news.cn/world/20240906/b86588e6978147eca2ad75170e800b65/c.html",
+      "title": "全球连线｜中国茶叶旅非记-新华网",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeAdRRy51_KlHJb4jiQiodb0IhAL2OQikgXw&s",
+      "source": "新华网"
+    },
+    {
+      "url": "https://longevity-cities.com/en/articles/matcha-longevity-the-science-behind-it",
+      "title": "Matcha & Longevity: The Science of EGCG | Longevity Cities",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrQH8GPe7XDyseZA9zKwqvdj5TKVf6C6S0sQ&s",
+      "source": "Longevity Cities"
+    },
+    {
+      "url": "https://corp.commissaries.com/sustainability",
+      "title": "Sustainability | Commissaries",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyeyqZ5G8dfSllXW-wn3VfpD1efpqRHOJTTQ&s",
+      "source": "Commissaries - Commissary"
+    },
+    {
+      "url": "https://mall.ifeng.com/c/8cRZahw5wlZ",
+      "title": "香水级护衣spa,，源头瓦解异味，像是自带高级体香_凤凰网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_MbJy5gPLq4oNeDD7s0kpz-fWUDbRsgWtow&s",
+      "source": "凰家尚品- 凤凰网推荐好物- 凤凰网"
+    },
+    {
+      "url": "https://pngtree.com/freebackground/green-tea-leaves_1719725.html",
+      "title": "Green Tea Leaves Background Wallpaper Image For Free ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSX97EyNYkAINw94DnEXAAAdXcrF0gte-2mBw&s",
+      "source": "Pngtree"
+    },
+    {
+      "url": "https://www.sumitomocorp.com/en/jp/ir/",
+      "title": "Investor Relations | Sumitomo Corporation",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQo_3gys9sPnQAeILDLEicm0qgXRKEH5XLegg&s",
+      "source": "Sumitomo Corporation"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "recorded_at": "2026-12-01T09:34:35",
+    "query_sha256": "fba5b82264d0eb18a5c2ae58375779edda62dcf61e1df66632e36508e2414f6d",
+    "source_path": "D:/ai game creat/ad-sentry/fixtures/eval_blind/china_public_ads/images/chagee_hero.png",
+    "exact_matches": 0,
+    "visual_matches": 60,
+    "latency_s": 6.229
+  }
+}

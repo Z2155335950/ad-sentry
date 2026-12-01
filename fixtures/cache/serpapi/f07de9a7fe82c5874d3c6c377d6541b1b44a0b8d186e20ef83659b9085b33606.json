@@ -1,0 +1,486 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://cults3d.com/fr/modèle-3d/gadget/triflyer-le-drone-futuriste-imprimable-en-3d",
+      "title": "👽 TriFlyer : Drone 3D Conceptuel Inspiré des OVNIs・Fichier ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQn4KQwgQk7n9HKRKsNkay6m5uqxmRQInNimw&s",
+      "source": "Cults3D"
+    },
+    {
+      "url": "https://www.pandapodium.cc/product/incolor-3d-printed-ti-computer-mount/",
+      "title": "INCOLOR 3D Printed Ti Computer Mount – Panda Podium",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbQE4LF3B-KgGzwyPX5062dr-LNFDlg1rcxQ&s",
+      "source": "Panda Podium"
+    },
+    {
+      "url": "https://www.ebay.com/itm/234965598371",
+      "title": "Spyder Pro Design Racing composite ultralight road / MTB ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-0iQSslxwX6C0qlOuDzRAS6ILwClQqOuEtA&s",
+      "source": "eBay"
+    },
+    {
+      "url": "https://flowixdesign.com/aerospace-lightweight-aircraft-wing-optimization/",
+      "title": "Aerospace: Lightweight Aircraft Wing Optimization - Flowix ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScJtNEUnrgVA9kXItc0HRFKqce58aiJ_QoHg&s",
+      "source": "Flowix Design"
+    },
+    {
+      "url": "https://www.geistlich.com/dental/products/3-d-titanium-scaffold/yxoss-cbr",
+      "title": "Yxoss CBR - Geistlich Pharma AG",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhsTdRUVRMZVtYCf7Znzq2wdmF2AoJEmUjDw&s",
+      "source": "Geistlich Pharma AG"
+    },
+    {
+      "url": "https://leftcg.artstation.com/projects/Yemm66",
+      "title": "LeftCG - Montana Aerospace Art-Works",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSz85fPg0mCTwGZUzCxuVfGYdd_unICxaY5RA&s",
+      "source": "LeftCG"
+    },
+    {
+      "url": "https://www.ge.com/news/reports/3d-printed-bionic-parts-revolutionize-aerospace-design",
+      "title": "3D-Printed 'Bionic' Parts Could Revolutionize Aerospace ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxmFPjLs7a5FVig3RBLAXBpPoMNvisViIBmQ&s",
+      "source": "General Electric"
+    },
+    {
+      "url": "https://www.linkedin.com/in/mischa-dombovy-johnson-09253355",
+      "title": "Mischa Dombovy-Johnson - Product Design Engineer at LSI ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQd8NzcvG98HbkV5LZQYjhaTVG9vtn7Ap8F3g&s",
+      "source": "LinkedIn"
+    },
+    {
+      "url": "https://rheonlabs.com/rheon-headgear/",
+      "title": "RHEON Headgear impact protection",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0ZKisTRTSGqunpxKpYaJccXEC5XqpOqqveg&s",
+      "source": "RHEON Labs"
+    },
+    {
+      "url": "https://news.infoseek.co.jp/article/motorfan_20260528231/",
+      "title": "The Most Difficult Auto Part to Recycle” — Exploring the ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxFrZ0whe1uIWIjFnyePdejJyek1iJFlzFnQ&s",
+      "source": "Infoseek"
+    },
+    {
+      "url": "https://www.metal-am.com/articles/i-want-to-break-free-the-journey-towards-reducing-or-eliminating-support-structures/",
+      "title": "Reducing or eliminating support structures in Additive ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5r-HzuOIWSHIWScCRQLKWn35djcbxRQOkmw&s",
+      "source": "Metal AM"
+    },
+    {
+      "url": "https://www.insidelacrosse.com/article/reebok-hydrofusion-9k-flashes-some-style-in-the-il-gear-zone/378c46ef-f5b0-44ce-8dba-f56f21bdcaff",
+      "title": "Reebok Hydrofusion 9K Flashes Some Style in the IL Gear Zone",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkHs9p79O2Wkiy8Ywz5p6mU1NK1dVH1wTK4g&s",
+      "source": "Inside Lacrosse"
+    },
+    {
+      "url": "https://www.lightmetalage.com/news/industry-news/3d-printing/experts-in-germany-to-develop-high-strength-aluminum-alloy-for-additive-manufacturing/",
+      "title": "Experts in Germany to Develop High-Strength Aluminum Alloy ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSt0dVRD2ZHVgVo0y5FChwppnj8wRxHBFAlEg&s",
+      "source": "Light Metal Age"
+    },
+    {
+      "url": "https://www.researchgate.net/figure/Solid-redesigned-scooter-frame-1-side-view-2-front-view-3-top-view-and-4_fig5_352999741",
+      "title": "Solid redesigned scooter frame: (1) side view, (2) front ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8MPo3UXFaHy-Zmw1XqnRj_uwnhg6R36jiKA&s",
+      "source": "ResearchGate"
+    },
+    {
+      "url": "https://atlasbrace.com/",
+      "title": "Atlas Brace™ - Extreme sports neck braces & protective gear",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXwf4qUP0cJRO1N8_sYi3TwaElZiWlbmROOw&s",
+      "source": "atlasbrace.com"
+    },
+    {
+      "url": "https://www.idesignawards.com/social/zoom.php?eid=9-64597-25",
+      "title": "Pulse One — Sculptural Keyboard by Haoyuan Lu, Pulsekey ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMD8eAbQLncoS_p1dR1mtpEXOPrJuw1eBK7Q&s",
+      "source": "International Design Awards"
+    },
+    {
+      "url": "https://www.alibaba.com/product-detail/Print-Medic-3d-TH-M280-3d_1601281324344.html",
+      "title": "TH-M280 SLM Metal 3D Printer - High Quality Jewelry Laser ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwj5x6m9LZFTSJZ1f_vdvxDPDl7TyOKQw7-w&s",
+      "source": "Alibaba"
+    },
+    {
+      "url": "https://www.instagram.com/zigy.design/",
+      "title": "Tobias Ziegler (@zigy.design) • Instagram photos and videos",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTf1E0nY0JKu1yGMfNpqxjqmP3iHjc-lKqKtg&s",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://precisepocketlax.com/products/precise-pocket",
+      "title": "Purchase the Precise Pocket – Precise Pocket Lax",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRybHBh7Jbg3lcxegEKFnxl7Sl9Std8V0Ckaw&s",
+      "source": "Precise Pocket Lax"
+    },
+    {
+      "url": "https://www.reddit.com/r/RCPlanes/comments/1ikqoho/need_micro_brushless_receiver/?tl=zh-hans",
+      "title": "需要微型无刷接收器: r/RCPlanes",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTofhWj8obn8XK3BRWDwL_Iv7v37Jbj5KU19g&s",
+      "source": "Reddit"
+    },
+    {
+      "url": "https://www.cgtrader.com/3d-models/car/suv/buggy-frame-6b657c3a-2123-4d5a-8729-99fbdf5718cc",
+      "title": "Buggy Frame 3D model | CGTrader",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT98jbSoq7tNDz4isfFewawd7p673hXJeMNWg&s",
+      "source": "CGTrader"
+    },
+    {
+      "url": "https://www.printables.com/model/2516-northern-pike-rc-airplane",
+      "title": "Northern Pike RC Airplane by LocalFiend | Download free STL ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgsQ_Wa8zMO7VpUM8SZaW7rhdC3EY_Mcv2hw&s",
+      "source": "Printables.com"
+    },
+    {
+      "url": "https://www.cads-additive.com/en/industries/",
+      "title": "additive manufacturing",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-bzc_1Qn6M_YuE8_FOVUyOWmDrU55H6FiQw&s",
+      "source": "CADS Additive"
+    },
+    {
+      "url": "https://www.rolimons.com/item/135557465128955",
+      "title": "Gothic Y2K Grunge Brown Shirt | Roblox Item - Rolimon's",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxGZJgYlVbnSsXmY-GAFOXnSZmjkeuZY5fUQ&s",
+      "source": "Rolimon's"
+    },
+    {
+      "url": "https://www.smalladdictionsrc.com/furitek-axial-ax24-angry-sparrow-carbon-fiber-frame/",
+      "title": "Furitek Axial AX24 Angry Sparrow Carbon Fiber Frame - Small ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIpM84AvKfV_yMdcLfb8q6_Rr2Ascp69HGoQ&s",
+      "source": "Small Addictions RC"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=FzhREYOK0oo",
+      "title": "Jetson ONE - Official Launch - YouTube",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHcJob730R9L8dRlxD9jfhT7HUfsX8EwEmqw&s",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://cults3d.com/en/3d-model/gadget/3d-print-ready-generative-drone-design-2",
+      "title": "🛸 Generative FPV Drone Design -2- (No additional parts ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1yCj4L3Z_OCKb940QyYVHJ4kaXszIr8uTdQ&s",
+      "source": "Cults3D"
+    },
+    {
+      "url": "https://samassi.us/products/samassi-3d-printed-bike-saddle-road-r5-white",
+      "title": "Bike Saddle - Samassi 3D Printed Saddle R5 (White)",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqSScDw-ymOXd2CEC0sWDUfoSM3SG9PbWI0g&s",
+      "source": "Samassi 3D Printed Bike Seat"
+    },
+    {
+      "url": "https://world.taobao.com/item/UzBnWnNSV2RTTzg1b2Fuc0hDbExrdz09.htm",
+      "title": "思菲其撐腰俠護腰坐墊久坐神器人體工學腰部支撐靠墊背辦公室孕婦 ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnL6shPIR5qok4V0lXAGkfJeVcZAyySf1p2Q&s",
+      "source": "淘寶- Taobao"
+    },
+    {
+      "url": "https://discourse.mcneel.com/t/organic-3d-printing-support-sla-dlp/193118/15",
+      "title": "Organic 3D printing support SLA/DLP - #15 by Peter_Davis ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSULhVeS4Gb0_4wWCmTitAhvqW_7CK0HDWA6Q&s",
+      "source": "McNeel Forum"
+    },
+    {
+      "url": "https://www.goebel-engineering.com/en/topology-optimisation-swingarm/",
+      "title": "Topology optimisation camera swing arm - Generative design ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0daYN0IGPLM4s4MLd4ik0beq93ce52c1rYw&s",
+      "source": "www.goebel-engineering.com"
+    },
+    {
+      "url": "https://www.forbes.com/sites/jannekyttanen1/2019/03/27/why-additive-manufacturing-will-ultimately-disrupt-the-assembly-line/",
+      "title": "Why Additive Manufacturing Will Ultimately Disrupt The ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWLgRURQZ085Luy_YgFA5k4DZYwXsIoqwx3w&s",
+      "source": "Forbes"
+    },
+    {
+      "url": "https://wewanttolearn.net/tag/physics/",
+      "title": "physics – WeWantToLearn.net",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIHh-mSSN9M-Ijnr8TvuB1G38FdOeZlGTiyw&s",
+      "source": "WeWantToLearn.net"
+    },
+    {
+      "url": "https://www.behance.net/search/projects/Topology Optimization cad",
+      "title": "Topology Optimization Cad Projects :: Photos, videos, logos ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0jZIhn5SEhZMk0S-CtGWBOU6auXJGZmw1kQ&s",
+      "source": "Behance"
+    },
+    {
+      "url": "https://www.lego.com/en-us/product/eiffel-tower-10307",
+      "title": "Eiffel tower 10307 | LEGO® Icons | Buy online at the ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSorMd0AQ7-SSBZY4rK4hw99QPoCKg46GJpRw&s",
+      "source": "LEGO"
+    },
+    {
+      "url": "https://www.autodesk.com/community/gallery/project/57437/x-vein",
+      "title": "X VEIN | Autodesk Community Gallery",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPypSlWnd3XWiEqO7rYk8ZYE4oQw63EdgGwQ&s",
+      "source": "Autodesk"
+    },
+    {
+      "url": "https://www.artstation.com/marketplace/p/DMrD/air-port-organic-form-01",
+      "title": "ArtStation - Air Port Organic Form-01 | Resources",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8EaxzyaM6Qn6XCHcfuOr8T7qYqY-lyV-u9w&s",
+      "source": "ArtStation"
+    },
+    {
+      "url": "https://www.cnn.com/travel/gallery/progress-eagle-a-vision-of-aviations-future",
+      "title": "A vision of aviation's future | CNN",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLjIdNzpGJXqfawBsBUUtUYShOmI2oyZuqjQ&s",
+      "source": "CNN"
+    },
+    {
+      "url": "https://ae.linkedin.com/in/ramziomar",
+      "title": "Ramzi Omar‏ - ‏Founder & Director at RODS Architects BArch ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSC44dwAOLtHDwOW1dyKyKXPZj42NRmhEueYA&s",
+      "source": "LinkedIn"
+    },
+    {
+      "url": "https://www.britishpoles.uk/polish-swedish-company-creates-first-european-passenger-drone/",
+      "title": "Polish-Swedish company creates first European passenger ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBxqtSPGUoecL0k2jCrrVN37sIumGAhCnBYA&s",
+      "source": "British Poles"
+    },
+    {
+      "url": "https://www.digitalengineering247.com/article/artificial-intelligence-for-design-gets-real",
+      "title": "Artificial Intelligence for Design Gets Real - Digital ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBjqgF_i1eVI2bjDQyPAhND5I2q-K3xU4j6g&s",
+      "source": "Digital Engineering 24/7"
+    },
+    {
+      "url": "https://www.instagram.com/p/DWJeQ84lDGV/",
+      "title": "Known for pushing the limits of hypercar engineering ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4QPIva0QguLBjnd0FaDuLFZbFovJYrgU8XQ&s",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.cs-mfgsolution.com/caseinfo-our-key-npi-capabilities.html",
+      "title": "Our Key NPI Capabilities",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlMsjExE_K2nANmzNFY0rs-HoNXL3RZMqETg&s",
+      "source": "CNC Machining, Sheet Metal Fabrication, Vacuum Casting Suppliers"
+    },
+    {
+      "url": "https://www.autodesk.com/design-make/articles/life-saving-drone",
+      "title": "Team ROK's life-saving drone takes flight with generative design",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkRYO83D64E-OFEk0NzZ2PORZa4Sux_ltylg&s",
+      "source": "Autodesk"
+    },
+    {
+      "url": "https://pinc.us/blog/tag/Hernan+Diaz+Alonso",
+      "title": "Hernan Diaz Alonso — Alexander Pincus | Blog",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSy-lSUvOb41tjOc8gjNivBbyY4MYt0Cruf4g&s",
+      "source": "Alexander Pincus"
+    },
+    {
+      "url": "https://cults3d.com/en/3d-model/gadget/superlight-2-11g-skeleton-shell",
+      "title": "💀 Superlight 2 ~11G Skeleton + Shell・ 3D File for 3D ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRJOU6r7PVcAEeN3Ym879zLPEflXjsqJVnRw&s",
+      "source": "Cults3D"
+    },
+    {
+      "url": "https://blog.3ds.com/topics/company-news/generative-design-design-the-future/",
+      "title": "Generative Design: Design the Future - Dassault Systèmes blog",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3LsJD29gVtuf3atv6jOhe0E_DLrf3lZK7vg&s",
+      "source": "3DS Blog - Dassault Systèmes"
+    },
+    {
+      "url": "https://www.fastcompany.com/3054028/inside-the-hack-rod-the-worlds-first-ai-designed-car",
+      "title": "Inside The Hack Rod, The World's First AI-Designed Car ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQP0DFsSZA1jMJRCJO8SPl03InkVZiE90fhNg&s",
+      "source": "Fast Company"
+    },
+    {
+      "url": "https://evtol.news/jetson-one",
+      "title": "Jetson One (concept design)",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeAHexrXbvgDJ-YAtYpr5yTBU1p_JhiBpsIw&s",
+      "source": "Electric VTOL News"
+    },
+    {
+      "url": "https://forums.autodesk.com/t5/3ds-max-modeling-forum/optimising-structural-topology-from-rhino-to-3ds-max/td-p/11011150",
+      "title": "Optimising structural topology from Rhino to 3ds max ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnNhXYdbC0OdOCPOh3bGH0_dsQkEI2A9Hhuw&s",
+      "source": "Forums, Autodesk"
+    },
+    {
+      "url": "https://thangs.com/designer/VORN/3d-model/Dual Axe Oathbreaker Paladin Fantasy Miniature-1588998/memberships/6908",
+      "title": "⚔️ WARRIOR — $9.99 / month $9.99/mth 3D model membership ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYsXbUP1GV6iBl7sxTQppCRXWFDRGOmwtJGw&s",
+      "source": "Thangs"
+    },
+    {
+      "url": "https://www.skullcandy.com/products/crusher-1080-anc-headphones",
+      "title": "Crusher 1080 ANC - Bass Headphones + Sound by Bose + Bose ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaUoItNGV5_9Hy1aeDML2FJOZO2MuVKgUejg&s",
+      "source": "Skullcandy"
+    },
+    {
+      "url": "https://www.universallacrosse.com/products/gait-d2-mens-lacrosse-head",
+      "title": "Gait D2 Men's Lacrosse Head",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-5hfXE48UZARODiVj5rjEOysN-IuqJNsPTg&s",
+      "source": "Universal Lacrosse"
+    },
+    {
+      "url": "https://www.formtrends.com/sentire-concept/",
+      "title": "Sentire Concept - Harnessing AI to Create Natural Function ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSX1_PZ_ZXeNFY7xhYfn7ngC8y9MGpaxRfpqA&s",
+      "source": "Form Trends"
+    },
+    {
+      "url": "https://www.learnsquared.com/courses/starship-design",
+      "title": "Starship Design | Gabriel Björk Stiernström | Learn Squared",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRy6ikTFqDTpfNVSEmUUA_Cl291XsHjNe59Ag&s",
+      "source": "Learn Squared"
+    },
+    {
+      "url": "https://www.reddit.com/r/RCPlanes/comments/1q3m6d6/slow_ride/",
+      "title": "Slow Ride : r/RCPlanes",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRa3ujXMKnIHkjD3h5l-QF3M537D0A54tq5lg&s",
+      "source": "Reddit"
+    },
+    {
+      "url": "https://www.forbes.com/pictures/gllf45fifg/the-wolke-7/",
+      "title": "The Wolke 7 - 2017-01-24 - Homes Of The Future",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhvhUrGSywv1WXOcUEviqGvvl6SHnzPdleFg&s",
+      "source": "Forbes"
+    },
+    {
+      "url": "https://www.amazon.de/Acavallo-Gel-Pad-hinten-erhöht-schwarz/dp/B01MZIQF1N",
+      "title": "Acavallo Gel-Pad - hinten erhöht - schwarz : Amazon.de: Haustier",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT09ADhVKtxmR3-jUux2f27JwJcXtlOXLyqZw&s",
+      "source": "Amazon.de"
+    },
+    {
+      "url": "https://www.betterfutureawards.com/LON26/project.asp?ID=35629",
+      "title": "Munin: A new generation of anti-shock reconnaissance drone",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRadbS9OaR1XstP1nmqkIKjPcGBTTqwCJdoww&s",
+      "source": "BETTER FUTURE Awards"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "recorded_at": "2026-12-01T09:35:01",
+    "query_sha256": "f07de9a7fe82c5874d3c6c377d6541b1b44a0b8d186e20ef83659b9085b33606",
+    "source_path": "D:/ai game creat/ad-sentry/fixtures/eval_blind/china_public_ads/images/anta_shoe_b.png",
+    "exact_matches": 0,
+    "visual_matches": 60,
+    "latency_s": 13.242
+  }
+}

@@ -1,0 +1,422 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://consumer.huawei.com/cn/press/events/2026/huawei-mate-90-series-and-all-scenario-new-product-launch-event/",
+      "title": "HUAWEI Mate90 系列及全场景新品发布会- 华为官网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0ifOHi3Cu6wOkxGmCawuYQbcbGIw4gGZAHA&s",
+      "source": "HUAWEI Global"
+    },
+    {
+      "url": "https://consumer.huawei.com/cn/phones/mate90-pro-max/specs/",
+      "title": "HUAWEI Mate 90 Pro Max 规格参数- 华为官网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQpdivcg-QodREdgPmj3bsPio60RCqdY5Szw&s",
+      "source": "HUAWEI Global"
+    },
+    {
+      "url": "https://www.kalvo.com/zh/huawei-mate-90-pro-max-252881.html",
+      "title": "Huawei Mate 90 Pro Max - 全面参数、价格与评测| Kalvo",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMdmgs8XGlN0PgK_psmP7hZ2qcUf-FP5axmw&s",
+      "source": "Kalvo"
+    },
+    {
+      "url": "https://consumer.huawei.com/cn/support/phones/mate90-pro/",
+      "title": "HUAWEI Mate90 pro售后服务和维修-华为官网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQragfUDhjUBHSdIXG-Ldx6_9HNOi77RtgKTQ&s",
+      "source": "HUAWEI Global"
+    },
+    {
+      "url": "https://pdaplaza.com/products/huawei-mate-90-pro-max-cn-version",
+      "title": "HUAWEI Mate 90 Pro Max (CN Version) | PDAPlaza",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3BuqA1yTdBrEjY_rkf07agKxBfUzAUsnSdQ&s",
+      "source": "PDAPlaza Store"
+    },
+    {
+      "url": "https://feng.ifeng.com/c/8xiWcUl83xJ",
+      "title": "华为Mate 90系列销量超63万台上市至今不到一个月_凤凰网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0oHUyVFZ4iQJ8mvPaFIaWrZ_doJ3rMP6tUA&s",
+      "source": "凤凰网"
+    },
+    {
+      "url": "https://bludiode.com/en/phones-and-smartphones/huawei-mate-90-pro-max-collection-edition-16-gb-ram-512-gb-green-31812/",
+      "title": "HUAWEI Mate 90 Pro Max Collection Edition 16 GB RAM 512 GB ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRC0pFdpCnzMuxJ_gMd8MdVtCrb8NnueasjkA&s",
+      "source": "Bludiode.com"
+    },
+    {
+      "url": "https://news.qq.com/rain/a/20261123A0EJMH00",
+      "title": "华为Mate90系列累计销量突破90万台搭载麒麟芯片",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGYp45OOO29n1qCS9_73muFB2vF9NrzbKyRA&s",
+      "source": "腾讯新闻"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=global.solution.gss.mate70launcher",
+      "title": "Mate 90 Pro Wallpaper - Apps on Google Play",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8__8gHAD_atk7fKR54uNUDlBMqn4hGq_Hiw&s",
+      "source": "Google Play"
+    },
+    {
+      "url": "https://www.vmall.com/portal/activity/index.html?isShowLayout=false&pn=phonesPC",
+      "title": "华为商城VMALL",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeXqMj4KLoan5MajEJLLN0pUqoVdxMUwsmvQ&s",
+      "source": "华为商城VMALL"
+    },
+    {
+      "url": "https://mikeshouts.com/huawei-mate-90-series-smartphones/",
+      "title": "Huawei's Mate 90 Series Lets You Attach an Entire Camera to ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNy-xytyqRbmmHDCJrDrmYkFWTth4Q1Lj8DA&s",
+      "source": "mikeshouts"
+    },
+    {
+      "url": "https://timeline.sohu.com/news/1KT8tZiV0j",
+      "title": "三卡在线、四机“拼网”：华为Mate 90系列把通信玩出新高度- 搜狐 ...",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbem8c4VyVmTFp6DX8u_ObPTE0cZlLP2ivhQ&s",
+      "source": "时间线- 搜狐"
+    },
+    {
+      "url": "https://www.yohohongkong.com/en-us/post/2535-華為-Mate-90-上市時間-規格",
+      "title": "華為Mate 90系列消息！Mate 90上市時間/陣容型號/規格/價錢統整 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhuUlSQf2NxjndtQ4g37Lgh56LETPV2Fs1JA&s",
+      "source": "友和YOHO"
+    },
+    {
+      "url": "https://www.vopmart.com/huawei-mate-90-pro-max.html",
+      "title": "HUAWEI Mate 90 | Kirin 9030 | 6.75‑inch Kunlun Glass | XMAGE ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOO4OU0tR2QwbC-VlSXfJsOcsPaODy0Nxs4Q&s",
+      "source": "Vopmart.com"
+    },
+    {
+      "url": "http://digi.hsw.cn/system/2026/1118/178614.shtml",
+      "title": "华为Mate 90系列手机AI快捷栏全新交互曝光",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVlBxJO3fKiluQ6P9Djt5nWlVJGJNEjPCU9g&s",
+      "source": "digi.hsw.cn"
+    },
+    {
+      "url": "https://eu.etoren.com/products/huawei-mate-90-pro-5g-cms-al20-dual-sim-512gb-black-16gb-ram-china-version",
+      "title": "Etoren.com | (Unlocked) Huawei Mate 90 Pro 5G CMS-AL20 Dual ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtx4eMv6x2QLBN9-ZEKRpt0bKx0CRK2a3Ssg&s",
+      "source": "Etoren.com"
+    },
+    {
+      "url": "https://www.donews.com/live/detail/1317.html",
+      "title": "华为Mate 90系列及全场景新品发布会- DoNews直播",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTV5R3VZJ-bcI6M87cvSS42NPZO0W8cZ9sVnw&s",
+      "source": "DoNews"
+    },
+    {
+      "url": "https://www.instagram.com/p/Dd8j173E01R/",
+      "title": "HUAWEI Mate 90 系列正式登场！📱✨ 这次一口气带来5 款机型 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-E_DvCwB5K2SSKRItKcfeRLzTkb0kqoR3Eg&s",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.themobilemarvel.com/products/huawei-mate-90-pro-max",
+      "title": "Huawei Mate 90 Pro Max – The Mobile Marvel",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4-hfdBKx8kW7h9tUW0dILgciN_QK-utzb1w&s",
+      "source": "The Mobile Marvel"
+    },
+    {
+      "url": "https://www.gsmdome.com/huawei-mate-90-pro-max-posts-6-169-point-geekbench-7-multi-core-result-with-kirin-9050-pro",
+      "title": "Huawei Mate 90 Pro Max Posts 6,169-Point Geekbench 7 Multi ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSk2J_rGKTleDfKZpJBaR0iR9a_c0QlW58yjg&s",
+      "source": "GSMDome.com"
+    },
+    {
+      "url": "https://digi.china.com/digi/20261124/202611241983913.html",
+      "title": "华为鸿蒙迎来历史性突破！终端设备数超1亿台：改写安卓、iOS双 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1xr2IsEoZF1XenbxcL_cvo_PPkKs8gmCMsw&s",
+      "source": "中华网"
+    },
+    {
+      "url": "https://timeline.sohu.com/news/AISQDpBhxm",
+      "title": "华为Mate 90系列规格解析影像芯片存储差异大- 搜狐时间线",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTR-OkjZpJ5inn3zApcinPMpuXOR3MxUHEXhg&s",
+      "source": "时间线- 搜狐"
+    },
+    {
+      "url": "https://bludiode.com/en/phones-and-smartphones/huawei-mate-90-pro-12-gb-ram-512-gb-green-31793/",
+      "title": "HUAWEI Mate 90 Pro 12 GB RAM 512 GB (Green)",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREzNm4SsgzBqr_CRi0RKPtpKm7kAs_R0Wrqg&s",
+      "source": "Bludiode.com"
+    },
+    {
+      "url": "https://www.mobile57.com/kr/phones/huawei-mate-90-pro-max-15708",
+      "title": "Huawei Mate 90 Pro Max Price in South Korea (KRW) – October…",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwP0zqazUE80hPjR_5BaP0jvvQ4-k5_uX59A&s",
+      "source": "Mobile57.com"
+    },
+    {
+      "url": "https://www.lazada.sg/products/huawei-kirin-9030-red-maple-portrait-smartphone-mate-90-i14019317649-s125097493947.html",
+      "title": "HUAWEI | Mate 90 Smartphone with Kirin 9030 Chipset 6.6 Inch ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ72NWD8L0hO5edqsL3KXjwXld8femsKBoHBA&s",
+      "source": "Lazada Singapore"
+    },
+    {
+      "url": "https://www.huawei.com/cn/open-source/about",
+      "title": "关于华为开源",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRm_kh7lbUTH77HU5iWztotfbbnsldzwLx4FQ&s",
+      "source": "Huawei"
+    },
+    {
+      "url": "https://www.facebook.com/PhoneWorldMag/posts/huawei-has-officially-launched-its-new-mate-90-series-in-china-introducing-sever/1507371458087145/",
+      "title": "Huawei has officially launched its new Mate 90 series in ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiajjExEYIPPNZiH73byZKYKSrD7vZlKpEVw&s",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://www.instagram.com/p/DeGKKKBk3Xr/",
+      "title": "Huawei Mate90 Pro Max (CN) 🔴Spek & harga - 6.9inch, 1.5K ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKFB2Uk_l7I4RmsejdE6ttHSDS22rE2yH6Gg&s",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://m.voc.com.cn/news/detail/33873144",
+      "title": "华为官宣：Mate90系列10月1日10点正式发布，12点08开售",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHsyqYh2gkAy-87FBIyYZN5KjHsOqXZMq1Wg&s",
+      "source": "新湖南"
+    },
+    {
+      "url": "https://www.etoren.com/products/huawei-mate-90-pro-max-5g-cmm-al00-dual-sim-512gb-green-16gb-ram-china-version",
+      "title": "Etoren.com | (Unlocked) Huawei Mate 90 Pro Max 5G CMM-AL00 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRngtBdcxJW5XjX4RaZXnsY2NLC85fX6GjoHA&s",
+      "source": "Etoren.com"
+    },
+    {
+      "url": "https://timeline.sohu.com/news/a31AuSHPTO",
+      "title": "10月1日发布即开售！华为Mate 90系列线下已开启预订多配色真机 ...",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFKF_ydNszTDqsvE9t_6htInTb0fuOnvZKgg&s",
+      "source": "时间线- 搜狐"
+    },
+    {
+      "url": "https://www.etoren.com/products/huawei-mate-90-pro-5g-cms-al20-dual-sim-512gb-orange-12gb-ram-china-version",
+      "title": "Etoren.com | (Unlocked) Huawei Mate 90 Pro 5G CMS-AL20 Dual ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEWyWrXFK_LuZlvzux9cwP0TXUhYoDU6Ytjw&s",
+      "source": "Etoren.com"
+    },
+    {
+      "url": "https://www.xtechzplus.com/products/huawei-mate-60-pro-5g-dual-sim-12gb-512gb-china-version",
+      "title": "Huawei Mate 60 Pro 5G Dual SIM 12GB+512GB (China Version ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_zcCD8N1j4BRvXOx0RV_cXFNm_cwZXaxJww&s",
+      "source": "Xtechzplus"
+    },
+    {
+      "url": "https://store.google.com/category/phones?hl=en-US",
+      "title": "Explore the Google Pixel 11 Phones Family",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTk5Y7t0Hqk9ckO7ufiCJw5Ch858l3jgF5dOg&s",
+      "source": "Google Store"
+    },
+    {
+      "url": "https://www.quanterix.com/",
+      "title": "Ultra-Sensitive Biomarker Detection | Quanterix",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGNuCqPbGwdk1gq5RN6zJw05cmuMhsFyiJcQ&s",
+      "source": "www.quanterix.com"
+    },
+    {
+      "url": "https://www.samsung.com/ie/",
+      "title": "Samsung Ireland | Mobile | Home Electronics | Home ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQif3XcTkqDzqHA87OaKESrr_XSp_C7ZgSlHg&s",
+      "source": "www.samsung.com"
+    },
+    {
+      "url": "https://www.citylink.com.hk/locale/zh-CHT/product/HUAWEI-Mate-90-Pro-全網通-(國行版)",
+      "title": "HUAWEI Mate 90 Pro 全網通(國行版) - Citylink",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRdMybs_PbLt0EOWFuTbLZ9xBSP4yzMPBrBw&s",
+      "source": "CityLink 領域"
+    },
+    {
+      "url": "https://www.spectrum.com/",
+      "title": "Spectrum Internet, TV, Mobile & Home Phone | Official Site",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRefi7Z7uZu0gXyAgWLCMRvuYDmJGo6U9IZOw&s",
+      "source": "www.spectrum.com"
+    },
+    {
+      "url": "https://crystalbridges.org/",
+      "title": "Crystal Bridges Museum of American Art",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVPYEUwmy0fAtcUtaweZ4LPArbWpGKpMox6g&s",
+      "source": "crystalbridges.org"
+    },
+    {
+      "url": "https://developer.nvidia.com/cuda/toolkit",
+      "title": "CUDA Toolkit - Free Tools and Training | NVIDIA Developer",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStKNB3__0PWLKlXhGtsPSteSRyWWbcATNj-w&s",
+      "source": "NVIDIA Developer"
+    },
+    {
+      "url": "https://www.illumina.com/systems/sequencing-platforms.html",
+      "title": "Sequencing Platforms | Illumina NGS platform comparisons",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAkWtS0S4el2HZ_-6FM0xasQWM49DWU6tLAQ&s",
+      "source": "Illumina"
+    },
+    {
+      "url": "https://feng.ifeng.com/c/8xM0QwJxwg3",
+      "title": "华为Mate 90系列最新销量超43万部全系自研麒麟芯_凤凰网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyiSJymmUHW1GWFWCog-b4APUK3-6P9t9FZA&s",
+      "source": "凤凰网"
+    },
+    {
+      "url": "https://www.atlanticunionbank.com/",
+      "title": "Personal and Business Banking Services | Atlantic Union Bank",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKSzONzjw8slfm0mgT4ZcVf8UZyMUoO7pKMA&s",
+      "source": "www.atlanticunionbank.com"
+    },
+    {
+      "url": "https://ttuspublicart.com/",
+      "title": "Public Art Collection | Texas Tech University System",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7N4LHOeioqJBKxxQAkieGVw8Xjy4mw_9HTg&s",
+      "source": "ttuspublicart.com"
+    },
+    {
+      "url": "https://www.instagram.com/reel/CzdIw09PfH8/",
+      "title": "Huawei new mobile phone Xmage Follow",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmEHZxKncwgbDnNri-XEEJwk5rhDIv2MaKrA&s",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://wit.edu/",
+      "title": "Wentworth: Technology-focused University in Boston, MA",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMKkeBELcdOzsh7KJgSNmhGGQTfLf7Ig4Vkg&s",
+      "source": "wit.edu"
+    },
+    {
+      "url": "https://www.lazada.sg/products/huawei-mate-90-pro-max-kirin-90506800mah100w-fast-chargingharmonyos-70dual-sim69inch120hz-ltpo-oledhuawei-i13964497028-s125006952279.html",
+      "title": "HUAWEI Mate 90 Pro Max |Kirin 9050|6800mAh100W Fast Charging ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQco77uj-TLiOu6qe2bunPpLtRKMhTYjqE9Uw&s",
+      "source": "Lazada Singapore"
+    },
+    {
+      "url": "https://www.dcwater.com/",
+      "title": "DC Water",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXZ78tDmdELg4DApPlFTEuZKMl09aQKhY2Hg&s",
+      "source": "www.dcwater.com"
+    },
+    {
+      "url": "https://www.etoren.com/products/huawei-mate-80-pro-max-5g-sgt-al10-dual-sim-512gb-green-16gb-ram-china-version",
+      "title": "Etoren.com | (Unlocked) Huawei Mate 80 Pro Max 5G SGT-AL10 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRS36Io0LEo2lGxaBs1SCS3lwEzMvvv328Pwg&s",
+      "source": "Etoren.com"
+    },
+    {
+      "url": "https://www.lacma.org/",
+      "title": "LACMA | Los Angeles County Museum of Art, Week of November 29",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQl2QNMHwAf8ZxchzjDPsNybKDCXHcYX-mdSA&s",
+      "source": "www.lacma.org"
+    },
+    {
+      "url": "https://dnr.wa.gov/natural-areas/natural-area-preserves/mima-mounds-natural-area-preserve",
+      "title": "Mima Mounds Natural Area Preserve | Department of Natural ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTt1X7BuEHNOOGop0Kn7YB7E3JLgJUwMeUb3w&s",
+      "source": "WA DNR - WA.gov"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "recorded_at": "2026-12-01T09:26:55",
+    "query_sha256": "4ffc477dbe8be6298a3cc2bbd9e9c17f1683807233b2c638d7b6e8db9f918d65",
+    "source_path": "D:/ai game creat/ad-sentry/fixtures/eval_blind/china_public_ads/images/huawei_mate90_product.jpg",
+    "exact_matches": 0,
+    "visual_matches": 60,
+    "latency_s": 7.088
+  }
+}
