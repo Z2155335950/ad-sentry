@@ -11,14 +11,13 @@ from fastapi import APIRouter, Depends, HTTPException, Query, Request
 from fastapi.responses import FileResponse, HTMLResponse, Response
 from fastapi.templating import Jinja2Templates
 from pydantic import BaseModel
-from sqlalchemy import delete
 from sqlmodel import Session, select
 
 from app.api.review import DISCLAIMER
 from app.config import settings
 from app.db import get_session
-from app.models import ELEMENT_KIND_LABELS, Asset, Element, ElementMatch, ElementOutline
-from app.pipeline import element_risk, elements, extract
+from app.models import ELEMENT_KIND_LABELS, Asset, Element, ElementOutline
+from app.pipeline import element_risk, elements, extract, official_check
 from app.tools import brand_domains, features, fetch, official_site
 
 BASE_DIR = Path(__file__).resolve().parents[2]
@@ -264,73 +263,8 @@ def search_one_element(
     return elements.element_payload(session, element)
 
 
-def _official_brand(session: Session, element: Element, raw: str) -> str:
-    """品牌来自表单或元素/同素材标签；返回能查到官网根域的品牌名。"""
-    value = (raw or "").strip()
-    if value:
-        found = brand_domains.find_brands(value)
-        return sorted(found)[0] if found else value
-    labels = session.exec(
-        select(Element.label).where(Element.asset_id == element.asset_id)
-    ).all()
-    text = " ".join(
-        part for part in [element.label or "", *labels] if part
-    )
-    found = brand_domains.find_brands(text)
-    return sorted(found)[0] if found else ""
-
-
-OFFICIAL_MATCH = {"same": ("full", 0.90), "partial": ("partial", 0.80)}
-
-
-def _store_official_match(session: Session, element: Element, brand: str, result: dict) -> bool:
-    """官网复核命中写成 ElementMatch（provider=official_site），刷新后进风险链/CSV。"""
-    session.execute(
-        delete(ElementMatch).where(
-            ElementMatch.element_id == element.id,
-            ElementMatch.provider == "official_site",
-        )
-    )
-    level = str(result.get("level") or "none")
-    best = result.get("best") or {}
-    if level not in OFFICIAL_MATCH or not best:
-        session.commit()
-        return False
-    page = str(best.get("page") or "")
-    image = str(best.get("url") or "")
-    url = page or image
-    if not url:
-        session.commit()
-        return False
-    match_type, similarity = OFFICIAL_MATCH[level]
-    title = f"{brand} 官网"
-    for page_item in result.get("pages") or []:
-        if page and str(page_item.get("final_url") or "") == page:
-            title = str(page_item.get("title") or title)
-            break
-    note = (
-        f"官网复核（{brand}）：ORB 内点 {best.get('inliers', 0)}/{best.get('good', 0)}"
-        f"（{float(best.get('ratio') or 0):.0%}），命中图片 {image}；"
-        f"查询 {result.get('query') or ''}"
-    )
-    session.add(
-        ElementMatch(
-            element_id=element.id,
-            provider="official_site",
-            url=url,
-            title=title,
-            domain_kind="official",
-            match_type=match_type,
-            similarity=similarity,
-            note=note,
-        )
-    )
-    session.commit()
-    return True
-
-
 @router.post("/api/elements/{element_id}/official-check")
-def official_check(
+def official_check_endpoint(
     element_id: int,
     payload: OfficialCheckIn,
     session: Session = Depends(get_session),
@@ -340,36 +274,30 @@ def official_check(
     crop = elements.stored_path(element.crop_path) if element.crop_path else None
     if crop is None or not crop.is_file():
         raise HTTPException(status_code=400, detail="元素裁剪文件不存在，请重新拆分或检索")
-    brand = _official_brand(session, element, payload.brand)
+    brand = official_check.normalize_brand(
+        official_check.detect_brand(session, element, payload.brand)
+    )
     if not brand:
         raise HTTPException(
             status_code=400,
             detail="未识别出品牌；请在「品牌」里填写（如 霸王茶姬 / CHAGEE）",
         )
     if brand not in brand_domains.BRAND_DOMAINS:
-        found = brand_domains.find_brands(brand)
-        if found:
-            brand = sorted(found)[0]
-    if brand not in brand_domains.BRAND_DOMAINS:
         raise HTTPException(
             status_code=400,
             detail=f"品牌「{brand}」没有收录官网域名，暂不能做文本检索",
         )
-    result = official_site.search_official(
-        brand,
+    return official_check.run(
+        session,
+        element,
         crop,
-        query_terms=(payload.terms or "").strip(),
+        brand=brand,
+        terms=(payload.terms or "").strip(),
         unscoped=True,
         allow_live=settings.official_site_allow_live,
         max_pages=5,
         max_images=16,
     )
-    result["element_id"] = element.id
-    if result.get("error") or result.get("skipped"):
-        result["persisted"] = False
-        return result
-    result["persisted"] = _store_official_match(session, element, brand, result)
-    return result
 
 
 @router.get("/api/assets/{asset_id}/export.csv")

@@ -247,6 +247,47 @@ def brands_for_hosts(hosts: list[str] | set[str]) -> frozenset[str]:
     return frozenset(found)
 
 
+def infer_brand_from_matches(matches: list[dict]) -> str:
+    """从图搜全量结果推断素材品牌（不是“来源品牌”）。
+
+    只把官网根域命中的品牌列为候选；候选多于一个时按结果标题里的品牌
+    提及占比消歧。竞品检索结果（例如安踏鞋返回 Nike/adidas）通常标题占比
+    低，直接放弃，交给人工兜底；宁可漏跑，不把竞品当素材品牌。
+    """
+    if not matches:
+        return ""
+    urls = [
+        str(item.get("url") or "")
+        for item in matches
+        if isinstance(item, dict)
+    ]
+    candidates = set(brands_for_hosts(urls))
+    if not candidates:
+        return ""
+    titles = [
+        str(item.get("title") or "")
+        for item in matches
+        if isinstance(item, dict)
+    ]
+    counts = {
+        brand: sum(1 for title in titles if brand in find_brands(title))
+        for brand in candidates
+    }
+    if len(candidates) == 1:
+        brand = next(iter(candidates))
+        return brand if counts.get(brand, 0) >= 1 else ""
+    total = max(1, sum(1 for title in titles if title.strip()))
+    top = max(counts, key=lambda brand: counts[brand])
+    top_count = counts[top]
+    second = max(
+        (count for brand, count in counts.items() if brand != top),
+        default=0,
+    )
+    if top_count >= 2 and top_count / total >= 0.20 and top_count >= 2 * second:
+        return top
+    return ""
+
+
 def family_for_hosts(hosts: list[str] | set[str]) -> frozenset[str]:
     """从真值来源主机反推域名族（盲测用）。
 

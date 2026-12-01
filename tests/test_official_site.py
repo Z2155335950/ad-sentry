@@ -112,6 +112,78 @@ def test_brands_for_hosts_maps_regional_and_subdomains():
     assert brand_domains.brands_for_hosts({"https://example.com/"}) == frozenset()
 
 
+def test_cached_query_for_brand_prefers_most_results(monkeypatch, tmp_path):
+    monkeypatch.setattr(settings, "serpapi_text_cache_dir", tmp_path / "text")
+    best_query = "霸王茶姬 原叶鲜奶茶"
+    other_query = "site:chagee.com 原叶鲜奶茶"
+    official_site.save_cached(
+        best_query,
+        {
+            "engine": "google",
+            "query": best_query,
+            "results": [{"link": "https://www.chagee.com.sg/a"}] * 8,
+            "_meta": {},
+        },
+    )
+    official_site.save_cached(
+        other_query,
+        {
+            "engine": "google",
+            "query": other_query,
+            "results": [{"link": "https://www.chagee.com.sg/b"}] * 2,
+            "_meta": {},
+        },
+    )
+    best = official_site.cached_query_for_brand("霸王茶姬")
+    assert best is not None
+    assert best["query"] == best_query
+    assert best["engine"] == "google"
+    assert best["unscoped"] is True
+
+
+def test_infer_brand_from_matches_single_official_domain():
+    matches = [
+        {
+            "url": "https://www.chagee.us/product/Tea-Lattes",
+            "title": "CHAGEE official website – About Products",
+        }
+    ]
+    assert brand_domains.infer_brand_from_matches(matches) == "霸王茶姬"
+
+
+def test_infer_brand_from_matches_uses_title_consensus():
+    matches = [
+        {
+            "url": "https://www.mi.com/nl/product/xiaomi-17/",
+            "title": f"Xiaomi 17 listing {index}",
+        }
+        for index in range(4)
+    ]
+    matches.append(
+        {
+            "url": "https://store.oppo.com/cn/app/product/index",
+            "title": "OPPO Find X9",
+        }
+    )
+    assert brand_domains.infer_brand_from_matches(matches) == "小米"
+
+
+def test_infer_brand_from_matches_skips_competitor_noise():
+    matches = [
+        {"url": "https://www.nike.com/my/jordan", "title": "Nike Air"}
+        for _ in range(3)
+    ]
+    matches += [
+        {"url": "https://www.adidas.com/us/adizero", "title": "adidas Adizero"}
+        for _ in range(2)
+    ]
+    matches += [
+        {"url": "https://example.com/runner", "title": "running shoe"}
+        for _ in range(15)
+    ]
+    assert brand_domains.infer_brand_from_matches(matches) == ""
+
+
 def test_build_query_unscoped_uses_brand_and_terms():
     assert official_site.build_query("安踏", "跑鞋", unscoped=True) == "安踏 跑鞋"
     assert official_site.build_query("霸王茶姬", unscoped=True) == "霸王茶姬"

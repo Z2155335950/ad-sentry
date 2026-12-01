@@ -2753,4 +2753,11 @@ def search_all(
     )
     for element in elements:
         search_element(session, element, runtime, on_stage=on_stage)
+    if elements and settings.official_site_auto_check:
+        from app.pipeline import official_check
+
+        try:
+            official_check.auto_run(session, asset, elements)
+        except Exception as exc:  # noqa: BLE001 - 自动复核不能打断主流水线
+            logger.warning("自动官网复核失败：%s", exc)
     return elements

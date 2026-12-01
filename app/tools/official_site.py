@@ -87,6 +87,37 @@ def save_cached(query: str, data: dict, *, engine: str = "google") -> Path:
     return path
 
 
+def cached_query_for_brand(brand: str) -> dict | None:
+    """离线回放：找一条已缓存的同品牌文本查询，优先结果最多的。
+
+    只在缓存键与查询都可回放时返回；返回的 query 可直接作为
+    ``search_official(query_override=...)`` 使用，避免自动复核再花额度。
+    """
+    directory = Path(settings.serpapi_text_cache_dir)
+    if not directory.is_dir():
+        return None
+    best: dict | None = None
+    for path in directory.glob("*.json"):
+        payload = _read_payload(path)
+        if not payload:
+            continue
+        engine = str(payload.get("engine") or "")
+        query = str(payload.get("query") or "")
+        results = payload.get("results") or []
+        if engine not in {"google", "baidu"} or not results:
+            continue
+        if brand not in brand_domains.find_brands(query):
+            continue
+        if best is None or len(results) > int(best["results"]):
+            best = {
+                "query": query,
+                "engine": engine,
+                "results": len(results),
+                "unscoped": not query.startswith("site:"),
+            }
+    return best
+
+
 def _parse_results(payload: dict) -> list[dict]:
     results: list[dict] = []
     for item in payload.get("organic_results") or []:
@@ -281,6 +312,7 @@ def search_official(
     engine: str = "google",
     unscoped: bool = False,
     allow_live: bool = False,
+    query_override: str | None = None,
     max_pages: int = MAX_PAGES,
     max_images: int = MAX_TOTAL_IMAGES,
 ) -> dict:
@@ -289,7 +321,7 @@ def search_official(
     if not roots:
         return {"brand": brand, "skipped": "没有官网根域，无法做文本检索"}
     root = roots[0]
-    query = build_query(brand, query_terms, unscoped=unscoped)
+    query = query_override or build_query(brand, query_terms, unscoped=unscoped)
     try:
         search = search_text(query, engine=engine, allow_live=allow_live)
     except base.ToolUnavailable as exc:

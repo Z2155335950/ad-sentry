@@ -111,6 +111,9 @@ class Settings(BaseSettings):
     serpapi_cache_dir: Path = Path("./fixtures/cache/serpapi")
     serpapi_text_cache_dir: Path = Path("./fixtures/cache/serpapi_text")
     official_site_allow_live: bool = False
+    official_site_auto_check: bool = True
+    official_site_auto_max_pages: int = 3
+    official_site_auto_max_images: int = 12
     serpapi_cache_only: bool = True
     serpapi_hl: str = "zh-cn"
     # Google Lens 实测单图上传+搜索 6–9s；8s 的通用超时会误杀（盲测 15 张失败 5 张）

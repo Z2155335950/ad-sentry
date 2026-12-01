@@ -10,8 +10,8 @@ from app.config import settings
 from app.db import engine, init_db
 from app.main import app
 from app.models import Asset, Element, ElementMatch, Job
-from app.pipeline import elements, logo_clip
-from app.tools import official_site, qwen_vl
+from app.pipeline import elements, logo_clip, official_check
+from app.tools import official_site, qwen_vl, serpapi
 from fastapi.testclient import TestClient
 from PIL import Image, ImageDraw
 from sqlmodel import Session, select
@@ -848,6 +848,94 @@ def test_official_check_requires_brand():
             )
     assert response.status_code == 400
     assert "品牌" in response.json()["detail"]
+
+
+def test_auto_official_check_runs_for_detected_brand(monkeypatch):
+    init_db()
+    captured = {}
+
+    def fake_search_official(brand, path, **kwargs):
+        captured.update({"brand": brand, "path": str(path), "kwargs": kwargs})
+        return {
+            "brand": brand,
+            "query": "霸王茶姬 原叶鲜奶茶",
+            "level": "same",
+            "best": {
+                "url": "https://oss.chagee.com.sg/hero.png",
+                "page": "https://www.chagee.com.sg/zh-sg/product/fresh-milk-tea-series",
+                "inliers": 600,
+                "good": 600,
+                "ratio": 1.0,
+            },
+            "pages": [
+                {
+                    "images": 12,
+                    "final_url": "https://www.chagee.com.sg/zh-sg/product/fresh-milk-tea-series",
+                    "title": "霸王茶姬官网-关于产品",
+                }
+            ],
+        }
+
+    monkeypatch.setattr(official_site, "search_official", fake_search_official)
+    monkeypatch.setattr(
+        serpapi,
+        "load_cached",
+        lambda path: {
+            "matches": [
+                {
+                    "url": "https://www.chagee.us/product/Tea-Lattes",
+                    "title": "CHAGEE official website – About Products",
+                }
+            ]
+        },
+    )
+    monkeypatch.setattr(
+        official_site,
+        "cached_query_for_brand",
+        lambda brand: {
+            "query": "霸王茶姬 原叶鲜奶茶",
+            "engine": "google",
+            "results": 8,
+            "unscoped": True,
+        },
+    )
+    monkeypatch.setattr(settings, "image_search_provider", "serpapi")
+    monkeypatch.setattr(settings, "official_site_auto_check", True)
+    with Session(engine) as session:
+        asset = Asset(
+            sha256="e" * 64,
+            media_type="image",
+            path=str(COMPOSITE_IMAGE),
+            width=960,
+            height=640,
+        )
+        session.add(asset)
+        session.commit()
+        session.refresh(asset)
+        product = Element(
+            asset_id=asset.id,
+            kind="product",
+            bbox="0.1,0.1,0.9,0.9",
+            label="产品主体",
+            crop_path=str(COMPOSITE_IMAGE),
+        )
+        session.add(product)
+        session.commit()
+        session.refresh(product)
+        results = official_check.auto_run(session, asset, [product])
+
+        assert results and results[0]["persisted"] is True
+        assert captured["brand"] == "霸王茶姬"
+        assert captured["kwargs"]["query_override"] == "霸王茶姬 原叶鲜奶茶"
+        row = session.exec(
+            select(ElementMatch).where(
+                ElementMatch.element_id == product.id,
+                ElementMatch.provider == "official_site",
+            )
+        ).first()
+        assert row is not None
+        assert row.match_type == "full"
+        assert "整图官网复核" in (row.note or "")
 
 
 def test_match_visual_endpoint(monkeypatch):
