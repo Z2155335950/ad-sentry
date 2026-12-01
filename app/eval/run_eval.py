@@ -201,6 +201,9 @@ def build_report(
         "**不代表模型或外部工具的真实检测能力**。",
         "> 真实能力请运行 `make eval-live`"
         "（需要 Google Vision / AWS Rekognition / ACRCloud 凭证）。",
+        f"> 当前 {len(cases)} 条集由合成植入（模拟侵权：图库/logo/人物/商标词）"
+        "与干净负例组成，不含真实客户或已知侵权图；"
+        "召回/精确只衡量规则接线。",
         "",
         "## 总体对比（fixture replay）",
         "",

@@ -70,6 +70,131 @@
           ]
         }
       }
+    },
+    "7fd7424b26ea70c34d3474ec57f5f61c3643a41cefdefac54fdef6d9666ed795": {
+      "scenes": {
+        "0": {
+          "provider": "google_vision_logo(mock)",
+          "logos": [
+            {
+              "brand": "Nike",
+              "score": 0.92,
+              "bbox": [
+                0.3,
+                0.18,
+                0.7,
+                0.7
+              ]
+            }
+          ],
+          "clip": [
+            {
+              "brand": "Nike",
+              "score": 0.87
+            }
+          ]
+        }
+      }
+    },
+    "2e7538b045120849df9c919fdf55066a7f69c5fe1b84426603678f46655f1fd8": {
+      "scenes": {
+        "0": {
+          "provider": "google_vision_logo(mock)",
+          "logos": [
+            {
+              "brand": "Nike",
+              "score": 0.92,
+              "bbox": [
+                0.3,
+                0.18,
+                0.7,
+                0.7
+              ]
+            }
+          ],
+          "clip": [
+            {
+              "brand": "Nike",
+              "score": 0.87
+            }
+          ]
+        }
+      }
+    },
+    "2d3c6837ce74cae024de7edc3ecc02005d164518140afef8741102e37d06adb8": {
+      "scenes": {
+        "0": {
+          "provider": "google_vision_logo(mock)",
+          "logos": [
+            {
+              "brand": "Nike",
+              "score": 0.92,
+              "bbox": [
+                0.3,
+                0.18,
+                0.7,
+                0.7
+              ]
+            }
+          ],
+          "clip": [
+            {
+              "brand": "Nike",
+              "score": 0.87
+            }
+          ]
+        }
+      }
+    },
+    "56766b307fa3b8590ca9d89e5eca3d4fbca2f5ff6f813fe17be3bef28a47e0e4": {
+      "scenes": {
+        "0": {
+          "provider": "google_vision_logo(mock)",
+          "logos": [
+            {
+              "brand": "Nike",
+              "score": 0.92,
+              "bbox": [
+                0.3,
+                0.18,
+                0.7,
+                0.7
+              ]
+            }
+          ],
+          "clip": [
+            {
+              "brand": "Nike",
+              "score": 0.87
+            }
+          ]
+        }
+      }
+    },
+    "0ee939481fb847be2407842248c936be11f8fffa723dca6517705e1ec2416132": {
+      "scenes": {
+        "0": {
+          "provider": "google_vision_logo(mock)",
+          "logos": [
+            {
+              "brand": "Nike",
+              "score": 0.92,
+              "bbox": [
+                0.3,
+                0.18,
+                0.7,
+                0.7
+              ]
+            }
+          ],
+          "clip": [
+            {
+              "brand": "Nike",
+              "score": 0.87
+            }
+          ]
+        }
+      }
     }
   }
 }

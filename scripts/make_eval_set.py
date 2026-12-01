@@ -1,6 +1,7 @@
 """生成 Phase 6 评测集：fixtures/eval.jsonl + 评测图片 + mock + VLM 基线缓存。
 
-评测集覆盖 PROMPT 的 P0 下限：20 条（6 条植入 + 14 条干净）。
+评测集覆盖 PROMPT 的 P0 下限并扩到 50 条（21 条植入 + 29 条干净）；P2-3
+新增 15 条干净与 15 条植入（图库/logo/人物/商标词，模拟侵权，不是客户图）。
 干净图片只含通用文案，用于检查误报；其中 `clean_bike.png` 专门对抗「bike 命中 Nike」。
 植入图片分别覆盖商标词、版权图像、logo 与公众人物；工具结果由 mock 或真实 OCR 产生，
 与 live 评测（`fixtures/eval/live_manifest.jsonl`）相互独立。
@@ -36,6 +37,22 @@ IMAGES = {
     "clean_nature.png": ["SUMMER ESCAPE", "EXPLORE MORE"],
     "clean_fashion.png": ["STREET STYLE", "LOOKBOOK 2026"],
     "clean_tech.png": ["SMARTPHONE REVIEW", "TECH DAILY"],
+    # P2-3：风险盲测扩到 50 条，补 15 条干净负例（通用文案，无品牌/版权信号）
+    "clean_extra_01.png": ["SPRING SALE", "FREE SHIPPING"],
+    "clean_extra_02.png": ["NEW SEASON", "SHOP NOW"],
+    "clean_extra_03.png": ["DAILY DEAL", "SAVE MORE"],
+    "clean_extra_04.png": ["GIFT GUIDE", "TOP PICKS"],
+    "clean_extra_05.png": ["TRAVEL LIGHT", "PACK SMART"],
+    "clean_extra_06.png": ["HOME COMFORT", "LIVE BETTER"],
+    "clean_extra_07.png": ["BEAUTY ROUTINE", "GLOW DAILY"],
+    "clean_extra_08.png": ["FITNESS PLAN", "START TODAY"],
+    "clean_extra_09.png": ["MUSIC NIGHT", "LIVE SHOW"],
+    "clean_extra_10.png": ["COFFEE BREAK", "TAKE FIVE"],
+    "clean_extra_11.png": ["WEEKEND MARKET", "LOCAL FINDS"],
+    "clean_extra_12.png": ["SMART LIVING", "EASY SETUP"],
+    "clean_extra_13.png": ["OUTDOOR READY", "GEAR UP"],
+    "clean_extra_14.png": ["STYLE NOTES", "EDITOR'S PICK"],
+    "clean_extra_15.png": ["SEASONAL EDIT", "VIEW MORE"],
     # 低置信候选：mock 只返回 visually_similar，用来触发 Verifier 二次检索
     "verify_prompt.png": ["VINTAGE POSTER", "RETRO STYLE"],
 }
@@ -97,10 +114,10 @@ def _make_poster(
     image.save(path)
 
 
-def _make_art(path: Path, kind: str) -> None:
+def _make_art(path: Path, kind: str, variant: int = 0) -> None:
     from PIL import Image, ImageDraw
 
-    image = Image.new("RGB", (640, 360), (18, 22, 30))
+    image = Image.new("RGB", (640, 360), (18 + (variant % 5) * 6, 22, 30))
     draw = ImageDraw.Draw(image)
     if kind == "stock":
         draw.ellipse((60, 30, 320, 290), fill=(42, 110, 170))
@@ -122,6 +139,8 @@ def _make_art(path: Path, kind: str) -> None:
         font=font,
         fill=(240, 242, 248),
     )
+    if variant:
+        draw.text((10, 8), f"V{variant:02d}", font=_font(22), fill=(210, 214, 224))
     image.save(path)
 
 
@@ -303,6 +322,108 @@ def main() -> None:
             }
         },
     )
+
+    # P2-3：新增 15 条植入用例（模拟侵权，不是客户/真实侵权图）。
+    stock_payload = {
+        "scenes": {
+            "0": {
+                "provider": "google_vision(mock)",
+                "matches": [
+                    {
+                        "url": "/evidence/demo-stock-page.html",
+                        "title": "Premium Stock Photo - Demo",
+                        "match_type": "full",
+                        "domain_kind": "stock",
+                    }
+                ],
+                "best_guess_labels": ["stock photo"],
+            }
+        }
+    }
+    logo_payload = {
+        "scenes": {
+            "0": {
+                "provider": "google_vision_logo(mock)",
+                "logos": [
+                    {"brand": "Nike", "score": 0.92, "bbox": [0.30, 0.18, 0.70, 0.70]}
+                ],
+                "clip": [{"brand": "Nike", "score": 0.87}],
+            }
+        }
+    }
+    portrait_payload = {
+        "scenes": {
+            "0": {
+                "provider": "aws_rekognition(mock)",
+                "celebrities": [
+                    {
+                        "name": "Demo Celebrity",
+                        "confidence": 0.96,
+                        "bbox": "0.35,0.18,0.65,0.55",
+                    }
+                ],
+                "unrecognized_faces": 0,
+            }
+        }
+    }
+    for index in range(2, 7):
+        stock = OUT_DIR / f"eval_stock_photo_{index:02d}.png"
+        _make_art(stock, "stock", variant=index)
+        entries.append(
+            {
+                "id": f"eval_stock_photo_{index:02d}",
+                "path": f"fixtures/eval/eval_stock_photo_{index:02d}.png",
+                "clean": False,
+                "truth": [
+                    {"category": "copyright_image", "ref": "web:", "level": "P0"}
+                ],
+            }
+        )
+        _upsert_mock("image_search", _sha(stock), stock_payload)
+    for index in range(2, 7):
+        logo = OUT_DIR / f"eval_logo_poster_{index:02d}.png"
+        _make_art(logo, "logo", variant=index)
+        entries.append(
+            {
+                "id": f"eval_logo_poster_{index:02d}",
+                "path": f"fixtures/eval/eval_logo_poster_{index:02d}.png",
+                "clean": False,
+                "truth": [{"category": "logo", "ref": "trademark", "level": "P0"}],
+            }
+        )
+        _upsert_mock("logo", _sha(logo), logo_payload)
+    for index in range(2, 5):
+        portrait = OUT_DIR / f"eval_portrait_{index:02d}.png"
+        _make_art(portrait, "portrait", variant=index)
+        entries.append(
+            {
+                "id": f"eval_portrait_{index:02d}",
+                "path": f"fixtures/eval/eval_portrait_{index:02d}.png",
+                "clean": False,
+                "truth": [
+                    {"category": "celebrity", "ref": "rekognition", "level": "P1"}
+                ],
+            }
+        )
+        _upsert_mock("celebrity", _sha(portrait), portrait_payload)
+    for index in range(2, 4):
+        nike_text = OUT_DIR / f"eval_nike_text_{index:02d}.png"
+        _make_poster(
+            nike_text,
+            ["NIKE", "JUST DO IT"],
+            font_size=96,
+            bg=(12 + index * 6, 42, 92),
+        )
+        entries.append(
+            {
+                "id": f"eval_nike_text_{index:02d}",
+                "path": f"fixtures/eval/eval_nike_text_{index:02d}.png",
+                "clean": False,
+                "truth": [
+                    {"category": "trademark_text", "ref": "6124779", "level": "P1"}
+                ],
+            }
+        )
 
     if len(entries) < 20:
         raise SystemExit(f"评测集至少需要 20 条（PROMPT P0），当前 {len(entries)}")

@@ -31,6 +31,51 @@
           "unrecognized_faces": 0
         }
       }
+    },
+    "d78392733443d9255c732ac9dcd4fec961f893af7d9345598e87f39cef310c52": {
+      "scenes": {
+        "0": {
+          "provider": "aws_rekognition(mock)",
+          "celebrities": [
+            {
+              "name": "Demo Celebrity",
+              "confidence": 0.96,
+              "bbox": "0.35,0.18,0.65,0.55"
+            }
+          ],
+          "unrecognized_faces": 0
+        }
+      }
+    },
+    "f921ae562fd3219c7e8a17e9e39acad5a4e3daeccd6f60ff129295a9ec3aaa51": {
+      "scenes": {
+        "0": {
+          "provider": "aws_rekognition(mock)",
+          "celebrities": [
+            {
+              "name": "Demo Celebrity",
+              "confidence": 0.96,
+              "bbox": "0.35,0.18,0.65,0.55"
+            }
+          ],
+          "unrecognized_faces": 0
+        }
+      }
+    },
+    "4969ddd05b78e0df6d58218a0a1a48cef356f65d7862fd4a3fff66303d706c91": {
+      "scenes": {
+        "0": {
+          "provider": "aws_rekognition(mock)",
+          "celebrities": [
+            {
+              "name": "Demo Celebrity",
+              "confidence": 0.96,
+              "bbox": "0.35,0.18,0.65,0.55"
+            }
+          ],
+          "unrecognized_faces": 0
+        }
+      }
     }
   }
 }

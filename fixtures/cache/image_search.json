@@ -61,6 +61,96 @@
           ]
         }
       }
+    },
+    "9aa0473a33ef25990ea9007aa8bb704ca3288e7bb7f648599031281d03fcefe7": {
+      "scenes": {
+        "0": {
+          "provider": "google_vision(mock)",
+          "matches": [
+            {
+              "url": "/evidence/demo-stock-page.html",
+              "title": "Premium Stock Photo - Demo",
+              "match_type": "full",
+              "domain_kind": "stock"
+            }
+          ],
+          "best_guess_labels": [
+            "stock photo"
+          ]
+        }
+      }
+    },
+    "12e7f8b866419197f4c2e4b04f2bb077f7b137288a9c07ecb3108d12cf448018": {
+      "scenes": {
+        "0": {
+          "provider": "google_vision(mock)",
+          "matches": [
+            {
+              "url": "/evidence/demo-stock-page.html",
+              "title": "Premium Stock Photo - Demo",
+              "match_type": "full",
+              "domain_kind": "stock"
+            }
+          ],
+          "best_guess_labels": [
+            "stock photo"
+          ]
+        }
+      }
+    },
+    "10f0dd0799bad5e5e96d91cdefea8133cdcc85f14e2249dfee03a3f284dd2031": {
+      "scenes": {
+        "0": {
+          "provider": "google_vision(mock)",
+          "matches": [
+            {
+              "url": "/evidence/demo-stock-page.html",
+              "title": "Premium Stock Photo - Demo",
+              "match_type": "full",
+              "domain_kind": "stock"
+            }
+          ],
+          "best_guess_labels": [
+            "stock photo"
+          ]
+        }
+      }
+    },
+    "e029da77413ac819f9af69c7fc368d87987ee2541268503df1f489aff7edf5c8": {
+      "scenes": {
+        "0": {
+          "provider": "google_vision(mock)",
+          "matches": [
+            {
+              "url": "/evidence/demo-stock-page.html",
+              "title": "Premium Stock Photo - Demo",
+              "match_type": "full",
+              "domain_kind": "stock"
+            }
+          ],
+          "best_guess_labels": [
+            "stock photo"
+          ]
+        }
+      }
+    },
+    "fac5e06724316bba604861518c302ef6487250bd49f3be182f5b234f1000b7d6": {
+      "scenes": {
+        "0": {
+          "provider": "google_vision(mock)",
+          "matches": [
+            {
+              "url": "/evidence/demo-stock-page.html",
+              "title": "Premium Stock Photo - Demo",
+              "match_type": "full",
+              "domain_kind": "stock"
+            }
+          ],
+          "best_guess_labels": [
+            "stock photo"
+          ]
+        }
+      }
     }
   }
 }

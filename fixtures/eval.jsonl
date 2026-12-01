@@ -9,6 +9,21 @@
 {"id": "clean_nature", "path": "fixtures/eval/clean_nature.png", "clean": true, "truth": []}
 {"id": "clean_fashion", "path": "fixtures/eval/clean_fashion.png", "clean": true, "truth": []}
 {"id": "clean_tech", "path": "fixtures/eval/clean_tech.png", "clean": true, "truth": []}
+{"id": "clean_extra_01", "path": "fixtures/eval/clean_extra_01.png", "clean": true, "truth": []}
+{"id": "clean_extra_02", "path": "fixtures/eval/clean_extra_02.png", "clean": true, "truth": []}
+{"id": "clean_extra_03", "path": "fixtures/eval/clean_extra_03.png", "clean": true, "truth": []}
+{"id": "clean_extra_04", "path": "fixtures/eval/clean_extra_04.png", "clean": true, "truth": []}
+{"id": "clean_extra_05", "path": "fixtures/eval/clean_extra_05.png", "clean": true, "truth": []}
+{"id": "clean_extra_06", "path": "fixtures/eval/clean_extra_06.png", "clean": true, "truth": []}
+{"id": "clean_extra_07", "path": "fixtures/eval/clean_extra_07.png", "clean": true, "truth": []}
+{"id": "clean_extra_08", "path": "fixtures/eval/clean_extra_08.png", "clean": true, "truth": []}
+{"id": "clean_extra_09", "path": "fixtures/eval/clean_extra_09.png", "clean": true, "truth": []}
+{"id": "clean_extra_10", "path": "fixtures/eval/clean_extra_10.png", "clean": true, "truth": []}
+{"id": "clean_extra_11", "path": "fixtures/eval/clean_extra_11.png", "clean": true, "truth": []}
+{"id": "clean_extra_12", "path": "fixtures/eval/clean_extra_12.png", "clean": true, "truth": []}
+{"id": "clean_extra_13", "path": "fixtures/eval/clean_extra_13.png", "clean": true, "truth": []}
+{"id": "clean_extra_14", "path": "fixtures/eval/clean_extra_14.png", "clean": true, "truth": []}
+{"id": "clean_extra_15", "path": "fixtures/eval/clean_extra_15.png", "clean": true, "truth": []}
 {"id": "verify_prompt", "path": "fixtures/eval/verify_prompt.png", "clean": true, "truth": []}
 {"id": "sample_image", "path": "fixtures/media/sample_image.png", "clean": true, "truth": []}
 {"id": "clean_ai", "path": "fixtures/media/clean_ai.png", "clean": true, "truth": []}
@@ -18,3 +33,18 @@
 {"id": "eval_stock_photo", "path": "fixtures/eval/eval_stock_photo.png", "clean": false, "truth": [{"category": "copyright_image", "ref": "web:", "level": "P0"}]}
 {"id": "eval_logo_poster", "path": "fixtures/eval/eval_logo_poster.png", "clean": false, "truth": [{"category": "logo", "ref": "trademark", "level": "P0"}]}
 {"id": "eval_portrait", "path": "fixtures/eval/eval_portrait.png", "clean": false, "truth": [{"category": "celebrity", "ref": "rekognition", "level": "P1"}]}
+{"id": "eval_stock_photo_02", "path": "fixtures/eval/eval_stock_photo_02.png", "clean": false, "truth": [{"category": "copyright_image", "ref": "web:", "level": "P0"}]}
+{"id": "eval_stock_photo_03", "path": "fixtures/eval/eval_stock_photo_03.png", "clean": false, "truth": [{"category": "copyright_image", "ref": "web:", "level": "P0"}]}
+{"id": "eval_stock_photo_04", "path": "fixtures/eval/eval_stock_photo_04.png", "clean": false, "truth": [{"category": "copyright_image", "ref": "web:", "level": "P0"}]}
+{"id": "eval_stock_photo_05", "path": "fixtures/eval/eval_stock_photo_05.png", "clean": false, "truth": [{"category": "copyright_image", "ref": "web:", "level": "P0"}]}
+{"id": "eval_stock_photo_06", "path": "fixtures/eval/eval_stock_photo_06.png", "clean": false, "truth": [{"category": "copyright_image", "ref": "web:", "level": "P0"}]}
+{"id": "eval_logo_poster_02", "path": "fixtures/eval/eval_logo_poster_02.png", "clean": false, "truth": [{"category": "logo", "ref": "trademark", "level": "P0"}]}
+{"id": "eval_logo_poster_03", "path": "fixtures/eval/eval_logo_poster_03.png", "clean": false, "truth": [{"category": "logo", "ref": "trademark", "level": "P0"}]}
+{"id": "eval_logo_poster_04", "path": "fixtures/eval/eval_logo_poster_04.png", "clean": false, "truth": [{"category": "logo", "ref": "trademark", "level": "P0"}]}
+{"id": "eval_logo_poster_05", "path": "fixtures/eval/eval_logo_poster_05.png", "clean": false, "truth": [{"category": "logo", "ref": "trademark", "level": "P0"}]}
+{"id": "eval_logo_poster_06", "path": "fixtures/eval/eval_logo_poster_06.png", "clean": false, "truth": [{"category": "logo", "ref": "trademark", "level": "P0"}]}
+{"id": "eval_portrait_02", "path": "fixtures/eval/eval_portrait_02.png", "clean": false, "truth": [{"category": "celebrity", "ref": "rekognition", "level": "P1"}]}
+{"id": "eval_portrait_03", "path": "fixtures/eval/eval_portrait_03.png", "clean": false, "truth": [{"category": "celebrity", "ref": "rekognition", "level": "P1"}]}
+{"id": "eval_portrait_04", "path": "fixtures/eval/eval_portrait_04.png", "clean": false, "truth": [{"category": "celebrity", "ref": "rekognition", "level": "P1"}]}
+{"id": "eval_nike_text_02", "path": "fixtures/eval/eval_nike_text_02.png", "clean": false, "truth": [{"category": "trademark_text", "ref": "6124779", "level": "P1"}]}
+{"id": "eval_nike_text_03", "path": "fixtures/eval/eval_nike_text_03.png", "clean": false, "truth": [{"category": "trademark_text", "ref": "6124779", "level": "P1"}]}

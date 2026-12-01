@@ -1,4 +1,4 @@
-"""fixture 评测集满足 PROMPT 的 P0 下限：至少 20 条，干净素材至少 8 条。"""
+"""P2-3 风险评测集：至少 50 条，干净素材至少 29 条，植入至少 20 条。"""
 
 import json
 from pathlib import Path
@@ -18,8 +18,9 @@ def _cases() -> list[dict]:
 def test_eval_set_meets_p0_minimum():
     cases = _cases()
 
-    assert len(cases) >= 20
-    assert sum(1 for case in cases if case["clean"]) >= 8
+    assert len(cases) >= 50
+    assert sum(1 for case in cases if case["clean"]) >= 29
+    assert sum(1 for case in cases if not case["clean"]) >= 20
     assert len({case["id"] for case in cases}) == len(cases)
     assert all((ROOT / case["path"]).is_file() for case in cases)
 
