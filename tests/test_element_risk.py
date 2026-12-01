@@ -285,3 +285,71 @@ def test_match_chain_official_domain_is_medium_not_high():
     assert chain["level"] == "medium"
     assert "品牌官网" in chain["detail"]
     assert "确认是否为本品牌授权素材" in chain["detail"]
+
+
+def test_visual_similar_match_is_review_not_low():
+    with Session(engine) as session:
+        asset = _asset(session, "9" * 64)
+        element = _element(session, asset)
+        _match(
+            session,
+            element,
+            domain="ecommerce",
+            match_type="similar",
+            similarity=0.50,
+            url="https://www.ebay.com/itm/406337819195",
+        )
+        risk = element_risk.assess_element(session, element)
+        assert risk["level"] == "review"
+        assert risk["label"] == "待确认"
+        assert any("仅视觉相似" in reason for reason in risk["reasons"])
+        assert any(source["url"] for source in risk["sources"])
+
+
+def test_stock_visual_similar_is_review_not_high():
+    with Session(engine) as session:
+        asset = _asset(session, "a" * 64)
+        element = _element(session, asset)
+        _match(
+            session,
+            element,
+            domain="stock",
+            match_type="similar",
+            similarity=0.50,
+            url="https://www.shutterstock.com/image-photo/demo",
+        )
+        risk = element_risk.assess_element(session, element)
+        assert risk["level"] == "review"
+
+
+def test_official_visual_similar_is_review_with_note():
+    match = ElementMatch(
+        element_id=1,
+        provider="serpapi_google_lens",
+        url="https://www.chagee.com.sg/zh-sg/product/fresh-milk-tea-series",
+        title="霸王茶姬官网-关于产品",
+        domain_kind="official",
+        match_type="similar",
+        similarity=0.50,
+    )
+    chain = element_risk._match_chain([match])
+    assert chain is not None
+    assert chain["level"] == "review"
+    assert "品牌官网" in chain["detail"]
+    assert "仅视觉相似" in chain["detail"]
+
+
+def test_nonstock_partial_below_high_threshold_is_medium():
+    # ORB 升级后的 partial 通常是 0.80，低于非图库高风险线 0.85，应落中风险。
+    match = ElementMatch(
+        element_id=1,
+        provider="orb",
+        url="https://news.example.com/story/photo",
+        title="News",
+        domain_kind="news",
+        match_type="partial",
+        similarity=0.80,
+    )
+    chain = element_risk._match_chain([match])
+    assert chain is not None
+    assert chain["level"] == "medium"

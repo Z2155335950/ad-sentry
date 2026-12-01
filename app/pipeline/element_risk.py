@@ -50,7 +50,7 @@ RISK_SORT = {"high": 0, "medium": 1, "review": 2, "low": 3}
 RISK_ACTIONS = {
     "high": "建议上线前替换该元素，或补充可核验的授权。",
     "medium": "建议人工确认来源与授权范围，再决定是否上线。",
-    "review": "缺少可点来源或授权信息，建议人工补证后再定级。",
+    "review": "存在相似线索待核验，或缺可点来源/授权信息，建议人工补证后再定级。",
     "low": "未发现明确公开来源，保留记录即可。",
 }
 DOMAIN_LABELS = {
@@ -190,16 +190,20 @@ def _match_chain(matches: list[ElementMatch]) -> dict | None:
                 level = "high"
             elif match_type == "page" or similarity >= settings.element_medium_similarity:
                 level = "medium"
+            elif match_type in {"similar", "visually_similar"}:
+                level = "review"
             else:
                 level = "low"
         elif domain == "official":
             # 品牌官网是本品牌自己发布的来源：不按「公开网络同图」判高风险，
             # 只提示确认是否为本品牌授权素材。
             if (
-                match_type in {"full", "partial", "page", "similar"}
+                match_type in {"full", "partial", "page", "similar", "visually_similar"}
                 and similarity >= settings.element_medium_similarity
             ):
                 level = "medium"
+            elif match_type in {"similar", "visually_similar"}:
+                level = "review"
             else:
                 level = "low"
         else:
@@ -209,16 +213,20 @@ def _match_chain(matches: list[ElementMatch]) -> dict | None:
             ):
                 level = "high"
             elif (
-                match_type in {"page", "similar"}
+                match_type in {"full", "partial", "page", "similar", "visually_similar"}
                 and similarity >= settings.element_medium_similarity
             ):
                 level = "medium"
+            elif match_type in {"similar", "visually_similar"}:
+                level = "review"
             else:
                 level = "low"
         detail = (
             f"{DOMAIN_LABELS.get(domain, domain)}命中「{match.title or url}」"
             f"（{match_type or '匹配'}，相似度 {similarity:.2f}）"
         )
+        if match_type in {"similar", "visually_similar"}:
+            detail += "；仅视觉相似，未做同图核验，建议人工核验或开启 ORB"
         if match.note:
             detail += f"；{match.note}"
         if domain == "official":
