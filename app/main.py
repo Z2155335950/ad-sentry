@@ -10,11 +10,11 @@ from pathlib import Path
 from fastapi import FastAPI
 from fastapi.staticfiles import StaticFiles
 
-from app.api import admin_ledger, demo, elements, feishu, review, upload
+from app.api import admin_ledger, batch, demo, elements, feishu, review, upload
 from app.config import settings
 from app.db import init_db
 from app.workers.cleanup import cleanup_loop
-from app.workers.queue import worker_loop
+from app.workers.queue import run_workers
 
 
 @asynccontextmanager
@@ -23,7 +23,7 @@ async def lifespan(_app: FastAPI):
     stop = asyncio.Event()
     tasks: list[asyncio.Task] = []
     if settings.worker_in_app:
-        tasks.append(asyncio.create_task(worker_loop(stop), name="adsentry-worker"))
+        tasks.append(asyncio.create_task(run_workers(stop), name="adsentry-worker"))
         tasks.append(asyncio.create_task(cleanup_loop(stop), name="adsentry-cleanup"))
     if (
         settings.feishu_enabled
@@ -53,6 +53,7 @@ if _evidence_dir.is_dir():
     app.mount("/evidence", StaticFiles(directory=_evidence_dir, html=True), name="evidence")
 
 app.include_router(upload.router)
+app.include_router(batch.router)
 app.include_router(review.router)
 app.include_router(elements.router)
 app.include_router(admin_ledger.router)

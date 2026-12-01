@@ -66,6 +66,11 @@ class Settings(BaseSettings):
     cleanup_interval_seconds: float = 3600.0
     # 单进程开发时 app 内自带 worker；docker-compose 拆进程时 app 关闭它
     worker_in_app: bool = True
+    # app 内并行 worker 数。OCR 引擎有全局锁（paddle 非线程安全），OCR 阶段仍串行，
+    # 但拆分 / 检索 / 写库可以并行；50 张批量按 2 并发设计（离线压测 2 进程 155s）。
+    worker_concurrency: int = 2
+    # 单次批量上传的文件数上限
+    batch_max_files: int = 100
 
     # 外部工具超时（秒），PROMPT.md §7
     timeout_image_search: float = 8.0

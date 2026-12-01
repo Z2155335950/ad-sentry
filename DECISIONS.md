@@ -2,6 +2,23 @@
 
 按时间倒序，「决策 / 原因 / 影响」。与 PROMPT.md 冲突时以 PROMPT 为准。
 
+## D061 批量上传用独立 Batch/BatchItem 表，worker 并发靠条件更新认领
+
+- 决策：新增 `app/api/batch.py` 与 `templates/batch.html` / `batch_status.html`。
+  `POST /api/upload/batch` 一次收多文件（默认上限 100），每个文件一行 `BatchItem`
+  （原始文件名、job/asset、文件级错误）；`GET /api/batch/{id}` 按素材汇总状态与 P0–P3
+  计数；失败项可 `POST /retry` 重新排队；`GET /api/batch/{id}/export.csv` 导出批量 CSV。
+  `Batch`/`BatchItem` 建独立新表，不改既有表（SQLite `create_all` 不会 ALTER）。
+  `claim_next_job` 改为 `UPDATE ... WHERE id=? AND status='queued'` 条件更新，
+  新增 `WORKER_CONCURRENCY=2` 在 app 内起多个 worker 循环，SQLite 连接加 `busy_timeout`。
+- 原因：赛题明确要求批量上传与批量 CSV，原实现只有 `demo_batch` 预置回放；离线压测显示
+  串行 50 张 205s 超时、2 进程 155s 通过，所以必须做真并发；但 OCR 引擎有全局锁
+  （paddle 非线程安全），完全并行不现实，2 个 worker 让拆分/检索与另一张图的 OCR 重叠即可。
+- 影响：`make batch-check`（临时服务 + 独立库，真实 OCR/拆分，工具层 mock）实测 50 张
+  **135.86s**（目标 ≤180s）、单张 p50 4.98s / p90 7.5s、0 失败、批量 CSV 307 行；
+  新增 6 条单测，全量 242 passed、ruff 全绿。浏览器验证批次页进度/筛选/元素入口，
+  无失败时重试按钮隐藏。素材被 TTL 清理后失败项只能重新上传；批次记录不随 TTL 清理。
+
 ## D060 千问 VL 元素提案：只出框、只补空、录制回放
 
 - 决策：新增 `app/tools/qwen_vl.py` 与 `scripts/record_qwen_vl_sample.py`，

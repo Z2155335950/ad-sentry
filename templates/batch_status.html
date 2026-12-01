@@ -1,0 +1,296 @@
+{% extends "base_instrument.html" %}
+{% block title %}批次 #{{ batch.id }} · 素材哨兵{% endblock %}
+{% block footer_mark %}ADSENTRY / BATCH {{ batch.id }}{% endblock %}
+
+{% block topbar %}
+<div class="statusbar">
+  <div class="shell statusbar-inner" aria-label="批次状态">
+    <a class="brandmark" href="/" aria-label="检测台首页">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <rect x="3.5" y="3.5" width="17" height="17" rx="4" stroke="currentColor" stroke-width="1.5"/>
+        <circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M12 6v2M12 16v2M6 12h2M16 12h2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+      </svg>
+    </a>
+    <span class="vsep" aria-hidden="true"></span>
+    <div class="sfield">
+      <span class="slabel">批次 #{{ batch.id }}</span>
+      <span class="svalue" id="strip-status">加载中…</span>
+    </div>
+    <a class="btn strip-btn" href="/batch">新建批次</a>
+  </div>
+</div>
+{% endblock %}
+
+{% block content %}
+<div class="workbench">
+  <div class="page-head">
+    <h1>批次 #{{ batch.id }}</h1>
+    <p class="lede">逐条排队检测；完成后按等级筛选、进入元素页复核，或导出批量 CSV。</p>
+  </div>
+
+  <section class="panel">
+    <div class="panel-body batch-summary">
+      <div class="batch-progress">
+        <div class="batch-line">
+          <b id="progress-text">0 / {{ batch.total }}</b>
+          <span class="meta" id="progress-detail">排队中</span>
+        </div>
+        <div class="progress-track" aria-hidden="true"><div class="progress-fill" id="progress-fill" style="width:0%"></div></div>
+      </div>
+      <div class="batch-stats" id="stats"></div>
+      <div class="batch-actions">
+        <a class="btn primary" id="csv-link" href="/api/batch/{{ batch.id }}/export.csv">导出批量 CSV</a>
+        <button class="btn" id="retry-btn" type="button" hidden>重试失败项</button>
+        <a class="btn" href="/batch">再传一批</a>
+      </div>
+    </div>
+  </section>
+
+  <nav class="batch-filters" aria-label="按等级筛选">
+    <button class="btn filter" type="button" data-filter="all" aria-pressed="true">全部</button>
+    <button class="btn filter" type="button" data-filter="action" aria-pressed="false">需处理 P0/P1</button>
+    <button class="btn filter" type="button" data-filter="P2" aria-pressed="false">P2</button>
+    <button class="btn filter" type="button" data-filter="pass" aria-pressed="false">通过 / 低</button>
+    <button class="btn filter" type="button" data-filter="failed" aria-pressed="false">失败</button>
+  </nav>
+
+  <section class="panel batch-table-panel">
+    <div class="table-wrap">
+      <table class="batch-table">
+        <thead>
+          <tr>
+            <th>素材</th>
+            <th>状态</th>
+            <th>最高等级</th>
+            <th class="num">P0</th>
+            <th class="num">P1</th>
+            <th class="num">P2</th>
+            <th class="num">P3</th>
+            <th>元素</th>
+          </tr>
+        </thead>
+        <tbody id="rows">
+          <tr><td colspan="8" class="batch-empty">加载中…</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+</div>
+{% endblock %}
+
+{% block head %}
+<style>
+  .batch-summary { display: flex; flex-wrap: wrap; align-items: center;
+    justify-content: space-between; gap: 20px; }
+  .batch-progress { min-width: 260px; flex: 1 1 320px; }
+  .batch-line { display: flex; align-items: baseline; justify-content: space-between;
+    gap: 16px; margin-bottom: 8px; font-size: 13px; }
+  .batch-line b { font-family: var(--mono); font-size: 16px; }
+  .progress-track { height: 6px; border-radius: 3px; background: var(--line); overflow: hidden; }
+  .progress-fill { height: 100%; width: 0; background: var(--accent);
+    transition: width 300ms var(--ease); }
+  .batch-stats { display: flex; flex-wrap: wrap; gap: 8px 16px; font-size: 12px; color: var(--ink-2); }
+  .batch-stats b { color: var(--ink); font-family: var(--mono); }
+  .batch-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+  .batch-actions [hidden] { display: none; }
+  .batch-filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 20px 0 12px; }
+  .batch-filters .filter[aria-pressed="true"] { border-color: var(--ink); background: var(--bg); }
+  .batch-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  .batch-table thead th { padding: 10px 12px; border-bottom: 1px solid var(--line);
+    font-size: 12px; font-weight: 500; color: var(--ink-2); text-align: left; white-space: nowrap; }
+  .batch-table td { padding: 10px 12px; border-top: 1px solid var(--line); vertical-align: top; }
+  .batch-table tbody tr:first-child td { border-top: 0; }
+  .batch-table .num { text-align: right; font-family: var(--mono); font-variant-numeric: tabular-nums; }
+  .batch-name { font-weight: 580; overflow-wrap: anywhere; }
+  .batch-sub { margin-top: 2px; font-size: 12px; color: var(--ink-2); }
+  .batch-sub.err { color: var(--p0); }
+  .level-badge { display: inline-block; padding: 1px 6px; border: 1px solid var(--line);
+    border-radius: 3px; font-family: var(--mono); font-size: 12px; line-height: 1.6; }
+  .level-badge.P0 { color: var(--p0); border-color: var(--p0); }
+  .level-badge.P1 { color: var(--p1); border-color: var(--p1); }
+  .level-badge.P2 { color: var(--p2); border-color: var(--p2); }
+  .level-badge.P3 { color: var(--p3); border-color: var(--p3); }
+  .tag-ok { display: inline-block; padding: 1px 6px; border: 1px solid var(--line);
+    border-radius: 3px; font-size: 12px; color: var(--ink-2); }
+  .batch-empty { padding: 24px 12px; text-align: center; color: var(--ink-2); }
+  .batch-table .link-arrow { color: var(--accent); }
+</style>
+{% endblock %}
+
+{% block scripts %}
+<script>
+  const batchId = {{ batch.id }};
+  const rowsEl = document.getElementById("rows");
+  const progressText = document.getElementById("progress-text");
+  const progressDetail = document.getElementById("progress-detail");
+  const progressFill = document.getElementById("progress-fill");
+  const statsEl = document.getElementById("stats");
+  const stripStatus = document.getElementById("strip-status");
+  const retryBtn = document.getElementById("retry-btn");
+
+  const STATUS_LABELS = { queued: "排队中", running: "处理中", done: "完成", failed: "失败" };
+  const STAGE_LABELS = { extract: "解析素材", tools: "识别信号", elements: "元素拆分", fuse: "汇总证据" };
+  let currentFilter = "all";
+  let lastData = null;
+  let timer = null;
+
+  function stageText(stage) {
+    if (!stage) return "处理中";
+    const [group, detail] = stage.split(":");
+    const base = STAGE_LABELS[group] || "处理中";
+    return detail ? base + " · " + detail : base;
+  }
+
+  function el(tag, cls, text) {
+    const node = document.createElement(tag);
+    if (cls) node.className = cls;
+    if (text != null) node.textContent = text;
+    return node;
+  }
+
+  function rowMatches(row, filter) {
+    if (filter === "all") return true;
+    if (filter === "failed") return row.status === "failed";
+    if (filter === "action") return row.top_level === "P0" || row.top_level === "P1";
+    if (filter === "P2") return row.top_level === "P2";
+    if (filter === "pass") return !row.top_level || row.top_level === "P3";
+    return true;
+  }
+
+  function renderRow(row) {
+    const tr = el("tr");
+    tr.dataset.status = row.status;
+    tr.dataset.level = row.top_level || "";
+
+    const nameCell = el("td");
+    nameCell.append(el("div", "batch-name", row.filename));
+    const sub = el("div", "batch-sub");
+    sub.textContent = row.job_id ? "任务 #" + row.job_id : "";
+    if (row.error) {
+      sub.textContent = row.error;
+      sub.className = "batch-sub err";
+    }
+    nameCell.append(sub);
+    tr.append(nameCell);
+
+    const statusCell = el("td");
+    if (row.status === "failed") {
+      statusCell.append(el("span", "level-badge P0", "失败"));
+    } else if (row.status === "running") {
+      statusCell.textContent = stageText(row.stage);
+    } else {
+      statusCell.textContent = STATUS_LABELS[row.status] || row.status;
+    }
+    tr.append(statusCell);
+
+    const levelCell = el("td");
+    if (row.status === "done" || row.status === "running") {
+      if (row.top_level) {
+        levelCell.append(el("span", "level-badge " + row.top_level, row.top_level));
+      } else if (row.status === "done") {
+        levelCell.append(el("span", "tag-ok", "通过"));
+      } else {
+        levelCell.textContent = "—";
+      }
+    } else {
+      levelCell.textContent = "—";
+    }
+    tr.append(levelCell);
+
+    for (const level of ["P0", "P1", "P2", "P3"]) {
+      tr.append(el("td", "num", String(row.counts[level] || 0)));
+    }
+
+    const elementCell = el("td");
+    if (row.asset_id && row.element_count > 0) {
+      const link = el("a", "link-arrow", "元素 " + row.element_count + " ↗");
+      link.href = "/assets/" + row.asset_id + "/elements";
+      elementCell.append(link);
+    } else {
+      elementCell.textContent = row.asset_id && row.status === "done" ? "—" : "";
+    }
+    tr.append(elementCell);
+    return tr;
+  }
+
+  function render(data) {
+    lastData = data;
+    const progress = data.progress || {};
+    const totals = data.totals || {};
+    const total = progress.total || 0;
+    const finished = progress.finished || 0;
+    progressText.textContent = finished + " / " + total;
+    progressDetail.textContent =
+      "完成 " + (progress.done || 0) + " · 失败 " + (progress.failed || 0) +
+      " · 处理中 " + (progress.running || 0) + " · 排队 " + (progress.queued || 0);
+    progressFill.style.width = total ? Math.round((finished / total) * 100) + "%" : "0%";
+    stripStatus.textContent = finished < total ? "检测中 " + finished + "/" + total : "已完成";
+
+    statsEl.replaceChildren();
+    for (const level of ["P0", "P1", "P2", "P3"]) {
+      const cell = el("span");
+      cell.append(level + " ");
+      cell.append(el("b", null, String(totals[level] || 0)));
+      statsEl.append(cell);
+    }
+    const action = el("span");
+    action.append("需处理素材 ");
+    action.append(el("b", null, String(data.needs_action || 0)));
+    statsEl.append(action);
+
+    rowsEl.replaceChildren();
+    const items = (data.items || []).filter((row) => rowMatches(row, currentFilter));
+    if (!items.length) {
+      const tr = el("tr");
+      const td = el("td", "batch-empty", total ? "当前筛选下没有素材" : "批次为空");
+      td.colSpan = 8;
+      tr.append(td);
+      rowsEl.append(tr);
+    } else {
+      for (const row of items) rowsEl.append(renderRow(row));
+    }
+
+    retryBtn.hidden = !(progress.failed > 0);
+  }
+
+  async function poll() {
+    if (timer) clearTimeout(timer);
+    try {
+      const resp = await fetch("/api/batch/" + batchId);
+      const data = await resp.json().catch(() => ({}));
+      if (!resp.ok) {
+        stripStatus.textContent = data.detail || "查询失败";
+        return;
+      }
+      render(data);
+      if ((data.progress || {}).finished < (data.progress || {}).total) {
+        timer = setTimeout(poll, 700);
+      }
+    } catch (err) {
+      timer = setTimeout(poll, 1500);
+    }
+  }
+
+  for (const button of document.querySelectorAll(".filter")) {
+    button.addEventListener("click", () => {
+      currentFilter = button.dataset.filter;
+      for (const item of document.querySelectorAll(".filter")) {
+        item.setAttribute("aria-pressed", item === button ? "true" : "false");
+      }
+      if (lastData) render(lastData);
+    });
+  }
+
+  retryBtn.addEventListener("click", async () => {
+    retryBtn.disabled = true;
+    retryBtn.textContent = "重试中…";
+    await fetch("/api/batch/" + batchId + "/retry", { method: "POST" });
+    retryBtn.disabled = false;
+    retryBtn.textContent = "重试失败项";
+    poll();
+  });
+
+  poll();
+</script>
+{% endblock %}

@@ -60,6 +60,7 @@ P0–P3 分级卡片 + 可点开的证据链
 | 能力 | 说明 |
 | --- | --- |
 | 图片 / 视频分析 | 视频自动抽帧、切片、语音转写，逐帧过检测 |
+| 批量上传与批量 CSV | 一次多选（默认最多 100 个文件），批次页逐条显示进度与 P0–P3 计数，按等级筛选、失败重试，导出批量 CSV；worker 默认 2 并发，50 张压测 135.86s（目标 ≤180s） |
 | 元素拆分与逐元素反查 | 把合成广告拆成产品主体、背景、人物、logo、水印、装饰元素；产品/人物/装饰自动贴合轮廓并输出透明抠图，每个元素单独反查来源，并按图搜、关联 Finding、水印与授权多链路给出高/中/低风险；支持人工框选、合并、拆分与坐标修正 |
 | 版权图像 | 默认本地 pHash 演示图库命中；可切 Google Vision 反向图搜，附来源页面 |
 | 元信息线索 | 本机读取 EXIF / XMP / PNG 文本中的相机型号、软件、作者、版权与图库声明、GPS 提示；命中图库/版权或 AI 线索时生成 P2 中风险信号，复核页、元素页与 CSV 均展示，不上传外部服务 |
@@ -121,6 +122,8 @@ python -m uvicorn app.main:app --reload --port 8000
 想验证本地平替链路（不需要任何外部 API），用 `make local-demo`：上传 `lib_001.jpg` 命中本地图库 P0，上传 `clean_ai.png` 得到人脸 P2 提示。
 
 想验证元素拆分与逐元素反查，先运行 `python scripts/make_composite_fixture.py` 生成 `fixtures/media/composite_ad.jpg`，上传后打开结果页的「元素拆分」：产品主体会命中本地图库，背景 / 水印 / 文字分别检索，页面顶部给出高/中/低/待确认汇总，元素卡片展示多链路依据，可导出 CSV。
+
+批量场景：打开 <http://127.0.0.1:8000/batch> 一次选择多张图，上传后进入批次页看逐条进度、按等级筛选、失败重试并导出批量 CSV。压测用 `make batch-check`（临时服务 + 独立库）：50 张总时长目标 ≤180s，最近一次 in-app 2 并发为 **135.86s**，单张 p50 4.98s / p90 7.5s。
 
 想试千问 VL 元素提案但不想每次都调 API：把 `DASHSCOPE_API_KEY` 写进 `.env`，运行 `python scripts/record_qwen_vl_sample.py <图片> --live` 录制一次（按 token 计费），之后设 `ELEMENT_VLM_MODE=supplement` 即只回放该样例；默认 `ELEMENT_VLM_CACHE_ONLY=true`，未录制的图片直接降级为启发式拆分，不联网、不耗 token。如果用的是百炼专属工作空间端点，把 `ELEMENT_VLM_BASE_URL` 设为 `https://<workspace>.cn-beijing.maas.aliyuncs.com/compatible-mode/v1`（`/api/v1` 是原生接口，本项目不用），模型名填 `/models` 返回的视觉模型（实测为 `qwen3-vl-plus`）。千问 VL 是云端 API，**不需要下载模型文件**，与 CLIP / BiRefNet 的可选下载不同。
 

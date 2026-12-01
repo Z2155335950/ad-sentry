@@ -14,6 +14,11 @@ eval_report.json
 eval_live_report.md
 eval_live_report.json
 
+# 批量压测报告是过程产物，保留在本地用于交接
+batch_report.md
+batch_report.json
+data/batch_check_data/
+
 # 用户提供的真人素材：仅本地使用，不入库（见 fixtures/README.md）
 fixtures/media/hero.mp4
 

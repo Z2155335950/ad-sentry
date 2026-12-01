@@ -8,7 +8,7 @@ import signal
 
 from app.db import init_db
 from app.workers.cleanup import cleanup_loop
-from app.workers.queue import worker_loop
+from app.workers.queue import run_workers
 
 logger = logging.getLogger(__name__)
 
@@ -30,7 +30,7 @@ async def main() -> None:
 
     logger.info("worker process started")
     try:
-        await asyncio.gather(worker_loop(stop), cleanup_loop(stop))
+        await asyncio.gather(run_workers(stop), cleanup_loop(stop))
     except asyncio.CancelledError:
         pass
     logger.info("worker process stopped")

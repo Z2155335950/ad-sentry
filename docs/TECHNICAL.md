@@ -199,6 +199,34 @@ Laplacian 清晰度优先）→ `ocr`（逐帧）。
 - **免责声明**：`base_instrument.html` 在顶栏下方渲染共享横幅，上传页 / 元素页 / 复核页
   首屏均可见；文案由 `app/api/review.py::DISCLAIMER` 统一提供，页脚保留完整说明。
 
+## 批量上传与批量 CSV
+
+`app/api/batch.py` 提供真实批量入口（不是演示回放）：
+
+- **数据模型**：`Batch` / `BatchItem` 是独立新表，不改既有表结构（SQLite `create_all`
+  不会 ALTER 旧表）。每个文件一行 `BatchItem`，记录原始文件名、job/asset 与文件级错误；
+  类型不支持、空文件、超过 `MAX_UPLOAD_MB` 的文件也会保留一行并写「失败」，不中断整批。
+- **接口**：`POST /api/upload/batch`（多文件字段 `files`，单次上限 `BATCH_MAX_FILES=100`）
+  → `batch_id`；`GET /api/batch/{id}` 一次查询 jobs/findings/elements 三张表后按素材分组，
+  返回逐项状态、P0–P3 计数、元素数与进度；`POST /api/batch/{id}/retry` 把失败任务重新排队
+  （素材文件已被 TTL 清理时跳过并写明原因）；`GET /api/batch/{id}/export.csv` 导出批量 CSV。
+- **页面**：`/batch` 多选上传，`/batch/{id}` 轮询进度、按「需处理 P0/P1 / P2 / 通过 / 失败」
+  筛选、跳元素页、导出 CSV、重试失败项；上传页保留「批量上传」入口。
+- **批量 CSV**：与单素材导出同列（文件名/风险等级/可疑元素/来源链接/相似度/判定依据/
+  元信息线索/bbox/元素ID）。有元素时逐元素导出风险；没有元素时用 Finding 摘要；
+  失败项给一行「失败」。CSV 只导出已有结果，不在请求里重新拆分。
+- **并发**：`WORKER_CONCURRENCY=2`（默认）在 app 内起 2 个 worker 循环；
+  `claim_next_job` 改为带 `WHERE status='queued'` 的条件更新，多 worker 不会抢到同一任务；
+  SQLite 连接增加 `busy_timeout=5000`。OCR 引擎有全局锁（paddle 非线程安全），OCR 阶段
+  仍串行，拆分 / 检索 / 写库与另一张图的 OCR 重叠执行。拆进程部署可把
+  `WORKER_IN_APP=false` 后起多个 `python -m app.workers.run`，认领逻辑同样安全。
+- **实测**：`make batch-check` 启动临时 uvicorn（独立 SQLite，真实 OCR/拆分，工具层 mock），
+  一次提交 50 张仓库素材：**总时长 135.86s**（目标 ≤180s）、单张 p50 4.98s / p90 7.5s、
+  50 完成 0 失败、批量 CSV 307 行；报告写 `batch_report.md` / `batch_report.json`（本地产物）。
+  这是 in-app 2 并发；`--mode process --workers 2` 可复测多进程部署。
+- **限制**：批量只做「上传—检测—汇总—导出」，不做跨批次去重；批次记录本身不随 TTL
+  清理（体积很小，保留用于对账）；素材被 TTL 清理后失败项只能重新上传。
+
 ## 飞书接入
 
 - **接入方式**：默认长连接（WebSocket），本地无需公网地址；`FEISHU_LONG_CONNECTION=false`

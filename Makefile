@@ -4,7 +4,7 @@ else
 PYTHON ?= .venv/Scripts/python.exe
 endif
 
-.PHONY: p0 p1 p2 p3 p4 p5 p7 p8 eval eval-live eval-live-offline eval-blind eval-blind-real eval-blind-customer eval-blind-digitaling blind-set blind-real customer-import digitaling-import verify-0 verify-1 verify-2 verify-3 verify-4 verify-5 verify-6 verify-7 verify-8 demo local-demo cleanup test lint run fetch-matter fetch-logo-clip
+.PHONY: p0 p1 p2 p3 p4 p5 p7 p8 eval eval-live eval-live-offline eval-blind eval-blind-real eval-blind-customer eval-blind-digitaling blind-set blind-real customer-import digitaling-import verify-0 verify-1 verify-2 verify-3 verify-4 verify-5 verify-6 verify-7 verify-8 demo local-demo cleanup test lint run fetch-matter fetch-logo-clip batch-check
 
 # 下载可选 BiRefNet 抠图模型（约 224MB，不进仓库；缺失时自动回退 GrabCut）
 fetch-matter:
@@ -119,6 +119,10 @@ p8:
 	$(PYTHON) scripts/p8_check.py
 
 verify-8: p8
+
+# 批量 50 张压测：临时服务 + 独立库，输出总时长与 p50/p90（目标 ≤180s）
+batch-check:
+	$(PYTHON) scripts/batch_check.py
 
 # 手动清理一次过期素材
 cleanup:

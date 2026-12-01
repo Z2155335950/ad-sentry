@@ -10,6 +10,7 @@ import asyncio
 import json
 import logging
 
+from sqlalchemy import update
 from sqlmodel import Session, select
 
 from app.config import settings
@@ -118,18 +119,30 @@ def _persist_signals(
 
 
 def claim_next_job() -> int | None:
-    # 单 worker 场景；多 worker 时需改为带 WHERE status=queued 的条件更新。
+    """认领一个 queued 任务；条件更新保证多 worker 不会抢到同一个。
+
+    先选候选再带 ``WHERE status='queued'`` 更新，rowcount=0 说明被别的 worker
+    抢先，直接返回 None 等下一轮轮询，不会重复执行。
+    """
     with Session(engine) as session:
         job = session.exec(
             select(Job).where(Job.status == JobStatus.queued.value).order_by(Job.id)
         ).first()
         if job is None:
             return None
-        job.status = JobStatus.running.value
-        job.stage = "extract" if settings.extract_enabled else "fuse"
-        job.started_at = utcnow()
-        session.add(job)
+        stage = "extract" if settings.extract_enabled else "fuse"
+        result = session.execute(
+            update(Job)
+            .where(Job.id == job.id, Job.status == JobStatus.queued.value)
+            .values(
+                status=JobStatus.running.value,
+                stage=stage,
+                started_at=utcnow(),
+            )
+        )
         session.commit()
+        if result.rowcount != 1:
+            return None
         return job.id
 
 
@@ -248,8 +261,8 @@ def process_job(job_id: int) -> None:
                 session.commit()
 
 
-async def worker_loop(stop: asyncio.Event, poll_seconds: float = 0.5) -> None:
-    logger.info("worker started")
+async def warmup_tools() -> None:
+    """进程级预热：只在启动时跑一次，避免每个 worker 循环重复加载模型。"""
     if settings.element_matter_warmup:
         from app.pipeline import matting
 
@@ -260,6 +273,10 @@ async def worker_loop(stop: asyncio.Event, poll_seconds: float = 0.5) -> None:
 
     if logo_clip.enabled() and logo_clip.available():
         await asyncio.to_thread(logo_clip.warmup)
+
+
+async def worker_loop(stop: asyncio.Event, poll_seconds: float = 0.5) -> None:
+    logger.info("worker started")
     while not stop.is_set():
         job_id = await asyncio.to_thread(claim_next_job)
         if job_id is None:
@@ -270,3 +287,10 @@ async def worker_loop(stop: asyncio.Event, poll_seconds: float = 0.5) -> None:
             continue
         await asyncio.to_thread(process_job, job_id)
     logger.info("worker stopped")
+
+
+async def run_workers(stop: asyncio.Event, concurrency: int | None = None) -> None:
+    """启动 N 个并发 worker 循环；认领是条件更新，任务不会被重复执行。"""
+    count = max(1, int(settings.worker_concurrency if concurrency is None else concurrency))
+    await warmup_tools()
+    await asyncio.gather(*(worker_loop(stop) for _ in range(count)))

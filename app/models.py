@@ -142,6 +142,28 @@ class Job(SQLModel, table=True):
     finished_at: datetime | None = None
 
 
+class Batch(SQLModel, table=True):
+    """一次批量上传会话；逐文件的结果挂在 BatchItem 上。"""
+
+    id: int | None = Field(default=None, primary_key=True)
+    name: str = Field(default="", sa_column=Column(Text))
+    total: int = 0
+    created_at: datetime = Field(default_factory=utcnow)
+
+
+class BatchItem(SQLModel, table=True):
+    """批量中的单个文件；文件级失败（类型 / 大小）也保留一行，便于页面如实列出。"""
+
+    id: int | None = Field(default=None, primary_key=True)
+    batch_id: int = Field(foreign_key="batch.id", index=True)
+    job_id: int | None = Field(default=None, foreign_key="job.id", index=True)
+    asset_id: int | None = Field(default=None, foreign_key="asset.id", index=True)
+    filename: str = Field(default="", sa_column=Column(Text))
+    position: int = Field(default=0, index=True)
+    error: str | None = Field(default=None, sa_column=Column(Text))
+    created_at: datetime = Field(default_factory=utcnow)
+
+
 class Detection(SQLModel, table=True):
     id: int | None = Field(default=None, primary_key=True)
     job_id: int = Field(foreign_key="job.id", index=True)

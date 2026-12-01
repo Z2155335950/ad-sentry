@@ -1,0 +1,181 @@
+{% extends "base_instrument.html" %}
+{% block title %}批量上传 · 素材哨兵{% endblock %}
+{% block footer_mark %}ADSENTRY / BATCH INTAKE{% endblock %}
+
+{% block topbar %}
+<div class="statusbar">
+  <div class="shell statusbar-inner" aria-label="批量上传状态">
+    <a class="brandmark" href="/" aria-label="检测台首页">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <rect x="3.5" y="3.5" width="17" height="17" rx="4" stroke="currentColor" stroke-width="1.5"/>
+        <circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M12 6v2M12 16v2M6 12h2M16 12h2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+      </svg>
+    </a>
+    <span class="vsep" aria-hidden="true"></span>
+    <div class="sfield">
+      <span class="slabel">批量上传</span>
+      <span class="svalue" id="strip-status">待选择</span>
+    </div>
+    <a class="btn strip-btn" href="/">单张检测</a>
+  </div>
+</div>
+{% endblock %}
+
+{% block content %}
+<div class="workbench">
+  <div class="page-head">
+    <h1>批量上传</h1>
+    <p class="lede">一次选择多张图片或短视频，逐条排队检测，完成后可筛选高/中风险并导出批量 CSV。</p>
+  </div>
+
+  <form class="panel" id="batch-form">
+    <div class="panel-body">
+      <label class="dropzone" id="dropzone" for="files" tabindex="0">
+        <input class="sr-only" id="files" type="file" accept="image/*,video/*" multiple>
+        <span class="dz-icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <path d="M12 16V4m0 0L7.5 8.5M12 4l4.5 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M4 15v3.5A1.5 1.5 0 0 0 5.5 20h13a1.5 1.5 0 0 0 1.5-1.5V15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="dz-title" id="dz-title">选择多个素材，或拖入此处</span>
+        <span class="dz-hint">JPG / PNG / MP4 / MOV · 单个 ≤ {{ max_upload_mb }} MB · 一次最多 {{ batch_max_files }} 个</span>
+        <span class="dz-file" id="dz-file" hidden><span class="mono" id="dz-summary"></span></span>
+      </label>
+      <ul class="batch-picked" id="picked" hidden></ul>
+      <div class="upload-actions">
+        <button class="btn primary" id="submit-btn" type="submit">开始批量检测</button>
+        <a class="btn" href="/batch">清空重选</a>
+        <span class="run-state" id="status" role="status" aria-live="polite"></span>
+      </div>
+    </div>
+  </form>
+</div>
+{% endblock %}
+
+{% block head %}
+<style>
+  .batch-picked { list-style: none; margin: 12px 0 0; padding: 0;
+    display: flex; flex-direction: column; gap: 4px; max-height: 220px; overflow: auto; }
+  .batch-picked li { display: flex; justify-content: space-between; gap: 16px;
+    padding: 4px 0; border-top: 1px solid var(--line); font-size: 12px; }
+  .batch-picked li:first-child { border-top: 0; }
+  .batch-picked .size { color: var(--ink-2); font-family: var(--mono); white-space: nowrap; }
+</style>
+{% endblock %}
+
+{% block scripts %}
+<script>
+  const form = document.getElementById("batch-form");
+  const fileInput = document.getElementById("files");
+  const dropzone = document.getElementById("dropzone");
+  const dzTitle = document.getElementById("dz-title");
+  const dzFile = document.getElementById("dz-file");
+  const dzSummary = document.getElementById("dz-summary");
+  const picked = document.getElementById("picked");
+  const submitBtn = document.getElementById("submit-btn");
+  const statusEl = document.getElementById("status");
+  const stripStatus = document.getElementById("strip-status");
+
+  function fileSize(bytes) {
+    if (bytes >= 1024 * 1024) return (bytes / 1024 / 1024).toFixed(1) + " MB";
+    return Math.max(1, Math.round(bytes / 1024)) + " KB";
+  }
+
+  function renderPicked() {
+    const files = Array.from(fileInput.files || []);
+    picked.replaceChildren();
+    if (!files.length) {
+      picked.hidden = true;
+      dzFile.hidden = true;
+      dzTitle.textContent = "选择多个素材，或拖入此处";
+      stripStatus.textContent = "待选择";
+      return;
+    }
+    let total = 0;
+    for (const file of files) {
+      total += file.size;
+      const item = document.createElement("li");
+      const name = document.createElement("span");
+      name.textContent = file.name;
+      const size = document.createElement("span");
+      size.className = "size";
+      size.textContent = fileSize(file.size);
+      item.append(name, size);
+      picked.append(item);
+    }
+    picked.hidden = false;
+    dzFile.hidden = false;
+    dzSummary.textContent = files.length + " 个文件 · " + fileSize(total);
+    dzTitle.textContent = "已选择素材，可重新选择";
+    dropzone.classList.add("is-ready");
+    stripStatus.textContent = "待上传";
+  }
+
+  fileInput.addEventListener("change", renderPicked);
+  dropzone.addEventListener("keydown", (event) => {
+    if (event.key === "Enter" || event.key === " ") {
+      event.preventDefault();
+      fileInput.click();
+    }
+  });
+  for (const type of ["dragenter", "dragover"]) {
+    dropzone.addEventListener(type, (event) => {
+      event.preventDefault();
+      dropzone.classList.add("is-drag");
+    });
+  }
+  for (const type of ["dragleave", "drop"]) {
+    dropzone.addEventListener(type, (event) => {
+      event.preventDefault();
+      dropzone.classList.remove("is-drag");
+    });
+  }
+  dropzone.addEventListener("drop", (event) => {
+    const files = Array.from(event.dataTransfer.files || []);
+    if (!files.length) return;
+    const transfer = new DataTransfer();
+    for (const file of files) transfer.items.add(file);
+    fileInput.files = transfer.files;
+    renderPicked();
+  });
+
+  form.addEventListener("submit", async (event) => {
+    event.preventDefault();
+    const files = Array.from(fileInput.files || []);
+    if (!files.length) {
+      statusEl.textContent = "先选择至少一个素材文件";
+      return;
+    }
+    submitBtn.disabled = true;
+    submitBtn.textContent = "上传中…";
+    statusEl.textContent = "正在上传 " + files.length + " 个文件…";
+    stripStatus.textContent = "上传中";
+    const body = new FormData();
+    for (const file of files) body.append("files", file);
+
+    let resp;
+    try {
+      resp = await fetch("/api/upload/batch", { method: "POST", body });
+    } catch (err) {
+      submitBtn.disabled = false;
+      submitBtn.textContent = "开始批量检测";
+      statusEl.textContent = "网络异常，请重试";
+      stripStatus.textContent = "失败";
+      return;
+    }
+    const data = await resp.json().catch(() => ({}));
+    if (!resp.ok) {
+      submitBtn.disabled = false;
+      submitBtn.textContent = "开始批量检测";
+      statusEl.textContent = data.detail || "上传失败";
+      stripStatus.textContent = "失败";
+      return;
+    }
+    statusEl.textContent = "已受理，跳转到批次 #" + data.batch_id + "…";
+    stripStatus.textContent = "已受理";
+    window.location.href = "/batch/" + data.batch_id;
+  });
+</script>
+{% endblock %}
