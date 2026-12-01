@@ -85,6 +85,28 @@ def test_evaluate_entry_image_host_is_truth_but_not_page():
     assert result.hit_rank == 1
 
 
+def test_evaluate_entry_family_hit_uses_brand_subdomain_or_region():
+    entry = {
+        "id": "c",
+        "title": "",
+        "path": "d.jpg",
+        "source_page": "https://www.chagee.com/zh-cn/product/fresh-milk-tea-series",
+        "image_url": "https://img-official-prod-cn.chagee.com/x.jpg",
+    }
+    data = {
+        "matches": [
+            {"url": "https://baijiahao.baidu.com/s?id=1", "match_type": "similar"},
+            {"url": "https://vn.chagee.com/menu", "match_type": "similar"},
+        ],
+        "_meta": {"visual_matches": 2},
+    }
+    result = blind.evaluate_entry(entry, data, top_n=5)
+    assert not result.host_hit
+    assert result.family_hit
+    assert result.family_rank == 2
+    assert not result.page_hit
+
+
 def test_evaluate_entry_without_cache():
     entry = {
         "id": "z",
@@ -159,6 +181,8 @@ def test_summarize_rates_wilson_and_latency():
     assert summary["recorded"] == 2
     assert summary["host_hits"] == 1
     assert summary["host_rate"] == 0.5
+    assert summary["family_hits"] == 0
+    assert summary["family_rate"] == 0.0
     low, high = summary["host_wilson"]
     assert 0.0 <= low < 0.5 < high <= 1.0
     assert summary["latency_p50"] == 5.0

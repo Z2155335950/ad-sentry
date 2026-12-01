@@ -55,11 +55,42 @@ Laplacian 清晰度优先）→ `ocr`（逐帧）。
   digitaling_20 的产品/人物/logo 三个元素裁剪各录一条（58/60/42 条 visual，0 exact），
   裁剪图由同一套 `split_frame` + `_crop` 复现后字节一致、缓存可命中；累计前 4 次额度。
   2026-12-01 公开图盲测（`app/eval/serpapi_blind.py` + `scripts/eval_serpapi_blind.py`）：
-  china_public_ads 15 张全部录成（首轮 10 + 补录 5），Top-5 官方来源主机命中
-  **6/15（40%）**、页面 4/15（27%）、命中全部第 1；exact 0 / visual 899，
-  p50 8.4s / p90 10.69s；首轮 5 张因 8s 客户端超时失败（仍计费），把超时独立为
-  `SERPAPI_TIMEOUT=20` 后补录成功。项目累计消耗 24 次、剩余 226。回放不联网；
+  china_public_ads 15 张全部录成（首轮 10 + 补录 5），**Top-10 严格主机命中
+  8/15（53.3%）**、页面 5/15（33.3%）、**品牌官网域名族命中 11/15（73.3%）**；
+  命中名次 1–7，exact 0 / visual 899，p50 8.4s / p90 10.69s；首轮 5 张因 8s
+  客户端超时失败（仍计费），把超时独立为 `SERPAPI_TIMEOUT=20` 后补录成功。
+  项目累计消耗 39 次、剩余 211（含 exact 15 次）。回放不联网；
   元素级未录制裁剪图返回不可用。
+- **品牌官网域名族**：`app/tools/brand_domains.py` 复用 `logo_text.SEED_BRANDS`
+  的别名（OCR / 元素标签 / Lens guess 都能命中），再补常见品牌的官网根域；
+  `chagee.us`、`vn.chagee.com`、`global.chagee.com` 与真值 `chagee.com` 视为同族。
+  命中官方域名的来源 `domain_kind=official`（界面显示「品牌官网」、note 标注），
+  元素检索保留 Top-10 且官方命中置顶。盲测同时报告严格主机与域名族两个口径；
+  未收录根域的中文品牌仍只能严格比对，地区站匹配未做图片同一性核验。
+  Top-10 下：严格 8/15、域名族 11/15；安踏 2 张在 60 条 Google Lens 结果里
+  没有 anta/fishfay 任何域名，属于索引缺口，需要换文本检索通道。
+- **精确匹配第二遍（可选）**：`SERPAPI_EXACT_PASS=off|whole|all`（默认 off）。
+  `whole` 只对整图 `live_search(scope="whole")` 追加 `type=exact_matches`，`all`
+  连元素检索一起（每个元素 +1 次额度）。精确结果写独立缓存
+  `<sha256>.exact.json`，不覆盖 visual 样例；命中映射 `exact → full`，带 note
+  「Google Lens 精确匹配（像素级重复）」，元素风险链和整图证据文案都会展示；
+  ToolCache 的 input_hash 带 `exact=0/1`，成本按两次搜索记账。15 张 exact
+  盲测：**主机 6/15（40%）、页面 3/15（20%）**，与 visual 40%/27% 基本持平；
+  exact 共 2614 条、anta 2 张 0 条；p50 7.55s / p90 11.32s。合并上限
+  `EXACT_MERGE_LIMIT=10`，避免单图几百条 exact 挤出 visual。限制：不少精确结果
+  的 link 是 `google.com/goto` 跳转，域名分类只能算 unknown，需要后续解析或
+  本地特征复核；品牌官方图被精确命中会标高风险，属于「同一张图在公开网络出现，
+  需人工核对授权」的信号，不是侵权结论。
+- **ORB 局部特征复核（可选）**：`app/tools/features.py` 对 Top-N 命中
+  （`ORB_VERIFY_MAX_MATCHES=3`）抓原图/缩略图，ORB 关键点 + BFMatcher ratio test
+  （0.75）+ RANSAC 单应性，内点 ≥30 且内点率 ≥30% → `full`（相似度 ≥0.90），
+  内点 ≥12 且 ≥15% → `partial`（≥0.80），只升级不下调，note 写内点/内点率；
+  `app/tools/fetch.py` 做 SSRF 防护（仅公网 http/https、5MB、单次 4s 总超时、
+  重定向逐跳校验），缩略图按 URL 哈希缓存在 `ORB_CACHE_DIR`（默认
+  `./data/orb_cache`）。`SERPAPI_EXACT_PASS` 的 exact 结果同样可被复核。
+  实测数英原图 URL：同图 600 内点 / 1.0，异图 0；限制是本机 gstatic 缩略图
+  连接超时、SerpAPI 代理缩略图 404，现有 SerpAPI 缓存无法复核。默认 off，
+  输入哈希带 `orb=0/1`，开关切换不会读到旧结果。
 - **BGM**：头 / 中 / 尾各 10s 窗口送 ACRCloud；识别到曲目 → P2「请核对授权」；全窗口无匹配 →
   P2「未知音乐」；未配置凭证时不产出。
 - **人脸提示**：默认 `CELEBRITY_PROVIDER=local`，OpenCV 检测人脸 → P2「画面出现人脸，

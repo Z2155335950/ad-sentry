@@ -7,6 +7,7 @@
 
 录制结果写到 ``fixtures/cache/serpapi/<sha256>.json``，之后
 ``SERPAPI_CACHE_ONLY=true``（默认）即可离线回放，不再消耗额度。
+``--exact`` 录制精确匹配（``<sha256>.exact.json``，同样 1 次额度）。
 ``--check`` 只查询剩余额度，不消耗搜索次数。
 """
 
@@ -69,6 +70,11 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--live", action="store_true", help="真正调用 SerpAPI（消耗 1 次额度）")
     parser.add_argument("--check", action="store_true", help="只查询剩余额度，不搜索")
     parser.add_argument("--force", action="store_true", help="已有缓存也重新录制")
+    parser.add_argument(
+        "--exact",
+        action="store_true",
+        help="录制 exact_matches 精确匹配（与 visual 分开缓存，同样消耗 1 次额度）",
+    )
     args = parser.parse_args(argv)
 
     if args.check:
@@ -94,6 +100,20 @@ def main(argv: list[str] | None = None) -> int:
     if not settings.serpapi_api_key:
         print("未配置 SERPAPI_API_KEY，无法录制。")
         return 1
+
+    if args.exact:
+        existing_exact = serpapi.exact_cache_path(image)
+        if existing_exact.exists() and not args.force:
+            print(f"已有精确匹配录制样例：{existing_exact}（加 --force 可重新录制）")
+            return 0
+        exact_data = serpapi.search_exact_cached(image, allow_live=True)
+        exact_meta = exact_data.get("_meta") or {}
+        print(
+            f"精确匹配录制完成：命中 {len(exact_data.get('matches') or [])} 条，"
+            f"耗时 {exact_meta.get('latency_s', '?')}s"
+        )
+        print(f"缓存：{existing_exact}")
+        return 0
 
     existing = serpapi.cache_path(image)
     if existing.exists() and not args.force:

@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
-"""SerpAPI Google Lens 公开图盲测：可选录制 + Top-5 来源命中报告。
+"""SerpAPI Google Lens 公开图盲测：可选录制 + Top-N 来源命中报告。
 
     python scripts/eval_serpapi_blind.py --record            # 录制缺失图（每张 1 次额度）
     python scripts/eval_serpapi_blind.py                     # 只回放已录制缓存
     python scripts/eval_serpapi_blind.py --ids digitaling_01 --limit 1   # 自测单张
 
 默认数据集 ``fixtures/eval_blind/china_public_ads/sources.json``（15 张品牌官网公开图，
-逐张有来源页与原图 URL）。命中规则见 ``app/eval/serpapi_blind.py``。
+逐张有来源页与原图 URL）。命中规则见 ``app/eval/serpapi_blind.py``：默认 Top-10，
+报告同时给「严格主机」与「品牌官网域名族」两个口径。
 报告写 ``serpapi_blind_report.md`` / ``.json``，本地产物，不进仓库。
 """
 
@@ -83,9 +84,14 @@ def main(argv: list[str] | None = None) -> int:
         "--sources", type=Path, default=serpapi_blind.DEFAULT_SOURCES
     )
     parser.add_argument("--record", action="store_true", help="录制缺失图片（每张 1 次额度）")
+    parser.add_argument(
+        "--exact",
+        action="store_true",
+        help="评测/录制 exact_matches 精确匹配（独立缓存，同样每张 1 次额度）",
+    )
     parser.add_argument("--ids", help="只评测这些 id（逗号分隔），用于自测")
     parser.add_argument("--limit", type=int, default=0, help="最多评测前 N 张")
-    parser.add_argument("--top", type=int, default=5)
+    parser.add_argument("--top", type=int, default=10)
     parser.add_argument("--sleep", type=float, default=1.0, help="录制间隔秒数")
     parser.add_argument("--report-prefix", default="serpapi_blind_report")
     args = parser.parse_args(argv)
@@ -94,6 +100,8 @@ def main(argv: list[str] | None = None) -> int:
         print(f"来源文件不存在：{args.sources}")
         return 2
     dataset = args.sources.parent.name
+    if args.exact:
+        dataset += "（exact_matches）"
     entries = _select(serpapi_blind.load_sources(args.sources), args.ids)
     if args.limit > 0:
         entries = entries[: args.limit]
@@ -101,9 +109,11 @@ def main(argv: list[str] | None = None) -> int:
         print("没有可评测的条目")
         return 2
 
-    missing = [
-        entry for entry in entries if serpapi.load_cached(_image_path(entry)) is None
-    ]
+    load_cached = serpapi.load_cached_exact if args.exact else serpapi.load_cached
+    search_fn = (
+        serpapi.search_exact_cached if args.exact else serpapi.search_cached
+    )
+    missing = [entry for entry in entries if load_cached(_image_path(entry)) is None]
     credits_spent = 0
     credits_left: int | None = None
     credits_start: int | None = None
@@ -124,8 +134,9 @@ def main(argv: list[str] | None = None) -> int:
         for entry in missing:
             image = _image_path(entry)
             try:
-                data = serpapi.search_cached(image, allow_live=True)
-                _update_index(image, data)
+                data = search_fn(image, allow_live=True)
+                if not args.exact:
+                    _update_index(image, data)
                 meta = data.get("_meta") or {}
                 credits_spent += 1
                 if credits_left is not None:
@@ -154,7 +165,7 @@ def main(argv: list[str] | None = None) -> int:
 
     results = []
     for entry in entries:
-        data = serpapi.load_cached(_image_path(entry))
+        data = load_cached(_image_path(entry))
         result = serpapi_blind.evaluate_entry(entry, data, top_n=args.top)
         if not result.recorded and entry["id"] in errors:
             result.error = errors[entry["id"]]

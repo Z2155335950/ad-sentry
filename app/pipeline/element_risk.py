@@ -55,6 +55,7 @@ RISK_ACTIONS = {
 }
 DOMAIN_LABELS = {
     "stock": "版权图库",
+    "official": "品牌官网",
     "social": "社交媒体",
     "news": "新闻网站",
     "ecommerce": "电商",
@@ -208,6 +209,8 @@ def _match_chain(matches: list[ElementMatch]) -> dict | None:
             f"{DOMAIN_LABELS.get(domain, domain)}命中「{match.title or url}」"
             f"（{match_type or '匹配'}，相似度 {similarity:.2f}）"
         )
+        if match.note:
+            detail += f"；{match.note}"
         sources.append(
             _source(
                 url,

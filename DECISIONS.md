@@ -2,6 +2,65 @@
 
 按时间倒序，「决策 / 原因 / 影响」。与 PROMPT.md 冲突时以 PROMPT 为准。
 
+## D064 品牌官网域名族：子域/地区站算官方，Top-10 保留、官方置顶
+
+- 决策：新增 `app/tools/brand_domains.py`，用 `logo_text.SEED_BRANDS` 的别名认品牌
+  （OCR、元素标签、Lens guess 都可作输入），内置常见品牌的官网根域（含地区站），
+  子域按域名标签自动覆盖。SerpAPI 归一化与元素入库时把命中品牌官网的条目
+  `domain_kind=official`（界面「品牌官网」，note 标注）；`ELEMENT_SEARCH_TOP_K`
+  默认 5→10，排序改为「官方优先、再按相似度」，元素页同口径。盲测
+  `app/eval/serpapi_blind.py` 增加 `family_hit/family_rank/family_hits`，
+  默认 Top-10 并同时报告严格主机与域名族两个口径。
+- 原因：15 张公开图盲测里官方来源常在结果里但排名 6–36，且霸王茶姬 3 张的官方页
+  是 `chagee.us` / `vn.chagee.com` / `global.chagee.com`，严格主机比对误判为 0。
+  离线回放：严格 Top-5 6/15，品牌族 Top-5 9/15，品牌族 Top-10 11/15。
+- 影响：产品只改来源分类与排序，不改风险相似度阈值；域名族命中未做 ORB
+  图片同一性核验，只能算高置信线索。未收录根域的中文品牌仍靠严格比对；
+  安踏 2 张是索引缺口（结果里没有任何官方域名），需文本检索通道补。
+
+## D063 ORB 局部特征复核：只升级不下调，缩略图缓存 + SSRF 防护
+
+- 决策：新增 `app/tools/features.py` 与 `app/tools/fetch.py`，`ORB_VERIFY=true` 时
+  `websearch.live_search` 对 Top-3 命中抓原图/缩略图，做 ORB + BFMatcher ratio test
+  + RANSAC 单应性；内点 ≥30 且内点率 ≥30% 升 `full`（相似度 ≥0.90），内点 ≥12 且
+  ≥15% 升 `partial`（≥0.80），只升级不下调，note 写内点/内点率；缩略图按 URL 哈希
+  缓存在 `ORB_CACHE_DIR`。抓取只允许公网 http/https，5MB、重定向逐跳校验，
+  getaddrinfo 与 httpx 都加守护线程总超时（httpx 多 IP 重试实测可拖到 48s）。
+  `websearch.search_image` 与 `elements.search_element` 的 input_hash 带 `orb=0/1`。
+- 原因：visual 通道只能定 P2、相似度是映射值；exact 的 `google.com/goto` 无法
+  恢复真实域名。ORB 能给出计算相似度与「同一张图」证据，是赛题点名的局部特征
+  匹配，且只用 OpenCV、不耗额度。
+- 影响：真实数据验证（数英原图 URL）：同图 600 内点 / 内点率 1.0，异图 0 命中。
+  默认 off；本机 gstatic 缩略图连接超时、SerpAPI exact 代理缩略图 404，现有
+  SerpAPI 缓存无法复核，需要可直达的原图/缩略图源；开启后每个搜索调用最多抓
+  3 张图，单张 4s 总超时，元素多时要注意 15s 预算。技术创新自评 6.5→**6.8**，
+  总分 66.2→**66.5**。
+
+## D062 Google Lens 精确匹配第二遍：exact→full、独立缓存、默认只对整图
+
+- 决策：新增 `SERPAPI_EXACT_PASS=off|whole|all`（默认 off）。开启后
+  `websearch.live_search(scope="whole")` 在 visual 搜索之外，用同一个 `image_id`
+  再查一次 `type=exact_matches`；结果写独立缓存 `<sha256>.exact.json`，与现有
+  visual 样例互不覆盖。精确命中映射为 `full`，并带 note「Google Lens 精确匹配
+  （像素级重复）」，元素风险链与整图证据文案都会展示这条 note。
+  `whole` 只对整图开（每图 +1 次额度），`all` 连元素检索一起开（每元素 +1 次）；
+  `search_cost_usd(exact=True)` 按两次搜索记账，ToolCache 的 input_hash 带
+  `exact=0/1`，避免开关切换读到旧结果。
+- 原因：15 张公开图盲测显示 visual 通道的官方来源命中只有 40%、全部只能定 P2；
+  而 exact_matches 返回像素级重复，是「已知侵权测试图」最直接的来源证据。先做
+  exact 能用现有 SerpAPI key 和额度，不需要新凭证，也不改变 visual 链路。
+- 影响：华为 Mate90 主视觉冒烟（1 次额度，剩 225）返回 **12 条精确匹配、官方
+  发布页第 1、5.75s**；报告见本文件变更记录。限制：不少 exact 结果给的是
+  `google.com/goto` 跳转链接，域名分类只能算 unknown，需要后续解析或本地特征
+  复核；品牌官方图被精确命中时会标高风险，属于「同一张图出现在公开网络，需人工
+  核对授权」的信号，不是侵权结论。默认 off、默认只对整图，避免 12 元素×2 次额度
+  的批量开销。
+- 追加实测（2026-12-01）：15 张 exact 盲测（共 15 次额度）Top-5 主机命中
+  **6/15（40%）**、页面 3/15（20%），与 visual 的 40%/27% 基本持平；exact 共
+  2614 条、anta 2 张 0 条；单图最多几百条，因此 `merge_exact` 只取前 10 条
+  （`EXACT_MERGE_LIMIT`），避免挤占 visual。结论：exact 的价值是 full 证据，
+  不是覆盖提升，默认保持 off。
+
 ## D061 批量上传用独立 Batch/BatchItem 表，worker 并发靠条件更新认领
 
 - 决策：新增 `app/api/batch.py` 与 `templates/batch.html` / `batch_status.html`。

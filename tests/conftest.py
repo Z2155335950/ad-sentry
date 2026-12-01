@@ -32,6 +32,10 @@ os.environ["ELEMENT_VLM_MODE"] = "off"
 # 骨架测试依赖 fixtures/fake_findings.json；工具层有独立单测与 p2 端到端验收
 os.environ["TOOLS_ENABLED"] = "false"
 os.environ["TOOLS_MODE"] = "mock"
+# 单测默认关闭 SerpAPI exact 第二遍；相关用例在 test_serpapi 中显式开启
+os.environ["SERPAPI_EXACT_PASS"] = "off"
+# ORB 复核会抓外部缩略图；单测默认关闭，相关用例注入本地图片
+os.environ["ORB_VERIFY"] = "false"
 # 屏蔽本机 .env 里的真实凭证，保证单测结果与开发机状态无关
 for _key in (
     "ANTHROPIC_API_KEY",

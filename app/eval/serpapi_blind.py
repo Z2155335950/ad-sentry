@@ -1,8 +1,10 @@
-"""SerpAPI Google Lens 公开图盲测：按已知来源页统计 Top-5 命中。
+"""SerpAPI Google Lens 公开图盲测：按已知来源页统计 Top-N 命中。
 
-真值来自盲测集 ``sources.json`` 里的来源页与原图 URL。命中分两档：
+真值来自盲测集 ``sources.json`` 里的来源页与原图 URL。命中分三档：
 
-- **主机命中**：Top-5 任一来源的主机等于来源页或原图 URL 的主机（去掉 www.）；
+- **严格主机命中**：Top-N 任一来源的主机等于来源页或原图 URL 的主机（去掉 www.）；
+- **品牌官网域名族命中**：Top-N 任一来源属于来源品牌的主域/子域/地区站
+  （``brand_domains``，如 ``chagee.us``、``vn.chagee.com`` 对 ``chagee.com``）；
 - **页面命中**：主机相同，且命中 URL 的路径等于来源页路径、或位于其路径之下
   （更严格，主页不算页面命中）。
 
@@ -18,6 +20,8 @@ from collections import Counter
 from dataclasses import asdict, dataclass, field
 from pathlib import Path
 from urllib.parse import urlparse
+
+from app.tools import brand_domains
 
 ROOT = Path(__file__).resolve().parents[2]
 DEFAULT_SOURCES = ROOT / "fixtures" / "eval_blind" / "china_public_ads" / "sources.json"
@@ -94,6 +98,8 @@ class EntryResult:
     host_hit: bool = False
     page_hit: bool = False
     hit_rank: int | None = None
+    family_hit: bool = False
+    family_rank: int | None = None
     first_url: str = ""
     first_host: str = ""
     top_domains: dict = field(default_factory=dict)
@@ -142,12 +148,17 @@ def evaluate_entry(entry: dict, data: dict | None, *, top_n: int = 5) -> EntryRe
         for host in (host_of(entry.get("source_page")), host_of(entry.get("image_url")))
         if host
     }
+    family_labels = brand_domains.family_for_hosts(truth_hosts)
     for rank, item in enumerate(top, start=1):
         url = str(item.get("url") or "")
         if url and host_of(url) in truth_hosts:
             result.host_hit = True
             if result.hit_rank is None:
                 result.hit_rank = rank
+        if url and not result.family_hit:
+            if brand_domains.host_in_family(host_of(url), family_labels):
+                result.family_hit = True
+                result.family_rank = rank
         if page_matches(url, entry.get("source_page")):
             result.page_hit = True
     return result
@@ -180,6 +191,7 @@ def summarize(results: list[EntryResult]) -> dict:
     n = len(recorded)
     host_hits = sum(1 for item in recorded if item.host_hit)
     page_hits = sum(1 for item in recorded if item.page_hit)
+    family_hits = sum(1 for item in recorded if item.family_hit)
     top1 = sum(1 for item in recorded if item.hit_rank == 1)
     ranks = [item.hit_rank for item in recorded if item.hit_rank is not None]
     latencies = [
@@ -190,6 +202,7 @@ def summarize(results: list[EntryResult]) -> dict:
         domains.update(item.top_domains)
     host_low, host_high = wilson(host_hits, n)
     page_low, page_high = wilson(page_hits, n)
+    family_low, family_high = wilson(family_hits, n)
     return {
         "total": total,
         "recorded": n,
@@ -201,6 +214,9 @@ def summarize(results: list[EntryResult]) -> dict:
         "page_hits": page_hits,
         "page_rate": round(page_hits / n, 4) if n else 0.0,
         "page_wilson": [round(page_low, 4), round(page_high, 4)],
+        "family_hits": family_hits,
+        "family_rate": round(family_hits / n, 4) if n else 0.0,
+        "family_wilson": [round(family_low, 4), round(family_high, 4)],
         "top1_hits": top1,
         "hit_ranks": ranks,
         "exact": sum(item.exact for item in recorded),
@@ -225,6 +241,7 @@ def render_markdown(
 
     low, high = summary["host_wilson"]
     page_low, page_high = summary["page_wilson"]
+    fam_low, fam_high = summary["family_wilson"]
     lines = [
         "# SerpAPI Google Lens 盲测报告",
         "",
@@ -237,14 +254,19 @@ def render_markdown(
         f"（{pct(summary['host_rate'])}，Wilson {pct(low)}–{pct(high)}）**",
         f"- Top-{top_n} 来源页面路径命中：{summary['page_hits']}/{summary['recorded']}"
         f"（{pct(summary['page_rate'])}，Wilson {pct(page_low)}–{pct(page_high)}）",
+        f"- Top-{top_n} 品牌官网域名族命中（主域/子域/地区站）："
+        f"{summary['family_hits']}/{summary['recorded']}"
+        f"（{pct(summary['family_rate'])}，Wilson {pct(fam_low)}–{pct(fam_high)}）",
         f"- 第 1 名命中：{summary['top1_hits']}；"
         f"exact / visual 命中：{summary['exact']} / {summary['visual']}",
         f"- 单图耗时 p50 / p90：{summary['latency_p50']}s / {summary['latency_p90']}s",
         f"- Top-{top_n} 域名分布：{summary['domains'] or '无'}",
         "",
-        "> 本盲测只统计「公开来源页是否出现在 Top-5」，不是侵权判定。Google Lens 的 "
-        "visual_matches 在本项目映射为 similar（P2），exact_matches 映射为 full；"
-        "因此天然不产出 P0/P1。",
+        "> 本盲测只统计「公开来源页是否出现在 Top-N」，不是侵权判定。"
+        "严格主机命中按来源页/原图主机逐字比较；品牌官网域名族命中把同品牌的"
+        "子域与地区站也算官方来源，口径更宽，两个数分开报告。"
+        "visual_matches 在本项目映射为 similar（P2）；exact_matches 映射为 full，"
+        "可以参与 P0/P1 定级（仍要求可点来源 URL）。",
     ]
     if summary["errors"]:
         lines.append(
@@ -254,22 +276,27 @@ def render_markdown(
     lines += [
         "",
         f"## 逐图结果（Top {top_n}）",
-        "| # | 图片 | 主机命中 | 页面命中 | 命中名次 | 首个来源主机 | exact/visual | 耗时 |",
-        "| --- | --- | --- | --- | --- | --- | --- | --- |",
+        "| # | 图片 | 主机命中 | 品牌族命中 | 页面命中 | 命中名次 "
+        "| 品牌族名次 | 首个来源主机 | exact/visual | 耗时 |",
+        "| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |",
     ]
     for index, item in enumerate(results, start=1):
         if item.error:
             lines.append(
-                f"| {index} | {item.id} | — | — | — | 录制失败：{item.error} | — | — |"
+                f"| {index} | {item.id} | — | — | — | — | — | 录制失败：{item.error} | — | — |"
             )
             continue
         if not item.recorded:
-            lines.append(f"| {index} | {item.id} | — | — | — | 未录制 | — | — |")
+            lines.append(
+                f"| {index} | {item.id} | — | — | — | — | — | 未录制 | — | — |"
+            )
             continue
         lines.append(
             f"| {index} | {item.id} | {'是' if item.host_hit else '否'} "
+            f"| {'是' if item.family_hit else '否'} "
             f"| {'是' if item.page_hit else '否'} "
-            f"| {item.hit_rank or '—'} | {item.first_host or '—'} "
+            f"| {item.hit_rank or '—'} | {item.family_rank or '—'} "
+            f"| {item.first_host or '—'} "
             f"| {item.exact}/{item.visual} "
             f"| {item.latency_s if item.latency_s is not None else '—'}s |"
         )

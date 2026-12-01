@@ -1,0 +1,13 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [],
+  "best_guess_labels": [],
+  "_meta": {
+    "search_type": "exact_matches",
+    "recorded_at": "2026-12-01T10:43:23",
+    "query_sha256": "f07de9a7fe82c5874d3c6c377d6541b1b44a0b8d186e20ef83659b9085b33606",
+    "source_path": "D:/ai game creat/ad-sentry/fixtures/eval_blind/china_public_ads/images/anta_shoe_b.png",
+    "exact_matches": 0,
+    "latency_s": 5.748
+  }
+}

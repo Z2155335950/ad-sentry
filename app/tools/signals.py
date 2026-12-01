@@ -26,6 +26,7 @@ def websearch_signals(result: base.ToolResult, *, frame: dict) -> list[dict]:
     best = matches[0]
     domain_labels = {
         "stock": "图库站点",
+        "official": "品牌官网",
         "ecommerce": "电商站点",
         "social": "社交平台",
         "blog": "博客",
@@ -42,6 +43,7 @@ def websearch_signals(result: base.ToolResult, *, frame: dict) -> list[dict]:
                     match.get("title"),
                     domain_labels.get(match.get("domain_kind"), "来源未知"),
                     f"{match['match_type']} match",
+                    match.get("note"),
                 )
                 if part
             ),

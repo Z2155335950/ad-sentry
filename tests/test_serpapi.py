@@ -10,6 +10,24 @@ from app.tools import base, serpapi, websearch
 from PIL import Image
 
 
+def test_normalize_marks_brand_official_domain_from_guess_labels():
+    payload = {
+        "visual_matches": [
+            {"link": "https://vn.chagee.com/menu", "title": "茶姬菜单"},
+            {"link": "https://weibo.com/1", "title": "微博"},
+        ],
+        "knowledge_graph": [{"title": "霸王茶姬"}],
+    }
+    normalized = serpapi.normalize_response(payload)
+    kinds = {match["url"]: match["domain_kind"] for match in normalized["matches"]}
+    assert kinds["https://vn.chagee.com/menu"] == "official"
+    assert kinds["https://weibo.com/1"] == "social"
+    official = next(
+        match for match in normalized["matches"] if match["url"].endswith("chagee.com/menu")
+    )
+    assert "品牌官网域名" in official["note"]
+
+
 def test_normalize_serpapi_response_maps_matches_and_dedupes():
     payload = {
         "exact_matches": [
@@ -150,3 +168,192 @@ def test_upload_and_search_use_serpapi_timeout(monkeypatch):
     assert serpapi.upload_image(b"x") == "img-1"
     assert serpapi.search_image_id("img-1") == {"visual_matches": []}
     assert calls == {"post_timeout": 20.0, "get_timeout": 20.0}
+
+
+def test_normalize_exact_matches_marks_note_and_ignores_visual():
+    payload = {
+        "exact_matches": [
+            {"link": "https://www.gettyimages.com/detail/1", "title": "Getty"}
+        ],
+        "visual_matches": [{"link": "https://instagram.com/p/1", "title": "ig"}],
+    }
+    normalized = serpapi.normalize_response(payload, search_type="exact_matches")
+    assert [match["url"] for match in normalized["matches"]] == [
+        "https://www.gettyimages.com/detail/1"
+    ]
+    match = normalized["matches"][0]
+    assert match["match_type"] == "full"
+    assert "精确匹配" in match["note"]
+
+
+def test_search_image_id_uses_search_type(monkeypatch):
+    monkeypatch.setattr(settings, "serpapi_api_key", "test-key")
+    captured: dict = {}
+
+    class FakeResponse:
+        def raise_for_status(self) -> None:
+            return None
+
+        def json(self) -> dict:
+            return {"exact_matches": []}
+
+    def fake_get(_url, **kwargs):
+        captured.update(kwargs.get("params") or {})
+        return FakeResponse()
+
+    monkeypatch.setattr(serpapi.httpx, "get", fake_get)
+    serpapi.search_image_id("img-1", search_type="exact_matches")
+    assert captured["type"] == "exact_matches"
+    assert captured["image_id"] == "img-1"
+
+
+def test_exact_cache_is_separate_and_replays_without_network(monkeypatch, tmp_path):
+    monkeypatch.setattr(settings, "serpapi_cache_dir", tmp_path / "cache")
+    image = tmp_path / "query.png"
+    Image.new("RGB", (128, 128), "white").save(image)
+    assert serpapi.exact_cache_path(image) != serpapi.cache_path(image)
+    serpapi.save_cached_exact(
+        image,
+        {
+            "provider": "serpapi_google_lens",
+            "matches": [
+                {
+                    "url": "https://www.shutterstock.com/image-photo/1",
+                    "title": "Stock",
+                    "match_type": "full",
+                    "domain_kind": "stock",
+                    "note": "Google Lens 精确匹配（像素级重复）",
+                }
+            ],
+            "best_guess_labels": [],
+        },
+    )
+
+    def boom(*_args, **_kwargs):
+        raise AssertionError("精确匹配回放不允许联网")
+
+    monkeypatch.setattr(serpapi.httpx, "get", boom)
+    monkeypatch.setattr(serpapi.httpx, "post", boom)
+    data = serpapi.search_exact_cached(image, allow_live=False)
+    assert data["matches"][0]["match_type"] == "full"
+
+
+def test_exact_cache_miss_in_cache_only_is_unavailable(monkeypatch, tmp_path):
+    monkeypatch.setattr(settings, "serpapi_cache_dir", tmp_path / "cache")
+    image = tmp_path / "missing.png"
+    Image.new("RGB", (64, 64), "white").save(image)
+    with pytest.raises(base.ToolUnavailable):
+        serpapi.search_exact_cached(image, allow_live=False)
+
+
+def test_merge_exact_puts_exact_first_and_dedupes():
+    visual = {
+        "provider": "serpapi_google_lens",
+        "matches": [
+            {"url": "https://a.example/x", "match_type": "similar"},
+            {"url": "https://b.example/y", "match_type": "similar"},
+        ],
+        "best_guess_labels": ["label"],
+        "_meta": {"search_type": "all"},
+    }
+    exact = {
+        "provider": "serpapi_google_lens",
+        "matches": [
+            {
+                "url": "https://b.example/y",
+                "match_type": "full",
+                "note": "Google Lens 精确匹配（像素级重复）",
+            },
+            {"url": "https://c.example/z", "match_type": "full"},
+        ],
+        "best_guess_labels": [],
+        "_meta": {"recorded_at": "2026-12-01T00:00:00"},
+    }
+    merged = serpapi.merge_exact(visual, exact)
+    assert [match["url"] for match in merged["matches"]] == [
+        "https://b.example/y",
+        "https://c.example/z",
+        "https://a.example/x",
+    ]
+    assert merged["matches"][0]["match_type"] == "full"
+    assert merged["_meta"]["exact_pass"]["matches"] == 2
+
+
+def test_merge_exact_limits_bulk_matches_and_keeps_visual(monkeypatch):
+    monkeypatch.setattr(serpapi, "EXACT_MERGE_LIMIT", 3)
+    visual = {
+        "provider": "serpapi_google_lens",
+        "matches": [{"url": "https://visual.example/x", "match_type": "similar"}],
+        "best_guess_labels": [],
+        "_meta": {},
+    }
+    exact = {
+        "provider": "serpapi_google_lens",
+        "matches": [
+            {"url": f"https://exact.example/{index}", "match_type": "full"}
+            for index in range(10)
+        ],
+        "best_guess_labels": [],
+        "_meta": {},
+    }
+    merged = serpapi.merge_exact(visual, exact)
+    urls = [match["url"] for match in merged["matches"]]
+    assert len(urls) == 4
+    assert urls[-1] == "https://visual.example/x"
+    assert merged["_meta"]["exact_pass"]["matches"] == 10
+    assert merged["_meta"]["exact_pass"]["merged"] == 3
+
+
+def test_exact_pass_enabled_modes(monkeypatch):
+    monkeypatch.setattr(settings, "serpapi_exact_pass", "off")
+    assert not serpapi.exact_pass_enabled("whole")
+    assert not serpapi.exact_pass_enabled("element")
+    monkeypatch.setattr(settings, "serpapi_exact_pass", "whole")
+    assert serpapi.exact_pass_enabled("whole")
+    assert not serpapi.exact_pass_enabled("element")
+    monkeypatch.setattr(settings, "serpapi_exact_pass", "all")
+    assert serpapi.exact_pass_enabled("whole")
+    assert serpapi.exact_pass_enabled("element")
+
+
+def test_live_search_merges_exact_only_for_whole(monkeypatch, tmp_path):
+    monkeypatch.setattr(settings, "image_search_provider", "serpapi")
+    monkeypatch.setattr(settings, "serpapi_exact_pass", "whole")
+    visual = {
+        "provider": "serpapi_google_lens",
+        "matches": [{"url": "https://a.example/x", "match_type": "similar"}],
+        "best_guess_labels": [],
+        "_meta": {"search_type": "all"},
+    }
+    exact = {
+        "provider": "serpapi_google_lens",
+        "matches": [
+            {
+                "url": "https://b.example/y",
+                "match_type": "full",
+                "note": "Google Lens 精确匹配（像素级重复）",
+            }
+        ],
+        "best_guess_labels": [],
+        "_meta": {"recorded_at": "2026-12-01T00:00:00"},
+    }
+    calls = {"exact": 0}
+    monkeypatch.setattr(serpapi, "search_cached", lambda *_a, **_k: dict(visual))
+    monkeypatch.setattr(
+        serpapi,
+        "search_exact_cached",
+        lambda *_a, **_k: calls.__setitem__("exact", calls["exact"] + 1) or dict(exact),
+    )
+    path = tmp_path / "crop.png"
+
+    whole = websearch.live_search(path, scope="whole")
+    assert [match["url"] for match in whole["matches"]] == [
+        "https://b.example/y",
+        "https://a.example/x",
+    ]
+    assert whole["_meta"]["exact_pass"]["status"] == "applied"
+    assert calls["exact"] == 1
+
+    element = websearch.live_search(path, scope="element")
+    assert [match["url"] for match in element["matches"]] == ["https://a.example/x"]
+    assert calls["exact"] == 1

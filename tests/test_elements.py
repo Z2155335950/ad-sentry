@@ -7,9 +7,9 @@ from pathlib import Path
 
 import pytest
 from app.config import settings
-from app.db import engine
+from app.db import engine, init_db
 from app.main import app
-from app.models import Asset, Element, Job
+from app.models import Asset, Element, ElementMatch, Job
 from app.pipeline import elements, logo_clip
 from app.tools import qwen_vl
 from fastapi.testclient import TestClient
@@ -666,3 +666,60 @@ def test_split_frame_includes_vlm_supplement(monkeypatch, tmp_path):
     candidates = elements.split_frame(path, frame_meta={"index": 0, "timestamp": 0.0})
     vlm = [candidate for candidate in candidates if candidate.source == "auto:vlm"]
     assert vlm and vlm[0].kind == "logo"
+
+
+def test_store_matches_prioritizes_brand_official_domains():
+    init_db()
+    with Session(engine) as session:
+        asset = Asset(
+            sha256="f" * 64,
+            media_type="image",
+            path=str(COMPOSITE_IMAGE),
+            width=960,
+            height=640,
+        )
+        session.add(asset)
+        session.commit()
+        session.refresh(asset)
+        logo = Element(
+            asset_id=asset.id,
+            kind="logo",
+            bbox="0.1,0.1,0.3,0.3",
+            label="霸王茶姬",
+        )
+        product = Element(asset_id=asset.id, kind="product", bbox="0.3,0.3,0.7,0.7")
+        session.add(logo)
+        session.add(product)
+        session.commit()
+        session.refresh(product)
+        data = {
+            "provider": "serpapi_google_lens",
+            "matches": [
+                {
+                    "url": "https://weibo.com/1",
+                    "match_type": "full",
+                    "domain_kind": "social",
+                },
+                {
+                    "url": "https://vn.chagee.com/menu",
+                    "match_type": "similar",
+                    "domain_kind": "unknown",
+                },
+            ],
+            "best_guess_labels": [],
+        }
+        elements._store_matches(session, product, data, "live")
+        session.commit()
+        rows = session.exec(
+            select(ElementMatch)
+            .where(ElementMatch.element_id == product.id)
+            .order_by(ElementMatch.id)
+        ).all()
+        assert [row.url for row in rows] == [
+            "https://vn.chagee.com/menu",
+            "https://weibo.com/1",
+        ]
+        assert rows[0].domain_kind == "official"
+        assert rows[0].similarity < rows[1].similarity
+        payload = elements.element_payload(session, product)
+        assert payload["matches"][0]["domain_kind"] == "official"

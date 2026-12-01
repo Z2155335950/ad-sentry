@@ -17,7 +17,7 @@ from urllib.parse import urlsplit
 import httpx
 
 from app.config import settings
-from app.tools import base, imagelib
+from app.tools import base, features, imagelib
 
 logger = logging.getLogger(__name__)
 
@@ -167,16 +167,20 @@ def assess(normalized: dict) -> dict:
     if not matches:
         return {"level": None, "confidence": None, "matches": []}
 
+    # 官方域名命中优先进入证据切片，但定级仍按 match_type 与域名类型判断
+    ordered = sorted(
+        matches, key=lambda item: 0 if item.get("domain_kind") == "official" else 1
+    )
     # 归一化后是 "similar"；手工 mock 里可能写成 "visually_similar"，一并按弱命中处理
     weak_types = {"similar", "visually_similar"}
-    strong = [m for m in matches if m.get("match_type") not in weak_types]
+    strong = [m for m in ordered if m.get("match_type") not in weak_types]
     stock = [m for m in strong if m.get("domain_kind") == "stock"]
     if stock:
         others = [m for m in strong if m.get("domain_kind") != "stock"]
         return {"level": "P0", "confidence": 0.9, "matches": (stock + others)[:3]}
     if strong:
         return {"level": "P1", "confidence": 0.72, "matches": strong[:3]}
-    return {"level": "P2", "confidence": 0.5, "matches": matches[:3]}
+    return {"level": "P2", "confidence": 0.5, "matches": ordered[:3]}
 
 
 def _live_search(image_path: Path) -> dict:
@@ -199,27 +203,63 @@ def _live_search(image_path: Path) -> dict:
     return normalize_vision_response(response.json())
 
 
-def live_search(image_path: str | Path) -> dict:
+def live_search(image_path: str | Path, *, scope: str = "element") -> dict:
     """元素级反查入口：按 IMAGE_SEARCH_PROVIDER 分派 Vision / SerpAPI。
 
     SerpAPI 默认 cache_only：只回放录制样例，未录制时抛 ToolUnavailable，
     不会悄悄消耗额度；关闭 SERPAPI_CACHE_ONLY 才真正上传搜索。
+
+    ``scope="whole"`` 表示整图检索；``SERPAPI_EXACT_PASS=whole`` 时只对整图
+    追加 exact_matches 第二遍，元素裁剪默认不追加（省额度）。
     """
     provider = (settings.image_search_provider or "").lower()
     if provider == "serpapi":
         from app.tools import serpapi
 
-        return serpapi.search_cached(
+        data = serpapi.search_cached(
             Path(image_path), allow_live=not settings.serpapi_cache_only
         )
+        if serpapi.exact_pass_enabled(scope):
+            try:
+                exact = serpapi.search_exact_cached(
+                    Path(image_path), allow_live=not settings.serpapi_cache_only
+                )
+            except base.ToolUnavailable:
+                exact = None
+            except Exception:
+                logger.warning("SerpAPI 精确匹配失败，保留 visual 结果", exc_info=True)
+                exact = None
+            if exact:
+                data = serpapi.merge_exact(data, exact)
+        if features.enabled():
+            try:
+                orb_stats = features.verify_matches(
+                    Path(image_path), data.get("matches") or []
+                )
+                data.setdefault("_meta", {})["orb"] = orb_stats
+            except Exception:
+                logger.warning("ORB 复核失败，保留原图搜结果", exc_info=True)
+        return data
     return _live_search(Path(image_path))
 
 
-def search_cost_usd() -> float:
+def exact_pass_enabled(scope: str) -> bool:
+    if (settings.image_search_provider or "").lower() != "serpapi":
+        return False
+    from app.tools import serpapi
+
+    return serpapi.exact_pass_enabled(scope)
+
+
+def orb_enabled() -> bool:
+    return features.enabled()
+
+
+def search_cost_usd(*, exact: bool = False) -> float:
     if (settings.image_search_provider or "").lower() == "serpapi":
         from app.tools import serpapi
 
-        return serpapi.COST_PER_SEARCH_USD
+        return serpapi.COST_PER_SEARCH_USD * (2 if exact else 1)
     return COST_PER_IMAGE_USD
 
 
@@ -251,6 +291,7 @@ def search_image(
 ) -> base.ToolResult:
     path = Path(image_path)
     mode = base.effective_mode("image_search", asset_sha256, scene_index)
+    exact = exact_pass_enabled("whole")
 
     def run() -> dict | None:
         if mode == "local":
@@ -259,16 +300,17 @@ def search_image(
             return base.demo_entry("image_search", asset_sha256, scene_index)
         if mode == "mock":
             return base.mock_entry("image_search", asset_sha256, scene_index)
-        return live_search(path)
+        return live_search(path, scope="whole")
 
     return runtime.call(
         tool="image_search",
         input_hash=(
             f"{(settings.image_search_provider or '').lower()}:"
-            f"{asset_sha256}:{scene_index}:{timestamp:.2f}"
+            f"{asset_sha256}:{scene_index}:{timestamp:.2f}:"
+            f"exact={int(exact)}:orb={int(orb_enabled())}"
         ),
         fn=run,
-        cost_usd=0.0 if mode == "local" else search_cost_usd(),
+        cost_usd=0.0 if mode == "local" else search_cost_usd(exact=exact),
         mode=mode,
         timeout=settings.timeout_image_search + 2,
     )

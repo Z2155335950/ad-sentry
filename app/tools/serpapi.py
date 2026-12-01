@@ -6,6 +6,10 @@
 - 录制用 ``scripts/record_serpapi_sample.py --live`` 显式触发，一次录制可无限回放；
 - 上传前把图压到 SerpAPI 要求的 ≤500KB、最长边 1024。
 
+精确匹配（``type=exact_matches``）单独缓存为 ``<sha256>.exact.json``，
+由 ``SERPAPI_EXACT_PASS=off|whole|all`` 控制是否追加第二遍；exact → full，
+note 标明「像素级重复」，可参与 P0/P1 定级。
+
 返回结构与 ``websearch.normalize_vision_response`` 一致（provider / matches /
 best_guess_labels），元素级检索、风险分级和 CSV 不需要区分来源。
 """
@@ -35,6 +39,8 @@ MAX_UPLOAD_BYTES = 500_000
 MAX_SIDE = 1024
 MIN_SHORT_SIDE = 64
 COST_PER_SEARCH_USD = 0.01
+# exact_matches 单图可能返回几百条；合并时只取前 N 条，避免挤占 visual 结果
+EXACT_MERGE_LIMIT = 10
 
 
 def _api_key() -> str:
@@ -81,18 +87,19 @@ def prepare_upload(path: str | Path) -> bytes:
     return buffer.getvalue()
 
 
-def normalize_response(payload: dict) -> dict:
+def normalize_response(payload: dict, *, search_type: str = "all") -> dict:
     """把 Google Lens 响应收敛成 websearch 的统一结构。
 
-    exact_matches → full；visual_matches / products → similar（弱命中，避免把
-    “看起来像”误判成 P0/P1）。字段优先取 link（来源页），其次 image/thumbnail。
+    exact_matches → full（额外标注「精确匹配（像素级重复）」）；
+    visual_matches / products → similar（弱命中，避免把「看起来像」误判成
+    P0/P1）。``search_type=exact_matches`` 时只收精确匹配，忽略视觉相似。
     """
     from app.tools.websearch import classify_domain
 
     matches: list[dict] = []
     seen: set[str] = set()
 
-    def add(item: dict, match_type: str) -> None:
+    def add(item: dict, match_type: str, note: str | None = None) -> None:
         if not isinstance(item, dict):
             return
         url = str(item.get("link") or item.get("url") or "").strip()
@@ -100,23 +107,29 @@ def normalize_response(payload: dict) -> dict:
             return
         seen.add(url)
         title = item.get("title") or item.get("source") or ""
-        matches.append(
-            {
-                "url": url,
-                "title": str(title)[:300],
-                "match_type": match_type,
-                "domain_kind": classify_domain(url),
-                "thumbnail": item.get("thumbnail") or item.get("image") or "",
-                "source": item.get("source") or "",
-            }
-        )
+        entry = {
+            "url": url,
+            "title": str(title)[:300],
+            "match_type": match_type,
+            "domain_kind": classify_domain(url),
+            "thumbnail": item.get("thumbnail") or "",
+            # 原图 URL 供 ORB 复核优先抓取；thumbnail 常是 Google 代理，部分网络不可达
+            "image": item.get("image") or "",
+            "source": item.get("source") or "",
+        }
+        if note:
+            entry["note"] = note
+        matches.append(entry)
 
-    for item in payload.get("exact_matches") or []:
-        add(item, "full")
-    for item in payload.get("visual_matches") or []:
-        add(item, "similar")
-    for item in payload.get("products") or []:
-        add(item, "similar")
+    exact_items = payload.get("exact_matches")
+    if isinstance(exact_items, list) and search_type in {"all", "exact_matches"}:
+        for item in exact_items:
+            add(item, "full", note="Google Lens 精确匹配（像素级重复）")
+    if search_type in {"all", "visual_matches"}:
+        for item in payload.get("visual_matches") or []:
+            add(item, "similar")
+        for item in payload.get("products") or []:
+            add(item, "similar")
 
     labels: list[str] = []
     for item in payload.get("knowledge_graph") or []:
@@ -126,6 +139,11 @@ def normalize_response(payload: dict) -> dict:
         if isinstance(item, dict) and item.get("text"):
             labels.append(str(item["text"]))
             break
+    from app.tools import brand_domains
+
+    # Lens 的 guess 标签里常带品牌名（华为、霸王茶姬…），把品牌官网子域/地区站
+    # 标成 official，供排序与展示；命中不到品牌时不动结果。
+    brand_domains.annotate_matches(matches, " ".join(labels))
     return {
         "provider": "serpapi_google_lens",
         "matches": matches,
@@ -149,14 +167,14 @@ def upload_image(data: bytes) -> str:
     return image_id
 
 
-def search_image_id(image_id: str) -> dict:
+def search_image_id(image_id: str, *, search_type: str = "all") -> dict:
     key = _api_key()
     response = httpx.get(
         SEARCH_URL,
         params={
             "engine": "google_lens",
             "image_id": image_id,
-            "type": "all",
+            "type": search_type,
             "hl": settings.serpapi_hl or "zh-cn",
             "api_key": key,
         },
@@ -181,9 +199,21 @@ def cache_dir() -> Path:
     return Path(settings.serpapi_cache_dir)
 
 
+def _digest(image_path: str | Path) -> str:
+    return hashlib.sha256(Path(image_path).read_bytes()).hexdigest()
+
+
 def cache_path(image_path: str | Path) -> Path:
-    digest = hashlib.sha256(Path(image_path).read_bytes()).hexdigest()
-    return cache_dir() / f"{digest}.json"
+    return cache_dir() / f"{_digest(image_path)}.json"
+
+
+def exact_cache_path(image_path: str | Path) -> Path:
+    """精确匹配单独一个缓存文件，避免破坏已有的 visual 样例。"""
+    return cache_dir() / f"{_digest(image_path)}.exact.json"
+
+
+def _list_len(value) -> int:
+    return len(value) if isinstance(value, list) else 0
 
 
 def load_cached(image_path: str | Path) -> dict | None:
@@ -209,6 +239,37 @@ def save_cached(image_path: str | Path, data: dict) -> Path:
     return path
 
 
+def load_cached_exact(image_path: str | Path) -> dict | None:
+    path = exact_cache_path(image_path)
+    if not path.is_file():
+        return None
+    try:
+        payload = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError) as exc:
+        logger.warning("SerpAPI 精确匹配缓存读取失败 %s: %s", path, exc)
+        return None
+    if not isinstance(payload, dict) or not isinstance(payload.get("matches"), list):
+        return None
+    return payload
+
+
+def save_cached_exact(image_path: str | Path, data: dict) -> Path:
+    path = exact_cache_path(image_path)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    temp = path.with_suffix(path.suffix + f".{int(time.time())}.tmp")
+    temp.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
+    temp.replace(path)
+    return path
+
+
+def exact_pass_enabled(scope: str) -> bool:
+    """SERPAPI_EXACT_PASS=off|whole|all；whole 只对整图检索生效。"""
+    mode = str(settings.serpapi_exact_pass or "off").strip().lower()
+    if mode == "all":
+        return True
+    return mode == "whole" and scope == "whole"
+
+
 def search_cached(image_path: str | Path, *, allow_live: bool) -> dict:
     """先读样例缓存；允许 live 时才上传并搜索，结果写回缓存。"""
     path = Path(image_path)
@@ -225,11 +286,12 @@ def search_cached(image_path: str | Path, *, allow_live: bool) -> dict:
     payload = search_image_id(image_id)
     data = normalize_response(payload)
     data["_meta"] = {
+        "search_type": "all",
         "recorded_at": time.strftime("%Y-%m-%dT%H:%M:%S"),
         "query_sha256": hashlib.sha256(path.read_bytes()).hexdigest(),
         "source_path": path.as_posix(),
-        "exact_matches": len(payload.get("exact_matches") or []),
-        "visual_matches": len(payload.get("visual_matches") or []),
+        "exact_matches": _list_len(payload.get("exact_matches")),
+        "visual_matches": _list_len(payload.get("visual_matches")),
         "latency_s": round(time.perf_counter() - started, 3),
     }
     save_cached(path, data)
@@ -240,3 +302,74 @@ def search_cached(image_path: str | Path, *, allow_live: bool) -> dict:
         data["_meta"]["latency_s"],
     )
     return data
+
+
+def search_exact_cached(image_path: str | Path, *, allow_live: bool) -> dict:
+    """Google Lens 精确匹配（像素级重复）单独录制/回放，每张图多耗 1 次额度。"""
+    path = Path(image_path)
+    cached = load_cached_exact(path)
+    if cached is not None:
+        return cached
+    if not allow_live:
+        raise base.ToolUnavailable(
+            "SerpAPI 精确匹配样例未录制；"
+            "如需真实搜索，用 scripts/record_serpapi_sample.py --exact --live 录制一次"
+        )
+    started = time.perf_counter()
+    image_id = upload_image(prepare_upload(path))
+    payload = search_image_id(image_id, search_type="exact_matches")
+    data = normalize_response(payload, search_type="exact_matches")
+    data["_meta"] = {
+        "search_type": "exact_matches",
+        "recorded_at": time.strftime("%Y-%m-%dT%H:%M:%S"),
+        "query_sha256": hashlib.sha256(path.read_bytes()).hexdigest(),
+        "source_path": path.as_posix(),
+        "exact_matches": _list_len(payload.get("exact_matches")),
+        "latency_s": round(time.perf_counter() - started, 3),
+    }
+    save_cached_exact(path, data)
+    logger.info(
+        "SerpAPI 精确匹配录制完成：%s，命中 %d 条（%.2fs）",
+        path,
+        len(data["matches"]),
+        data["_meta"]["latency_s"],
+    )
+    return data
+
+
+def merge_exact(visual: dict, exact: dict) -> dict:
+    """精确匹配排在最前，同一 URL 去重；保留 visual 的元信息并记录 exact 状态。"""
+    merged: list[dict] = []
+    seen: set[str] = set()
+    all_exact = [
+        item for item in exact.get("matches") or [] if isinstance(item, dict)
+    ]
+    exact_matches = all_exact[:EXACT_MERGE_LIMIT]
+    for item in exact_matches:
+        url = str(item.get("url") or "").strip()
+        if url and url not in seen:
+            seen.add(url)
+            merged.append(item)
+    for item in visual.get("matches") or []:
+        if not isinstance(item, dict):
+            continue
+        url = str(item.get("url") or "").strip()
+        if url and url not in seen:
+            seen.add(url)
+            merged.append(item)
+    labels = list(visual.get("best_guess_labels") or []) or list(
+        exact.get("best_guess_labels") or []
+    )
+    meta = dict(visual.get("_meta") or {})
+    meta["exact_pass"] = {
+        "status": "applied",
+        "matches": len(all_exact),
+        "merged": len(exact_matches),
+        "recorded_at": (exact.get("_meta") or {}).get("recorded_at"),
+    }
+    return {
+        "provider": visual.get("provider") or exact.get("provider") or "serpapi_google_lens",
+        "matches": merged,
+        "best_guess_labels": labels,
+        "_meta": meta,
+    }

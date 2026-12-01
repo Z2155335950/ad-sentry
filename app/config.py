@@ -113,6 +113,15 @@ class Settings(BaseSettings):
     serpapi_hl: str = "zh-cn"
     # Google Lens 实测单图上传+搜索 6–9s；8s 的通用超时会误杀（盲测 15 张失败 5 张）
     serpapi_timeout: float = 20.0
+    # Google Lens exact_matches 第二遍：off|whole|all；每次多耗 1 次搜索额度。
+    # whole=只对整图检索开启；all=整图与元素检索都开启。
+    serpapi_exact_pass: str = "off"
+    # ORB 局部特征复核（默认 off）：抓 Top-N 命中缩略图做同图验证，只升级不下调。
+    # 缩略图缓存在 ORB_CACHE_DIR，重复演示不再联网。
+    orb_verify: bool = False
+    orb_verify_max_matches: int = 3
+    orb_verify_fetch_timeout: float = 4.0
+    orb_cache_dir: Path = Path("./data/orb_cache")
     tool_image_frames: int = 6
     tool_celebrity_frames: int = 3
     tool_music_windows: int = 3
@@ -156,7 +165,7 @@ class Settings(BaseSettings):
     element_max_frames: int = 1
     element_max_per_frame: int = 12
     element_search_enabled: bool = True
-    element_search_top_k: int = 5
+    element_search_top_k: int = 10
     # GrabCut 工作分辨率上限；只影响拆分速度，不改变落盘原图
     element_cutout_max_side: int = 640
     element_grabcut_side: int = 512

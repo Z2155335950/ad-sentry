@@ -1,0 +1,50 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://post.m.smzdm.com/p/a82z79o7/",
+      "title": "暴跌1000多！小米17价格“腰斩”，小屏旗舰天花板如今真香",
+      "match_type": "full",
+      "domain_kind": "unknown",
+      "thumbnail": "https://serpapi.com/searches/6b0e3415936151ded5f6a5cb/images/W2blcD3sN302niROyV-OFpH19DiI5ZuLk6xJf2WC-Ns.jpg",
+      "source": "什么值得买",
+      "note": "Google Lens 精确匹配（像素级重复）"
+    },
+    {
+      "url": "https://pixophone.com/ru/smartfon_xiaomi_17_12_256gb_white_cn",
+      "title": "Смартфон Xiaomi 17 12/256GB White (CN) - PixoPhone",
+      "match_type": "full",
+      "domain_kind": "unknown",
+      "thumbnail": "https://serpapi.com/searches/6b0e3415936151ded5f6a5cb/images/Wsbc4OGBIWfwbGaajO5f6FU2Md5ViI4ImRY8aMYufis.jpg",
+      "source": "PixoPhone",
+      "note": "Google Lens 精确匹配（像素级重复）"
+    },
+    {
+      "url": "https://pixophone.com/smartfon_xiaomi_17_16_512gb_ice_blue_cn",
+      "title": "Смартфон Xiaomi 17 16/512GB Ice Blue (CN) - PixoPhone",
+      "match_type": "full",
+      "domain_kind": "unknown",
+      "thumbnail": "https://serpapi.com/searches/6b0e3415936151ded5f6a5cb/images/TmOuK0ORhzBU31hfm6YMhlBdcDdvhvxwEG9y9BoVq38.jpg",
+      "source": "PixoPhone",
+      "note": "Google Lens 精确匹配（像素级重复）"
+    },
+    {
+      "url": "https://www.google.com/goto?url=CAESfAHEIkXXC4k-L7y9IPex5FM3evd5XfhdVL98Uazp4KxSQU6CPlgSoObRCp_vzpaIRug7QoSunoD-pKb0_7h5KEHnFHYPLDjCWb57zWZSR-jRyiDGMfP69EDNBcqnHwzr5QZCWuxsKCgPkUeScwwOND_Ild3eHE5NUd_AL60&gsessionid=ciRXPlbFoGMNOHnxWR-oF6yO0nVhgv7M7Bm1uI3ksn2G33b2u01Bow",
+      "title": "Смартфон Xiaomi 17 16/512GB Ice Blue (CN) - PixoPhone",
+      "match_type": "full",
+      "domain_kind": "unknown",
+      "thumbnail": "https://serpapi.com/searches/6b0e3415936151ded5f6a5cb/images/_svsJzbUOG06NAup7syEA4qtSLpIaZS81jnTv0_g11E.jpg",
+      "source": "PixoPhone",
+      "note": "Google Lens 精确匹配（像素级重复）"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "search_type": "exact_matches",
+    "recorded_at": "2026-12-01T10:42:42",
+    "query_sha256": "74637077a9f6699663855bcd905bc541f04137f02363f4f86ff9880b6b0068bf",
+    "source_path": "D:/ai game creat/ad-sentry/fixtures/eval_blind/china_public_ads/images/xiaomi17_detail.jpg",
+    "exact_matches": 4,
+    "latency_s": 8.25
+  }
+}

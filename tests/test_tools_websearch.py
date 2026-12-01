@@ -88,3 +88,26 @@ def test_assess_similar_only_is_p2_and_empty_is_none():
     }
     assert websearch.assess(similar)["level"] == "P2"
     assert websearch.assess({"matches": []})["level"] is None
+
+
+def test_assess_prefers_official_domain_in_evidence():
+    matches = [
+        {
+            "url": f"https://unknown.example.org/{index}",
+            "title": None,
+            "match_type": "similar",
+            "domain_kind": "unknown",
+        }
+        for index in range(5)
+    ]
+    matches.append(
+        {
+            "url": "https://vn.chagee.com/menu",
+            "title": "官方菜单",
+            "match_type": "similar",
+            "domain_kind": "official",
+        }
+    )
+    assessed = websearch.assess({"matches": matches})
+    assert assessed["level"] == "P2"
+    assert assessed["matches"][0]["domain_kind"] == "official"

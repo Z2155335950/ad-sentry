@@ -49,7 +49,7 @@ from app.models import (
     utcnow,
 )
 from app.pipeline import element_risk, extract, ffmpeg, logo_clip, logo_text, matting
-from app.tools import celebrity, imagelib, qwen_vl, trademark, websearch
+from app.tools import brand_domains, celebrity, imagelib, qwen_vl, trademark, websearch
 from app.tools.base import ToolRuntime, file_sha256
 
 logger = logging.getLogger(__name__)
@@ -2059,9 +2059,36 @@ def _store_matches(
         or ("local_library" if mode == "local" else "google_vision")
     )
     distance = data.get("distance")
+    matches = data.get("matches") or []
+    # 品牌线索取元素标签、同素材的文字/logo/水印标签与 Lens guess；命中品牌官网
+    # 子域/地区站（chagee.us、vn.chagee.com…）的条目标 official，排序置顶。
+    sibling_labels = session.exec(
+        select(Element.label).where(
+            Element.asset_id == element.asset_id,
+            Element.kind.in_(
+                (
+                    ElementKind.text.value,
+                    ElementKind.logo.value,
+                    ElementKind.watermark.value,
+                )
+            ),
+        )
+    ).all()
+    brand_domains.annotate_matches(
+        matches,
+        " ".join(
+            part
+            for part in [
+                element.label or "",
+                *(data.get("best_guess_labels") or []),
+                *sibling_labels,
+            ]
+            if part
+        ),
+    )
     rows: list[ElementMatch] = []
     seen: set[str] = set()
-    for match in data.get("matches") or []:
+    for match in matches:
         url = str(match.get("url") or "").strip()
         if not url or url in seen:
             continue
@@ -2089,7 +2116,12 @@ def _store_matches(
                 note=match.get("note"),
             )
         )
-    rows.sort(key=lambda row: row.similarity if row.similarity is not None else -1, reverse=True)
+    rows.sort(
+        key=lambda row: (
+            0 if row.domain_kind == "official" else 1,
+            -(row.similarity if row.similarity is not None else -1),
+        )
+    )
     for row in rows[: settings.element_search_top_k]:
         session.add(row)
     element.search_status = "ok" if rows else "empty"
@@ -2132,6 +2164,7 @@ def search_element(
         return element
 
     runtime = runtime or ToolRuntime(session, element.job_id)
+    exact = websearch.exact_pass_enabled("element")
 
     def run() -> dict | None:
         if mode == "local":
@@ -2142,10 +2175,11 @@ def search_element(
         tool="element_search",
         input_hash=(
             f"{(settings.image_search_provider or '').lower()}:"
-            f"{file_sha256(path)}:{element.id}"
+            f"{file_sha256(path)}:{element.id}:exact={int(exact)}:"
+            f"orb={int(websearch.orb_enabled())}"
         ),
         fn=run,
-        cost_usd=0.0 if mode == "local" else websearch.search_cost_usd(),
+        cost_usd=0.0 if mode == "local" else websearch.search_cost_usd(exact=exact),
         mode=mode,
         timeout=settings.timeout_image_search + 2,
     )
@@ -2180,8 +2214,10 @@ def element_payload(session: Session, element: Element) -> dict:
         ).all()
     )
     matches.sort(
-        key=lambda row: row.similarity if row.similarity is not None else -1,
-        reverse=True,
+        key=lambda row: (
+            0 if row.domain_kind == "official" else 1,
+            -(row.similarity if row.similarity is not None else -1),
+        )
     )
     outline = session.exec(
         select(ElementOutline).where(ElementOutline.element_id == element.id)
