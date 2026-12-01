@@ -69,6 +69,22 @@ Laplacian 清晰度优先）→ `ocr`（逐帧）。
   未收录根域的中文品牌仍只能严格比对，地区站匹配未做图片同一性核验。
   Top-10 下：严格 8/15、域名族 11/15；安踏 2 张在 60 条 Google Lens 结果里
   没有 anta/fishfay 任何域名，属于索引缺口，需要换文本检索通道。
+- **品牌官网文本通道（研究/可选）**：`app/tools/official_site.py` 用文本索引兜底：
+  品牌+活动词 → Google（`site:` 或自然查询）/百度 → 结果按品牌官网域名族过滤 →
+  `fetch.fetch_text` 抓页面（SSRF 安全、≤2MB）→ 抽 og:image / `<img>` / srcset →
+  ORB 核验（阈值复用 `features`：≥30 内点且 ≥30% 同图，≥12 且 ≥15% 部分）。
+  文本查询缓存 `fixtures/cache/serpapi_text`，页面 HTML 缓存 `data/official_site_cache`，
+  图片复用 ORB 缓存；默认只回放，`--live` 每次检索 1 次 SerpAPI 额度。
+  5 张失败图试点：茶姬 hero 自然查询找到 chagee.com.sg 产品页 **600/600 同图**、
+  小米 visual 在 mi.com/tw **16/30 部分**，安踏 4 组查询无官网页（真值页直抓 600/600）。
+  自然查询普遍优于 `site:`；小米产品页是 SPA，页面抽图失效。
+  元素页已接入手动入口「官网复核」：`POST /api/elements/{id}/official-check`
+  接收 `brand`/`terms`（品牌可留空，从元素与同素材标签推断），默认
+  `OFFICIAL_SITE_ALLOW_LIVE=false` 只回放文本查询。命中 same/partial 时写入
+  `ElementMatch`（`provider=official_site`、`domain_kind=official`、full 0.90 /
+  partial 0.80，note 含 ORB 内点与命中图片），重跑先删旧行；风险链对 official
+  单独定为**中风险**（「来源为品牌官网，确认是否为本品牌授权素材」），来源进入
+  CSV。浏览器实测茶姬元素中风险 + 600/600 同图链接。
 - **精确匹配第二遍（可选）**：`SERPAPI_EXACT_PASS=off|whole|all`（默认 off）。
   `whole` 只对整图 `live_search(scope="whole")` 追加 `type=exact_matches`，`all`
   连元素检索一起（每个元素 +1 次额度）。精确结果写独立缓存

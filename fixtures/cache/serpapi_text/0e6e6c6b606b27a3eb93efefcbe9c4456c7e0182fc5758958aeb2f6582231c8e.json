@@ -1,0 +1,16 @@
+{
+  "engine": "google",
+  "query": "site:chagee.com 霸王茶姬 原叶鲜奶茶",
+  "results": [
+    {
+      "position": 1,
+      "title": "CHAGEE official website-Homepage",
+      "link": "https://vn.chagee.com/",
+      "snippet": "CHAGEE: a new Chinese-style national style tea drink brand, focusing on original leaf fresh milk tea, covering pure tea, fresh fruit tea and related ..."
+    }
+  ],
+  "_meta": {
+    "recorded_at": "2026-12-01T16:44:44",
+    "latency_s": 2.09
+  }
+}

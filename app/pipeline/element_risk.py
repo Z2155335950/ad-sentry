@@ -192,6 +192,16 @@ def _match_chain(matches: list[ElementMatch]) -> dict | None:
                 level = "medium"
             else:
                 level = "low"
+        elif domain == "official":
+            # 品牌官网是本品牌自己发布的来源：不按「公开网络同图」判高风险，
+            # 只提示确认是否为本品牌授权素材。
+            if (
+                match_type in {"full", "partial", "page", "similar"}
+                and similarity >= settings.element_medium_similarity
+            ):
+                level = "medium"
+            else:
+                level = "low"
         else:
             if (
                 match_type in {"full", "partial"}
@@ -211,6 +221,8 @@ def _match_chain(matches: list[ElementMatch]) -> dict | None:
         )
         if match.note:
             detail += f"；{match.note}"
+        if domain == "official":
+            detail += "；来源为品牌官网，确认是否为本品牌授权素材"
         sources.append(
             _source(
                 url,

@@ -1,0 +1,16 @@
+{
+  "engine": "baidu",
+  "query": "site:anta.com 钛板科技",
+  "results": [
+    {
+      "position": 1,
+      "title": "site:anta.com 钛板科技 - 批发厂家 - 百度爱采购",
+      "link": "https://b2b.baidu.com/cc?q=site%3Aanta.com+%E9%92%9B%E6%9D%BF%E7%A7%91%E6%8A%80&from=b2b_factory_12334&srcid=5359",
+      "snippet": ""
+    }
+  ],
+  "_meta": {
+    "recorded_at": "2026-12-01T16:48:27",
+    "latency_s": 4.42
+  }
+}

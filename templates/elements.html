@@ -454,6 +454,90 @@
     });
   }
 
+  function officialPanel(item) {
+    const details = el("details", "el-edit");
+    details.append(el("summary", null, "官网复核（文本检索 + ORB）"));
+    const grid = el("div", "edit-grid");
+    const brandLabel = el("label");
+    brandLabel.append(el("span", null, "品牌（留空自动识别）"));
+    const brandInput = el("input");
+    brandInput.placeholder = "如 霸王茶姬 / CHAGEE";
+    brandLabel.append(brandInput);
+    const termsLabel = el("label");
+    termsLabel.append(el("span", null, "活动 / 产品词（可留空）"));
+    const termsInput = el("input");
+    termsInput.placeholder = "如 原叶鲜奶茶";
+    termsLabel.append(termsInput);
+    const runBtn = el("button", "btn", "官网复核");
+    runBtn.type = "button";
+    const result = el("div", "el-note");
+    runBtn.addEventListener("click", async () => {
+      runBtn.disabled = true;
+      result.textContent = "复核中…（首次实时检索可能 20–40s）";
+      try {
+        const response = await fetch(`/api/elements/${item.id}/official-check`, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            brand: brandInput.value.trim(),
+            terms: termsInput.value.trim(),
+          }),
+        });
+        const data = await response.json();
+        if (!response.ok) throw new Error(data.detail || "官网复核失败");
+        result.textContent = "";
+        if (data.error) {
+          result.append(el("div", null, data.error));
+          return;
+        }
+        const best = data.best || {};
+        const pages = data.pages || [];
+        const levelText = { same: "同图", partial: "部分同图", none: "未命中" }[data.level] || "—";
+        result.append(el("div", null,
+          (data.brand || "") + " · " + (data.query || "") + " · " + levelText
+          + "，内点 " + (best.inliers || 0) + "/" + (best.good || 0)));
+        const imageCount = pages.reduce((sum, page) => sum + (page.images || 0), 0);
+        result.append(el("div", null,
+          "官网页 " + pages.length + " 个，抽图 " + imageCount + " 张"));
+        if (best.page) {
+          const href = safeHref(best.page);
+          if (href) {
+            const link = el("a", null, "官网页面：" + best.page);
+            link.href = href;
+            link.target = "_blank";
+            link.rel = "noopener";
+            result.append(link);
+          } else {
+            result.append(el("div", null, "官网页面：" + best.page));
+          }
+        }
+        if (best.url) {
+          const imageHref = safeHref(best.url);
+          if (imageHref) {
+            const link = el("a", null, "命中图片：" + best.url);
+            link.href = imageHref;
+            link.target = "_blank";
+            link.rel = "noopener";
+            result.append(link);
+          }
+        }
+        if (data.persisted) {
+          setStatus("官网复核：" + levelText + "，内点 " + (best.inliers || 0)
+            + "/" + (best.good || 0) + "，已写入来源列表");
+          await refresh();
+          return;
+        }
+      } catch (err) {
+        result.textContent = err.message || String(err);
+      } finally {
+        runBtn.disabled = false;
+      }
+    });
+    grid.append(brandLabel, termsLabel, runBtn);
+    details.append(grid, result);
+    return details;
+  }
+
   function card(item) {
     const risk = item.risk || { level: "low", label: "低" };
     const article = el("article",
@@ -512,6 +596,7 @@
     }
     if (risk.action) main.append(el("div", "el-note", "建议：" + risk.action));
     main.append(matchList(item));
+    main.append(officialPanel(item));
 
     if (risk.chains && risk.chains.length) {
       const details = el("details", "risk-chains");

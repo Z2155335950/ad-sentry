@@ -267,3 +267,21 @@ def test_element_csv_export_contains_risk_columns():
         assert "来源链接" in text
         assert "Shutterstock" in text or "shutterstock" in text
         assert "高" in text
+
+
+def test_match_chain_official_domain_is_medium_not_high():
+    match = ElementMatch(
+        element_id=1,
+        provider="official_site",
+        url="https://www.chagee.com.sg/zh-sg/product/fresh-milk-tea-series",
+        title="霸王茶姬官网-关于产品",
+        domain_kind="official",
+        match_type="full",
+        similarity=0.90,
+        note="官网复核：ORB 内点 600/600",
+    )
+    chain = element_risk._match_chain([match])
+    assert chain is not None
+    assert chain["level"] == "medium"
+    assert "品牌官网" in chain["detail"]
+    assert "确认是否为本品牌授权素材" in chain["detail"]

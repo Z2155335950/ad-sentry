@@ -109,6 +109,8 @@ class Settings(BaseSettings):
     # 只有 SERPAPI_CACHE_ONLY=false 或录制脚本显式 --live 才会真正调用（每次 1 次额度）。
     serpapi_api_key: str = ""
     serpapi_cache_dir: Path = Path("./fixtures/cache/serpapi")
+    serpapi_text_cache_dir: Path = Path("./fixtures/cache/serpapi_text")
+    official_site_allow_live: bool = False
     serpapi_cache_only: bool = True
     serpapi_hl: str = "zh-cn"
     # Google Lens 实测单图上传+搜索 6–9s；8s 的通用超时会误杀（盲测 15 张失败 5 张）

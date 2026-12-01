@@ -71,6 +71,20 @@ def _gray_from_bytes(data: bytes) -> np.ndarray | None:
         return None
 
 
+def query_array(path: str | Path) -> np.ndarray | None:
+    """查询图转灰度数组（官网文本通道复用同一套 ORB 预处理）。"""
+    return _gray_from_path(path)
+
+
+def load_candidate(url: str, *, timeout: float = 4.0) -> bytes:
+    """抓取候选图并按 URL 哈希缓存（复用 ORB 抓取与 SSRF 防护）。"""
+    return _load_candidate(url, timeout)
+
+
+def candidate_array(data: bytes) -> np.ndarray | None:
+    return _gray_from_bytes(data)
+
+
 def compare(query: np.ndarray, candidate: np.ndarray) -> dict:
     """返回 {status, inliers, good, ratio}；不抛异常，特征不足如实返回。"""
     try:

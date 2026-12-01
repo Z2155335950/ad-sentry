@@ -1,0 +1,546 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://nz.pinterest.com/a1250502830/futuristic-sneaker-design-ideas/",
+      "title": "200 Futuristic Sneaker Design Ideas | 鞋子, 运动鞋, 拖鞋",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQj1n0TOFMBys4Fs9dI85_8oy9QBqgBtynNvg&s",
+      "image": "https://i.pinimg.com/236x/5d/67/19/5d6719e9bce670d7e6c524033adc7ed8.jpg",
+      "source": "Pinterest"
+    },
+    {
+      "url": "https://ahurig.artstation.com/projects/LRaXwl",
+      "title": "Maxence Leret d'Aubigny - Reebok - NANO X3",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7o8oVIjZsPZu5JtpHg0TsOpIGed95ltKLgg&s",
+      "image": "https://cdna.artstation.com/p/assets/images/images/061/920/096/large/maxence-leret-d-aubigny-cinemi-reebok-nano-x3-3d-stills-00002.jpg?1681925851",
+      "source": "Maxence Leret d'Aubigny"
+    },
+    {
+      "url": "https://www.adidas.com/us/adizero-adios-pro-3-m/IG6442.html",
+      "title": "adidas ADIZERO ADIOS PRO 3 M - Beige | Free Shipping with ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaudaoS_gwXK6CUNaIr7VM2G8pwhzIjhDsuA&s",
+      "image": "https://assets.adidas.com/images/w_500,f_auto,q_auto/fceb90ff2f5e4cb08e01b88f44124f6b_9366/ADIZERO_ADIOS_PRO_3_M_Beige_IG6442_HM53.jpg",
+      "source": "Adidas"
+    },
+    {
+      "url": "https://www.odsdesignerclothing.com/en-ca/collections/mens-salomon-trainers/products/salomon-xa-pro-3d-v9-gtx-alloyclrocklunro-trainers?variant=56998135136631",
+      "title": "Salomon XA Pro 3D V9 GTX Alloy/Clrock/Lunro Trainers",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT33WOhHJGAXFW52w5bFYN9Uxq6oEX0tXQarg&s",
+      "image": "https://www.odsdesignerclothing.com/cdn/shop/files/preview_images/3c8d4608850d4affb3be6baa970293e7.thumbnail.0000000000_1080x.jpg?v=1781944893",
+      "source": "OD's Designer Clothing"
+    },
+    {
+      "url": "https://tyr.com/pages/valkyrie-elite-v2",
+      "title": "VALKYRIE ELITE V2 - Carbon Racing Shoes – TYR US",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRH2vzDgTxCGPuyXCRB9AFtgTI0Fpmto4GDsA&s",
+      "image": "https://tyr.com/cdn/shop/files/VEC2_-_Exploded_1.webp?v=1788882896&width=1600",
+      "source": "TYR Sport"
+    },
+    {
+      "url": "https://all3dp.com/4/fizos-kickstarter-3d-printed-running-shoe-is-engineered-for-your-feet-no-matter-how-you-run/",
+      "title": "Fizo's Kickstarter 3D Printed Running Shoe Is Engineered for ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkvRzMMolHDPL3KQ3AU5aoHSBbCHnDOHIxLw&s",
+      "image": "https://i.all3dp.com/wp-content/uploads/2025/09/19170209/fizoglider001lead2.jpg",
+      "source": "All3DP"
+    },
+    {
+      "url": "https://miffa.eu/oysho-oy-rc-1000-carbon-racer-polymer-biomechanical-review/",
+      "title": "Oysho OY/RC 1000 Teardown: Polymer & Biomechanical Reverse ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToIFVD5644657DssA7ckonqXCd_6X-x_r0DA&s",
+      "image": "https://miffa.eu/wp-content/uploads/2026/10/Oysho-OY-RC-1000-5-704x1024.webp",
+      "source": "Countdown for a World Record: Miffa in Antarctica"
+    },
+    {
+      "url": "https://www.trendencias.com/hombres/jetfoam-tecnologia-que-zara-se-mete-a-tu-rutina-running-sus-nuevas-zapatillas",
+      "title": "Jetfoam: la tecnología con la que Zara llega a tu rutina de ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSwl9Ku4lb14saMUdzMwgEEbRDYizl_L4lpQ&s",
+      "image": "https://i.blogs.es/5b30dd/jetfoam-la-tecnologia-con-la-que-zara-se-mete-a-tu-rutina-de-running-con-sus-nuevas-zapatillas/1200_630.jpg",
+      "source": "Trendencias"
+    },
+    {
+      "url": "https://www.instagram.com/p/DaoVN0vj-Mm/",
+      "title": "adidasoriginals Terra Mono Lightstrike 🪨 I am stoked to ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKf1yhHsf3CCJF49xG2v3C4-8RlaMY0bdQyQ&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3938490812341303027",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.amazon.in/You-One-Running-Breathable-Cushioning/dp/B0H94RVNDC",
+      "title": "Buy You One Aether Running Shoes | Unisex Running Shoes ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfNFeBNxUMH421mfLt4HikyvZA2n5YcLdUow&s",
+      "image": "https://m.media-amazon.com/images/S/aplus-media-library-service-media/953be414-30ad-4343-b49e-a645f7710ded.__CR0,0,970,600_PT0_SX970_V1___.jpeg",
+      "source": "Amazon.in"
+    },
+    {
+      "url": "https://shoefabrik.com/",
+      "title": "shoefabrik – Your Partner in Innovative Shoe Production",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREEzTwofa31MtxEc_VKqMNb4PG04B6NWLkVA&s",
+      "image": "https://shoefabrik.com/assets/2025/02/HH_Explosion01.2-3.png",
+      "source": "shoefabrik.com"
+    },
+    {
+      "url": "https://www.instagram.com/p/Dd6gqYwCoyl/",
+      "title": "Meet the Nike Swooshfly. A new super shoe, built for the ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2oN0ivY3VRPYC_DNRKTbDY42C9YySdU_XNQ&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3997650922702070641",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.heygen.com/en-in/tool/free-ai-video-generator-no-watermark",
+      "title": "Create AI Videos for Free Without Watermarks | HeyGen",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4ePUwkRz4zBVTZcH3SxwBGiCCf9SfGV8hag&s",
+      "image": "https://dynamic.heygen.ai/image/61348e77366f40d2a658401b5f5b7c99/original.jpg",
+      "source": "HeyGen"
+    },
+    {
+      "url": "https://www.nike.com/lu/en/a/pegasus-premium-release-info",
+      "title": "Nike Pegasus Premium reimagines running on air. Nike LU",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRg4XTHZrSXs6L-QD6mEOkovPv7lChgK3Q1Gw&s",
+      "image": "https://static.nike.com/a/images/f_auto,cs_srgb/w_1536,c_limit/763a07f9-c8e8-41ea-8c37-aa92793f94cd/nike-pegasus-premium-reimagines-running-on-air.jpg",
+      "source": "Nike"
+    },
+    {
+      "url": "https://www.justfab.com/products/hands-free-slip-on-walking-sneakers-sars26003w-bl01-tx13?psrc=brands-allswifit",
+      "title": "JustFab",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxeDsyDTM_kFuxzTX48dMdoeL3cFYojO1Krg&s",
+      "image": "https://cdn.shopify.com/s/files/1/0924/6326/8133/files/ALLSWIFIT__SARS26003W_GREY_4_18.jpg?v=1778234058",
+      "source": "JustFab"
+    },
+    {
+      "url": "https://www.behance.net/badsit88",
+      "title": "Brian Adsit - Video Editing/Motion Graphics/3D Design in ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUZ58zz6z0pl22J706BXiQtgFf38L_q8siww&s",
+      "image": "https://mir-s3-cdn-cf.behance.net/projects/404/912447233458771.Y3JvcCwxNTE2LDExODYsNjMsMA.png",
+      "source": "Behance"
+    },
+    {
+      "url": "https://www.instagram.com/p/Ddq80QfCPjw/",
+      "title": "⚡️ Mizuno Hyperwarp 96 — built to race. 39mm heel. 36mm ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFLSeIFl4S4LzmiiVPcXsDcZ0R78yk1iOacQ&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3993269586138087426",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.solea.solutions/product-development/",
+      "title": "Product Development | Solea Solutions",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIoXjcFzYSyzV37rGWfVuNdFUJ0BjwiEUadA&s",
+      "image": "https://www.solea.solutions/wp-content/uploads/2024/01/PG2-2.jpg",
+      "source": "Solea Solutions"
+    },
+    {
+      "url": "https://www.instagram.com/p/DW5nnCiCTBV/",
+      "title": "Introducing DREAMPACE Boa. A new model sets in Adidas SPW ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR11kzii0VYvjokpfOOtnQPcJC4ReCnlUw8ww&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3871294820765472232",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.facebook.com/TYRSportInc/posts/full-length-carbon-fiber-powerplate-drives-propulsion-while-hyperlaunch-foam-del/1551038950399823/",
+      "title": "Full-length carbon-fiber POWERPLATE™ drives propulsion ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxVZf1mF6_9-Q286pB8S4xUIswAm1wxE3qRA&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1551038910399827",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://www.instagram.com/p/DLygaHPS2dE/",
+      "title": "VOLTRA JET DIAGRAM 2 years in the making. Engineered from ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRPFWDQ1LUTq9VrhYH_EJ22h_VpNDAmSwT4A&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3671139178227918660",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://sportisgood.com/6000007-103-running-shoes-under-armour-velociti-5-white-halo-gray-mod-gray",
+      "title": "Running shoes Under Armour Velociti 5 | Sport is good",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4l4TDnp7lUHO7RKwxXl8ldnODrRsEQ8O4kg&s",
+      "image": "https://cdn.blazimg.com/1800/product/u/n/under-armour_6000007-103_white-halo-gray-mod-gray_7.webp",
+      "source": "Sport is good"
+    },
+    {
+      "url": "https://www.facebook.com/prodirectrunning/posts/introducing-the-puma-fast-xp-sph-a-concept-shoe-for-now-but-fully-operational-no/1183835740439498/",
+      "title": "Introducing the PUMA FAST-XP SPH 😳. A concept shoe for now ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJI5oy1OJVDd06pIrmr5cq7_P7sa_9xhVt8w&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1887645088785540&get_thumbnail=1",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://jp.pinterest.com/019a01cc0eb275b965e2e8452aeeaf/鞋子/",
+      "title": "100 个鞋子点子| 鞋子, 运动鞋, 服装设计",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLLfGgXYa8aiSp-ejZGMykJvd1Csn17ZIl9Q&s",
+      "image": "https://i.pinimg.com/236x/97/b7/fc/97b7fc6abce422a53b3289e4dc07ef77.jpg",
+      "source": "jp.pinterest.com"
+    },
+    {
+      "url": "https://www.nike.com/a/nike-super-shoes",
+      "title": "Nike Super Shoes: Swooshfly, Alphafly 4 and Apex. Nike.com",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSU35Gsj2kTnWLyOaD85hnMVQUH58f_Jl93dA&s",
+      "image": "https://static.nike.com/a/images/f_auto/dpr_3.0,cs_srgb/w_363,c_limit/f79ece2f-556a-4534-877d-aac7f2f301cf/nike-super-shoes-swooshfly-alphafly-4-and-apex.jpg",
+      "source": "Nike"
+    },
+    {
+      "url": "https://test-runner.com/p/nike-alphafly-3-running-shoes/",
+      "title": "Nike Alphafly 3 running shoes reviews and prices",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQn8x2FWXkhDEB7HS96CWHHmFRpvsHo05HgA&s",
+      "image": "https://testrunnercom.b-cdn.net/wp-content/uploads/2024/02/nike-alphafly-3-07.webp",
+      "source": "Running shoes reviews, tests"
+    },
+    {
+      "url": "https://framas.com/blog/full-bottom-unit-concept-redefining-footwear-technology/",
+      "title": "Full-Bottom Unit Concept: Redefining Footwear Technology ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdVDA9RleCsmyFsluEeGyzyWrE5TSPafNhYA&s",
+      "image": "https://framas.com/wp-content/uploads/2026/07/Screenshot-2026-07-31-at-4.14.33-PM.png",
+      "source": "Framas"
+    },
+    {
+      "url": "https://www.instagram.com/p/DTQuGdKkmJU/",
+      "title": "Muse Design Award 🥇 | ANTAGAMI | Inspired by traditional ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvdXS2hk2lBnY98XDN0yJD35IbM0kmrhm50w&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3994640033095252923",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.dreamstime.com/exploded-view-running-shoe-components-isolated-white-detailed-illustration-deconstructed-to-show-its-individual-image420319616",
+      "title": "Exploded View of Running Shoe Components, Isolated on White ...",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-DVu0ET9IqmCIKyHTS8zsBT7jXvFI4mf40A&s",
+      "image": "https://thumbs.dreamstime.com/b/exploded-view-running-shoe-components-isolated-white-detailed-illustration-deconstructed-to-show-its-individual-420319616.jpg",
+      "source": "Dreamstime"
+    },
+    {
+      "url": "https://post.m.smzdm.com/p/apqmpkk7/",
+      "title": "国庆收官，126评的“K33还是GT-2000-15”求助楼和“大中华区+30.7 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmrrAtd7SrIDyFzc1j-oiAUzZ2JlKmBePUDQ&s",
+      "image": "https://a.zdmimg.com/202610/08/6ac6dc9764aba891.jpg_fo742.jpg",
+      "source": "什么值得买"
+    },
+    {
+      "url": "https://www.amazon.ae/New-Balance-Womens-FuelCell-Running/dp/B07WFPZJ7P",
+      "title": "New Balance Women's FuelCell 5280 Running Shoe: Buy Online ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5J28YIR9ZO5hE_9DncQsJr9DVIYHm9jhiNA&s",
+      "image": "https://m.media-amazon.com/images/I/51qPpl4e7DL._AC_UY300_.jpg",
+      "source": "Amazon.ae"
+    },
+    {
+      "url": "https://www.nike.com/jp/en/running/runningzoom-pegasus-37",
+      "title": "Nike Air Zoom Pegasus 37. Nike JP",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPZ0DHLwK5j1o4zmDIR01UzuE3SC7bFnHjew&s",
+      "image": "https://static.nike.com/a/images/f_auto/dpr_3.0,cs_srgb/h_438,c_limit/6ee60dc6-6b77-4f18-9a84-2defc0573824/nike-air-zoom-pegasus-37.jpg",
+      "source": "Nike"
+    },
+    {
+      "url": "https://www.instagram.com/p/DTgrvvHgdGQ/",
+      "title": "Static by Ayesha Andini. PD 486 Footwear Studio | Josie ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfGJRqJQeZ7jinrlJxQPyLWtzHbnZo-rABFg&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3810237670492326808",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.chemistryworld.com/news/new-analysis-raises-doubts-over-autonomous-labs-materials-discoveries/4018791.article",
+      "title": "New analysis raises doubts over autonomous lab's materials ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnjF0jiM8pGYMN5P73EPik7DTJJ1nqqWraqw&s",
+      "image": "https://d2cbg94ubxgsnp.cloudfront.net/Pictures/2000xAny/4/9/0/531490_xbd202304064024_41383.jpg",
+      "source": "Chemistry World"
+    },
+    {
+      "url": "https://www.nature.com/articles/s41586-023-06734-w",
+      "title": "An autonomous laboratory for the accelerated synthesis of ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuu3yt2SK07icAG6Q-att0MI_vL5aYQ369SA&s",
+      "image": "https://media.springernature.com/full/springer-static/image/art:10.1038/s41586-023-06734-w/MediaObjects/41586_2023_6734_Fig1_HTML.png",
+      "source": "Nature"
+    },
+    {
+      "url": "https://www.facebook.com/vingrun/posts/nirun-has-arrived-minimal-by-design-radical-in-comfortengineered-to-disappear-un/1012651931061306/",
+      "title": "NIRUN has arrived. Minimal by design. Radical in comfort ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFOHCy-l-vx8aajLG8Byena6NHpOR5FtI9aw&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1012651724394660",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://www.energy.gov/undersecretaryforscience/genesis-mission/achieving-ai-driven-autonomous-laboratories",
+      "title": "Achieving AI-Driven Autonomous Laboratories | Department of ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3rQKRUcrldE9Ol9r7xEY6unsOyGpgwHoJig&s",
+      "image": "https://www.energy.gov/sites/default/files/2026-08/Achieving AI-Driven Autonomous Laboratories.png",
+      "source": "Department of Energy"
+    },
+    {
+      "url": "https://www.northcountrypublicradio.org/news/npr/nx-s1-5846973/scientists-in-autonomous-laboratories-are-starting-to-outsource-work-to-robots",
+      "title": "Scientists in 'autonomous laboratories' are starting to ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpMZWg7MEA4yZxa8r9uCtRhvMyVn85la9WLw&s",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3556x2667+222+0/resize/3556x2667!/?url=http://npr-brightspot.s3.amazonaws.com/ec/45/f6e28d6b40309d47c02b2e5d4a40/dsc04542.jpg&s=1000",
+      "source": "North Country Public Radio"
+    },
+    {
+      "url": "https://www.designreview.byu.edu/collections/good-design-nike-zoomx-vaporfly-next-2",
+      "title": "Good Design: Nike ZoomX Vaporfly NEXT% 2 — The BYU Design Review",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwup9pdAHiJyRQMUbk3SHBziCGGtegVnM5wA&s",
+      "image": "https://images.squarespace-cdn.com/content/v1/5d6700e799e03b0001e82f2b/bb5ab445-871f-4931-a7fc-ae2b49a2e278/running-fast-zoomx-vaporfly-next-2-imp-launch-m-com-enhanced-pdp.jpeg",
+      "source": "The BYU Design Review"
+    },
+    {
+      "url": "https://www.scientificamerican.com/article/autonomous-labs-are-running-science-experiments-24-7/",
+      "title": "Autonomous labs are running science experiments 24/7 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzy-QrHKog4qZaIrgGciDwd6Y5pNsvMO5N1Q&s",
+      "image": "https://static.scientificamerican.com/dam/asset/5cdfeeaa-72d9-4173-8c06-993b82ca1469/saw070826Siss01.jpg?m=1781295196.94&crop=16:9,smart&w=1920",
+      "source": "Scientific American"
+    },
+    {
+      "url": "https://www.instagram.com/p/DfrXiCkmZDh/",
+      "title": "👟 Built layer by layer. From cushioning and support to grip ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEaGvQNJG0-OUH2lamq3OBi8Z6u1bpbDc3iA&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=4029417761319530546",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.sofiyainternationalschool.in/product/category/view_more/37532215021310",
+      "title": "Nike Air Jordan Flight Plate Air Jordan Flight Plate Men's ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCGaUIsPrbuD0S-gP9NNOC87_9IBEGN9H6cw&s",
+      "image": "https://lifeandtimes.com/wp-content/uploads/2013/10/Jordan_Flight_Plate-1.jpg",
+      "source": "www.sofiyainternationalschool.in"
+    },
+    {
+      "url": "https://www.nature.com/articles/d41586-026-00453-8",
+      "title": "Will self-driving 'robot labs' replace biologists? Paper ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT22OeaGtfDkdl28Pwyhn_U2VG-Ar6Nu-V14w&s",
+      "image": "https://images.nature.com/lw1200/magazine-assets/d41586-026-00453-8/d41586-026-00453-8_52063108.jpg",
+      "source": "Nature"
+    },
+    {
+      "url": "https://www.anl.gov/article/from-robots-to-reactors-madsci-is-the-engine-powering-tomorrows-autonomous-labs",
+      "title": "From robots to reactors, MADSci is the engine powering ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlO9KwH0b496Xs2ZNzlik2hisX-TadFnFlHg&s",
+      "image": "https://www.anl.gov/sites/www/files/2026-11/3b3b2d20-1956-4070-a1a0-160474594758.jpg",
+      "source": "Argonne National Laboratory"
+    },
+    {
+      "url": "https://www.conceptkicks.com/design/category-adidas-adizero",
+      "title": "The Legacy of Adizero — CONCEPTKICKS®",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYFe_wtDPFeoDWpIcQDLcc_D_ZXGIHbzDPWg&s",
+      "image": "https://images.squarespace-cdn.com/content/v1/5de9961fed378456a359fa71/04ebb58d-db74-4caf-9e98-a2938b58afa7/adidas-by-concept-k-adizero-0-13.jpg",
+      "source": "CONCEPTKICKS®"
+    },
+    {
+      "url": "https://www.reddit.com/r/RunningShoeGeeks/comments/1ugymet/nnormal_nn202_prototype/?tl=zh-hant",
+      "title": "Nnormal NN202 原型: r/RunningShoeGeeks",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgRXtTAYY8elnCcYTN5AP1_E0o36XKQASMDg&s",
+      "image": "https://preview.redd.it/nnormal-nn202-prototype-v0-0cll5psass9h1.jpg?width=640&crop=smart&auto=webp&s=197e62a3e1d7ebc1f58de90dd446651fc53d9509",
+      "source": "Reddit"
+    },
+    {
+      "url": "https://www.behance.net/gallery/112097387/361-DEGREES-3-TECH-RUNNING-SHOE-TOOLING-DESIGN/modules/640998011",
+      "title": "361 DEGREES 3-TECH RUNNING SHOE TOOLING DESIGN (8) | Images ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTxcrmyVFz6TcGf6JjGoelzPyFMgRTuwpB3A&s",
+      "image": "https://mir-s3-cdn-cf.behance.net/project_modules/fs/e0d496112097387.600e94595062c.jpg",
+      "source": "Behance"
+    },
+    {
+      "url": "https://www.ginkgo.bio/autonomous-lab",
+      "title": "Autonomous Lab | Ginkgo Bioworks",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRP3G4psJhNyK3OwYbEgO0L1ZuHGn7kyw_FzQ&s",
+      "image": "https://cdn.prod.website-files.com/691b94a518664e13feebd656/6925b9d1081ff8c1505b67e2_GuOmNDhQ.jpeg",
+      "source": "Ginkgo Bioworks"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DY2LVHeyhew/",
+      "title": "Step Into a New CLO. 👟 Footwear design, reimagined in CLO ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmbZIxdSeNjpy_R-T66u6j2pL4we23QvmQCw&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3906359556443871152",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://thebulletin.org/2026/09/video-inside-an-ai-powered-lab-trying-to-replace-scientists/",
+      "title": "VIDEO: Inside an AI-powered lab trying to replace scientists ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2TPX-cytNov2sX60P3HLIFyzfrLp1DOdUCw&s",
+      "image": "https://thebulletin.org/wp-content/uploads/2026/09/radical-ai-thumb.jpg.optimal.jpg",
+      "source": "Bulletin of the Atomic Scientists"
+    },
+    {
+      "url": "https://techsavvy.media/trend/autonomous-labs-point-to-the-future-of-research/",
+      "title": "Autonomous Labs Point to the Future of Research - TechSavvy",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIqHbJIi2Aq0pur0H2w9FWCvNJg8ats3aO0Q&s",
+      "image": "https://techsavvy.media/wp-content/uploads/2026/08/Autonomous-Labs-1.jpg",
+      "source": "TechSavvy.media"
+    },
+    {
+      "url": "https://www.nature.com/articles/s41586-026-11228-6",
+      "title": "An AI-native experimental laboratory for autonomous ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiL3pDjMoZeaswDpioAiIsyP0bMjo8mfgQgw&s",
+      "image": "https://media.springernature.com/full/springer-static/image/art:10.1038/s41586-026-11228-6/MediaObjects/41586_2026_11228_Fig1_HTML.png",
+      "source": "Nature"
+    },
+    {
+      "url": "https://www.reddit.com/r/IndustrialDesign/comments/1f13fwl/final_shoes_render_visual_for_portfolio/",
+      "title": "Final shoes render + visual for portfolio : r/IndustrialDesign",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQI_hEaXQ1FgX7YSpOgQi0OxTM1dMQOPL8Hew&s",
+      "image": "https://preview.redd.it/final-shoes-render-visual-for-portfolio-v0-l62oukoxtukd1.jpg?width=2560&format=pjpg&auto=webp&s=ca9748282df0a7959e36c52eee25271261c10445",
+      "source": "Reddit"
+    },
+    {
+      "url": "https://www.3dnatives.com/en/tpm3d-sls-peba-footwear-18052026/",
+      "title": "How TPM3D Is Using SLS PEBA to Scale 3D-Printed Footwear ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsznQjdUbsKrMQlRjTuVGb0_93PNXRkAWEnA&s",
+      "image": "https://www.3dnatives.com/en/wp-content/uploads/sites/2/2026/05/TPM3D-Shoe.jpg",
+      "source": "3Dnatives"
+    },
+    {
+      "url": "https://note.com/itoidazero/n/n247419f75135?hl=en",
+      "title": "This is the 2nd shoe review.｜ito-idazero",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3JSHh2Pok8rcSTYupgEqfwW-kU_vnlZX77A&s",
+      "image": "https://assets.st-note.com/img/1795168449-SBkeuwlKdXIGtnZWTMUh2aVD.jpg",
+      "source": "note"
+    },
+    {
+      "url": "https://www.stashmedia.tv/tomorrow-bureau-elevates-adizero-adios-pro-4-for-adidas/",
+      "title": "Tomorrow Bureau Elevates Adizero Adios Pro 4 for Adidas ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPt3xBb3tE9g0UM8hELK95Qyqu8kstS1wQKg&s",
+      "image": "https://i.vimeocdn.com/video/1936120189-80794de9b370028038f47ff18831d599671badb909e2e21ed5007958cc8e777e-d?f=webp",
+      "source": "Stash Magazine"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=Xos4zYRkKDw",
+      "title": "The lab that runs itself: How AI is speeding up science ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHiYNtqLA4AbUOGedhKIDj9qc-OMkLFxs2wg&s",
+      "image": "https://i.ytimg.com/vi/Xos4zYRkKDw/maxresdefault.jpg",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://www.technologynetworks.com/tn/articles/the-autonomous-laboratory-transforming-how-science-discovers-418529",
+      "title": "The Rise of the Autonomous Laboratory | Technology Networks",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcYNU0YbTRk0NaqKl7BHV0zLgjUgJMkpbaEA&s",
+      "image": "https://assets.technologynetworks.com/production/dynamic/images/content/418529/autonomous-lab-sd-101604-640x360.jpg",
+      "source": "Technology Networks"
+    },
+    {
+      "url": "https://www.anl.gov/article/inside-argonnes-push-toward-autonomous-scientific-discovery",
+      "title": "Inside Argonne's push toward autonomous scientific discovery ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTb0Qvtm9Vw0ED80a1FRdEnxy9X1D9Tpfp6cw&s",
+      "image": "https://www.anl.gov/sites/www/files/2026-07/34768D_1137_CELS_Dexterous Robots_RPL Lab_WEB_16x9.jpg",
+      "source": "Argonne National Laboratory"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "search_type": "all",
+    "recorded_at": "2026-12-01T16:38:02",
+    "query_sha256": "682fc8cb1be63302febf42fd7ddb3e7faae8c2cc45287e3dfea07a7f636f2604",
+    "source_path": "D:/ai game creat/ad-sentry/data/serpapi_element_crops/anta_shoe_a/00_product_cut.png",
+    "exact_matches": 0,
+    "visual_matches": 60,
+    "latency_s": 5.747
+  }
+}

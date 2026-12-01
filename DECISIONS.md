@@ -2,6 +2,48 @@
 
 按时间倒序，「决策 / 原因 / 影响」。与 PROMPT.md 冲突时以 PROMPT 为准。
 
+## D067 官网复核命中写入 ElementMatch，official 定为中风险
+
+- 决策：`official-check` 命中 same/partial 时写一条 `ElementMatch`
+  （`provider=official_site`、`domain_kind=official`、full 0.90 / partial 0.80，
+  note 含 ORB 内点、命中图片与查询），重跑先删该元素旧的 official_site 行；
+  无命中或检索报错时清理旧行（报错不动）。`element_risk._match_chain` 对
+  `official` 单独定级：full/partial/page/similar 且相似度达中风险阈值 → 中风险，
+  文案提示确认是否本品牌授权素材；元素页写入后自动刷新。
+- 原因：官网复核需要成为可追溯证据（风险链与 CSV），而不是一次性面板；
+  品牌官网是本品牌自己发布的来源，按「公开网络同图」判高风险会把品牌自己的
+  素材标成高风险，属于误报。
+- 影响：官网页 URL 与 ORB note 进入 CSV「来源链接/判定依据」；partial 0.80
+  也按中风险展示；重复复核会覆盖旧行，不会累积；仍需要品牌/关键词输入。
+
+## D066 官网复核进元素页：手动入口、默认回放、不写库
+
+- 决策：元素卡片提供「官网复核（文本检索 + ORB）」面板，调用
+  `POST /api/elements/{id}/official-check`（`brand`/`terms`）。品牌留空时用
+  元素与同素材标签经 `brand_domains.find_brands` 推断；品牌没有官网根域时
+  返回 400。后端固定自然查询 + 域名族过滤 + 页面 ORB，
+  `OFFICIAL_SITE_ALLOW_LIVE` 默认 false，只回放已录制查询，结果不写
+  `ElementMatch`、不自动改风险与 CSV。
+- 原因：文本通道已证明能给出同图级证据（茶姬 600/600），但需要品牌与
+  活动词输入，且自动识别/自动触发会引入额度和误报；先以人工复核入口验证
+  UX 与证据展示，再决定是否持久化。
+- 影响：手动通道不计入自动盲测口径；实时检索每查询 1 次额度，需显式打开
+  `OFFICIAL_SITE_ALLOW_LIVE=true`；下一步可把同图/部分同图结果写成
+  `ElementMatch` 并进入风险链与 CSV。
+
+## D065 品牌官网文本通道：自然查询 + 域名族过滤 + ORB 同图核验
+
+- 决策：新增 `app/tools/official_site.py`。用品牌+活动词做文本检索（Google
+  `site:` 或自然查询、百度），结果按 `brand_domains` 官网域名族过滤，抓页面
+  并用 `features` 的 ORB 阈值核验图片；文本查询、页面 HTML、图片三级缓存，
+  默认只回放、`--live` 每次 1 次 SerpAPI 额度。`fetch.fetch_text` 增加 SSRF
+  安全的 HTML 抓取（2MB 上限）。`scripts/eval_official_site.py` 为盲测入口。
+- 原因：中文品牌官网在图片索引里缺口明显（安踏 Lens 0/15、文本 site: 也 0），
+  但直接抓真值页 ORB 可达 600/600，说明「核验」不是瓶颈、「发现」才是；
+  Google `site:`+中文词会异常收窄，自然查询再按域名族过滤更稳。
+- 影响：通道需要品牌与活动词输入（OCR/Lens 常为空）；SPA 官网（小米）页面
+  抽图失效；尚未接入产品 pipeline，下一步在元素页提供「官网复核」或自动触发。
+
 ## D064 品牌官网域名族：子域/地区站算官方，Top-10 保留、官方置顶
 
 - 决策：新增 `app/tools/brand_domains.py`，用 `logo_text.SEED_BRANDS` 的别名认品牌

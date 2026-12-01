@@ -15,6 +15,7 @@ from urllib.parse import urljoin, urlsplit
 import httpx
 
 MAX_BYTES = 5 * 1024 * 1024
+MAX_TEXT_BYTES = 2 * 1024 * 1024
 MAX_REDIRECTS = 3
 DNS_TIMEOUT = 3.0
 USER_AGENT = "AdSentry/1.0 (risk screening prototype)"
@@ -128,4 +129,42 @@ def fetch_image_bytes(
         if len(data) > max_bytes:
             raise FetchError("图片超过体积上限")
         return data
+    raise FetchError("重定向次数过多")
+
+
+def fetch_text(
+    url: str, *, timeout: float = 8.0, max_bytes: int = MAX_TEXT_BYTES
+) -> tuple[str, str]:
+    """抓 HTML/文本页面，返回 ``(text, final_url)``；SSRF 规则与图片抓取一致。"""
+    current = url
+    for _ in range(MAX_REDIRECTS + 1):
+        _assert_public(current)
+        response = _http_get(current, timeout)
+        if response.status_code in {301, 302, 303, 307, 308}:
+            location = response.headers.get("location")
+            if not location:
+                raise FetchError("重定向缺少 Location")
+            current = urljoin(current, location)
+            continue
+        try:
+            response.raise_for_status()
+        except httpx.HTTPStatusError as exc:
+            raise FetchError(f"HTTP {response.status_code}：{current[:80]}") from exc
+        content_type = (
+            (response.headers.get("content-type") or "").split(";")[0].strip().lower()
+        )
+        if content_type and not (
+            content_type.startswith("text/")
+            or content_type in {"application/xhtml+xml", "application/xml"}
+        ):
+            raise FetchError(f"非文本 Content-Type：{content_type}")
+        data = response.content
+        if len(data) > max_bytes:
+            raise FetchError("页面超过体积上限")
+        encoding = response.charset_encoding or "utf-8"
+        try:
+            text = data.decode(encoding, errors="replace")
+        except LookupError:
+            text = data.decode("utf-8", errors="replace")
+        return text, current
     raise FetchError("重定向次数过多")

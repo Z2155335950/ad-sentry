@@ -11,7 +11,7 @@ from app.db import engine, init_db
 from app.main import app
 from app.models import Asset, Element, ElementMatch, Job
 from app.pipeline import elements, logo_clip
-from app.tools import qwen_vl
+from app.tools import official_site, qwen_vl
 from fastapi.testclient import TestClient
 from PIL import Image, ImageDraw
 from sqlmodel import Session, select
@@ -723,3 +723,128 @@ def test_store_matches_prioritizes_brand_official_domains():
         assert rows[0].similarity < rows[1].similarity
         payload = elements.element_payload(session, product)
         assert payload["matches"][0]["domain_kind"] == "official"
+
+
+def test_official_check_endpoint_infers_brand_and_returns_result(monkeypatch):
+    init_db()
+    captured = {}
+
+    def fake_search_official(brand, path, **kwargs):
+        captured.update({"brand": brand, "path": str(path), "kwargs": kwargs})
+        return {
+            "brand": brand,
+            "query": "霸王茶姬 原叶鲜奶茶",
+            "level": "same",
+            "best": {
+                "url": "https://oss.chagee.com.sg/hero.png",
+                "page": "https://www.chagee.com.sg/zh-sg/product/fresh-milk-tea-series",
+                "inliers": 600,
+                "good": 600,
+                "ratio": 1.0,
+            },
+            "pages": [{"images": 12}],
+        }
+
+    monkeypatch.setattr(official_site, "search_official", fake_search_official)
+    with Session(engine) as session:
+        asset = Asset(
+            sha256="9" * 64,
+            media_type="image",
+            path=str(COMPOSITE_IMAGE),
+            width=960,
+            height=640,
+        )
+        session.add(asset)
+        session.commit()
+        session.refresh(asset)
+        logo = Element(asset_id=asset.id, kind="logo", bbox="0.1,0.1,0.3,0.3", label="霸王茶姬")
+        product = Element(
+            asset_id=asset.id,
+            kind="product",
+            bbox="0.3,0.3,0.7,0.7",
+            crop_path=str(COMPOSITE_IMAGE),
+        )
+        session.add(logo)
+        session.add(product)
+        session.commit()
+        session.refresh(product)
+        with TestClient(app) as client:
+            response = client.post(
+                f"/api/elements/{product.id}/official-check",
+                json={"terms": "原叶鲜奶茶"},
+            )
+    assert response.status_code == 200
+    payload = response.json()
+    assert payload["level"] == "same"
+    assert payload["persisted"] is True
+    assert captured["brand"] == "霸王茶姬"
+    assert captured["kwargs"]["unscoped"] is True
+
+    with Session(engine) as check:
+        row = check.exec(
+            select(ElementMatch).where(
+                ElementMatch.element_id == product.id,
+                ElementMatch.provider == "official_site",
+            )
+        ).first()
+        assert row is not None
+        assert row.domain_kind == "official"
+        assert row.match_type == "full"
+        assert row.url.startswith("https://www.chagee.com.sg/")
+        refreshed = elements.element_payload(check, product)
+        assert refreshed["risk"]["level"] == "medium"
+        assert any(
+            "chagee.com.sg" in (source.get("url") or "")
+            for source in refreshed["risk"]["sources"]
+        )
+
+    def fake_none(brand, path, **kwargs):
+        return {"brand": brand, "query": "霸王茶姬 原叶鲜奶茶", "level": "none",
+                "best": None, "pages": []}
+
+    monkeypatch.setattr(official_site, "search_official", fake_none)
+    with TestClient(app) as client:
+        response = client.post(
+            f"/api/elements/{product.id}/official-check",
+            json={"terms": "原叶鲜奶茶"},
+        )
+    assert response.status_code == 200
+    assert response.json()["persisted"] is False
+    with Session(engine) as check:
+        assert check.exec(
+            select(ElementMatch).where(
+                ElementMatch.element_id == product.id,
+                ElementMatch.provider == "official_site",
+            )
+        ).first() is None
+
+
+def test_official_check_requires_brand():
+    init_db()
+    with Session(engine) as session:
+        asset = Asset(
+            sha256="8" * 64,
+            media_type="image",
+            path=str(COMPOSITE_IMAGE),
+            width=960,
+            height=640,
+        )
+        session.add(asset)
+        session.commit()
+        session.refresh(asset)
+        product = Element(
+            asset_id=asset.id,
+            kind="product",
+            bbox="0.3,0.3,0.7,0.7",
+            label="产品主体",
+            crop_path=str(COMPOSITE_IMAGE),
+        )
+        session.add(product)
+        session.commit()
+        session.refresh(product)
+        with TestClient(app) as client:
+            response = client.post(
+                f"/api/elements/{product.id}/official-check", json={}
+            )
+    assert response.status_code == 400
+    assert "品牌" in response.json()["detail"]

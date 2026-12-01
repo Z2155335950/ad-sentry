@@ -234,6 +234,19 @@ def is_official_url(url: str, brands: frozenset[str] | set[str]) -> bool:
     return host_in_family(host_of(url), official_labels(brands))
 
 
+def brands_for_hosts(hosts: list[str] | set[str]) -> frozenset[str]:
+    """从 URL/主机列表里认出已知品牌（官网根域匹配）。"""
+    found: set[str] = set()
+    for item in hosts:
+        host = host_of(item) if "://" in (item or "") else (item or "")
+        if not host:
+            continue
+        for brand in BRAND_DOMAINS:
+            if host_in_family(host, _root_labels().get(brand, ())):
+                found.add(brand)
+    return frozenset(found)
+
+
 def family_for_hosts(hosts: list[str] | set[str]) -> frozenset[str]:
     """从真值来源主机反推域名族（盲测用）。
 
@@ -241,18 +254,12 @@ def family_for_hosts(hosts: list[str] | set[str]) -> frozenset[str]:
     品牌标签（去掉 www/cdn 等通用前缀和顶级域）。
     """
     labels: set[str] = set()
+    known = brands_for_hosts(hosts)
+    for brand in known:
+        labels.update(_brand_labels(brand))
     for item in hosts:
         host = host_of(item) if "://" in (item or "") else (item or "")
-        if not host:
-            continue
-        known = [
-            brand
-            for brand in BRAND_DOMAINS
-            if host_in_family(host, _root_labels().get(brand, ()))
-        ]
-        if known:
-            for brand in known:
-                labels.update(_brand_labels(brand))
+        if not host or brands_for_hosts([host]):
             continue
         labels.update(
             label

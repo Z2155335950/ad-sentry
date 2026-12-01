@@ -1,0 +1,70 @@
+{
+  "engine": "google",
+  "query": "site:mi.com 小米 Xiaomi 17",
+  "results": [
+    {
+      "position": 1,
+      "title": "Xiaomi 17",
+      "link": "https://www.mi.com/prod/xiaomi-17",
+      "snippet": "Xiaomi 17，6.3″质感小尺寸，观感手感皆焕新；搭载第五代骁龙8 至尊版移动平台和7000mAh小米金沙江电池，性能电量双跃升；更有徕卡光学Summilux 高速镜头，纯净光影， ..."
+    },
+    {
+      "position": 2,
+      "title": "Xiaomi 17 | 小米台灣| 所有規格與功能",
+      "link": "https://www.mi.com/tw/product/xiaomi-17/",
+      "snippet": "xiaomi-17 概述 · 小尺寸全能旗艦. NT$27,999起 · 設計. 耳目一新的外型 · 6.3 吋精巧機身. 煥然一新的風格與手感 · 匠心細節. 質感昇華 · 電池. 電池續航力，超過一整天."
+    },
+    {
+      "position": 3,
+      "title": "Xiaomi 17 | 小米香港| 所有規格與功能",
+      "link": "https://www.mi.com/hk/product/xiaomi-17/",
+      "snippet": "結合Leica UltraPure 純淨光學設計與光影獵人950 感光元件，Xiaomi 17 旨在呈現夜間人像攝影的純粹本質。細膩還原夜間色彩，光影平衡恰到好處，捕捉每個永誌難忘的瞬間。"
+    },
+    {
+      "position": 4,
+      "title": "Xiaomi 17立即购买-小米商城",
+      "link": "https://www.mi.com/shop/buy?product_id=21931",
+      "snippet": "Xiaomi 17. 徕卡光学Summilux 高速镜头｜光影猎人950 影像传感器丨第五代骁龙8 至尊版移动平台7000mAh 小米金沙江电池丨100W 小米澎湃秒充｜低功耗超级阳光屏."
+    },
+    {
+      "position": 5,
+      "title": "Xiaomi 17 常見問題",
+      "link": "https://www.mi.com/tw/support/faq/details/KA-680739/",
+      "snippet": "產品資訊Q1: Xiaomi 17的發行日期是什麼時候? 答：Xiaomi 17 的上市日期是2026 年2 月28 日。 Q2: Xiaomi 17 的產品顏色有哪些？"
+    },
+    {
+      "position": 6,
+      "title": "All Specs, Features of Xiaomi 17 | Xiaomi Malaysia",
+      "link": "https://www.mi.com/my/product/xiaomi-17/",
+      "snippet": "Xiaomi 17, features Leica Summilux optical lens, Light Fusion 950 sensor and 6330mAh Battery. All-round compact flagship. Xiaomi Malaysia."
+    },
+    {
+      "position": 7,
+      "title": "Xiaomi 17 客戶評價| 小米台灣",
+      "link": "https://www.mi.com/tw/product/xiaomi-17/review/",
+      "snippet": "小米17使用心得：輕薄短小，效能極佳，拍照亮眼，使用順手，值得推薦。 Xiaomi 17 黑色12 GB + 256 GB."
+    },
+    {
+      "position": 8,
+      "title": "Xiaomi 17 Ultra | 小米香港| 所有規格與功能",
+      "link": "https://www.mi.com/hk/product/xiaomi-17-ultra/",
+      "snippet": "全新的機械光學變焦系統採用3 組鏡片實現75-100mm 焦距範圍，無需後期裁剪亦可達至出色的影像品質。此系統支援高達400mm 的光學級變焦，帶來領先業界的遠攝性能。"
+    },
+    {
+      "position": 9,
+      "title": "Xiaomi 17 FAQ",
+      "link": "https://www.mi.com/global/support/faq/details/KA-667475/",
+      "snippet": "Product Information Q1: What is the release date oftheXiaomi 17? A: The launch date of the Xiaomi 17 is February 28th, 2026. Q2: What are the product ..."
+    },
+    {
+      "position": 10,
+      "title": "Xiaomi 17 Ultra 客戶評價| 小米香港",
+      "link": "https://www.mi.com/hk/product/xiaomi-17-ultra/review/",
+      "snippet": "Xiaomi 17 Ultra 評價: Leica 2 億75mm-100mm 長焦鏡頭, 75mm-100mm 機械光學變焦, Leica 1 吋超動態鏡頭| 小米香港."
+    }
+  ],
+  "_meta": {
+    "recorded_at": "2026-12-01T16:44:14",
+    "latency_s": 1.86
+  }
+}

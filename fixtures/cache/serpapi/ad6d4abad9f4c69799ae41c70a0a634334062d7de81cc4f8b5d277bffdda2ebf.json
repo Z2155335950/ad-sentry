@@ -1,0 +1,555 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://upraising.co/pages/l-theanine-benefits",
+      "title": "L-Theanine: Calm Focus & Caffeine Balance | Upraising",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0ukOFGdnarOhRtwz3XxZXY3aUygmSxYdHRw&s",
+      "image": "https://upraising.co/cdn/shop/files/ltheanine_transp.png?v=1664218917&width=1019",
+      "source": "Upraising"
+    },
+    {
+      "url": "https://www.badische-zeitung.de/tee-ist-sanft-anregend",
+      "title": "Tee ist sanft anregend - Gesundheit & Ernährung - Badische ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJfAQC_Bl3ZBJnJpfFO6Ql64aKhyiZLwY7NA&s",
+      "image": "https://ais.badische-zeitung.de/piece/0c/8e/2c/2c/210644012.jpg",
+      "source": "Badische Zeitung"
+    },
+    {
+      "url": "https://www.istockphoto.com/photo/green-tea-leaf-on-white-background-gm801230680-129925155",
+      "title": "Green Tea Leaf On White Background Stock Photo - Download ...",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgq4tv5pSquOaMKvRWCqug9jj_cG_DLz_ziA&s",
+      "image": "https://media.istockphoto.com/id/801230680/photo/green-tea-leaf-on-white-background.jpg?s=612x612&w=0&k=20&c=fTuWAydUzFOmHbAan6NCVG6gycwUIRINxwPSGOs8nbo=",
+      "source": "iStock"
+    },
+    {
+      "url": "https://freepngimg.com/png/156474-tea-leaves-green-stem-free-photo/icon",
+      "title": "Download Free Tea Leaves Green Stem Free Photo ICON favicon ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyqnjxgm_vQ3x1ZtGNHKUyrhgSEQDNC3wMCw&s",
+      "image": "https://freepngimg.com/download/drink/156474-tea-leaves-green-stem-free-photo.png",
+      "source": "FreePNGimg"
+    },
+    {
+      "url": "https://www.vecteezy.com/vector-art/5170811-tea-leaves-green-indian-ceylon-or-chinese-green-tea-leaf-with-stems-isolated-on-white-background-realistic-3d-vector-illustration",
+      "title": "Tea leaves green. Indian Ceylon or Chinese green tea leaf ...",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQi6S2pKFbk6L4svkv5iSmyO8Rt7zz2SCxEsw&s",
+      "image": "https://static.vecteezy.com/system/resources/previews/005/170/811/non_2x/tea-leaves-green-indian-ceylon-or-chinese-green-tea-leaf-with-stems-isolated-on-white-background-realistic-3d-illustration-vector.jpg",
+      "source": "Vecteezy"
+    },
+    {
+      "url": "https://www.dreamstime.com/d-tea-leaf-range-world-map-white-background-depicting-plantations-leaves-set-against-realistic-photograph-clipart-image370139042",
+      "title": "3D Tea Leaf Range on World Map on White Background Stock ...",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSG3TpHT9YQpl-3Lk81oD6w8joC7x5FFKaXCw&s",
+      "image": "https://thumbs.dreamstime.com/b/d-tea-leaf-range-world-map-white-background-depicting-plantations-leaves-set-against-realistic-photograph-clipart-370139042.jpg",
+      "source": "Dreamstime"
+    },
+    {
+      "url": "https://www.pinterest.com/pin/827395762768270016/",
+      "title": "나뭇잎, 찻잎, 잎 일러스트 PNG, 찻잎 이미지 벡터, PSD 파일 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSC5eob9fju0n9ad07BHbxyTRDvbAcputmPYA&s",
+      "image": "https://i.pinimg.com/736x/5b/96/3a/5b963ae752e0e3d9d2975fea26d053f5.jpg",
+      "source": "Pinterest"
+    },
+    {
+      "url": "https://www.istockphoto.com/photo/green-tea-leaf-isolated-on-white-background-gm506616054-84309117",
+      "title": "Green Tea Leaf Isolated On White Background Stock Photo ...",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkc6gG37qdb2xhOJ89e20Fzm_5g19nLY-ELA&s",
+      "image": "https://media.istockphoto.com/id/506616054/photo/green-tea-leaf-isolated-on-white-background.jpg?s=170667a&w=0&k=20&c=TeynCM4_B5gxVpW4PRVPp2qFxG-B4XARU5x0YUzEkM0=",
+      "source": "iStock"
+    },
+    {
+      "url": "https://m.guchaju.com/cha/2568.html",
+      "title": "云游雷达山：古普陈秘境古茶园，品第一杯春鲜_古茶居",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaA39BvNvZZX1luPWCXOXH4gqpcMsDIPhvww&s",
+      "image": "https://www.guchaju.com/uploads/allimg/200512/092P362O-2.jpg",
+      "source": "古树茶"
+    },
+    {
+      "url": "https://www.shutterstock.com/search/immature-tea-leaves",
+      "title": "126 Immature Tea Leaves Royalty-Free Images, Stock Photos ...",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXcx5MNweF0G_WaOxMj88Qoytb7rhGSBZpHA&s",
+      "image": "https://www.shutterstock.com/image-photo/tea-buds-young-tips-white-260nw-2590068473.jpg",
+      "source": "Shutterstock"
+    },
+    {
+      "url": "https://upraising.co/en-gb/blogs/journal/caffeine-l-theanine-dream-machine",
+      "title": "Caffeine + L-Theanine = Dream Machine | Upraising",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJPNOHi1yaw8iMRsCHS0EOiHYLDNpOqioyxA&s",
+      "image": "http://upraising.co/cdn/shop/articles/L-theanine_transp_AdobeStock_87761317.png?v=1666029106",
+      "source": "Upraising"
+    },
+    {
+      "url": "https://90sheji.com/png/chayeshiwu.html",
+      "title": "茶叶实物图片大全_茶叶实物图片素材【PNG免费下载】-90设计网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZp-x0Zoha1HHBXixi0Z5ga0oliig5wMOOww&s",
+      "image": "https://image.90sheji.com/tupian/2025/08/16/240c994e48610a3eeb91cca9b6a6b9a9.webp?v=20250825&imageMogr2/thumbnail/593x/crop/!x259-0a0/auto-orient/interlace/1/sharpen/1",
+      "source": "90设计"
+    },
+    {
+      "url": "https://www.dreamstime.com/cluster-vibrant-yellow-daylilies-opens-petals-under-sunlight-buds-form-stalk-near-tree-trunk-green-leaves-surround-blooms-image409689353",
+      "title": "Cluster of Vibrant Yellow Daylilies Opens Petals Under ...",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSu4hnF4CedgAZWnc0rkWOa8WhFASqE4469Yg&s",
+      "image": "https://thumbs.dreamstime.com/b/close-up-view-cluster-vibrant-green-mint-leaves-serrated-edges-image-showcases-have-glossy-texture-442321972.jpg",
+      "source": "Dreamstime"
+    },
+    {
+      "url": "https://www.cleanpng.com/png-fresh-green-tea-tree-e3phx8/",
+      "title": "Fresh Green Plant PNG Image – Free Download | CleanPNG ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoCTEwxfswLALkFUvvq5F29QA6CZSMWEiUnA&s",
+      "image": "https://banner2.cleanpng.com/20171209/1a5/av2f67us0.webp",
+      "source": "CleanPNG"
+    },
+    {
+      "url": "https://www.magnific.com/photos/young-green-tea-leaves",
+      "title": "Young green tea leaves Photos - Download Free High-Quality ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7ldqqFf1GTL5VBQiO1eogDHZ0TfH5mZIrvw&s",
+      "image": "https://img.magnific.com/premium-photo/green-tea-leaf-isolated-white-background_269353-3334.jpg?semt=ais_hybrid&w=740&q=80",
+      "source": "Magnific"
+    },
+    {
+      "url": "https://pngtree.com/so/water-splashes/6",
+      "title": "Water Splashes PNG Transparent Images Free Download | Vector ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRR4E85bvql6dBd24yvizRk1jM6Yvx5TDf5mQ&s",
+      "image": "https://png.pngtree.com/png-vector/20220726/ourmid/pngtree-green-tea-leaves-in-water-splash-png-image_6085377.png",
+      "source": "Pngtree"
+    },
+    {
+      "url": "https://depositphotos.com/illustration/oat-plant-isolated-on-a-white-background-98981486.html",
+      "title": "Oat plant isolated on a white background. Stock Illustration ...",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAaZjdYfL1589aqmKHJWZsBC1xs7Syip36kg&s",
+      "image": "https://st5.depositphotos.com/1020804/65694/i/450/depositphotos_656944802-stock-photo-fresh-tea-leaves-isolated-white.jpg",
+      "source": "DepositPhotos"
+    },
+    {
+      "url": "https://www.vecteezy.com/photo/6925215-isolated-tobacco-leaf-and-plant-with-clipping-paths",
+      "title": "Isolated tobacco leaf and plant with clipping paths. 6925215 ...",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoghhNHhCeDsre7sGIfWuLNeWdhZ_fAdE8GA&s",
+      "image": "https://static.vecteezy.com/system/resources/previews/006/925/215/non_2x/isolated-tobacco-leaf-and-plant-with-clipping-paths-free-photo.jpg",
+      "source": "Vecteezy"
+    },
+    {
+      "url": "https://studio.tripo3d.ai/zh/3d-model-gallery/tea-leaves",
+      "title": "茶叶3D模型素材免费下载| Tripo AI",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeEFsed7-QsqF_JJNFi_vkCdfC-iZAtMr7jg&s",
+      "image": "https://tripo-public.tripo3d.ai/studio/project/09220879-0471-4e4f-866c-2b7993595c0d/green-glossy-tea-leaves-cluster-with-vibrant-veins-and-natural-texture.webp",
+      "source": "Tripo Studio - Tripo AI"
+    },
+    {
+      "url": "https://pngtree.com/so/tea-plant-green-leaf",
+      "title": "Tea Plant Green Leaf PNG Transparent Images Free Download ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRo-hy4-hH3uFB6K_Gy9mF_gcrHMSE3jfod9A&s",
+      "image": "https://png.pngtree.com/png-vector/20231226/ourmid/pngtree-green-tea-leaf-isolated-on-white-background-plant-png-image_11069910.png",
+      "source": "Pngtree"
+    },
+    {
+      "url": "https://90sheji.com/png/chayelvcha.html",
+      "title": "茶叶绿茶图片大全_茶叶绿茶图片素材【PNG免费下载】-90设计网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQW-uVAF3iFb7lJvSvbbM856Fisd9rbeLhURA&s",
+      "image": "https://image.90sheji.com/tupian/2025/08/16/4d20869d171590fec7cfdbaf7a03fe38.webp?v=20250825&imageMogr2/thumbnail/1000x/crop/!x465-0a0/auto-orient/interlace/1/sharpen/1",
+      "source": "90设计"
+    },
+    {
+      "url": "https://stock.adobe.com/search?k=stems",
+      "title": "Stems Images – Browse 7,464,139 Stock Photos, Vectors, and ...",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiox6GRZ7NaFDyeuK4gyUAGD0PIxD7v6r0wA&s",
+      "image": "https://t3.ftcdn.net/jpg/22/56/71/00/360_F_2256710072_LskQA8yXY3EEJTBtJ5vOgLdMINE3y5Fe.jpg",
+      "source": "Adobe Stock"
+    },
+    {
+      "url": "https://trueleafmarket.com/pages/how-to-start-tobacco-seeds",
+      "title": "How To Grow Tobacco from Seed | Page",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXt_3S6lzqbBucU7kevkUX68lD66fF7yaQhQ&s",
+      "image": "https://cdn.shopify.com/s/files/1/2016/2681/files/Tobacco_1_Edit.jpg?v=1633558823",
+      "source": "True Leaf Market"
+    },
+    {
+      "url": "https://www.shutterstock.com/image-photo/green-tea-leaves-isolated-on-white-625314116",
+      "title": "Green Tea Leaves Isolated On White Stock Photo 625314116 ...",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_qaccKCvsPict-TGt7jakNBYDh_JWNAq86Q&s",
+      "image": "https://www.shutterstock.com/image-photo/green-tea-leaf-on-white-260nw-1637781913.jpg",
+      "source": "Shutterstock"
+    },
+    {
+      "url": "https://www.myglo.com/en-gr/pages/redefine-your-tobacco-experience",
+      "title": "Redefine Your Tobacco Experience",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMpS01DuSkLrrUe03FtWfC_bDu8snmybrM4g&s",
+      "image": "https://gr.myglo.com/cdn/shop/files/Growing_Tile_Image_-_1_1_2x_a27e2761-5cae-4301-b7e9-9d8b09fa089f.jpg?v=1774953940&width=1200",
+      "source": "www.myglo.com"
+    },
+    {
+      "url": "https://daibieunhandan.vn/tra-thai-nguyen-huong-vi-xua-tuong-lai-moi-10386040.html",
+      "title": "Trà Thái Nguyên - Hương vị xưa, tương",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNXA6V_FXd4ito2mxVsPg_Sgyam32yxcaFUQ&s",
+      "image": "https://dbnd.1cdn.vn/2025/09/08/bg.jpg",
+      "source": "Báo Đại biểu Nhân dân"
+    },
+    {
+      "url": "https://s99.vn/asset/hnh-minh-ha-sn-phm-l-tr-file-ai-mu-s-4_011d22cdb214.html",
+      "title": "Hình minh họa sản phẩm lá trà file AI mẫu số 4",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQI13qcK7uDzgdaV4V__KQNzFc5bavUY3LN0w&s",
+      "image": "https://cdn.s99.vn/ss2/prod/product/d8f86a7b9aefa746cfe5920eeffc9e10_1698077409.jpg?at=1701815774",
+      "source": "S99.VN"
+    },
+    {
+      "url": "https://kokopelli-semences.com/en/p/rejina-tobacco",
+      "title": "Tobacco - Rejina | Association Kokopelli",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBq2Gbgyjhm4G8qFDMlMUxyQrglcUh3gSMKg&s",
+      "image": "https://kokopelli-semences.com/media/cache/shop_product_large_thumbnail_2x/f1321-1.jpg",
+      "source": "Association Kokopelli"
+    },
+    {
+      "url": "https://www.krasazprirody.sk/blog/tea-tree-oil---bojovnik-voci-bakteriam-a-mykozam-z-australie/",
+      "title": "TEA TREE OIL – bojovník voči baktériám a mykózam z Austrálie ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTY_h8yRoNxixKS-MeojR7XeB2ex5a8XfyXdw&s",
+      "image": "https://cdn.myshoptet.com/usr/www.krasazprirody.sk/user/documents/upload/čajovníkový olej_1.png",
+      "source": "Krasazprirody.sk"
+    },
+    {
+      "url": "https://www.facebook.com/groups/292388294143820/posts/29123376467284952/",
+      "title": "Near-infrared spectroscopy predicts durian leaf ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbeCdE1JtH3HJLKohkadR4foDRSNIUE-lW-Q&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=3117307325211984",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://www.tree168168.com/paper/other_page.php?id=10636",
+      "title": "購買須知-植人園藝-樹苗買賣,果苗買賣,嘉義樹苗買賣,西區樹苗買賣",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqEyzKG2lHETZI4F9Gjko8f_oAKP_sIdkQAg&s",
+      "image": "https://pic03.eapple.com.tw/tree168168/tr_img07.png",
+      "source": "植人園藝-樹苗買賣,果苗買賣,嘉義樹苗買賣,西區樹苗買賣"
+    },
+    {
+      "url": "https://stock.adobe.com/search?k=tobacco+plant",
+      "title": "Tobacco Plant Images – Browse 659,915 Stock Photos, Vectors ...",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR238WrSTrY9asa9qd_ZVA-oy7UN4cCj1zYsQ&s",
+      "image": "https://t3.ftcdn.net/jpg/04/08/68/30/360_F_408683087_2gDdZvJOZ3opdukN0Wy46fdMARQHZwPR.jpg",
+      "source": "Adobe Stock"
+    },
+    {
+      "url": "https://www.biorender.com/icon/cultivated-tobacco-nicotiana-tabacum",
+      "title": "Free Cultivated tobacco (Nicotiana tabacum) Icons, Symbols ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbs8igArYBh09U5LBfau0As1Tn1KVA-DDtnw&s",
+      "image": "https://cdn.prod.website-files.com/621e95f9ac30687a56e4297e/678060dd531b788e37b6fdcd_6182b08790cd7e0029e36c2b.png",
+      "source": "BioRender"
+    },
+    {
+      "url": "https://www.itpc-bud.hu/sites/5999947fb476df18e0391d78/content_entry59999590b476df18e0391ddf/6023e971b476df79e729e622/files/aug2019.pdf?1612966257",
+      "title": "The Tea of Indonesia",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDYxMq0qz_NrA9cnNTJbxf1tSmzv46N9MrMQ&s",
+      "image": "x-raw-image:///5f7c9d7539c12f2351ce019a269637d55b979a6c503ff8dc44640fd5d698d9c3",
+      "source": "ITPC Budapest"
+    },
+    {
+      "url": "https://dictionary.reverso.net/english-chinese/tobacco+plant",
+      "title": "TOBACCO PLANT translation in Chinese | English-Chinese ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2kj2I3PRaX6UdyvljPXd-uEQbAMRJnZAo1g&s",
+      "image": "https://img.reverso.net/dict/tobacco_plant-noun-agriculture-1cf0b1b2_1.webp",
+      "source": "Reverso Dictionary"
+    },
+    {
+      "url": "https://www.58pic.com/tupian-yuansu/puer.html",
+      "title": "普洱矢量图免费下载-png免抠元素图片-千图网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzDX8uj5mqBfXFXMvDWJDeVY66F3CRmt_7Cw&s",
+      "image": "https://preview.qiantucdn.com/auto_machine/20240330/813dc932-b8f1-422f-b0a8-7dc3f1696d0e.png!qt_w320_webp",
+      "source": "千图"
+    },
+    {
+      "url": "https://tw.123rf.com/photo_182337931_zestaw-kwitnących-gałązek-lipy-z-zielonymi-liśćmi-i-małymi-białymi-kwiatami-tilia-cordata-kwitnących.html",
+      "title": "Set Of Blooming Linden Twigs With Green Leaves And Small ...",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSl66mYGmkKvcRGU7J6t1SHiL4ApiHXd5hmpQ&s",
+      "image": "https://us.123rf.com/450wm/siwatham/siwatham1504/siwatham150400358/38919782-green-tea-leaf-isolated-on-white-background.jpg?ver=6",
+      "source": "123RF"
+    },
+    {
+      "url": "https://www.ufseeds.com/products/lancaster-seedleaf-tobacco-seed",
+      "title": "Lancaster Seedleaf, Tobacco Seed – Urban Farmer",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCaQDTeX2217KGzshPsfS-0mlLUqARRm1MUg&s",
+      "image": "http://www.ufseeds.com/cdn/shop/files/Lancaster-Seedleaf-Tobacco-Seeds.jpg?v=1785392942",
+      "source": "Urban Farmer"
+    },
+    {
+      "url": "https://www.istockphoto.com/photo/green-tea-leaf-isolated-on-white-background-gm469839602-61813076",
+      "title": "Green Tea Leaf Isolated On White Background Stock Photo ...",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyVj8UJNq1nIQ9HxRrgWBm-_4c2lzmiBsrww&s",
+      "image": "https://media.istockphoto.com/id/469839602/photo/green-tea-leaf-isolated-on-white-background.jpg?s=612x612&w=0&k=20&c=65I2zrbwi24ir2G2glBQGbeYSjN5uE8FiraTddMsg88=",
+      "source": "iStock"
+    },
+    {
+      "url": "https://www.amazon.com.tr/CAMELON-ÇAY-555/dp/B0CW3K4NDD",
+      "title": "CAMELON ÇAY 555 : Amazon.com.tr: Gıda Ürünleri",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsR32puGiMlUt1iILspKf_NnivhEmuVyR-GA&s",
+      "image": "https://m.media-amazon.com/images/I/41iN6dAQPkL.jpg",
+      "source": "Amazon"
+    },
+    {
+      "url": "https://www.researchgate.net/figure/Sample-images-of-tender-shoots_fig8_345382746",
+      "title": "Sample images of tender shoots. | Download Scientific Diagram",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdOVT1CTMOGxqzcqFS3xbcN7SMfZWasObhEQ&s",
+      "image": "https://www.researchgate.net/publication/345382746/figure/fig8/AS:976703694323715@1609875715286/Sample-images-of-tender-shoots.png",
+      "source": "ResearchGate"
+    },
+    {
+      "url": "https://www.vecteezy.com/photo/6700978-isolated-tobacco-plant-with-clipping-paths",
+      "title": "Isolated tobacco plant with clipping paths. 6700978 Stock ...",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSGKez1tHWI8PaeMC3nd9qTItcasjYZJ4KDQ&s",
+      "image": "https://static.vecteezy.com/system/resources/previews/006/700/978/large_2x/isolated-tobacco-plant-with-clipping-paths-free-photo.jpg",
+      "source": "Vecteezy"
+    },
+    {
+      "url": "https://anairuicare.com/collections/green-tea",
+      "title": "ANAIRUI Green Tea Series Skincare",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqnJMJFjgZvEZPC0H-lSSzhXGI8EdEyTUhOA&s",
+      "image": "https://anairuicare.com/cdn/shop/files/9962508ad740c2196c69dfe169737f48.jpg?v=1755164543&width=1500",
+      "source": "anairui"
+    },
+    {
+      "url": "https://cdn.cse.lk/cmt/upload_report_file/704_1779878791433.pdf",
+      "title": "Green Yields",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWmoMT9KXV8KKFb5In9B0S_4PsginxryrQ5A&s",
+      "image": "x-raw-image:///07ef11e5f7cc10b5ff74917e89d547e0ad4be023fb98c8ff5071a9773835872a",
+      "source": "cdn.cse.lk"
+    },
+    {
+      "url": "https://www.dreamstime.com/white-sophisticated-kitchen-utensils-image297800740",
+      "title": "White and Sophisticated Kitchen with Utensils Stock ...",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuEXTZ32CrNBGzUMEQGsJ-fWR5flw23VuV-g&s",
+      "image": "https://thumbs.dreamstime.com/b/fresh-green-tea-leaves-isolated-clean-white-background-vibrant-cluster-visible-veins-slight-sheen-390613846.jpg",
+      "source": "Dreamstime"
+    },
+    {
+      "url": "https://zh.wikipedia.org/zh-cn/烟叶",
+      "title": "烟叶- 维基百科，自由的百科全书",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmm3wghF-Q4pvVxA6TlbWC0FJFPsXuL5bXJg&s",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/49/Tabak_9290019.JPG?utm_source=zh.wikipedia.org&utm_campaign=index&utm_content=original",
+      "source": "维基百科- Wikipedia"
+    },
+    {
+      "url": "https://www.nicepng.com/ourpic/u2t4r5t4q8e6i1i1_tea-leaf-png-green-tea-leaf-png/",
+      "title": "Tea Leaf Png - Green Tea Leaf Png Transparent PNG ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ87thcK38ZBEBRpLlQrr2UwsQR9SZ-u6SAtw&s",
+      "image": "https://www.nicepng.com/png/detail/785-7850940_tea-leaf-png-green-tea-leaf-png.png",
+      "source": "NicePNG"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:202304_Common_tobacco.svg",
+      "title": "File:202304 Common tobacco.svg - Wikimedia Commons",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9Ky7cBurV3KIqri44DkgKv-91BJ4yMLVMdQ&s",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/202304_Common_tobacco.svg/3840px-202304_Common_tobacco.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+      "source": "Wikimedia Commons - Wikimedia.org"
+    },
+    {
+      "url": "https://mt.sohu.com/20161209/n475381970.shtml",
+      "title": "不知嫩叶谁裁出？图解茶叶开面采摘全状况-搜狐",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGrzWWfqm5UdvlRRUI40CKGf6kTlzIHjEgAQ&s",
+      "image": "https://img.mp.itc.cn/upload/20161209/612460aa0b4c4b19ac15019202235a6b_th.jpg",
+      "source": "搜狐"
+    },
+    {
+      "url": "https://mckinneyrsa.com/",
+      "title": "Nicotine and Cannabis Regulatory Partners - McKinney ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvqMCbvYCLiOmJVhXxwuv0hw3xOFglM4XulA&s",
+      "image": "https://mckinneyrsa.com/wp-content/uploads/2023/07/tobacco-both.webp",
+      "source": "mckinneyrsa.com"
+    },
+    {
+      "url": "https://heirloom-seeds.ca/seeds/tobacco-delgold/",
+      "title": "Tobacco - Delgold seeds - Heirloom Seeds Canada",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZR5VMlxik2COpMzYFK0smNr2DatvrOZE5fw&s",
+      "image": "https://heirloom-seeds.ca/wp-content/uploads/2022/09/tobacco-delgold.gif",
+      "source": "Heirloom Seeds Canada"
+    },
+    {
+      "url": "https://www.alamy.com/stock-photo/tobacco-plant-illustration.html",
+      "title": "Tobacco plant illustration hi-res stock photography and ...",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbc2rqWo9c25qSEVxpw_Q0bK0rwvY8hIaNkg&s",
+      "image": "https://c8.alamy.com/comp/2C29C9B/several-different-tobacco-plants-isolated-on-white-background-2C29C9B.jpg",
+      "source": "Alamy"
+    },
+    {
+      "url": "https://www.turbosquid.com/3d-models/green-tea-leaf-3d-model-1330545",
+      "title": "Green Tea Leaf 3D Model - TurboSquid 1330545",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxZyhx-A-5iJGrgbzWnLm2bHb8hZbmCntNIQ&s",
+      "image": "https://p.turbosquid.com/ts-thumb/gd/g50NBs/FZ2gPXZp/greentea_00002/jpg/1537848049/1920x1080/fit_q87/4e944d9fb567df7a51a72ffe6f6f59bf58e33952/greentea_00002.jpg",
+      "source": "TurboSquid"
+    },
+    {
+      "url": "https://chaichada.com/vi/item/instant-oolong-tea-drink/",
+      "title": "Trà ô long hòa tan - Chaichada",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnk0WkRVXWIyPnCppWV_znVABoZvQVj9QYeA&s",
+      "image": "https://chaichada.com/wp-content/uploads/oolong-tea.webp",
+      "source": "Chaichada"
+    },
+    {
+      "url": "https://www.etsy.com/listing/4488278545/milkweed-leaves-organic-milkweed-monarch",
+      "title": "Milkweed Leaves, Organic Milkweed, Monarch Butterfly ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEZP3XzGPSViLQCxNCNgvseT3PZZwJ-ZUsIA&s",
+      "image": "https://i.etsystatic.com/6999118/r/il/0da690/7958190477/il_1080xN.7958190477_anyy.jpg",
+      "source": "Etsy"
+    },
+    {
+      "url": "https://trueleafmarket.com/products/madole-tobacco",
+      "title": "Tobacco Seeds - Madole | Grow Mountain Valley Seed Co ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQAq54PpE3OUXp-pCaVe6gT7BxPIsOxe4jLw&s",
+      "image": "https://cdn.shopify.com/s/files/1/2016/2681/files/madole-tobacco-Comp.jpg?quality=75&width=732&v=1758315911",
+      "source": "True Leaf Market"
+    },
+    {
+      "url": "https://dictionary.reverso.net/english-definition/tobacco",
+      "title": "TOBACCO - Definition & Meaning - Reverso English Dictionary",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQK2NJYXiBRdZ5xERU2_aKqhCgtmNrIg4s1VQ&s",
+      "image": "https://img.reverso.net/dict/tobacco-noun-botany-7dc42bd3_1.webp",
+      "source": "Reverso Dictionary"
+    },
+    {
+      "url": "https://www.shutterstock.com/image-photo/set-green-tea-leaf-isolated-on-1552815131",
+      "title": "Set Green Tea Leaf Isolated On Stock Photo 1552815131 ...",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQW7RvnkfDLKh2NlUCzkHl9fDopnZbzXRlQAQ&s",
+      "image": "https://www.shutterstock.com/image-photo/green-tea-leaves-isolated-on-260nw-1906100848.jpg",
+      "source": "Shutterstock"
+    },
+    {
+      "url": "https://www.technologyreview.com/2019/01/03/137963/gene-engineers-make-super-sized-plants-that-are-40-larger/",
+      "title": "Gene engineers make super-size plants that are 40% larger ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXdUxvyJe-9B4hFAjtasZn5OztbB0m5eywKw&s",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2019/01/170124-photorespiratory-bypass32355198342o38918410921o-7.jpg",
+      "source": "MIT Technology Review"
+    },
+    {
+      "url": "https://www.helpevia.fr/images/files/Unikit Santé 10 Affiches producteurs Thé.pdf",
+      "title": "Le thé est cultivé en Indonésie depuis le 17e siècle ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYgk3Q4J2h1D5Lg4iGr9m83bg0InJKgBpXkw&s",
+      "image": "x-raw-image:///8b87ce388869c3273a8d4619f8b9214bf639874099b067de69f80d7e6df62c98",
+      "source": "HELPEVIA"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "search_type": "all",
+    "recorded_at": "2026-12-01T16:37:56",
+    "query_sha256": "ad6d4abad9f4c69799ae41c70a0a634334062d7de81cc4f8b5d277bffdda2ebf",
+    "source_path": "D:/ai game creat/ad-sentry/data/serpapi_element_crops/chagee_hero/00_product_cut.png",
+    "exact_matches": 0,
+    "visual_matches": 60,
+    "latency_s": 6.766
+  }
+}

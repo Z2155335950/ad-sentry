@@ -1,0 +1,9 @@
+{
+  "engine": "google",
+  "query": "site:anta.com 安踏 动态超级跑鞋",
+  "results": [],
+  "_meta": {
+    "recorded_at": "2026-12-01T16:45:46",
+    "latency_s": 2.0
+  }
+}
