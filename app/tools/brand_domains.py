@@ -329,3 +329,29 @@ def annotate_matches(matches: list[dict], hints: str) -> list[dict]:
         suffix = f"品牌官网域名（{name}）"
         match["note"] = f"{note}；{suffix}" if note else suffix
     return matches
+
+
+def annotate_matches_own_titles(matches: list[dict]) -> list[dict]:
+    """用单条结果自身的标题与主机域名族互证，标出品牌官网（幂等）。
+
+    Lens 的 exact 结果常常没有 ``best_guess_labels``；只用「任意标题里出现的
+    品牌」去标全量结果，会把电商/媒体页误标成该品牌官网（例如标题提到京东的
+    商品页）。这里要求同一行的主机与标题属于同一个品牌才标 official。
+    """
+    for match in matches:
+        if not isinstance(match, dict) or match.get("domain_kind") == "official":
+            continue
+        url = str(match.get("url") or "")
+        host_brands = brands_for_hosts([url])
+        if not host_brands:
+            continue
+        title_brands = find_brands(str(match.get("title") or ""))
+        overlap = host_brands & title_brands
+        if not overlap:
+            continue
+        match["domain_kind"] = "official"
+        name = "、".join(sorted(overlap))
+        note = str(match.get("note") or "")
+        suffix = f"品牌官网域名（{name}）"
+        match["note"] = f"{note}；{suffix}" if note else suffix
+    return matches

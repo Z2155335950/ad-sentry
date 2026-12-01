@@ -89,6 +89,8 @@ NEWS_DOMAINS = (
 )
 
 _STRENGTH = {"full": 3, "page": 2, "partial": 2, "similar": 1}
+WEAK_MATCH_TYPES = frozenset({"similar", "visually_similar"})
+STRONG_STOCK_TYPES = frozenset({"full", "partial"})
 
 
 def classify_domain(url: str) -> str:
@@ -172,7 +174,7 @@ def assess(normalized: dict) -> dict:
         matches, key=lambda item: 0 if item.get("domain_kind") == "official" else 1
     )
     # 归一化后是 "similar"；手工 mock 里可能写成 "visually_similar"，一并按弱命中处理
-    weak_types = {"similar", "visually_similar"}
+    weak_types = WEAK_MATCH_TYPES
     strong = [m for m in ordered if m.get("match_type") not in weak_types]
     stock = [m for m in strong if m.get("domain_kind") == "stock"]
     if stock:
@@ -181,6 +183,36 @@ def assess(normalized: dict) -> dict:
     if strong:
         return {"level": "P1", "confidence": 0.72, "matches": strong[:3]}
     return {"level": "P2", "confidence": 0.5, "matches": ordered[:3]}
+
+
+def finding_level(normalized: dict) -> str | None:
+    """整图图搜 → Finding 等级，与元素风险链（``_match_chain``）同一口径。
+
+    - 图库 full/partial → P0（高）；
+    - 非图库、非官网 strong（full/partial/page）→ P2（中风险线索，需人工确认授权）；
+    - 只有品牌官网 strong → P3（待确认：品牌自有来源是归属线索，不是侵权证据）；
+    - 只有视觉相似 → P3（待确认）；无命中 → None。
+
+    整图 Finding 没有 bbox，会应用到所有元素；不在这里收紧规则，exact 命中品牌
+    官网或公开转载就会把整张干净广告抬成高风险（2026-12-01 复核：13/15）。
+    """
+    matches = (normalized or {}).get("matches") or []
+    if not matches:
+        return None
+    strong = [
+        match
+        for match in matches
+        if str(match.get("match_type") or "").lower() not in WEAK_MATCH_TYPES
+    ]
+    if any(
+        match.get("domain_kind") == "stock"
+        and str(match.get("match_type") or "").lower() in STRONG_STOCK_TYPES
+        for match in strong
+    ):
+        return "P0"
+    if any(match.get("domain_kind") != "official" for match in strong):
+        return "P2"
+    return "P3"
 
 
 def _live_search(image_path: Path) -> dict:

@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
-"""干净广告误报测试：整图 SerpAPI -> websearch.assess -> 产品风险映射。
+"""干净广告误报测试：整图 SerpAPI -> websearch.finding_level -> 产品风险映射。
 
 对 fixtures/eval_blind/clean_real_ads/sources.json 的每张图取整图 Google Lens
-结果，按产品规则把 P0/P1 映射为高、P2（only visually similar）映射为待确认、
-无命中为低，统计干净广告被抬成高/中的比例。只覆盖整图 Finding 路径，不做元素级
-检索。
+结果（可选叠加 exact），按与元素风险链同一口径的 Finding 定级映射产品风险：
+图库 full/partial → 高，公开网络同图 → 中，仅品牌官网/弱视觉 → 待确认，
+无命中 → 低。只覆盖整图 Finding 路径，不做元素级检索。
 
-默认只回放缓存；--live 才为缺失图片上传搜索（每张 1 次额度）。报告写
-data/clean_real_ads/<prefix>.md/json。
+默认只回放缓存；--live 才为缺失图片上传搜索（每张 1 次额度，--exact 再加 1 次）。
+报告写 data/clean_real_ads/<prefix>.md/json。
 """
 
 from __future__ import annotations
@@ -65,24 +65,34 @@ def _credits_left() -> int | None:
         return None
 
 
-def _risk_for(level: str | None) -> str:
-    """整图 assess -> 元素风险：weak-visual P2 是 P3 Finding，元素链落待确认。"""
-    if level == "P2":
+def _risk_for(finding: str | None) -> str:
+    """Finding 等级 -> 产品风险：P3（弱视觉/仅官网）映射「待确认」。"""
+    if not finding:
+        return "low"
+    if finding == "P3":
         return "review"
-    return _finding_level(level) if level else "low"
+    return _finding_level(finding)
 
 
-def _search(path: Path, *, live: bool) -> dict:
+def _search(path: Path, *, live: bool, exact: bool = False) -> dict:
     try:
-        return serpapi.search_cached(path, allow_live=live)
+        data = serpapi.search_cached(path, allow_live=live)
     except Exception:  # noqa: BLE001 - live 网络抖动重试一次
         if not live:
             raise
         time.sleep(2)
-        return serpapi.search_cached(path, allow_live=True)
+        data = serpapi.search_cached(path, allow_live=True)
+    if exact:
+        try:
+            exact_data = serpapi.search_exact_cached(path, allow_live=live)
+        except Exception:  # noqa: BLE001 - exact 未录制/失败时保留 visual
+            exact_data = None
+        if exact_data:
+            data = serpapi.merge_exact(data, exact_data)
+    return data
 
 
-def run(source: Path, *, live: bool, limit: int, sleep: float) -> dict:
+def run(source: Path, *, live: bool, limit: int, sleep: float, exact: bool = False) -> dict:
     items = _items(source)
     if limit:
         items = items[:limit]
@@ -100,16 +110,18 @@ def run(source: Path, *, live: bool, limit: int, sleep: float) -> dict:
             "cached": cached,
         }
         try:
-            data = _search(path, live=live)
+            data = _search(path, live=live, exact=exact)
             assessed = websearch.assess(data)
             level = assessed.get("level")
+            finding = websearch.finding_level(data)
             matches = data.get("matches") or []
             best = (assessed.get("matches") or [{}])[0]
             meta = data.get("_meta") or {}
             row.update(
                 {
                     "level": level or "none",
-                    "risk": _risk_for(level),
+                    "finding": finding or "none",
+                    "risk": _risk_for(finding),
                     "match_count": len(matches),
                     "types": _type_counts(matches),
                     "domains": _domain_counts(matches),
@@ -132,6 +144,7 @@ def run(source: Path, *, live: bool, limit: int, sleep: float) -> dict:
             row.update(
                 {
                     "level": "error",
+                    "finding": "error",
                     "risk": "error",
                     "match_count": 0,
                     "types": {},
@@ -198,17 +211,19 @@ def _markdown(report: dict) -> str:
         f"- 额度：{s['credits_before']} -> {s['credits_after']}",
         f"- 耗时 p50 / p90：{s['latency_p50']}s / {s['latency_p90']}s",
         "",
-        "> 整图 weak-visual P2 先降为 P3 Finding，元素风险链映射「待确认」；"
+        "> Finding 定级与元素风险链同一口径：图库 full/partial → P0（高），"
+        "公开网络同图 → P2（中，需确认授权），仅品牌官网或弱视觉相似 → P3（待确认）；"
         "无 bbox 的 Finding 会应用到所有元素。不是元素级检索，也不是侵权结论。",
         "",
-        "| # | 图片 | 品牌 | 来源 | assess | 产品风险 | 命中 | 最佳来源 |",
-        "| --- | --- | --- | --- | --- | --- | --- | --- |",
+        "| # | 图片 | 品牌 | 来源 | assess | finding | 产品风险 | 命中 | 最佳来源 |",
+        "| --- | --- | --- | --- | --- | --- | --- | --- | --- |",
     ]
     for index, row in enumerate(report["rows"], 1):
         best = f"{row['best_domain'] or '—'} / {row['best_type'] or '—'}"
         lines.append(
             f"| {index} | {row['name']} | {row['brand']} | {row['origin'][:4]} | "
-            f"{row['level']} | {row['risk']} | {row['match_count']} | {best} |"
+            f"{row['level']} | {row.get('finding', '—')} | {row['risk']} | "
+            f"{row['match_count']} | {best} |"
         )
     lines.append("")
     return "\n".join(lines)
@@ -224,10 +239,21 @@ def main(argv: list[str] | None = None) -> int:
     )
     parser.add_argument("--limit", type=int, default=0)
     parser.add_argument("--sleep", type=float, default=1.0)
+    parser.add_argument(
+        "--exact",
+        action="store_true",
+        help="叠加精确匹配：优先回放 .exact.json；--live 时每张多消耗 1 次额度",
+    )
     parser.add_argument("--report-prefix", default="live_report")
     args = parser.parse_args(argv)
 
-    report = run(args.sources, live=args.live, limit=args.limit, sleep=args.sleep)
+    report = run(
+        args.sources,
+        live=args.live,
+        limit=args.limit,
+        sleep=args.sleep,
+        exact=args.exact,
+    )
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     json_path = OUT_DIR / f"{args.report_prefix}.json"
     md_path = OUT_DIR / f"{args.report_prefix}.md"

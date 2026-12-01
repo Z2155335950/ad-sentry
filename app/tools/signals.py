@@ -18,15 +18,30 @@ def websearch_signals(result: base.ToolResult, *, frame: dict) -> list[dict]:
     if not result.usable or result.status == "empty":
         return []
     assessed = websearch.assess(result.data)
-    level = assessed["level"]
-    if not level:
+    if not assessed["level"]:
         return []
-    # 整图只有 visually similar 时只算「待确认」线索：Finding 落 P3，
-    # 元素风险链再映射为 review；不要用 P2 直接抬成中风险。
-    finding_level = "P3" if level == "P2" else level
+    # 与元素风险链同一口径：图库 full/partial 才 P0；公开网络同图 P2（中风险
+    # 线索，需人工确认授权）；只有品牌官网 strong 或弱视觉相似落 P3（待确认）。
+    finding_level = websearch.finding_level(result.data) or "P3"
 
     matches = assessed["matches"]
     best = matches[0]
+    official_strong = any(
+        match.get("domain_kind") == "official"
+        and str(match.get("match_type") or "").lower()
+        not in websearch.WEAK_MATCH_TYPES
+        for match in (result.data.get("matches") or [])
+    )
+    public_strong = next(
+        (
+            match
+            for match in (result.data.get("matches") or [])
+            if str(match.get("match_type") or "").lower()
+            not in websearch.WEAK_MATCH_TYPES
+            and match.get("domain_kind") != "official"
+        ),
+        best,
+    )
     domain_labels = {
         "stock": "图库站点",
         "official": "品牌官网",
@@ -55,13 +70,18 @@ def websearch_signals(result: base.ToolResult, *, frame: dict) -> list[dict]:
     ]
     evidence.append(_frame_evidence(frame))
 
-    if level == "P0":
+    if finding_level == "P0":
         suggestion = (
             f"检测到疑似版权图像：检索到图库站点页面「{best.get('title') or best['url']}」，"
             "建议上线前核实素材授权来源。"
         )
-    elif level == "P1":
-        suggestion = "检测到疑似版权图像：检索到匹配页面，来源性质未知，建议核实授权后再投放。"
+    elif finding_level == "P2":
+        suggestion = (
+            f"检索到公开网络同图线索「{public_strong.get('title') or public_strong['url']}」，"
+            "来源与授权范围需人工确认后再投放。"
+        )
+    elif official_strong:
+        suggestion = "检索到品牌官网来源，确认是否为本品牌授权素材。"
     else:
         suggestion = "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。"
 

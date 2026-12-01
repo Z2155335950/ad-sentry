@@ -141,14 +141,29 @@ def normalize_response(payload: dict, *, search_type: str = "all") -> dict:
             break
     from app.tools import brand_domains
 
-    # Lens 的 guess 标签里常带品牌名（华为、霸王茶姬…），把品牌官网子域/地区站
-    # 标成 official，供排序与展示；命中不到品牌时不动结果。
-    brand_domains.annotate_matches(matches, " ".join(labels))
-    return {
+    result = {
         "provider": "serpapi_google_lens",
         "matches": matches,
         "best_guess_labels": labels[:5],
     }
+    brand_domains.annotate_matches(matches, " ".join(labels))
+    brand_domains.annotate_matches_own_titles(matches)
+    return result
+
+
+def annotate_official(data: dict) -> dict:
+    """回放缓存时补做品牌官网标注（旧缓存记录的是录制时的域名分类）。
+
+    exact 结果常常没有 guess 标签；用「结果自身标题 + 主机域名族互证」补标，
+    让回放与实时请求得到同一套 domain_kind。
+    """
+    from app.tools import brand_domains
+
+    matches = [match for match in (data.get("matches") or []) if isinstance(match, dict)]
+    labels = data.get("best_guess_labels") or []
+    brand_domains.annotate_matches(matches, " ".join(str(label) for label in labels))
+    brand_domains.annotate_matches_own_titles(matches)
+    return data
 
 
 def upload_image(data: bytes) -> str:
@@ -227,7 +242,7 @@ def load_cached(image_path: str | Path) -> dict | None:
         return None
     if not isinstance(payload, dict) or not isinstance(payload.get("matches"), list):
         return None
-    return payload
+    return annotate_official(payload)
 
 
 def save_cached(image_path: str | Path, data: dict) -> Path:
@@ -250,7 +265,7 @@ def load_cached_exact(image_path: str | Path) -> dict | None:
         return None
     if not isinstance(payload, dict) or not isinstance(payload.get("matches"), list):
         return None
-    return payload
+    return annotate_official(payload)
 
 
 def save_cached_exact(image_path: str | Path, data: dict) -> Path:

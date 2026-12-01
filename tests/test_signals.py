@@ -49,3 +49,39 @@ def test_stock_full_image_search_stays_p0():
     )
     assert len(out) == 1
     assert out[0]["level"] == "P0"
+
+
+def test_non_stock_full_image_search_is_medium_not_high():
+    out = signals.websearch_signals(
+        _result(
+            [
+                {
+                    "url": "https://www.oppo.com/cn/smartphones/series-find-x/",
+                    "title": "OPPO Find X9",
+                    "match_type": "full",
+                    "domain_kind": "unknown",
+                }
+            ]
+        ),
+        frame={"index": 0, "timestamp": 0.0, "scene_index": 0},
+    )
+    assert len(out) == 1
+    assert out[0]["level"] == "P2"
+
+
+def test_official_only_full_image_search_is_review():
+    out = signals.websearch_signals(
+        _result(
+            [
+                {
+                    "url": "https://consumer.huawei.com/cn/press/events/2026/demo",
+                    "title": "HUAWEI press event",
+                    "match_type": "full",
+                    "domain_kind": "official",
+                }
+            ]
+        ),
+        frame={"index": 0, "timestamp": 0.0, "scene_index": 0},
+    )
+    assert len(out) == 1
+    assert out[0]["level"] == "P3"

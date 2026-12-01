@@ -28,6 +28,27 @@ def test_normalize_marks_brand_official_domain_from_guess_labels():
     assert "品牌官网域名" in official["note"]
 
 
+def test_normalize_marks_official_from_result_titles_when_labels_missing():
+    payload = {
+        "exact_matches": [
+            {
+                "link": "https://consumer.huawei.com/cn/press/events/2026/demo",
+                "title": "HUAWEI Mate 90 series press event",
+            },
+            {
+                "link": "https://www.notebookcheck.net/Xiaomi-17.html",
+                "title": "Xiaomi 17 review",
+            },
+        ],
+    }
+    normalized = serpapi.normalize_response(payload, search_type="exact_matches")
+    kinds = {match["url"]: match["domain_kind"] for match in normalized["matches"]}
+    assert (
+        kinds["https://consumer.huawei.com/cn/press/events/2026/demo"] == "official"
+    )
+    assert kinds["https://www.notebookcheck.net/Xiaomi-17.html"] == "unknown"
+
+
 def test_normalize_serpapi_response_maps_matches_and_dedupes():
     payload = {
         "exact_matches": [

@@ -111,3 +111,48 @@ def test_assess_prefers_official_domain_in_evidence():
     assessed = websearch.assess({"matches": matches})
     assert assessed["level"] == "P2"
     assert assessed["matches"][0]["domain_kind"] == "official"
+
+
+def _normalized(url: str, match_type: str, domain_kind: str) -> dict:
+    return {
+        "matches": [
+            {
+                "url": url,
+                "title": None,
+                "match_type": match_type,
+                "domain_kind": domain_kind,
+            }
+        ]
+    }
+
+
+def test_finding_level_matches_element_risk_chain():
+    assert (
+        websearch.finding_level(
+            _normalized("https://www.shutterstock.com/x", "full", "stock")
+        )
+        == "P0"
+    )
+    assert (
+        websearch.finding_level(
+            _normalized("https://www.gettyimages.com/x", "page", "stock")
+        )
+        == "P2"
+    )
+    assert (
+        websearch.finding_level(
+            _normalized("https://consumer.huawei.com/x", "full", "official")
+        )
+        == "P3"
+    )
+    assert (
+        websearch.finding_level(_normalized("https://news.example.org/x", "full", "news"))
+        == "P2"
+    )
+    assert (
+        websearch.finding_level(
+            _normalized("https://social.example.org/x", "similar", "social")
+        )
+        == "P3"
+    )
+    assert websearch.finding_level({"matches": []}) is None
