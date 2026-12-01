@@ -1,0 +1,116 @@
+{
+  "provider": "qwen_vl",
+  "model": "qwen3-vl-plus",
+  "elements": [
+    {
+      "kind": "logo",
+      "label": "黄色圆形中字图形标",
+      "bbox": [
+        0.372,
+        0.43,
+        0.625,
+        0.571
+      ]
+    },
+    {
+      "kind": "text",
+      "label": "照旧就中意这杯",
+      "bbox": [
+        0.342,
+        0.638,
+        0.625,
+        0.669
+      ]
+    },
+    {
+      "kind": "product",
+      "label": "玻璃杯装深色饮品",
+      "bbox": [
+        0.485,
+        0.541,
+        0.682,
+        0.732
+      ]
+    },
+    {
+      "kind": "product",
+      "label": "金属保温壶（带提手）",
+      "bbox": [
+        0.0,
+        0.42,
+        0.296,
+        0.782
+      ]
+    },
+    {
+      "kind": "product",
+      "label": "带盖金属罐（左前）",
+      "bbox": [
+        0.0,
+        0.258,
+        0.359,
+        0.52
+      ]
+    },
+    {
+      "kind": "product",
+      "label": "高身金属保温壶（中）",
+      "bbox": [
+        0.412,
+        0.0,
+        0.775,
+        0.462
+      ]
+    },
+    {
+      "kind": "product",
+      "label": "高身金属保温壶（右）",
+      "bbox": [
+        0.765,
+        0.0,
+        1.0,
+        0.342
+      ]
+    },
+    {
+      "kind": "product",
+      "label": "金属茶壶（右后，手握）",
+      "bbox": [
+        0.699,
+        0.375,
+        1.0,
+        0.628
+      ]
+    },
+    {
+      "kind": "person",
+      "label": "手部（正在操作茶壶）",
+      "bbox": [
+        0.836,
+        0.308,
+        1.0,
+        0.512
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "小包装袋（桌面）",
+      "bbox": [
+        0.652,
+        0.658,
+        0.812,
+        0.738
+      ]
+    }
+  ],
+  "raw": "[\n  {\n    \"type\": \"logo\",\n    \"label\": \"黄色圆形中字图形标\",\n    \"bbox\": [372, 430, 625, 571]\n  },\n  {\n    \"type\": \"text\",\n    \"label\": \"照旧就中意这杯\",\n    \"bbox\": [342, 638, 625, 669]\n  },\n  {\n    \"type\": \"product\",\n    \"label\": \"玻璃杯装深色饮品\",\n    \"bbox\": [485, 541, 682, 732]\n  },\n  {\n    \"type\": \"product\",\n    \"label\": \"金属保温壶（带提手）\",\n    \"bbox\": [0, 420, 296, 782]\n  },\n  {\n    \"type\": \"product\",\n    \"label\": \"带盖金属罐（左前）\",\n    \"bbox\": [0, 258, 359, 520]\n  },\n  {\n    \"type\": \"product\",\n    \"label\": \"高身金属保温壶（中）\",\n    \"bbox\": [412, 0, 775, 462]\n  },\n  {\n    \"type\": \"product\",\n    \"label\": \"高身金属保温壶（右）\",\n    \"bbox\": [765, 0, 1000, 342]\n  },\n  {\n    \"type\": \"product\",\n    \"label\": \"金属茶壶（右后，手握）\",\n    \"bbox\": [699, 375, 1000, 628]\n  },\n  {\n    \"type\": \"person\",\n    \"label\": \"手部（正在操作茶壶）\",\n    \"bbox\": [836, 308, 1000, 512]\n  },\n  {\n    \"type\": \"other\",\n    \"label\": \"小包装袋（桌面）\",\n    \"bbox\": [652, 658, 812, 738]\n  }\n]",
+  "_meta": {
+    "recorded_at": "2026-12-01T08:33:29",
+    "query_sha256": "68784e7868f85a6716885787003b8dd55041c2776fd8eb5f957f8c140d2d94bd",
+    "source_path": "fixtures/eval_blind/digitaling_public_ads/images/digitaling_08.png",
+    "width": 576,
+    "height": 1024,
+    "element_count": 10,
+    "latency_s": 10.284
+  }
+}

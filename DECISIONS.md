@@ -2,6 +2,30 @@
 
 按时间倒序，「决策 / 原因 / 影响」。与 PROMPT.md 冲突时以 PROMPT 为准。
 
+## D060 千问 VL 元素提案：只出框、只补空、录制回放
+
+- 决策：新增 `app/tools/qwen_vl.py` 与 `scripts/record_qwen_vl_sample.py`，
+  `ELEMENT_VLM_MODE=supplement|primary`（默认 off）时让 DashScope 的千问 VL 看图输出
+  `{type,label,bbox}`。supplement 只收与现有元素（背景除外）IoU <0.3 且不被同类框包含的
+  新框；primary 全收后交给 `_dedupe`。默认只采纳 person/product/logo
+  （`ELEMENT_VLM_KINDS`），文字/水印留给 OCR；VLM 新增框默认只给面积最大的 2 个做
+  GrabCut 贴边（`ELEMENT_VLM_REFINE_MAX=2`）；CLIP 类型纠正跳过 `auto:vlm` 候选。默认
+  `ELEMENT_VLM_CACHE_ONLY=true` 只回放 `fixtures/cache/qwen_vl/<sha256>.json`，未录制
+  返回不可用、不联网、不耗 token；录制必须显式 `--live`。提示词按千问 VL 原生习惯要求
+  0–1000 归一化坐标，解析器 ≤1000 按网格、>1000 按像素、≤1.5 按 0–1；缓存保留原始
+  响应，解析规则升级后可重算。
+- 原因：17 条代理集 50 个非背景漏检里 38 个没有框，恰好是语义模型强、几何启发式弱的区域；
+  纯图形 logo 靠 OCR 词表只能到 43%。但 VLM 只给粗框、不出 mask，且结果不完全稳定，
+  直接替代拆分会把「可复现」和 15s/图 的约束打穿，因此定位为可选补充信号。逐条分析还显示
+  VLM 的文字/水印/其他类 0 命中、装饰 1 命中但 6 个误报，所以默认只收人物/产品/logo。
+- 影响：17 条代理集全部录制后回放（`qwen3-vl-plus` 专属端点）：前景召回 54.4%→**64.1%**、
+  精确 47.1%→46.8%、非文字召回 39.7%→**56.9%**；product 4→7、person 9→10、logo 10→16，
+  text 33 不变、watermark 0/4 仍缺、decoration 预测从 7 降到 3。回放 p50 7.4s / p90 11.5s；
+  真实调用单图 4.5–11.6s，17 条录制累计约 2.7 分钟。默认 `CACHE_ONLY=true` 时未录制图片
+  不联网、降级为启发式。元素拆分自评 5.5→**6.3**，总分 61.9→**64.3**。上传原图到阿里云
+  需在文档明示；专属工作空间没有 `qwen-vl-max`，实际使用 `qwen3-vl-plus`（以 `/models`
+  返回为准），也可换 `qwen3-vl-flash` 等更快型号。
+
 ## D059 SerpAPI Google Lens 采用「录制一次、默认回放」，额度只花在录制
 
 - 决策：新增 `app/tools/serpapi.py` 与 `scripts/record_serpapi_sample.py`；

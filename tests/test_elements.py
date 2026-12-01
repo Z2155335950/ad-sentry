@@ -11,6 +11,7 @@ from app.db import engine
 from app.main import app
 from app.models import Asset, Element, Job
 from app.pipeline import elements, logo_clip
+from app.tools import qwen_vl
 from fastapi.testclient import TestClient
 from PIL import Image, ImageDraw
 from sqlmodel import Session, select
@@ -549,3 +550,119 @@ def test_clip_kind_candidates_relabel_auto_components(monkeypatch):
     unchanged = elements._clip_kind_candidates(image, [fresh])
     assert unchanged[0].kind == "product"
 
+
+def test_vlm_supplement_skips_overlap_and_keeps_new(monkeypatch):
+    monkeypatch.setattr(settings, "element_vlm_mode", "supplement")
+    monkeypatch.setattr(
+        qwen_vl,
+        "detect_elements",
+        lambda _path: [
+            {"kind": "person", "label": "模特", "bbox": [0.40, 0.10, 0.60, 0.90]},
+            {"kind": "logo", "label": "NEWMARK", "bbox": [0.02, 0.02, 0.15, 0.12]},
+        ],
+    )
+    image = Image.new("RGB", (400, 300), (240, 240, 240))
+    existing = elements.ElementCandidate(
+        kind="person",
+        bbox=(0.40, 0.10, 0.60, 0.90),
+        label="人物",
+        confidence=0.65,
+        source="auto:body-component",
+    )
+    found = elements._vlm_element_candidates("frame.png", image, [existing])
+    assert len(found) == 1
+    assert found[0].kind == "logo"
+    assert found[0].label == "NEWMARK"
+    assert found[0].source == "auto:vlm"
+    # logo 保持矩形，不跑 GrabCut
+    assert found[0].outline is None and found[0].cutout is None
+
+
+def test_vlm_supplement_keeps_cross_kind_nested_boxes(monkeypatch):
+    monkeypatch.setattr(settings, "element_vlm_mode", "supplement")
+    monkeypatch.setattr(
+        qwen_vl,
+        "detect_elements",
+        lambda _path: [
+            {"kind": "logo", "label": "勾", "bbox": [0.35, 0.35, 0.45, 0.42]},
+            {"kind": "product", "label": "鞋", "bbox": [0.30, 0.30, 0.50, 0.50]},
+        ],
+    )
+    image = Image.new("RGB", (400, 300), (240, 240, 240))
+    existing = elements.ElementCandidate(
+        kind="product",
+        bbox=(0.2, 0.1, 0.8, 0.9),
+        label="产品主体",
+        confidence=0.6,
+        source="auto:cutout",
+    )
+    found = elements._vlm_element_candidates("frame.png", image, [existing])
+    # logo 在产品框内但类型不同 → 保留；同类嵌套的产品框 → 视为重复
+    assert [item.kind for item in found] == ["logo"]
+
+
+def test_vlm_filters_disallowed_kinds(monkeypatch):
+    monkeypatch.setattr(settings, "element_vlm_mode", "supplement")
+    monkeypatch.setattr(
+        qwen_vl,
+        "detect_elements",
+        lambda _path: [
+            {"kind": "text", "label": "文字", "bbox": [0.10, 0.10, 0.40, 0.20]},
+            {"kind": "watermark", "label": "水印", "bbox": [0.50, 0.50, 0.90, 0.60]},
+            {"kind": "logo", "label": "LOGO", "bbox": [0.60, 0.10, 0.80, 0.20]},
+        ],
+    )
+    image = Image.new("RGB", (300, 200), (240, 240, 240))
+    found = elements._vlm_element_candidates("frame.png", image, [])
+    assert [item.kind for item in found] == ["logo"]
+
+
+def test_vlm_refine_budget_limits_grabcut(monkeypatch):
+    monkeypatch.setattr(settings, "element_vlm_mode", "supplement")
+    monkeypatch.setattr(settings, "element_vlm_refine_max", 1)
+    monkeypatch.setattr(
+        qwen_vl,
+        "detect_elements",
+        lambda _path: [
+            {"kind": "product", "label": "小", "bbox": [0.05, 0.05, 0.15, 0.15]},
+            {"kind": "product", "label": "大", "bbox": [0.30, 0.30, 0.80, 0.80]},
+        ],
+    )
+    calls = []
+
+    def fake_refine(_image, bbox):
+        calls.append(bbox)
+        return [(0.0, 0.0)], Image.new("RGBA", (2, 2))
+
+    monkeypatch.setattr(elements, "_refine_mask", fake_refine)
+    image = Image.new("RGB", (200, 200), (240, 240, 240))
+    found = elements._vlm_element_candidates("frame.png", image, [])
+    assert len(calls) == 1
+    assert calls[0] == found[1].bbox
+    assert found[1].outline is not None and found[0].outline is None
+
+
+def test_vlm_off_does_not_call_provider(monkeypatch):
+    monkeypatch.setattr(settings, "element_vlm_mode", "off")
+
+    def boom(_path):
+        raise AssertionError("mode=off 不应调用千问 VL")
+
+    monkeypatch.setattr(qwen_vl, "detect_elements", boom)
+    image = Image.new("RGB", (200, 160), (240, 240, 240))
+    assert elements._vlm_element_candidates("frame.png", image, []) == []
+
+
+def test_split_frame_includes_vlm_supplement(monkeypatch, tmp_path):
+    path = _composite(tmp_path)
+    monkeypatch.setattr(settings, "element_vlm_mode", "supplement")
+    monkeypatch.setattr(
+        qwen_vl,
+        "detect_elements",
+        lambda _path: [
+            {"kind": "logo", "label": "NEWMARK", "bbox": [0.02, 0.02, 0.16, 0.12]}
+        ],
+    )
+    candidates = elements.split_frame(path, frame_meta={"index": 0, "timestamp": 0.0})
+    vlm = [candidate for candidate in candidates if candidate.source == "auto:vlm"]
+    assert vlm and vlm[0].kind == "logo"

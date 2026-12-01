@@ -1,0 +1,96 @@
+{
+  "provider": "qwen_vl",
+  "model": "qwen3-vl-plus",
+  "elements": [
+    {
+      "kind": "product",
+      "label": "橙棕拼色户外冲锋衣裤套装",
+      "bbox": [
+        0.571,
+        0.174,
+        0.869,
+        0.882
+      ]
+    },
+    {
+      "kind": "product",
+      "label": "黑色单反相机",
+      "bbox": [
+        0.683,
+        0.505,
+        0.802,
+        0.592
+      ]
+    },
+    {
+      "kind": "product",
+      "label": "黑色登山背包",
+      "bbox": [
+        0.567,
+        0.232,
+        0.722,
+        0.505
+      ]
+    },
+    {
+      "kind": "logo",
+      "label": "logo / 标识",
+      "bbox": [
+        0.046,
+        0.034,
+        0.162,
+        0.112
+      ]
+    },
+    {
+      "kind": "text",
+      "label": "逐雪而生 WHERE THE SNOW LEADS",
+      "bbox": [
+        0.046,
+        0.425,
+        0.477,
+        0.571
+      ]
+    },
+    {
+      "kind": "text",
+      "label": "LINKS 摄影师",
+      "bbox": [
+        0.45,
+        0.275,
+        0.532,
+        0.315
+      ]
+    },
+    {
+      "kind": "watermark",
+      "label": "水印",
+      "bbox": [
+        0.699,
+        0.965,
+        0.992,
+        0.992
+      ]
+    },
+    {
+      "kind": "decoration",
+      "label": "装饰元素",
+      "bbox": [
+        0.112,
+        0.515,
+        0.508,
+        0.545
+      ]
+    }
+  ],
+  "raw": "[\n  {\n    \"type\": \"product\",\n    \"label\": \"橙棕拼色户外冲锋衣裤套装\",\n    \"bbox\": [571, 174, 869, 882]\n  },\n  {\n    \"type\": \"product\",\n    \"label\": \"黑色单反相机\",\n    \"bbox\": [683, 505, 802, 592]\n  },\n  {\n    \"type\": \"product\",\n    \"label\": \"黑色登山背包\",\n    \"bbox\": [567, 232, 722, 505]\n  },\n  {\n    \"type\": \"person\",\n    \"label\": \"戴眼镜男性摄影师\",\n    \"bbox\": [571, 120, 869, 927]\n  },\n  {\n    \"type\": \"logo\",\n    \"label\": \"迪桑特 DESCENTE 品牌标识\",\n    \"bbox\": [46, 34, 162, 112]\n  },\n  {\n    \"type\": \"text\",\n    \"label\": \"逐雪而生 WHERE THE SNOW LEADS\",\n    \"bbox\": [46, 425, 477, 571]\n  },\n  {\n    \"type\": \"text\",\n    \"label\": \"LINKS 摄影师\",\n    \"bbox\": [450, 275, 532, 315]\n  },\n  {\n    \"type\": \"watermark\",\n    \"label\": \"@迪桑特DESCENTE 社交媒体水印\",\n    \"bbox\": [699, 965, 992, 992]\n  },\n  {\n    \"type\": \"decoration\",\n    \"label\": \"白色泼墨笔触装饰线\",\n    \"bbox\": [112, 515, 508, 545]\n  }\n]",
+  "_meta": {
+    "recorded_at": "2026-12-01T08:33:18",
+    "query_sha256": "07393ed53a713316075575872a6a462bf39d5b3bfa951998bf5fc6fa9b1b6d83",
+    "source_path": "fixtures/eval_blind/digitaling_public_ads/images/digitaling_04.jpg",
+    "width": 768,
+    "height": 1024,
+    "element_count": 8,
+    "latency_s": 10.572
+  }
+}

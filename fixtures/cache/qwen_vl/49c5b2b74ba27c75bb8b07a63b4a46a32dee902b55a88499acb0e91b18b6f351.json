@@ -1,0 +1,116 @@
+{
+  "provider": "qwen_vl",
+  "model": "qwen3-vl-plus",
+  "elements": [
+    {
+      "kind": "product",
+      "label": "MINISO YOYO plush toy",
+      "bbox": [
+        0.068,
+        0.553,
+        0.17,
+        0.749
+      ]
+    },
+    {
+      "kind": "product",
+      "label": "PARIS FASHION WEEK shopping bag",
+      "bbox": [
+        0.072,
+        0.757,
+        0.159,
+        0.957
+      ]
+    },
+    {
+      "kind": "product",
+      "label": "PARIS FASHION WEEK shopping bag",
+      "bbox": [
+        0.16,
+        0.682,
+        0.241,
+        0.882
+      ]
+    },
+    {
+      "kind": "logo",
+      "label": "logo / 标识",
+      "bbox": [
+        0.268,
+        0.437,
+        0.32,
+        0.464
+      ]
+    },
+    {
+      "kind": "logo",
+      "label": "logo / 标识",
+      "bbox": [
+        0.522,
+        0.424,
+        0.565,
+        0.457
+      ]
+    },
+    {
+      "kind": "logo",
+      "label": "logo / 标识",
+      "bbox": [
+        0.32,
+        0.434,
+        0.356,
+        0.461
+      ]
+    },
+    {
+      "kind": "text",
+      "label": "PARIS FASHION WEEK",
+      "bbox": [
+        0.265,
+        0.482,
+        0.392,
+        0.512
+      ]
+    },
+    {
+      "kind": "text",
+      "label": "CIRCU EN CHINE REVELE AU MONDE",
+      "bbox": [
+        0.265,
+        0.522,
+        0.448,
+        0.622
+      ]
+    },
+    {
+      "kind": "text",
+      "label": "国设计·举个例子",
+      "bbox": [
+        0.282,
+        0.628,
+        0.412,
+        0.664
+      ]
+    },
+    {
+      "kind": "watermark",
+      "label": "© Rights Reserved",
+      "bbox": [
+        0.278,
+        0.699,
+        0.328,
+        0.714
+      ]
+    }
+  ],
+  "raw": "[\n  {\n    \"type\": \"product\",\n    \"label\": \"MINISO YOYO plush toy\",\n    \"bbox\": [68, 553, 170, 749]\n  },\n  {\n    \"type\": \"product\",\n    \"label\": \"PARIS FASHION WEEK shopping bag\",\n    \"bbox\": [72, 757, 159, 957]\n  },\n  {\n    \"type\": \"product\",\n    \"label\": \"PARIS FASHION WEEK shopping bag\",\n    \"bbox\": [160, 682, 241, 882]\n  },\n  {\n    \"type\": \"logo\",\n    \"label\": \"MINISO logo on truck ad\",\n    \"bbox\": [268, 437, 320, 464]\n  },\n  {\n    \"type\": \"logo\",\n    \"label\": \"MINISO logo on flag in ad\",\n    \"bbox\": [522, 424, 565, 457]\n  },\n  {\n    \"type\": \"logo\",\n    \"label\": \"YOYO logo on truck ad\",\n    \"bbox\": [320, 434, 356, 461]\n  },\n  {\n    \"type\": \"text\",\n    \"label\": \"PARIS FASHION WEEK\",\n    \"bbox\": [265, 482, 392, 512]\n  },\n  {\n    \"type\": \"text\",\n    \"label\": \"CIRCU EN CHINE REVELE AU MONDE\",\n    \"bbox\": [265, 522, 448, 622]\n  },\n  {\n    \"type\": \"text\",\n    \"label\": \"国设计·举个例子\",\n    \"bbox\": [282, 628, 412, 664]\n  },\n  {\n    \"type\": \"watermark\",\n    \"label\": \"© Rights Reserved\",\n    \"bbox\": [278, 699, 328, 714]\n  }\n]",
+  "_meta": {
+    "recorded_at": "2026-12-01T08:34:56",
+    "query_sha256": "49c5b2b74ba27c75bb8b07a63b4a46a32dee902b55a88499acb0e91b18b6f351",
+    "source_path": "fixtures/eval_blind/digitaling_public_ads/images/digitaling_17.png",
+    "width": 1024,
+    "height": 679,
+    "element_count": 10,
+    "latency_s": 9.237
+  }
+}

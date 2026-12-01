@@ -1,0 +1,116 @@
+{
+  "provider": "qwen_vl",
+  "model": "qwen3-vl-plus",
+  "elements": [
+    {
+      "kind": "product",
+      "label": "蓝色布艺玩偶雕塑",
+      "bbox": [
+        0.159,
+        0.482,
+        0.513,
+        0.876
+      ]
+    },
+    {
+      "kind": "product",
+      "label": "黑色鳄鱼纹围裙式马甲",
+      "bbox": [
+        0.47,
+        0.292,
+        0.732,
+        0.937
+      ]
+    },
+    {
+      "kind": "product",
+      "label": "米色风衣",
+      "bbox": [
+        0.762,
+        0.0,
+        0.962,
+        0.917
+      ]
+    },
+    {
+      "kind": "product",
+      "label": "叠层金属质感包袋/装饰板",
+      "bbox": [
+        0.062,
+        0.095,
+        0.315,
+        0.392
+      ]
+    },
+    {
+      "kind": "product",
+      "label": "蓝色瓷砖挂饰",
+      "bbox": [
+        0.062,
+        0.457,
+        0.152,
+        0.807
+      ]
+    },
+    {
+      "kind": "product",
+      "label": "小型玩偶（黑衣金发）",
+      "bbox": [
+        0.244,
+        0.785,
+        0.317,
+        0.885
+      ]
+    },
+    {
+      "kind": "product",
+      "label": "小型玩偶（蓝衣白帽）",
+      "bbox": [
+        0.325,
+        0.772,
+        0.405,
+        0.885
+      ]
+    },
+    {
+      "kind": "person",
+      "label": "穿浅蓝衬衫与马甲的女性",
+      "bbox": [
+        0.271,
+        0.052,
+        0.806,
+        0.999
+      ]
+    },
+    {
+      "kind": "logo",
+      "label": "黑色吊牌标签（风衣上）",
+      "bbox": [
+        0.838,
+        0.147,
+        0.859,
+        0.217
+      ]
+    },
+    {
+      "kind": "decoration",
+      "label": "白色层架与黑色金属支架",
+      "bbox": [
+        0.279,
+        0.078,
+        0.738,
+        0.392
+      ]
+    }
+  ],
+  "raw": "[\n  {\n    \"type\": \"product\",\n    \"label\": \"蓝色布艺玩偶雕塑\",\n    \"bbox\": [159, 482, 513, 876]\n  },\n  {\n    \"type\": \"product\",\n    \"label\": \"黑色鳄鱼纹围裙式马甲\",\n    \"bbox\": [470, 292, 732, 937]\n  },\n  {\n    \"type\": \"product\",\n    \"label\": \"米色风衣\",\n    \"bbox\": [762, 0, 962, 917]\n  },\n  {\n    \"type\": \"product\",\n    \"label\": \"叠层金属质感包袋/装饰板\",\n    \"bbox\": [62, 95, 315, 392]\n  },\n  {\n    \"type\": \"product\",\n    \"label\": \"蓝色瓷砖挂饰\",\n    \"bbox\": [62, 457, 152, 807]\n  },\n  {\n    \"type\": \"product\",\n    \"label\": \"小型玩偶（黑衣金发）\",\n    \"bbox\": [244, 785, 317, 885]\n  },\n  {\n    \"type\": \"product\",\n    \"label\": \"小型玩偶（蓝衣白帽）\",\n    \"bbox\": [325, 772, 405, 885]\n  },\n  {\n    \"type\": \"person\",\n    \"label\": \"穿浅蓝衬衫与马甲的女性\",\n    \"bbox\": [271, 52, 806, 999]\n  },\n  {\n    \"type\": \"logo\",\n    \"label\": \"黑色吊牌标签（风衣上）\",\n    \"bbox\": [838, 147, 859, 217]\n  },\n  {\n    \"type\": \"decoration\",\n    \"label\": \"白色层架与黑色金属支架\",\n    \"bbox\": [279, 78, 738, 392]\n  }\n]",
+  "_meta": {
+    "recorded_at": "2026-12-01T08:35:06",
+    "query_sha256": "91563bef8bdb09fcf0d5321139cf0b38f7ce9db4e81437257deaf297aaf72b7d",
+    "source_path": "fixtures/eval_blind/digitaling_public_ads/images/digitaling_18.png",
+    "width": 1024,
+    "height": 680,
+    "element_count": 10,
+    "latency_s": 10.125
+  }
+}

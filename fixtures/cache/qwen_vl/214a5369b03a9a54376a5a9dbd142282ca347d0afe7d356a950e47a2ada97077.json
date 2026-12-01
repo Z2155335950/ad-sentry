@@ -1,0 +1,106 @@
+{
+  "provider": "qwen_vl",
+  "model": "qwen3-vl-plus",
+  "elements": [
+    {
+      "kind": "product",
+      "label": "CeraVe Smoothing Cleanser",
+      "bbox": [
+        0.746,
+        0.052,
+        1.0,
+        0.486
+      ]
+    },
+    {
+      "kind": "product",
+      "label": "CeraVe Moisturizing Lotion",
+      "bbox": [
+        0.227,
+        0.643,
+        0.349,
+        0.815
+      ]
+    },
+    {
+      "kind": "product",
+      "label": "CeraVe pump bottle (generic)",
+      "bbox": [
+        0.044,
+        0.678,
+        0.147,
+        0.811
+      ]
+    },
+    {
+      "kind": "logo",
+      "label": "CeraVe",
+      "bbox": [
+        0.812,
+        0.242,
+        0.944,
+        0.347
+      ]
+    },
+    {
+      "kind": "logo",
+      "label": "CeraVe",
+      "bbox": [
+        0.255,
+        0.662,
+        0.307,
+        0.678
+      ]
+    },
+    {
+      "kind": "text",
+      "label": "過海係要啲時間，好在呢個廣告已經講完。",
+      "bbox": [
+        0.117,
+        0.084,
+        0.654,
+        0.392
+      ]
+    },
+    {
+      "kind": "text",
+      "label": "咁又使乜 Sell",
+      "bbox": [
+        0.433,
+        0.358,
+        0.706,
+        0.475
+      ]
+    },
+    {
+      "kind": "text",
+      "label": "咁又使乜 Sell",
+      "bbox": [
+        0.381,
+        0.678,
+        0.624,
+        0.788
+      ]
+    },
+    {
+      "kind": "text",
+      "label": "TAXI",
+      "bbox": [
+        0.367,
+        0.812,
+        0.452,
+        0.842
+      ]
+    }
+  ],
+  "raw": "[\n  {\n    \"type\": \"product\",\n    \"label\": \"CeraVe Smoothing Cleanser\",\n    \"bbox\": [746, 52, 1000, 486]\n  },\n  {\n    \"type\": \"product\",\n    \"label\": \"CeraVe Moisturizing Lotion\",\n    \"bbox\": [227, 643, 349, 815]\n  },\n  {\n    \"type\": \"product\",\n    \"label\": \"CeraVe pump bottle (generic)\",\n    \"bbox\": [44, 678, 147, 811]\n  },\n  {\n    \"type\": \"logo\",\n    \"label\": \"CeraVe\",\n    \"bbox\": [812, 242, 944, 347]\n  },\n  {\n    \"type\": \"logo\",\n    \"label\": \"CeraVe\",\n    \"bbox\": [255, 662, 307, 678]\n  },\n  {\n    \"type\": \"text\",\n    \"label\": \"過海係要啲時間，好在呢個廣告已經講完。\",\n    \"bbox\": [117, 84, 654, 392]\n  },\n  {\n    \"type\": \"text\",\n    \"label\": \"咁又使乜 Sell\",\n    \"bbox\": [433, 358, 706, 475]\n  },\n  {\n    \"type\": \"text\",\n    \"label\": \"咁又使乜 Sell\",\n    \"bbox\": [381, 678, 624, 788]\n  },\n  {\n    \"type\": \"text\",\n    \"label\": \"TAXI\",\n    \"bbox\": [367, 812, 452, 842]\n  }\n]",
+  "_meta": {
+    "recorded_at": "2026-12-01T08:34:46",
+    "query_sha256": "214a5369b03a9a54376a5a9dbd142282ca347d0afe7d356a950e47a2ada97077",
+    "source_path": "fixtures/eval_blind/digitaling_public_ads/images/digitaling_16.jpg",
+    "width": 1014,
+    "height": 1024,
+    "element_count": 9,
+    "latency_s": 8.333
+  }
+}

@@ -179,6 +179,27 @@ class Settings(BaseSettings):
     # 17 条代理集：+2 命中、不新增预测框；默认 off。
     element_clip_kind_mode: str = "off"  # off | candidates
     element_clip_kind_threshold: float = 0.5
+    # 可选千问 VL 元素提案（DashScope OpenAI 兼容接口）：大模型看图输出语义框，
+    # 只补启发式没覆盖的人物/产品/纯图形 logo；框仍由 GrabCut 出轮廓，不替代拆分。
+    # supplement=只收与现有元素 IoU < ELEMENT_VLM_SUPPLEMENT_IOU 的新框；primary=全收。
+    # 额度保护：默认只回放 fixtures/cache/qwen_vl/ 里已录制的样例，不联网、不耗 token；
+    # 录制用 scripts/record_qwen_vl_sample.py --live（需要 DASHSCOPE_API_KEY）。
+    element_vlm_mode: str = "off"  # off | supplement | primary
+    element_vlm_model: str = "qwen-vl-max"
+    element_vlm_base_url: str = "https://dashscope.aliyuncs.com/compatible-mode/v1"
+    dashscope_api_key: str = ""
+    element_vlm_cache_dir: Path = Path("./fixtures/cache/qwen_vl")
+    element_vlm_cache_only: bool = True
+    element_vlm_timeout: float = 30.0
+    element_vlm_max_elements: int = 10
+    element_vlm_supplement_iou: float = 0.3
+    element_vlm_max_side: int = 1024
+    # 只采纳这几类 VLM 框：17 条代理集逐条分析，文字/水印/其他类 0 命中、装饰 1 命中
+    # 但 6 个误报，故默认只收人物/产品/logo；改为空字符串表示不限制。
+    element_vlm_kinds: str = "person,product,logo"
+    # 对 VLM 新增框做 GrabCut 贴边的上限（按面积从大到小）；0=只保留矩形。
+    # 每个贴边约 0.3s，实测贴边 2 个让 17 条集 p50 6.8→7.4s；全部贴边会到 20.5s。
+    element_vlm_refine_max: int = 2
     # 元素风险阈值：图库来源 / 其他来源的高风险相似度，以及中风险下限
     element_high_stock_similarity: float = 0.80
     element_high_other_similarity: float = 0.85

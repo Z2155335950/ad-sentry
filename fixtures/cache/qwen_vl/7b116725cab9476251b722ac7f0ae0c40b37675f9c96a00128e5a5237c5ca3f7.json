@@ -1,0 +1,116 @@
+{
+  "provider": "qwen_vl",
+  "model": "qwen3-vl-plus",
+  "elements": [
+    {
+      "kind": "logo",
+      "label": "京东 11.11",
+      "bbox": [
+        0.054,
+        0.026,
+        0.13,
+        0.07
+      ]
+    },
+    {
+      "kind": "logo",
+      "label": "京东 鱼形图标",
+      "bbox": [
+        0.598,
+        0.029,
+        0.65,
+        0.054
+      ]
+    },
+    {
+      "kind": "logo",
+      "label": "FOTILE 方太",
+      "bbox": [
+        0.785,
+        0.031,
+        0.962,
+        0.062
+      ]
+    },
+    {
+      "kind": "product",
+      "label": "方太防干烧灶具",
+      "bbox": [
+        0.158,
+        0.464,
+        0.983,
+        0.681
+      ]
+    },
+    {
+      "kind": "text",
+      "label": "我们会叮嘱孩子离火远一点。也别忘了让爸妈远离用火的危险。",
+      "bbox": [
+        0.348,
+        0.094,
+        0.65,
+        0.492
+      ]
+    },
+    {
+      "kind": "text",
+      "label": "防干烧灶具 定时自动关火 防干烧兜底守护 2499元 3266元",
+      "bbox": [
+        0.054,
+        0.628,
+        0.252,
+        0.777
+      ]
+    },
+    {
+      "kind": "text",
+      "label": "家会为爱 改变2次 love for Parents",
+      "bbox": [
+        0.715,
+        0.725,
+        0.962,
+        0.852
+      ]
+    },
+    {
+      "kind": "logo",
+      "label": "京东狗头图标",
+      "bbox": [
+        0.432,
+        0.81,
+        0.572,
+        0.904
+      ]
+    },
+    {
+      "kind": "text",
+      "label": "第七届孝老爱老购物节...搭把手...60岁以上用户享专属8折补贴...",
+      "bbox": [
+        0.1,
+        0.92,
+        0.898,
+        0.972
+      ]
+    },
+    {
+      "kind": "decoration",
+      "label": "窗景插画",
+      "bbox": [
+        0.0,
+        0.0,
+        0.262,
+        0.382
+      ]
+    }
+  ],
+  "raw": "[\n  {\n    \"type\": \"logo\",\n    \"label\": \"京东 11.11\",\n    \"bbox\": [54, 26, 130, 70]\n  },\n  {\n    \"type\": \"logo\",\n    \"label\": \"京东 鱼形图标\",\n    \"bbox\": [598, 29, 650, 54]\n  },\n  {\n    \"type\": \"logo\",\n    \"label\": \"FOTILE 方太\",\n    \"bbox\": [785, 31, 962, 62]\n  },\n  {\n    \"type\": \"product\",\n    \"label\": \"方太防干烧灶具\",\n    \"bbox\": [158, 464, 983, 681]\n  },\n  {\n    \"type\": \"text\",\n    \"label\": \"我们会叮嘱孩子离火远一点。也别忘了让爸妈远离用火的危险。\",\n    \"bbox\": [348, 94, 650, 492]\n  },\n  {\n    \"type\": \"text\",\n    \"label\": \"防干烧灶具 定时自动关火 防干烧兜底守护 2499元 3266元\",\n    \"bbox\": [54, 628, 252, 777]\n  },\n  {\n    \"type\": \"text\",\n    \"label\": \"家会为爱 改变2次 love for Parents\",\n    \"bbox\": [715, 725, 962, 852]\n  },\n  {\n    \"type\": \"logo\",\n    \"label\": \"京东狗头图标\",\n    \"bbox\": [432, 810, 572, 904]\n  },\n  {\n    \"type\": \"text\",\n    \"label\": \"第七届孝老爱老购物节...搭把手...60岁以上用户享专属8折补贴...\",\n    \"bbox\": [100, 920, 898, 972]\n  },\n  {\n    \"type\": \"decoration\",\n    \"label\": \"窗景插画\",\n    \"bbox\": [0, 0, 262, 382]\n  }\n]",
+  "_meta": {
+    "recorded_at": "2026-12-01T08:34:07",
+    "query_sha256": "7b116725cab9476251b722ac7f0ae0c40b37675f9c96a00128e5a5237c5ca3f7",
+    "source_path": "fixtures/eval_blind/digitaling_public_ads/images/digitaling_12.jpg",
+    "width": 691,
+    "height": 1024,
+    "element_count": 10,
+    "latency_s": 10.343
+  }
+}

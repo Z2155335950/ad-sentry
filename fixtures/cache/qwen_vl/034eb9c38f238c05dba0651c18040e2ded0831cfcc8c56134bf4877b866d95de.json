@@ -1,0 +1,76 @@
+{
+  "provider": "qwen_vl",
+  "model": "qwen3-vl-plus",
+  "elements": [
+    {
+      "kind": "logo",
+      "label": "Columbia",
+      "bbox": [
+        0.0117,
+        0.0486,
+        0.1367,
+        0.1302
+      ]
+    },
+    {
+      "kind": "person",
+      "label": "奔跑者（前景）",
+      "bbox": [
+        0.0908,
+        0.0208,
+        0.377,
+        1.0
+      ]
+    },
+    {
+      "kind": "person",
+      "label": "奔跑者（中景左）",
+      "bbox": [
+        0.4814,
+        0.625,
+        0.5293,
+        1.0
+      ]
+    },
+    {
+      "kind": "person",
+      "label": "奔跑者（中景右）",
+      "bbox": [
+        0.6211,
+        0.4722,
+        0.8047,
+        1.0
+      ]
+    },
+    {
+      "kind": "text",
+      "label": "文字",
+      "bbox": [
+        0.1943,
+        0.1128,
+        0.4072,
+        1.0
+      ]
+    },
+    {
+      "kind": "text",
+      "label": "文字",
+      "bbox": [
+        0.5342,
+        0.1128,
+        0.7803,
+        1.0
+      ]
+    }
+  ],
+  "raw": "[\n  {\n    \"type\": \"logo\",\n    \"label\": \"Columbia\",\n    \"bbox\": [12, 28, 140, 75]\n  },\n  {\n    \"type\": \"person\",\n    \"label\": \"奔跑者（前景）\",\n    \"bbox\": [93, 12, 386, 986]\n  },\n  {\n    \"type\": \"person\",\n    \"label\": \"奔跑者（中景左）\",\n    \"bbox\": [493, 360, 542, 622]\n  },\n  {\n    \"type\": \"person\",\n    \"label\": \"奔跑者（中景右）\",\n    \"bbox\": [636, 272, 824, 722]\n  },\n  {\n    \"type\": \"text\",\n    \"label\": \"左侧中文广告文案\",\n    \"bbox\": [199, 65, 417, 925]\n  },\n  {\n    \"type\": \"text\",\n    \"label\": \"右侧中文广告文案\",\n    \"bbox\": [547, 65, 799, 772]\n  },\n  {\n    \"type\": \"watermark\",\n    \"label\": \"GOING INTO NATURE UNLOCK YOUR NATURE\",\n    \"bbox\": [817, 912, 989, 978]\n  }\n]",
+  "_meta": {
+    "recorded_at": "2026-12-01T08:31:14",
+    "query_sha256": "034eb9c38f238c05dba0651c18040e2ded0831cfcc8c56134bf4877b866d95de",
+    "source_path": "fixtures/eval_blind/digitaling_public_ads/images/digitaling_20.jpeg",
+    "width": 1024,
+    "height": 576,
+    "element_count": 6,
+    "latency_s": 7.211
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "schema": 1,
+  "samples": [
+    {
+      "sha256": "034eb9c38f238c05dba0651c18040e2ded0831cfcc8c56134bf4877b866d95de",
+      "image": "fixtures/eval_blind/digitaling_public_ads/images/digitaling_20.jpeg",
+      "recorded_at": "2026-12-01T08:31:14",
+      "model": "qwen3-vl-plus",
+      "elements": 6
+    },
+    {
+      "sha256": "e97435bd78c13d6b7f83d3d87309d832b4a2dd3ed07f500f5ce49597b3d3499e",
+      "image": "fixtures/eval_blind/digitaling_public_ads/images/digitaling_01.jpg",
+      "recorded_at": "2026-12-01T08:32:51",
+      "model": "qwen3-vl-plus",
+      "elements": 7
+    },
+    {
+      "sha256": "4466a6cb6f866570ce97949c4686b88b7f6bbec92ebe3629f9c16c32bc14d017",
+      "image": "fixtures/eval_blind/digitaling_public_ads/images/digitaling_02.jpg",
+      "recorded_at": "2026-12-01T08:32:58",
+      "model": "qwen3-vl-plus",
+      "elements": 8
+    },
+    {
+      "sha256": "086a1f422080ab1f7058cc6f5113fb07300646df6bbfabe14e6cc0e29e60ba11",
+      "image": "fixtures/eval_blind/digitaling_public_ads/images/digitaling_03.jpg",
+      "recorded_at": "2026-12-01T08:33:08",
+      "model": "qwen3-vl-plus",
+      "elements": 8
+    },
+    {
+      "sha256": "07393ed53a713316075575872a6a462bf39d5b3bfa951998bf5fc6fa9b1b6d83",
+      "image": "fixtures/eval_blind/digitaling_public_ads/images/digitaling_04.jpg",
+      "recorded_at": "2026-12-01T08:33:18",
+      "model": "qwen3-vl-plus",
+      "elements": 8
+    },
+    {
+      "sha256": "68784e7868f85a6716885787003b8dd55041c2776fd8eb5f957f8c140d2d94bd",
+      "image": "fixtures/eval_blind/digitaling_public_ads/images/digitaling_08.png",
+      "recorded_at": "2026-12-01T08:33:29",
+      "model": "qwen3-vl-plus",
+      "elements": 10
+    },
+    {
+      "sha256": "e3f15a2254196ae47c7fa95a9e542fb0f7b380d085efc66c78856de6f2f3c241",
+      "image": "fixtures/eval_blind/digitaling_public_ads/images/digitaling_09.png",
+      "recorded_at": "2026-12-01T08:33:33",
+      "model": "qwen3-vl-plus",
+      "elements": 2
+    },
+    {
+      "sha256": "25b069ee71318e90bab76215361351e42e4a046bd381e3acbc083fb39b43b73d",
+      "image": "fixtures/eval_blind/digitaling_public_ads/images/digitaling_10.jpg",
+      "recorded_at": "2026-12-01T08:33:44",
+      "model": "qwen3-vl-plus",
+      "elements": 10
+    },
+    {
+      "sha256": "f3621d038ced6edff575b91b5b8f28c3bea63c4ed37629f35a603e4f7f45fa2d",
+      "image": "fixtures/eval_blind/digitaling_public_ads/images/digitaling_11.jpg",
+      "recorded_at": "2026-12-01T08:33:56",
+      "model": "qwen3-vl-plus",
+      "elements": 10
+    },
+    {
+      "sha256": "7b116725cab9476251b722ac7f0ae0c40b37675f9c96a00128e5a5237c5ca3f7",
+      "image": "fixtures/eval_blind/digitaling_public_ads/images/digitaling_12.jpg",
+      "recorded_at": "2026-12-01T08:34:07",
+      "model": "qwen3-vl-plus",
+      "elements": 10
+    },
+    {
+      "sha256": "949306be8e4faf2815ade66c0ce5fa7813b78e7388350ada758cee7fe2a3ced3",
+      "image": "fixtures/eval_blind/digitaling_public_ads/images/digitaling_13.jpg",
+      "recorded_at": "2026-12-01T08:34:17",
+      "model": "qwen3-vl-plus",
+      "elements": 10
+    },
+    {
+      "sha256": "59c3d912637aa692626d6d684c8ee33a184e7c56f000d8dbba8931484b9b32a3",
+      "image": "fixtures/eval_blind/digitaling_public_ads/images/digitaling_14.jpg",
+      "recorded_at": "2026-12-01T08:34:27",
+      "model": "qwen3-vl-plus",
+      "elements": 10
+    },
+    {
+      "sha256": "e7cb94011eddeb61f7a3fe72d483e02a2774e8ddebeddfadd8d4cd8c3637e690",
+      "image": "fixtures/eval_blind/digitaling_public_ads/images/digitaling_15.jpg",
+      "recorded_at": "2026-12-01T08:34:38",
+      "model": "qwen3-vl-plus",
+      "elements": 10
+    },
+    {
+      "sha256": "214a5369b03a9a54376a5a9dbd142282ca347d0afe7d356a950e47a2ada97077",
+      "image": "fixtures/eval_blind/digitaling_public_ads/images/digitaling_16.jpg",
+      "recorded_at": "2026-12-01T08:34:46",
+      "model": "qwen3-vl-plus",
+      "elements": 9
+    },
+    {
+      "sha256": "49c5b2b74ba27c75bb8b07a63b4a46a32dee902b55a88499acb0e91b18b6f351",
+      "image": "fixtures/eval_blind/digitaling_public_ads/images/digitaling_17.png",
+      "recorded_at": "2026-12-01T08:34:56",
+      "model": "qwen3-vl-plus",
+      "elements": 10
+    },
+    {
+      "sha256": "91563bef8bdb09fcf0d5321139cf0b38f7ce9db4e81437257deaf297aaf72b7d",
+      "image": "fixtures/eval_blind/digitaling_public_ads/images/digitaling_18.png",
+      "recorded_at": "2026-12-01T08:35:06",
+      "model": "qwen3-vl-plus",
+      "elements": 10
+    },
+    {
+      "sha256": "06f73c1918a4de84bf924b12810c7b7d6ba8abd3775d54940d9f17c31bcc842b",
+      "image": "fixtures/eval_blind/digitaling_public_ads/images/digitaling_19.png",
+      "recorded_at": "2026-12-01T08:35:17",
+      "model": "qwen3-vl-plus",
+      "elements": 10
+    }
+  ]
+}

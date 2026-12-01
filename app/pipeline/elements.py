@@ -13,6 +13,9 @@
 - 装饰元素：高饱和连通区域，避开已识别元素。
 - 可选 CLIP 类型纠正（``element_clip_kind_mode``）：复用 logo 视觉模型，把产品/装饰/
   其他组件在 logo/product/decoration 里重新归类，不改框、不新增元素。
+- 可选千问 VL 语义提案（``element_vlm_mode``）：大模型看图输出人物/产品/纯图形 logo
+  等语义框，supplement 模式只补启发式没覆盖的区域，框仍走 GrabCut 出轮廓；默认 off，
+  默认只回放已录制样例（``app/tools/qwen_vl.py``），不联网、不耗 token。
 
 元素级检索只跟随 ``IMAGE_SEARCH_PROVIDER``：``local_library`` 走本地 pHash 图库，
 ``google`` 走 Google Vision；没有元素级 mock fixture，所以 mock 模式如实返回不可用，
@@ -46,7 +49,7 @@ from app.models import (
     utcnow,
 )
 from app.pipeline import element_risk, extract, ffmpeg, logo_clip, logo_text, matting
-from app.tools import celebrity, imagelib, trademark, websearch
+from app.tools import celebrity, imagelib, qwen_vl, trademark, websearch
 from app.tools.base import ToolRuntime, file_sha256
 
 logger = logging.getLogger(__name__)
@@ -1097,6 +1100,7 @@ def _clip_kind_candidates(
         if candidate.kind
         in {ElementKind.product.value, ElementKind.decoration.value, ElementKind.other.value}
         and candidate.source.startswith("auto:")
+        and not candidate.source.startswith("auto:vlm")
     ]
     if not targets:
         return candidates
@@ -1325,6 +1329,103 @@ def _hog_person_candidates(
         if len(found) >= settings.element_person_hog_max:
             break
     return found
+
+
+def _vlm_element_candidates(
+    frame_path: str | Path,
+    image: Image.Image,
+    candidates: list[ElementCandidate],
+) -> list[ElementCandidate]:
+    """可选千问 VL 语义提案：补启发式没有框出来的语义元素。
+
+    supplement 模式只收与现有元素（背景除外）IoU ≤ ``element_vlm_supplement_iou``
+    且不被现有框包含的新框，避免重复框和幻觉框拉低精确率；primary 模式全收，
+    由 ``_dedupe`` 按类型与置信度裁剪。默认只采纳 person/product/logo；面积最大的
+    ``element_vlm_refine_max`` 个产品/人物框会复用 ``_refine_mask`` 贴边，
+    其余保持矩形。失败静默返回空列表。
+    """
+    mode = qwen_vl.mode()
+    if mode == "off":
+        return []
+    try:
+        items = qwen_vl.detect_elements(frame_path)
+    except Exception as exc:  # 语义提案是增强项，失败不影响拆分
+        logger.debug("千问 VL 元素提案不可用: %s", exc)
+        return []
+    existing = [
+        candidate
+        for candidate in candidates
+        if candidate.kind != ElementKind.background.value
+    ]
+    allowed = _vlm_allowed_kinds()
+    refined_kinds = {
+        ElementKind.product.value,
+        ElementKind.person.value,
+        ElementKind.decoration.value,
+    }
+    accepted: list[tuple[str, tuple[float, float, float, float], str]] = []
+    for item in items:
+        kind = normalize_kind(item.get("kind"))
+        bbox = parse_bbox(item.get("bbox"))
+        if kind is None or bbox is None:
+            continue
+        if allowed and kind not in allowed:
+            continue
+        if mode == "supplement" and any(
+            _iou(bbox, other.bbox) > settings.element_vlm_supplement_iou
+            # 同类嵌套才算重复；不同类保留（logo 在产品里、人物叠在场景里都是独立元素）
+            or (
+                other.kind == kind
+                and _contained_overlap(bbox, other.bbox) >= 0.7
+            )
+            for other in existing
+        ):
+            continue
+        label = str(item.get("label") or "").strip()[:40]
+        accepted.append((kind, bbox, label))
+        pseudo = ElementCandidate(kind=kind, bbox=bbox, label="", confidence=0.0, source="auto:vlm")
+        existing.append(pseudo)
+    # 贴边是可选演示项：每个框一次 GrabCut，全开会让 p50 多 10 秒以上
+    refine_budget = max(0, int(settings.element_vlm_refine_max or 0))
+    refine_ids: set[int] = set()
+    if refine_budget:
+        candidates_by_area = sorted(
+            range(len(accepted)),
+            key=lambda index: -(
+                (accepted[index][1][2] - accepted[index][1][0])
+                * (accepted[index][1][3] - accepted[index][1][1])
+            ),
+        )
+        for index in candidates_by_area:
+            if len(refine_ids) >= refine_budget:
+                break
+            if accepted[index][0] in refined_kinds:
+                refine_ids.add(index)
+    found: list[ElementCandidate] = []
+    for index, (kind, bbox, label) in enumerate(accepted):
+        outline = None
+        cutout = None
+        if index in refine_ids:
+            outline, cutout = _refine_mask(image, bbox)
+        found.append(
+            ElementCandidate(
+                kind=kind,
+                bbox=bbox,
+                label=label or ELEMENT_KIND_LABELS.get(kind, kind),
+                confidence=qwen_vl.confidence_for(kind),
+                source="auto:vlm",
+                outline=outline,
+                cutout=cutout,
+                outline_method="grabcut" if outline else "rect",
+            )
+        )
+    return found
+
+
+def _vlm_allowed_kinds() -> set[str]:
+    raw = str(settings.element_vlm_kinds or "")
+    kinds = {normalize_kind(part) for part in raw.split(",")}
+    return {kind for kind in kinds if kind}
 
 
 def _signal_candidates(signals: list[dict], frame_meta: dict) -> list[ElementCandidate]:
@@ -1624,6 +1725,7 @@ def split_frame(
     candidates.extend(_hog_person_candidates(image, mask, person_boxes))
     candidates.extend(_signal_candidates(signals or [], frame_meta or {}))
     candidates.extend(_text_candidates(ocr_lines or []))
+    candidates.extend(_vlm_element_candidates(path, image, candidates))
     occupied = [
         candidate.bbox
         for candidate in candidates

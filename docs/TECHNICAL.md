@@ -87,6 +87,23 @@ Laplacian 清晰度优先）→ `ocr`（逐帧）。
   17 条代理集：整体 54%/47%→56%/49%、logo 10→12 命中，p50 +约 0.3s；默认 off，
   需先 `make fetch-logo-clip`。真值裁剪上的零样本准确率：product 85%、logo 78%、
   decoration 67%、person 33%，所以 person 不交给 CLIP 归类。
+- **千问 VL 语义提案（可选）**：`element_vlm_mode=supplement` 时调用 DashScope 兼容接口
+  （默认 `qwen-vl-max`），让大模型看图输出 `{type, label, bbox}` JSON；supplement 只收
+  与现有元素（背景除外）IoU < `ELEMENT_VLM_SUPPLEMENT_IOU`(0.3) 且不被同类框包含的新框，
+  primary 全收后交给 `_dedupe`。默认只采纳 `person,product,logo` 三类
+  （`ELEMENT_VLM_KINDS`；逐条分析：文字/水印/其他 0 命中，装饰 1 命中但 6 个误报），
+  新增框默认只给面积最大的 2 个做 GrabCut 贴边（`ELEMENT_VLM_REFINE_MAX=2`，每个约
+  0.3s；全部贴边会让 17 条集 p50 到 20.5s）。CLIP 类型纠正跳过 `auto:vlm` 候选。
+  提示词按千问 VL 原生习惯要求 0–1000 归一化
+  坐标（实测 1024×576 图会给出 y=986 这类网格值），解析器 ≤1000 按网格、>1000 按像素、
+  ≤1.5 按 0–1 浮点收敛；缓存保留原始响应，解析规则升级后旧样例可重算。退化框、整图框与
+  模型内重复按面积和 IoU 过滤。默认 off，且默认
+  `ELEMENT_VLM_CACHE_ONLY=true` 只回放 `fixtures/cache/qwen_vl/<图片 sha256>.json`，
+  未录制返回不可用、不联网、不耗 token；录制用
+  `python scripts/record_qwen_vl_sample.py <图片> --live`（按 token 计费）。调用失败只丢
+  该信号，不影响启发式拆分。17 条代理集（全部录制后回放，`qwen3-vl-plus`）：前景召回
+  54.4%→**64.1%**、精确 47.1%→46.8%、非文字召回 39.7%→**56.9%**；product 4→7、
+  person 9→10、logo 10→16；回放 p50 7.4s / p90 11.5s，真实调用单图 4.5–11.6s。
 - **OCR 品牌锁定区**：`pipeline/logo_text.py` 用内置品牌别名（可用 `LOGO_BRAND_LEXICON` 扩展
   JSON）判定品牌行：品牌 token 占正文 ≥`LOGO_TEXT_MIN_SHARE`（默认 0.25）且（占比 ≥50% 或
   位于行首 / 行尾）；`@` 句柄与「代言人 / 官网 / 详情」等引流文案不升级。命中后从该行出发
@@ -146,7 +163,9 @@ Laplacian 清晰度优先）→ `ocr`（逐帧）。
   相似度、判定依据、元信息线索、bbox、元素ID；无来源时写“未找到公开来源”。
 - **限制**：拆分是启发式组合，不是语义分割；多对象能拆成独立连通域，但类别分配（产品/装饰/其他）
   仍是规则，复杂合成图会漏拆或框偏，需要人工框选/合并/拆分。真实合成广告的 mask IoU 与召回
-  尚未盲测；本地图库只匹配已登记条目，现场未知图片必须切真实图搜。
+  尚未盲测；本地图库只匹配已登记条目，现场未知图片必须切真实图搜。千问 VL 提案只给粗框，
+  不保证坐标精度与跨次稳定性，上线前需按代理集录制样例核验召回/精确，不能把模型返回的
+  类型直接当作最终结论。
 
 ## 词表、logo 与政策 RAG
 

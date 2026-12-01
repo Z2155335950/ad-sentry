@@ -1,0 +1,36 @@
+{
+  "provider": "qwen_vl",
+  "model": "qwen3-vl-plus",
+  "elements": [
+    {
+      "kind": "person",
+      "label": "穿白T恤坐长椅的男子",
+      "bbox": [
+        0.312,
+        0.554,
+        0.429,
+        0.654
+      ]
+    },
+    {
+      "kind": "text",
+      "label": "大把时间",
+      "bbox": [
+        0.42,
+        0.638,
+        0.58,
+        0.664
+      ]
+    }
+  ],
+  "raw": "[\n  {\n    \"type\": \"person\",\n    \"label\": \"穿白T恤坐长椅的男子\",\n    \"bbox\": [312, 554, 429, 654]\n  },\n  {\n    \"type\": \"text\",\n    \"label\": \"大把时间\",\n    \"bbox\": [420, 638, 580, 664]\n  }\n]",
+  "_meta": {
+    "recorded_at": "2026-12-01T08:33:33",
+    "query_sha256": "e3f15a2254196ae47c7fa95a9e542fb0f7b380d085efc66c78856de6f2f3c241",
+    "source_path": "fixtures/eval_blind/digitaling_public_ads/images/digitaling_09.png",
+    "width": 576,
+    "height": 1024,
+    "element_count": 2,
+    "latency_s": 4.475
+  }
+}

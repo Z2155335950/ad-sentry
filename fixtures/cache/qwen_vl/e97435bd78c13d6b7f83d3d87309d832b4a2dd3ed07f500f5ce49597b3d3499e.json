@@ -1,0 +1,86 @@
+{
+  "provider": "qwen_vl",
+  "model": "qwen3-vl-plus",
+  "elements": [
+    {
+      "kind": "person",
+      "label": "陈伟霆",
+      "bbox": [
+        0.356,
+        0.147,
+        0.974,
+        0.895
+      ]
+    },
+    {
+      "kind": "logo",
+      "label": "logo / 标识",
+      "bbox": [
+        0.046,
+        0.035,
+        0.161,
+        0.113
+      ]
+    },
+    {
+      "kind": "text",
+      "label": "陈伟霆 迪桑特品牌代言人",
+      "bbox": [
+        0.244,
+        0.267,
+        0.38,
+        0.308
+      ]
+    },
+    {
+      "kind": "text",
+      "label": "逐雪而生",
+      "bbox": [
+        0.046,
+        0.427,
+        0.472,
+        0.54
+      ]
+    },
+    {
+      "kind": "text",
+      "label": "WHERE THE SNOW LEADS",
+      "bbox": [
+        0.048,
+        0.553,
+        0.437,
+        0.572
+      ]
+    },
+    {
+      "kind": "watermark",
+      "label": "@迪桑特DESCENTE",
+      "bbox": [
+        0.705,
+        0.967,
+        0.993,
+        0.992
+      ]
+    },
+    {
+      "kind": "decoration",
+      "label": "装饰元素",
+      "bbox": [
+        0.111,
+        0.515,
+        0.472,
+        0.544
+      ]
+    }
+  ],
+  "raw": "[\n  {\n    \"type\": \"person\",\n    \"label\": \"陈伟霆\",\n    \"bbox\": [356, 147, 974, 895]\n  },\n  {\n    \"type\": \"product\",\n    \"label\": \"迪桑特橙色滑雪服套装\",\n    \"bbox\": [356, 192, 920, 895]\n  },\n  {\n    \"type\": \"logo\",\n    \"label\": \"迪桑特品牌图形标（双箭头）\",\n    \"bbox\": [46, 35, 161, 113]\n  },\n  {\n    \"type\": \"text\",\n    \"label\": \"陈伟霆 迪桑特品牌代言人\",\n    \"bbox\": [244, 267, 380, 308]\n  },\n  {\n    \"type\": \"text\",\n    \"label\": \"逐雪而生\",\n    \"bbox\": [46, 427, 472, 540]\n  },\n  {\n    \"type\": \"text\",\n    \"label\": \"WHERE THE SNOW LEADS\",\n    \"bbox\": [48, 553, 437, 572]\n  },\n  {\n    \"type\": \"watermark\",\n    \"label\": \"@迪桑特DESCENTE\",\n    \"bbox\": [705, 967, 993, 992]\n  },\n  {\n    \"type\": \"decoration\",\n    \"label\": \"白色笔刷式横线装饰\",\n    \"bbox\": [111, 515, 472, 544]\n  }\n]",
+  "_meta": {
+    "recorded_at": "2026-12-01T08:32:51",
+    "query_sha256": "e97435bd78c13d6b7f83d3d87309d832b4a2dd3ed07f500f5ce49597b3d3499e",
+    "source_path": "fixtures/eval_blind/digitaling_public_ads/images/digitaling_01.jpg",
+    "width": 767,
+    "height": 1024,
+    "element_count": 7,
+    "latency_s": 8.403
+  }
+}

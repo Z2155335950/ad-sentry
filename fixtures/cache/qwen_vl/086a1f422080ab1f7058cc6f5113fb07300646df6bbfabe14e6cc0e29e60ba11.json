@@ -1,0 +1,96 @@
+{
+  "provider": "qwen_vl",
+  "model": "qwen3-vl-plus",
+  "elements": [
+    {
+      "kind": "person",
+      "label": "于画画 毛桦女儿",
+      "bbox": [
+        0.052,
+        0.204,
+        0.468,
+        0.887
+      ]
+    },
+    {
+      "kind": "person",
+      "label": "毛桦 空间设计师",
+      "bbox": [
+        0.539,
+        0.175,
+        0.919,
+        0.905
+      ]
+    },
+    {
+      "kind": "product",
+      "label": "粉色针织帽",
+      "bbox": [
+        0.152,
+        0.204,
+        0.272,
+        0.282
+      ]
+    },
+    {
+      "kind": "logo",
+      "label": "logo / 标识",
+      "bbox": [
+        0.046,
+        0.037,
+        0.162,
+        0.112
+      ]
+    },
+    {
+      "kind": "text",
+      "label": "逐雪而生 WHERE THE SNOW LEADS",
+      "bbox": [
+        0.046,
+        0.428,
+        0.462,
+        0.57
+      ]
+    },
+    {
+      "kind": "text",
+      "label": "于画画 毛桦女儿",
+      "bbox": [
+        0.046,
+        0.244,
+        0.132,
+        0.282
+      ]
+    },
+    {
+      "kind": "text",
+      "label": "毛桦 空间设计师",
+      "bbox": [
+        0.814,
+        0.432,
+        0.884,
+        0.47
+      ]
+    },
+    {
+      "kind": "watermark",
+      "label": "@迪桑特DESCENTE",
+      "bbox": [
+        0.702,
+        0.967,
+        0.984,
+        0.995
+      ]
+    }
+  ],
+  "raw": "[\n  {\n    \"type\": \"person\",\n    \"label\": \"于画画 毛桦女儿\",\n    \"bbox\": [52, 204, 468, 887]\n  },\n  {\n    \"type\": \"person\",\n    \"label\": \"毛桦 空间设计师\",\n    \"bbox\": [539, 175, 919, 905]\n  },\n  {\n    \"type\": \"product\",\n    \"label\": \"粉色滑雪服套装\",\n    \"bbox\": [52, 279, 468, 858]\n  },\n  {\n    \"type\": \"product\",\n    \"label\": \"白色滑雪服套装\",\n    \"bbox\": [539, 257, 919, 887]\n  },\n  {\n    \"type\": \"product\",\n    \"label\": \"粉色针织帽\",\n    \"bbox\": [152, 204, 272, 282]\n  },\n  {\n    \"type\": \"logo\",\n    \"label\": \"迪桑特DESCENTE 标志\",\n    \"bbox\": [46, 37, 162, 112]\n  },\n  {\n    \"type\": \"text\",\n    \"label\": \"逐雪而生 WHERE THE SNOW LEADS\",\n    \"bbox\": [46, 428, 462, 570]\n  },\n  {\n    \"type\": \"text\",\n    \"label\": \"于画画 毛桦女儿\",\n    \"bbox\": [46, 244, 132, 282]\n  },\n  {\n    \"type\": \"text\",\n    \"label\": \"毛桦 空间设计师\",\n    \"bbox\": [814, 432, 884, 470]\n  },\n  {\n    \"type\": \"watermark\",\n    \"label\": \"@迪桑特DESCENTE\",\n    \"bbox\": [702, 967, 984, 995]\n  }\n]",
+  "_meta": {
+    "recorded_at": "2026-12-01T08:33:08",
+    "query_sha256": "086a1f422080ab1f7058cc6f5113fb07300646df6bbfabe14e6cc0e29e60ba11",
+    "source_path": "fixtures/eval_blind/digitaling_public_ads/images/digitaling_03.jpg",
+    "width": 767,
+    "height": 1024,
+    "element_count": 8,
+    "latency_s": 9.235
+  }
+}

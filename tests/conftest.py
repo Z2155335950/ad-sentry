@@ -27,6 +27,8 @@ os.environ["LOGO_CLIP_MODE"] = "off"
 os.environ["ELEMENT_CLIP_KIND_MODE"] = "off"
 # HOG 行人检测在空白/合成测试图上结果不稳定，单测默认关闭，由 test_elements 注入假检测器
 os.environ["ELEMENT_PERSON_HOG"] = "false"
+# 千问 VL 语义提案默认关闭；单测由 test_qwen_vl / test_elements 注入假客户端
+os.environ["ELEMENT_VLM_MODE"] = "off"
 # 骨架测试依赖 fixtures/fake_findings.json；工具层有独立单测与 p2 端到端验收
 os.environ["TOOLS_ENABLED"] = "false"
 os.environ["TOOLS_MODE"] = "mock"
@@ -40,6 +42,7 @@ for _key in (
     "ACRCLOUD_ACCESS_SECRET",
     "AWS_ACCESS_KEY_ID",
     "AWS_SECRET_ACCESS_KEY",
+    "DASHSCOPE_API_KEY",
     "FEISHU_APP_ID",
     "FEISHU_APP_SECRET",
     "FEISHU_ENCRYPT_KEY",

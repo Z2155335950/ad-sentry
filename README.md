@@ -83,7 +83,7 @@ P0–P3 分级卡片 + 可点开的证据链
 | OCR | PaddleOCR / RapidOCR（ONNX，同一套 PP-OCR 模型） |
 | 检索与匹配 | rank-bm25（政策条款检索）、rapidfuzz（商标模糊匹配）、imagehash（pHash 去重） |
 | 文档解析 | PyMuPDF（授权书 PDF 文本层） |
-| 视觉与音频模型 | 本地 OpenCV 人脸检测 + imagehash 图库（默认）、Google Cloud Vision（图搜 / logo，可选）、AWS Rekognition（名人库，可选）、ACRCloud（BGM 指纹）、open_clip（logo 向量，可选） |
+| 视觉与音频模型 | 本地 OpenCV 人脸检测 + imagehash 图库（默认）、Google Cloud Vision（图搜 / logo，可选）、AWS Rekognition（名人库，可选）、ACRCloud（BGM 指纹）、open_clip（logo 向量，可选）、千问 VL（元素语义提案，可选） |
 | LLM | Anthropic Claude（可选，仅用于授权书字段补全） |
 | 机器人 | lark-oapi（飞书长连接 WebSocket） |
 | 工程 | pytest、ruff、Docker / Docker Compose、Make |
@@ -121,6 +121,8 @@ python -m uvicorn app.main:app --reload --port 8000
 想验证本地平替链路（不需要任何外部 API），用 `make local-demo`：上传 `lib_001.jpg` 命中本地图库 P0，上传 `clean_ai.png` 得到人脸 P2 提示。
 
 想验证元素拆分与逐元素反查，先运行 `python scripts/make_composite_fixture.py` 生成 `fixtures/media/composite_ad.jpg`，上传后打开结果页的「元素拆分」：产品主体会命中本地图库，背景 / 水印 / 文字分别检索，页面顶部给出高/中/低/待确认汇总，元素卡片展示多链路依据，可导出 CSV。
+
+想试千问 VL 元素提案但不想每次都调 API：把 `DASHSCOPE_API_KEY` 写进 `.env`，运行 `python scripts/record_qwen_vl_sample.py <图片> --live` 录制一次（按 token 计费），之后设 `ELEMENT_VLM_MODE=supplement` 即只回放该样例；默认 `ELEMENT_VLM_CACHE_ONLY=true`，未录制的图片直接降级为启发式拆分，不联网、不耗 token。如果用的是百炼专属工作空间端点，把 `ELEMENT_VLM_BASE_URL` 设为 `https://<workspace>.cn-beijing.maas.aliyuncs.com/compatible-mode/v1`（`/api/v1` 是原生接口，本项目不用），模型名填 `/models` 返回的视觉模型（实测为 `qwen3-vl-plus`）。千问 VL 是云端 API，**不需要下载模型文件**，与 CLIP / BiRefNet 的可选下载不同。
 
 没有外部凭证时，可以先跑 `make eval-live-offline` 验证本地图库、本地人脸、OCR、商标词与政策链路；有凭证后再跑 `make eval-live` 验证真实外部工具。
 
@@ -172,6 +174,7 @@ app 与 worker 拆成两个容器，共用 `./data` 目录。目前只支持单�
 - **元素级本地检索只匹配图库条目**：默认 `local_library` 只有 `lib_001`；真实外部图需切 `IMAGE_SEARCH_PROVIDER=google` 并用凭证验证，mock 模式没有元素级 fixture，不会伪造命中。
 - **默认真实链路是本地平替**：`CELEBRITY_PROVIDER=local` 只检测“有人脸”，不识别身份；`IMAGE_SEARCH_PROVIDER=local_library` 只匹配 `fixtures/library/index.json` 里登记过的图，不是全网反查。`TOOLS_MODE=mock` 仍用于 fixture replay。
 - **Google Vision / AWS Rekognition 仍未用真实凭证验证**：需要时把 provider 切回 `google` / `aws`，并按 `make eval-live` 跑真实对照。SerpAPI Google Lens 已接通并录了 4 条样例（digitaling_01 整图 + digitaling_20 产品/人物/logo 元素，累计消耗 4 次、剩余 246）：默认 `SERPAPI_CACHE_ONLY=true` 只回放 `fixtures/cache/serpapi/` 里的录制结果，未录制返回不可用、不消耗额度；录制用 `python scripts/record_serpapi_sample.py <图片> --live`（每张 1 次额度，`--check` 只查余额）。样例均为 visual → P2，没有伪造 P0/P1；元素裁剪图与流水线复现的 sha256 一致。
+- **千问 VL 元素提案是可选的语义增强，不是分割模型**：`ELEMENT_VLM_MODE=supplement` 时才启用，大模型（默认 `qwen-vl-max`，专属工作空间实测 `qwen3-vl-plus`）看图输出人物/产品/纯图形 logo 等语义框；supplement 模式只收与现有元素 IoU < 0.3 的新框，避免重复。默认只采纳 `person,product,logo` 三类（`ELEMENT_VLM_KINDS`），文字/水印仍交给 OCR；VLM 新增框默认只给面积最大的 2 个做 GrabCut 贴边（`ELEMENT_VLM_REFINE_MAX=2`，设为 0 可再省约 0.6s）。默认 `off`，且默认 `ELEMENT_VLM_CACHE_ONLY=true` 只回放 `fixtures/cache/qwen_vl/` 里已录制的样例，未录制直接降级、不联网、不耗 token；录制用 `scripts/record_qwen_vl_sample.py --live`（按 token 计费）。17 条代理集（17 条全部录制后回放）：前景召回 **54.4%→64.1%**、精确 **47.1%→46.8%**，产品 4→7、人物 9→10、logo 10→16；回放 p50 7.4s，真实调用单图 4.5–11.6s。模型只出粗框，结果仍需人工复核。
 - **本地图库需要你提供图片与来源**：把原图放进 `fixtures/library/images/`，在 `fixtures/library/index.json` 写标题/来源页/许可/类型，再运行 `python scripts/make_local_library.py` 重算指纹。
 - **离线评测是 fixture replay**：`make eval` 只验证管线接线，报告不代表模型能力；真实评测用 `make eval-live`。默认 local provider 可离线跑；provider 切到 `google` / `aws` 且缺凭证时输出 BLOCKED，而不是伪造指标。
 - **fixture 评测集 20 条**（6 条植入 + 14 条干净），达到 `PROMPT` 的 P0 下限，但仍低于 §15 的 40–60 条目标；它只验证管线接线，不代表模型能力，真实质量看 live 评测。

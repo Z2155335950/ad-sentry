@@ -1,0 +1,96 @@
+{
+  "provider": "qwen_vl",
+  "model": "qwen3-vl-plus",
+  "elements": [
+    {
+      "kind": "person",
+      "label": "易梦玲",
+      "bbox": [
+        0.271,
+        0.013,
+        0.976,
+        1.0
+      ]
+    },
+    {
+      "kind": "product",
+      "label": "粉色羽绒服",
+      "bbox": [
+        0.272,
+        0.218,
+        0.828,
+        0.912
+      ]
+    },
+    {
+      "kind": "logo",
+      "label": "迪桑特三角标",
+      "bbox": [
+        0.624,
+        0.452,
+        0.672,
+        0.484
+      ]
+    },
+    {
+      "kind": "logo",
+      "label": "迪桑特箭头标",
+      "bbox": [
+        0.046,
+        0.037,
+        0.162,
+        0.112
+      ]
+    },
+    {
+      "kind": "text",
+      "label": "逐雪而生",
+      "bbox": [
+        0.046,
+        0.427,
+        0.444,
+        0.535
+      ]
+    },
+    {
+      "kind": "text",
+      "label": "WHERE THE SNOW LEADS",
+      "bbox": [
+        0.048,
+        0.552,
+        0.435,
+        0.57
+      ]
+    },
+    {
+      "kind": "text",
+      "label": "易梦玲 演员",
+      "bbox": [
+        0.252,
+        0.262,
+        0.335,
+        0.298
+      ]
+    },
+    {
+      "kind": "watermark",
+      "label": "@迪桑特DESCENTE",
+      "bbox": [
+        0.707,
+        0.967,
+        0.994,
+        0.992
+      ]
+    }
+  ],
+  "raw": "[\n  {\n    \"type\": \"person\",\n    \"label\": \"易梦玲\",\n    \"bbox\": [271, 13, 976, 1000]\n  },\n  {\n    \"type\": \"product\",\n    \"label\": \"粉色羽绒服\",\n    \"bbox\": [272, 218, 828, 912]\n  },\n  {\n    \"type\": \"logo\",\n    \"label\": \"迪桑特三角标\",\n    \"bbox\": [624, 452, 672, 484]\n  },\n  {\n    \"type\": \"logo\",\n    \"label\": \"迪桑特箭头标\",\n    \"bbox\": [46, 37, 162, 112]\n  },\n  {\n    \"type\": \"text\",\n    \"label\": \"逐雪而生\",\n    \"bbox\": [46, 427, 444, 535]\n  },\n  {\n    \"type\": \"text\",\n    \"label\": \"WHERE THE SNOW LEADS\",\n    \"bbox\": [48, 552, 435, 570]\n  },\n  {\n    \"type\": \"text\",\n    \"label\": \"易梦玲 演员\",\n    \"bbox\": [252, 262, 335, 298]\n  },\n  {\n    \"type\": \"watermark\",\n    \"label\": \"@迪桑特DESCENTE\",\n    \"bbox\": [707, 967, 994, 992]\n  }\n]",
+  "_meta": {
+    "recorded_at": "2026-12-01T08:32:58",
+    "query_sha256": "4466a6cb6f866570ce97949c4686b88b7f6bbec92ebe3629f9c16c32bc14d017",
+    "source_path": "fixtures/eval_blind/digitaling_public_ads/images/digitaling_02.jpg",
+    "width": 767,
+    "height": 1024,
+    "element_count": 8,
+    "latency_s": 7.43
+  }
+}

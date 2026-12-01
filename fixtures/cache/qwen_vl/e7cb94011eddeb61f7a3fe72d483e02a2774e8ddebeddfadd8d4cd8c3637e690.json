@@ -1,0 +1,116 @@
+{
+  "provider": "qwen_vl",
+  "model": "qwen3-vl-plus",
+  "elements": [
+    {
+      "kind": "product",
+      "label": "CeraVe Moisturizing Lotion bottle",
+      "bbox": [
+        0.465,
+        0.352,
+        0.789,
+        0.602
+      ]
+    },
+    {
+      "kind": "product",
+      "label": "CeraVe pump cap",
+      "bbox": [
+        0.807,
+        0.478,
+        0.921,
+        0.598
+      ]
+    },
+    {
+      "kind": "logo",
+      "label": "logo / 标识",
+      "bbox": [
+        0.599,
+        0.412,
+        0.661,
+        0.578
+      ]
+    },
+    {
+      "kind": "text",
+      "label": "右落又啱。",
+      "bbox": [
+        0.232,
+        0.296,
+        0.464,
+        0.398
+      ]
+    },
+    {
+      "kind": "text",
+      "label": "咁又使乜 Sell",
+      "bbox": [
+        0.061,
+        0.098,
+        0.252,
+        0.266
+      ]
+    },
+    {
+      "kind": "logo",
+      "label": "logo / 标识",
+      "bbox": [
+        0.0,
+        0.0,
+        0.177,
+        0.152
+      ]
+    },
+    {
+      "kind": "text",
+      "label": "文字",
+      "bbox": [
+        0.582,
+        0.422,
+        0.622,
+        0.532
+      ]
+    },
+    {
+      "kind": "text",
+      "label": "8 FL OZ/236 mL volume marking",
+      "bbox": [
+        0.492,
+        0.42,
+        0.517,
+        0.492
+      ]
+    },
+    {
+      "kind": "logo",
+      "label": "Eczema Research Foundation seal",
+      "bbox": [
+        0.485,
+        0.512,
+        0.512,
+        0.546
+      ]
+    },
+    {
+      "kind": "text",
+      "label": "FRAGRANCE FREE claim",
+      "bbox": [
+        0.515,
+        0.442,
+        0.532,
+        0.492
+      ]
+    }
+  ],
+  "raw": "[\n  {\n    \"type\": \"product\",\n    \"label\": \"CeraVe Moisturizing Lotion bottle\",\n    \"bbox\": [465, 352, 789, 602]\n  },\n  {\n    \"type\": \"product\",\n    \"label\": \"CeraVe pump cap\",\n    \"bbox\": [807, 478, 921, 598]\n  },\n  {\n    \"type\": \"logo\",\n    \"label\": \"CeraVe brand logo on bottle\",\n    \"bbox\": [599, 412, 661, 578]\n  },\n  {\n    \"type\": \"text\",\n    \"label\": \"右落又啱。\",\n    \"bbox\": [232, 296, 464, 398]\n  },\n  {\n    \"type\": \"text\",\n    \"label\": \"咁又使乜 Sell\",\n    \"bbox\": [61, 98, 252, 266]\n  },\n  {\n    \"type\": \"logo\",\n    \"label\": \"CeraVe logo on upper left bottles\",\n    \"bbox\": [0, 0, 177, 152]\n  },\n  {\n    \"type\": \"text\",\n    \"label\": \"Moisturizing Lotion label text\",\n    \"bbox\": [582, 422, 622, 532]\n  },\n  {\n    \"type\": \"text\",\n    \"label\": \"8 FL OZ/236 mL volume marking\",\n    \"bbox\": [492, 420, 517, 492]\n  },\n  {\n    \"type\": \"logo\",\n    \"label\": \"Eczema Research Foundation seal\",\n    \"bbox\": [485, 512, 512, 546]\n  },\n  {\n    \"type\": \"text\",\n    \"label\": \"FRAGRANCE FREE claim\",\n    \"bbox\": [515, 442, 532, 492]\n  }\n]",
+  "_meta": {
+    "recorded_at": "2026-12-01T08:34:38",
+    "query_sha256": "e7cb94011eddeb61f7a3fe72d483e02a2774e8ddebeddfadd8d4cd8c3637e690",
+    "source_path": "fixtures/eval_blind/digitaling_public_ads/images/digitaling_15.jpg",
+    "width": 1024,
+    "height": 768,
+    "element_count": 10,
+    "latency_s": 10.515
+  }
+}

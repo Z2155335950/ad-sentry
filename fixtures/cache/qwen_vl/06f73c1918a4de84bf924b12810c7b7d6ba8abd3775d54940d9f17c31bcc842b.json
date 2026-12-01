@@ -1,0 +1,116 @@
+{
+  "provider": "qwen_vl",
+  "model": "qwen3-vl-plus",
+  "elements": [
+    {
+      "kind": "person",
+      "label": "戴眼镜男性",
+      "bbox": [
+        0.298,
+        0.087,
+        0.763,
+        0.999
+      ]
+    },
+    {
+      "kind": "product",
+      "label": "银色拉杆箱",
+      "bbox": [
+        0.709,
+        0.581,
+        0.879,
+        0.994
+      ]
+    },
+    {
+      "kind": "product",
+      "label": "纸箱（标有‘书本’和箭头）",
+      "bbox": [
+        0.0,
+        0.627,
+        0.247,
+        0.912
+      ]
+    },
+    {
+      "kind": "decoration",
+      "label": "吊灯",
+      "bbox": [
+        0.691,
+        0.062,
+        0.787,
+        0.166
+      ]
+    },
+    {
+      "kind": "decoration",
+      "label": "盆栽植物",
+      "bbox": [
+        0.0,
+        0.286,
+        0.157,
+        0.674
+      ]
+    },
+    {
+      "kind": "product",
+      "label": "棕色纸箱堆",
+      "bbox": [
+        0.225,
+        0.375,
+        0.359,
+        0.597
+      ]
+    },
+    {
+      "kind": "product",
+      "label": "深蓝色针织开衫",
+      "bbox": [
+        0.298,
+        0.478,
+        0.763,
+        0.999
+      ]
+    },
+    {
+      "kind": "product",
+      "label": "眼镜",
+      "bbox": [
+        0.469,
+        0.25,
+        0.61,
+        0.322
+      ]
+    },
+    {
+      "kind": "text",
+      "label": "手写‘书本’及箭头符号",
+      "bbox": [
+        0.0,
+        0.702,
+        0.162,
+        0.812
+      ]
+    },
+    {
+      "kind": "decoration",
+      "label": "墙上挂画",
+      "bbox": [
+        0.81,
+        0.277,
+        0.849,
+        0.357
+      ]
+    }
+  ],
+  "raw": "[\n  {\n    \"type\": \"person\",\n    \"label\": \"戴眼镜男性\",\n    \"bbox\": [298, 87, 763, 999]\n  },\n  {\n    \"type\": \"product\",\n    \"label\": \"银色拉杆箱\",\n    \"bbox\": [709, 581, 879, 994]\n  },\n  {\n    \"type\": \"product\",\n    \"label\": \"纸箱（标有‘书本’和箭头）\",\n    \"bbox\": [0, 627, 247, 912]\n  },\n  {\n    \"type\": \"decoration\",\n    \"label\": \"吊灯\",\n    \"bbox\": [691, 62, 787, 166]\n  },\n  {\n    \"type\": \"decoration\",\n    \"label\": \"盆栽植物\",\n    \"bbox\": [0, 286, 157, 674]\n  },\n  {\n    \"type\": \"product\",\n    \"label\": \"棕色纸箱堆\",\n    \"bbox\": [225, 375, 359, 597]\n  },\n  {\n    \"type\": \"product\",\n    \"label\": \"深蓝色针织开衫\",\n    \"bbox\": [298, 478, 763, 999]\n  },\n  {\n    \"type\": \"product\",\n    \"label\": \"眼镜\",\n    \"bbox\": [469, 250, 610, 322]\n  },\n  {\n    \"type\": \"text\",\n    \"label\": \"手写‘书本’及箭头符号\",\n    \"bbox\": [0, 702, 162, 812]\n  },\n  {\n    \"type\": \"decoration\",\n    \"label\": \"墙上挂画\",\n    \"bbox\": [810, 277, 849, 357]\n  }\n]",
+  "_meta": {
+    "recorded_at": "2026-12-01T08:35:17",
+    "query_sha256": "06f73c1918a4de84bf924b12810c7b7d6ba8abd3775d54940d9f17c31bcc842b",
+    "source_path": "fixtures/eval_blind/digitaling_public_ads/images/digitaling_19.png",
+    "width": 1024,
+    "height": 577,
+    "element_count": 10,
+    "latency_s": 11.122
+  }
+}
