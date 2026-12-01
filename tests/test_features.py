@@ -110,3 +110,16 @@ def test_verify_matches_disabled_is_noop(monkeypatch, tmp_path):
     assert stats["enabled"] is False
     assert match["match_type"] == "similar"
     assert "note" not in match
+
+
+def test_match_visualization_draws_side_by_side(tmp_path):
+    query = _texture(tmp_path / "query.jpg", seed=7)
+    same = _transformed(query, tmp_path / "same.jpg")
+    canvas = features.match_visualization(query, same.read_bytes())
+
+    assert canvas is not None and canvas.ndim == 3
+    query_gray = features._gray_from_path(query)
+    candidate_gray = features._gray_from_bytes(same.read_bytes())
+    assert query_gray is not None and candidate_gray is not None
+    assert canvas.shape[1] == query_gray.shape[1] + candidate_gray.shape[1]
+    assert canvas.shape[0] == max(query_gray.shape[0], candidate_gray.shape[0])

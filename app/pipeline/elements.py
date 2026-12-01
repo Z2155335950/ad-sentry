@@ -48,7 +48,7 @@ from app.models import (
     MediaType,
     utcnow,
 )
-from app.pipeline import element_risk, extract, ffmpeg, logo_clip, logo_text, matting
+from app.pipeline import element_risk, extract, fastsam, ffmpeg, logo_clip, logo_text, matting
 from app.tools import brand_domains, celebrity, imagelib, qwen_vl, trademark, websearch
 from app.tools.base import ToolRuntime, file_sha256
 
@@ -760,7 +760,18 @@ def _refine_with_matter(image: Image.Image, prob, bbox):
 def _refine_mask(
     image: Image.Image, bbox: tuple[float, float, float, float]
 ) -> tuple[list[tuple[float, float]] | None, Image.Image | None]:
-    """框内贴边：有 BiRefNet 概率图时直接用（更贴边、软边），否则回退 GrabCut。"""
+    """框内贴边：FastSAM 实例 mask（可选）→ BiRefNet 概率图 → GrabCut。"""
+    if fastsam.mode() != "off":
+        try:
+            instance = fastsam.mask_for_bbox(image, bbox)
+        except Exception as exc:
+            instance = None
+            logger.debug("FastSAM 框选贴边失败: %s", exc)
+        if instance is not None:
+            points = _mask_to_outline(instance)
+            cutout = _masked_cutout(image, instance)
+            if points is not None and cutout is not None:
+                return points, cutout
     prob = _matter_prob(image)
     if prob is not None:
         points, cutout = _refine_with_matter(image, prob, bbox)
@@ -1428,6 +1439,119 @@ def _vlm_allowed_kinds() -> set[str]:
     return {kind for kind in kinds if kind}
 
 
+FASTSAM_LABELS = {
+    ElementKind.product.value: "产品主体（FastSAM）",
+    ElementKind.person.value: "人物（FastSAM）",
+    ElementKind.logo.value: "品牌标识（FastSAM）",
+    ElementKind.decoration.value: "装饰元素（FastSAM）",
+}
+
+
+def _fastsam_allowed_kinds() -> set[str]:
+    raw = str(settings.element_fastsam_kinds or "")
+    kinds = {normalize_kind(part) for part in raw.split(",")}
+    return {kind for kind in kinds if kind}
+
+
+def _fastsam_element(
+    proposal,
+    kind: str,
+    confidence: float,
+    image: Image.Image,
+    *,
+    source: str = "auto:fastsam",
+) -> ElementCandidate:
+    """实例提案 → 元素候选：bbox 用 FastSAM 实例框，轮廓/抠图用实例 mask。"""
+    mask = fastsam.full_size_mask(proposal, image.size)
+    outline = _mask_to_outline(mask) if mask is not None else None
+    cutout = _masked_cutout(image, mask) if mask is not None else None
+    return ElementCandidate(
+        kind=kind,
+        bbox=proposal.bbox,
+        label=FASTSAM_LABELS.get(kind, ELEMENT_KIND_LABELS.get(kind, kind)),
+        confidence=confidence,
+        source=source,
+        outline=outline,
+        cutout=cutout,
+        outline_method="fastsam" if outline else "rect",
+    )
+
+
+def _fastsam_candidates(
+    image: Image.Image, candidates: list[ElementCandidate]
+) -> list[ElementCandidate]:
+    """可选 FastSAM 实例提案：refine 替换同类粗框，supplement 只补空槽。
+
+    类别由现有 CLIP 零样本分类给出（只认 person/product/logo/decoration）；
+    模型缺失、CLIP 不可用或推理失败时原样返回，不打断启发式链路。
+    """
+    mode = fastsam.mode()
+    if mode == "off":
+        return candidates
+    if not logo_clip.available():
+        logger.debug("FastSAM 已开启但 CLIP 模型缺失，跳过实例提案")
+        return candidates
+    try:
+        proposals = fastsam.proposals_for(image)
+    except Exception as exc:  # 提案是增强项
+        logger.debug("FastSAM 提案不可用: %s", exc)
+        return candidates
+    if not proposals:
+        return candidates
+    try:
+        scored = logo_clip.score(image, [proposal.bbox for proposal in proposals])
+    except Exception as exc:
+        logger.debug("FastSAM 提案分类失败: %s", exc)
+        return candidates
+    if len(scored) != len(proposals):
+        return candidates
+    allowed = _fastsam_allowed_kinds()
+    threshold = float(settings.element_fastsam_clip_threshold)
+    overlap_threshold = float(settings.element_fastsam_supplement_iou)
+    accepted = [
+        (proposal, label, prob)
+        for proposal, (label, prob) in zip(proposals, scored, strict=False)
+        if label in allowed and prob >= threshold
+    ]
+    if not accepted:
+        return candidates
+    accepted.sort(key=lambda item: -item[2])
+    budget = max(0, int(settings.element_fastsam_max_elements or 0))
+    used = 0
+    updated = list(candidates)
+    if mode == "refine":
+        replaced: set[int] = set()
+        for proposal, label, prob in accepted:
+            if used >= budget:
+                break
+            best: tuple[float, int] | None = None
+            for index, candidate in enumerate(updated):
+                if index in replaced or candidate.kind != label:
+                    continue
+                overlap = _iou(proposal.bbox, candidate.bbox)
+                if overlap >= overlap_threshold and (
+                    best is None or overlap > best[0]
+                ):
+                    best = (overlap, index)
+            if best is not None:
+                replaced.add(best[1])
+                updated[best[1]] = _fastsam_element(
+                    proposal, label, prob, image, source="auto:fastsam:refine"
+                )
+                used += 1
+    for proposal, label, prob in accepted:
+        if used >= budget:
+            break
+        same = [candidate for candidate in updated if candidate.kind == label]
+        if any(_iou(proposal.bbox, candidate.bbox) >= overlap_threshold for candidate in same):
+            continue
+        if len(same) >= KIND_LIMITS.get(label, 2):
+            continue
+        updated.append(_fastsam_element(proposal, label, prob, image))
+        used += 1
+    return updated
+
+
 def _signal_candidates(signals: list[dict], frame_meta: dict) -> list[ElementCandidate]:
     timestamp = frame_meta.get("timestamp")
     candidates: list[ElementCandidate] = []
@@ -1767,6 +1891,7 @@ def split_frame(
 
     candidates.extend(_decoration_candidates(image, occupied))
     candidates = _clip_kind_candidates(image, candidates)
+    candidates = _fastsam_candidates(image, candidates)
     candidates.extend(_logo_clip_candidates(image, candidates))
     return _dedupe(candidates)
 

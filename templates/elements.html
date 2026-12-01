@@ -425,6 +425,13 @@
         meta.append(el("span", null, "相似度 " + Math.round(match.similarity * 100) + "%"));
       }
       if (match.provider) meta.append(el("span", null, match.provider));
+      if (href && /^https?:/i.test(href)) {
+        const visual = el("a", null, "匹配连线图");
+        visual.href = `/api/elements/${item.id}/match-visual?url=${encodeURIComponent(match.url)}`;
+        visual.target = "_blank";
+        visual.rel = "noopener";
+        meta.append(visual);
+      }
       li.append(meta);
       ul.append(li);
     }

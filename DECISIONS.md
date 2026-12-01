@@ -2,6 +2,38 @@
 
 按时间倒序，「决策 / 原因 / 影响」。与 PROMPT.md 冲突时以 PROMPT 为准。
 
+## D069 接入 FastSAM-s 实例提案，但默认 off（实测无净增益）
+
+- 决策：新增 `app/pipeline/fastsam.py`，用 FastSAM-s ONNX（47MB，权重来自
+  Ultralytics FastSAM，AGPL-3.0，仅比赛演示/研究用；`make fetch-fastsam`
+  下载到 `data/models/`，不进仓库）产出类别无关实例框与 256×256 实例 mask，
+  类型交给现有 CLIP（`logo_clip.score`）。`ELEMENT_FASTSAM_MODE=off|refine|supplement`
+  默认 `off`；refine 用同类实例框替换现有粗框并补空槽，supplement 只补空槽；
+  `ELEMENT_FASTSAM_MAX_ELEMENTS=4` 限制每帧采纳量，避免逐个重算全尺寸
+  轮廓/抠图。同一张图在一次拆分里只推理一次；人工框选以实例框 IoU 匹配
+  近似 SAM box prompt，失败回退 BiRefNet / GrabCut。
+- 原因：元素拆分 30% 权重，手写 GrabCut/HOG 启发式是自造轮子；FastSAM 的
+  「先提案、后分类」是成熟做法，单图 0.3–0.75s、CPU 可跑。但 17 条代理集
+  实测（VLM supplement 基线 66/103、64.1%/46.8%）：类别无关提案覆盖 31–40/58，
+  接入 CLIP 后 supplement 68/103（66.0%）/ 精确 43.0% / p50 6.43s，refine
+  68/103（66.0%）/ 42.8% / p50 7.14s；召回 +2 但精确 −4。因此不做默认路径，
+  保留为可选的实例 mask / 人工框选贴边 / 演示能力。
+- 影响：默认链路与指标不变；开启后单图增加 FastSAM 推理与一次 CLIP 批次；
+  模型缺失、CLIP 缺失或推理失败一律静默回退，不阻塞拆分。
+
+## D068 ORB 匹配连线图：把「相似」变成可看的证据
+
+- 决策：新增 `GET /api/elements/{id}/match-visual?url=`。来源列表存的是页面
+  URL，后端先抓页面、抽 og:image/`<img>`（复用 `fetch.fetch_text` 与
+  `official_site.extract_image_urls`），再逐张与元素裁剪做 ORB + RANSAC，
+  取内点最多的一张用 `cv2.drawMatches` 画并排连线图返回 PNG；元素页每条
+  http(s) 来源旁新增「匹配连线图」链接。
+- 原因：证据链目前只有来源 URL 与映射/计算相似度，评委与法务无法快速判断
+  「相似是否可信」；ORB 内点连线是最直观的局部特征证据，且完全复用现有
+  `features.py`（ORB + 单应性）与 SSRF 安全抓取，不新增依赖。
+- 影响：按需实时抓取（1 个页面 + 最多 5 张图，结果缓存 1 小时），失败或
+  特征不足返回 404；不改数据库结构；本地 `/evidence` 演示来源不显示入口。
+
 ## D067 官网复核命中写入 ElementMatch，official 定为中风险
 
 - 决策：`official-check` 命中 same/partial 时写一条 `ElementMatch`

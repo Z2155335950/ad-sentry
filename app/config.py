@@ -218,6 +218,22 @@ class Settings(BaseSettings):
     # 对 VLM 新增框做 GrabCut 贴边的上限（按面积从大到小）；0=只保留矩形。
     # 每个贴边约 0.3s，实测贴边 2 个让 17 条集 p50 6.8→7.4s；全部贴边会到 20.5s。
     element_vlm_refine_max: int = 2
+    # 可选 FastSAM-s 实例提案（ONNX，约 47MB，AGPL-3.0，仅比赛演示/研究用）。
+    # 吸收「先提案、后分类」思路：FastSAM 只给类别无关实例框，类型交给 CLIP。
+    # refine=用同类别实例框替换现有粗框并补空槽；supplement=只补空槽。默认 off。
+    # 下载：make fetch-fastsam
+    element_fastsam_mode: str = "off"  # off | refine | supplement
+    element_fastsam_model: Path = Path("./data/models/fastsam_s.onnx")
+    element_fastsam_conf: float = 0.3
+    element_fastsam_iou: float = 0.6
+    element_fastsam_max_props: int = 40
+    element_fastsam_min_ratio: float = 0.002
+    element_fastsam_max_ratio: float = 0.85
+    element_fastsam_clip_threshold: float = 0.4
+    element_fastsam_kinds: str = "person,product,logo,decoration"
+    element_fastsam_supplement_iou: float = 0.3
+    element_fastsam_max_elements: int = 4
+    element_fastsam_threads: int = 0
     # 元素风险阈值：图库来源 / 其他来源的高风险相似度，以及中风险下限
     element_high_stock_similarity: float = 0.80
     element_high_other_similarity: float = 0.85

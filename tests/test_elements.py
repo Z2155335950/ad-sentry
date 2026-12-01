@@ -848,3 +848,139 @@ def test_official_check_requires_brand():
             )
     assert response.status_code == 400
     assert "品牌" in response.json()["detail"]
+
+
+def test_match_visual_endpoint(monkeypatch):
+    from app.api import elements as elements_api
+
+    init_db()
+    with Session(engine) as session:
+        asset = Asset(
+            sha256="9" * 64,
+            media_type="image",
+            path=str(COMPOSITE_IMAGE),
+            width=960,
+            height=640,
+        )
+        session.add(asset)
+        session.commit()
+        session.refresh(asset)
+        element = Element(
+            asset_id=asset.id,
+            kind="product",
+            bbox="0.1,0.1,0.9,0.9",
+            label="产品主体",
+            crop_path=str(COMPOSITE_IMAGE),
+        )
+        session.add(element)
+        session.commit()
+        session.refresh(element)
+        element_id = element.id
+
+    payload = COMPOSITE_IMAGE.read_bytes()
+    monkeypatch.setattr(
+        elements_api.features,
+        "load_candidate",
+        lambda url, timeout=4.0: payload,
+    )
+    with TestClient(app) as client:
+        response = client.get(
+            f"/api/elements/{element_id}/match-visual",
+            params={"url": "https://example.com/source.jpg"},
+        )
+    assert response.status_code == 200
+    assert response.headers["content-type"] == "image/png"
+    assert int(response.headers.get("x-orb-inliers", "0")) > 0
+    assert len(response.content) > 1000
+
+
+def test_match_visual_reports_fetch_failure(monkeypatch):
+    from app.api import elements as elements_api
+
+    init_db()
+    with Session(engine) as session:
+        asset = Asset(
+            sha256="a" * 64,
+            media_type="image",
+            path=str(COMPOSITE_IMAGE),
+            width=960,
+            height=640,
+        )
+        session.add(asset)
+        session.commit()
+        session.refresh(asset)
+        element = Element(
+            asset_id=asset.id,
+            kind="product",
+            bbox="0.1,0.1,0.9,0.9",
+            label="产品主体",
+            crop_path=str(COMPOSITE_IMAGE),
+        )
+        session.add(element)
+        session.commit()
+        session.refresh(element)
+        element_id = element.id
+
+    def _fail(url, timeout=4.0):
+        raise RuntimeError("blocked")
+
+    monkeypatch.setattr(elements_api.features, "load_candidate", _fail)
+    with TestClient(app) as client:
+        response = client.get(
+            f"/api/elements/{element_id}/match-visual",
+            params={"url": "https://example.com/source.jpg"},
+        )
+    assert response.status_code == 404
+    assert "无法生成连线图" in response.json()["detail"]
+
+
+def test_match_visual_resolves_images_from_source_page(monkeypatch):
+    from app.api import elements as elements_api
+
+    init_db()
+    with Session(engine) as session:
+        asset = Asset(
+            sha256="b" * 64,
+            media_type="image",
+            path=str(COMPOSITE_IMAGE),
+            width=960,
+            height=640,
+        )
+        session.add(asset)
+        session.commit()
+        session.refresh(asset)
+        element = Element(
+            asset_id=asset.id,
+            kind="product",
+            bbox="0.1,0.1,0.9,0.9",
+            label="产品主体",
+            crop_path=str(COMPOSITE_IMAGE),
+        )
+        session.add(element)
+        session.commit()
+        session.refresh(element)
+        element_id = element.id
+
+    payload = COMPOSITE_IMAGE.read_bytes()
+    monkeypatch.setattr(
+        elements_api.fetch,
+        "fetch_text",
+        lambda url, timeout=8.0: ("<html><img src='/a.jpg'></html>", url),
+    )
+    monkeypatch.setattr(
+        elements_api.official_site,
+        "extract_image_urls",
+        lambda html, base, limit=6: ["https://example.com/a.jpg"],
+    )
+    monkeypatch.setattr(
+        elements_api.features,
+        "load_candidate",
+        lambda url, timeout=4.0: payload,
+    )
+    with TestClient(app) as client:
+        response = client.get(
+            f"/api/elements/{element_id}/match-visual",
+            params={"url": "https://example.com/news/1"},
+        )
+    assert response.status_code == 200
+    assert response.headers["content-type"] == "image/png"

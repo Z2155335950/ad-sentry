@@ -4,11 +4,15 @@ else
 PYTHON ?= .venv/Scripts/python.exe
 endif
 
-.PHONY: p0 p1 p2 p3 p4 p5 p7 p8 eval eval-live eval-live-offline eval-blind eval-blind-real eval-blind-customer eval-blind-digitaling blind-set blind-real customer-import digitaling-import verify-0 verify-1 verify-2 verify-3 verify-4 verify-5 verify-6 verify-7 verify-8 demo local-demo cleanup test lint run fetch-matter fetch-logo-clip batch-check
+.PHONY: p0 p1 p2 p3 p4 p5 p7 p8 eval eval-live eval-live-offline eval-blind eval-blind-real eval-blind-customer eval-blind-digitaling blind-set blind-real customer-import digitaling-import verify-0 verify-1 verify-2 verify-3 verify-4 verify-5 verify-6 verify-7 verify-8 demo local-demo cleanup test lint run fetch-matter fetch-logo-clip fetch-fastsam batch-check
 
 # 下载可选 BiRefNet 抠图模型（约 224MB，不进仓库；缺失时自动回退 GrabCut）
 fetch-matter:
 	$(PYTHON) scripts/fetch_matter_model.py
+
+# 下载可选 FastSAM-s 实例提案模型（约 47MB，AGPL-3.0，仅比赛演示用；缺失时自动回退）
+fetch-fastsam:
+	$(PYTHON) scripts/fetch_fastsam_model.py
 
 # 下载可选 CLIP 视觉复核模型（默认 int8 约 89MB；--fp32 约 351MB，不进仓库）
 fetch-logo-clip:

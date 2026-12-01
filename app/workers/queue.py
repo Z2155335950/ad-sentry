@@ -273,6 +273,10 @@ async def warmup_tools() -> None:
 
     if logo_clip.enabled() and logo_clip.available():
         await asyncio.to_thread(logo_clip.warmup)
+    from app.pipeline import fastsam
+
+    if fastsam.mode() != "off" and fastsam.available():
+        await asyncio.to_thread(fastsam.warmup)
 
 
 async def worker_loop(stop: asyncio.Event, poll_seconds: float = 0.5) -> None:

@@ -185,6 +185,15 @@ Laplacian 清晰度优先）→ `ocr`（逐帧）。
   实测（17 条代理集）：GrabCut 基线 p50 4.13s / p90 6.07s、召回/精确 40%/41%；split 模式
   p50 8.78s / p90 12.40s、41%/40%。指标按 bbox IoU 计，抠图提升的是 mask 边缘而非 bbox，
   因此默认 `off`，批量与 15s 验收保持原链路。
+- **可选 FastSAM-s 实例提案**：`pipeline/fastsam.py` 在 `ELEMENT_FASTSAM_MODE` 非 off 时用
+  47MB ONNX 模型（`make fetch-fastsam`；AGPL-3.0 权重，仅比赛演示/研究用）产出类别无关实例框
+  与 256×256 实例 mask，单图约 0.35s；类型交给现有 CLIP 零样本分类（需先 `make fetch-logo-clip`）。
+  `refine` 用同类实例框替换现有粗框并补空槽，`supplement` 只补空槽；人工框选以实例框 IoU
+  匹配近似 SAM 的 box prompt，贴边失败回退 BiRefNet / GrabCut；同一张图在一次拆分里只推理
+  一次。17 条代理集实测（VLM supplement 基线 66/103、64.1%/46.8%）：supplement
+  **68/103、66.0%/43.0%**、p50 6.43s；refine 68/103、66.0%/42.8%、p50 7.14s；
+  类别无关提案覆盖 31–40/58，召回 +2 但精确 −4，默认 off；保留它用于实例 mask、
+  人工框选贴边与「先提案、后分类」演示。
 - **逐元素检索**：对每个裁剪图单独调用 `IMAGE_SEARCH_PROVIDER`。`local_library` 用 pHash
   匹配本地图库，汉明距离换算成相似度（`1 - distance / 64`）；`google` 走 Vision
   `WEB_DETECTION`，按 full / partial / page / similar 映射相似度。命中写 `ElementMatch`，
@@ -198,9 +207,9 @@ Laplacian 清晰度优先）→ `ocr`（逐帧）。
   `POST /api/assets/{id}/elements/merge`、`POST /api/assets/{id}/elements/rebuild`、
   `POST /api/assets/{id}/elements/search`、`PATCH /api/elements/{id}`、
   `DELETE /api/elements/{id}`、`POST /api/elements/{id}/split`、
-  `POST /api/elements/{id}/search`；裁剪图、透明抠图与所在帧分别走
+  `POST /api/elements/{id}/search`；裁剪图、透明抠图、所在帧与 ORB 匹配连线图分别走
   `GET /api/elements/{id}/crop`、`GET /api/elements/{id}/cutout`、
-  `GET /api/elements/{id}/frame`。
+  `GET /api/elements/{id}/frame`、`GET /api/elements/{id}/match-visual?url=...`。
 - **性能**：GrabCut 在 `ELEMENT_CUTOUT_MAX_SIDE=640` 上跑；复合图拆分实测 0.79s；
   本地检索不联网。live 元素检索每个元素一次 Vision 调用，单图默认最多 12 个元素，
   成本仍在单素材预算内。

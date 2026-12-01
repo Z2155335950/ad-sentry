@@ -5,6 +5,7 @@ from __future__ import annotations
 import csv
 import io
 from pathlib import Path
+from urllib.parse import urlsplit
 
 from fastapi import APIRouter, Depends, HTTPException, Query, Request
 from fastapi.responses import FileResponse, HTMLResponse, Response
@@ -18,7 +19,7 @@ from app.config import settings
 from app.db import get_session
 from app.models import ELEMENT_KIND_LABELS, Asset, Element, ElementMatch, ElementOutline
 from app.pipeline import element_risk, elements, extract
-from app.tools import brand_domains, official_site
+from app.tools import brand_domains, features, fetch, official_site
 
 BASE_DIR = Path(__file__).resolve().parents[2]
 templates = Jinja2Templates(directory=str(BASE_DIR / "templates"))
@@ -460,6 +461,81 @@ def element_crop(
     if not path.is_file() or not elements.allowed_path(path):
         raise HTTPException(status_code=404, detail="元素裁剪文件不存在")
     return FileResponse(path)
+
+
+@router.get("/api/elements/{element_id}/match-visual")
+def element_match_visual(
+    element_id: int,
+    url: str = Query(..., min_length=8, description="命中的来源页或图片 URL"),
+    session: Session = Depends(get_session),
+):
+    """ORB 内点连线图：元素裁剪 vs 来源页图片，用于人工复核相似性。
+
+    来源列表存的是页面 URL，这里先抓页面、抽 og:image/`<img>`，再逐张与
+    元素裁剪做 ORB 比对，取内点最多的一张画连线图。
+    """
+    element = _element_or_404(session, element_id)
+    path = elements.stored_path(element.crop_path) if element.crop_path else None
+    if path is None or not path.is_file() or not elements.allowed_path(path):
+        raise HTTPException(status_code=404, detail="元素裁剪文件不存在")
+    image_urls = _candidate_image_urls(url)
+    query = features.query_array(path)
+    if query is None:
+        raise HTTPException(status_code=404, detail="元素裁剪无法读取")
+    best: tuple[int, bytes] | None = None
+    for image_url in image_urls[:5]:
+        try:
+            data = features.load_candidate(
+                image_url, timeout=float(settings.orb_verify_fetch_timeout)
+            )
+        except Exception:
+            continue
+        candidate = features.candidate_array(data)
+        if candidate is None:
+            continue
+        result = features.compare(query, candidate)
+        inliers = int(result.get("inliers") or 0)
+        if inliers and (best is None or inliers > best[0]):
+            best = (inliers, data)
+    if best is None:
+        raise HTTPException(
+            status_code=404, detail="来源页图片没有足够的 ORB 匹配点，无法生成连线图"
+        )
+    canvas = features.match_visualization(path, best[1])
+    if canvas is None:
+        raise HTTPException(
+            status_code=404, detail="没有足够的 ORB 特征点，无法生成连线图"
+        )
+    import cv2
+
+    ok, buffer = cv2.imencode(".png", canvas)
+    if not ok:
+        raise HTTPException(status_code=500, detail="连线图编码失败")
+    return Response(
+        content=buffer.tobytes(),
+        media_type="image/png",
+        headers={
+            "Cache-Control": "public, max-age=3600",
+            "X-ORB-Inliers": str(best[0]),
+        },
+    )
+
+
+def _candidate_image_urls(url: str) -> list[str]:
+    """来源页 → 页面图片列表；直接给图片 URL 时原样返回。"""
+    parsed = urlsplit(url)
+    if parsed.scheme not in {"http", "https"}:
+        return []
+    if parsed.path.lower().endswith((".jpg", ".jpeg", ".png", ".webp", ".gif", ".bmp")):
+        return [url]
+    try:
+        html, final_url = fetch.fetch_text(
+            url, timeout=float(settings.orb_verify_fetch_timeout)
+        )
+    except Exception:
+        # 抓不到页面时仍尝试按图片处理，由调用方统一报错
+        return [url]
+    return official_site.extract_image_urls(html, final_url or url, limit=6)
 
 
 @router.get("/api/elements/{element_id}/frame")

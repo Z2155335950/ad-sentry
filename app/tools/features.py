@@ -119,6 +119,60 @@ def compare(query: np.ndarray, candidate: np.ndarray) -> dict:
     }
 
 
+def match_visualization(
+    query_path: str | Path, data: bytes, *, max_points: int = 50
+) -> np.ndarray | None:
+    """ORB 内点连线图：查询图（左）与候选图（右）并排，连 RANSAC 内点。
+
+    只画通过单应性验证的内点，便于人工复核「相似是否可信」；特征不足或
+    找不到内点时返回 None，由调用方给出「无法可视化」提示。
+    """
+    query = _gray_from_path(query_path)
+    candidate = _gray_from_bytes(data)
+    if query is None or candidate is None:
+        return None
+    try:
+        orb = cv2.ORB_create(nfeatures=600)
+        key_q, des_q = orb.detectAndCompute(query, None)
+        key_c, des_c = orb.detectAndCompute(candidate, None)
+        if des_q is None or des_c is None or len(key_q) < 8 or len(key_c) < 8:
+            return None
+        matcher = cv2.BFMatcher(cv2.NORM_HAMMING)
+        good = [
+            pair[0]
+            for pair in matcher.knnMatch(des_q, des_c, k=2)
+            if len(pair) == 2 and pair[0].distance < MATCH_RATIO * pair[1].distance
+        ]
+        if len(good) < 4:
+            return None
+        source = np.float32([key_q[match.queryIdx].pt for match in good]).reshape(-1, 1, 2)
+        target = np.float32([key_c[match.trainIdx].pt for match in good]).reshape(-1, 1, 2)
+        _matrix, mask = cv2.findHomography(source, target, cv2.RANSAC, 3.0)
+        if mask is None:
+            return None
+        inliers = [
+            match
+            for match, keep in zip(good, mask.ravel().tolist(), strict=False)
+            if keep
+        ]
+        if not inliers:
+            return None
+        return cv2.drawMatches(
+            query,
+            key_q,
+            candidate,
+            key_c,
+            inliers[:max_points],
+            None,
+            matchColor=(40, 160, 90),
+            singlePointColor=(120, 120, 120),
+            flags=cv2.DrawMatchesFlags_NOT_DRAW_SINGLE_POINTS,
+        )
+    except Exception as exc:
+        logger.debug("ORB 连线图生成失败: %s", exc)
+        return None
+
+
 def _annotate(match: dict, result: dict) -> bool:
     inliers = int(result["inliers"])
     good = int(result["good"])
