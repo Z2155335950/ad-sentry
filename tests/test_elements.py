@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import base64
 import threading
 import time
 from io import BytesIO
@@ -155,11 +156,89 @@ def test_manual_element_crud_and_page(monkeypatch):
         assert "元素拆分" in page.text
         assert "产品主体" in page.text
         assert "汇总结论" in page.text
+        assert "筛选元素" in page.text
+        assert "展开全部" in page.text
 
         removed = client.delete(f"/api/elements/{element['id']}")
         assert removed.status_code == 200
         with Session(engine) as session:
             assert session.get(Element, element["id"]) is None
+
+
+def test_brush_mask_creates_element_with_transparent_cutout(monkeypatch):
+    monkeypatch.setattr(settings, "worker_in_app", False)
+    with TestClient(app) as client:
+        uploaded = client.post(
+            "/api/upload",
+            files={"file": ("brush.png", SAMPLE_IMAGE.read_bytes(), "image/png")},
+        )
+        assert uploaded.status_code == 200
+        asset_id = uploaded.json()["asset_id"]
+
+        mask = Image.new("RGBA", (640, 360), (0, 0, 0, 0))
+        draw = ImageDraw.Draw(mask)
+        draw.ellipse((120, 100, 340, 300), fill=(29, 78, 216, 115))
+        buffer = BytesIO()
+        mask.save(buffer, format="PNG")
+        mask_data = "data:image/png;base64," + base64.b64encode(
+            buffer.getvalue()
+        ).decode()
+
+        created = client.post(
+            f"/api/assets/{asset_id}/elements/brush",
+            json={"kind": "person", "mask": mask_data},
+        )
+        assert created.status_code == 200
+        payload = created.json()
+        assert payload["kind"] == "person"
+        assert payload["source"] == "manual:brush"
+        assert payload["outline"]["method"] == "brush"
+        assert payload["cutout_url"]
+        parts = [float(value) for value in payload["bbox"].split(",")]
+        assert 0.1 < parts[0] < 0.25
+        assert 0.2 < parts[1] < 0.35
+        assert 0.45 < parts[2] < 0.60
+        assert 0.75 < parts[3] < 0.90
+
+        cutout = client.get(payload["cutout_url"])
+        assert cutout.status_code == 200
+        with Image.open(BytesIO(cutout.content)) as image:
+            assert image.mode == "RGBA"
+            assert image.getchannel("A").getextrema()[0] < 255
+
+        refine_mask = Image.new("RGBA", (640, 360), (0, 0, 0, 0))
+        ImageDraw.Draw(refine_mask).rectangle(
+            (80, 60, 400, 330), fill=(29, 78, 216, 115)
+        )
+        refine_buffer = BytesIO()
+        refine_mask.save(refine_buffer, format="PNG")
+        refine_data = "data:image/png;base64," + base64.b64encode(
+            refine_buffer.getvalue()
+        ).decode()
+        refined = client.post(
+            f"/api/elements/{payload['id']}/brush",
+            json={"mask": refine_data},
+        )
+        assert refined.status_code == 200
+        refined_payload = refined.json()
+        assert refined_payload["id"] == payload["id"]
+        assert refined_payload["source"] == "manual:brush"
+        assert refined_payload["bbox"] != payload["bbox"]
+        assert refined_payload["outline"]["method"] == "brush"
+        assert refined_payload["kind"] == "person"
+
+        empty = Image.new("RGBA", (100, 100), (0, 0, 0, 0))
+        empty_buffer = BytesIO()
+        empty.save(empty_buffer, format="PNG")
+        empty_data = "data:image/png;base64," + base64.b64encode(
+            empty_buffer.getvalue()
+        ).decode()
+        rejected = client.post(
+            f"/api/assets/{asset_id}/elements/brush",
+            json={"kind": "person", "mask": empty_data},
+        )
+        assert rejected.status_code == 400
+        assert "画笔" in rejected.json()["detail"]
 
 
 def test_split_frame_separates_multiple_objects(tmp_path):

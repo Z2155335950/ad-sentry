@@ -30,6 +30,7 @@ import threading
 import uuid
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass
+from io import BytesIO
 from pathlib import Path
 from typing import Any
 
@@ -3241,6 +3242,144 @@ def add_manual(
         label=label.strip() or ELEMENT_KIND_LABELS.get(normalized, normalized),
         source="manual",
     )
+
+
+def _brush_binary(mask_png: bytes, size: tuple[int, int]):
+    """画笔 PNG → 与原图同尺寸的二值 mask；空蒙版/异常尺寸抛 ValueError。"""
+    try:
+        import numpy as np
+
+        with Image.open(BytesIO(mask_png)) as raw:
+            if (
+                raw.width > 4096
+                or raw.height > 4096
+                or raw.width * raw.height > 16_000_000
+            ):
+                raise ValueError("画笔蒙版尺寸过大")
+            raw.load()
+            mask_image = raw.convert("RGBA")
+    except ValueError:
+        raise
+    except Exception as exc:
+        raise ValueError("画笔蒙版无法解析为图片") from exc
+
+    alpha = mask_image.getchannel("A")
+    mask_source = alpha if alpha.getextrema()[0] < 255 else mask_image.convert("L")
+    mask_source = mask_source.resize(size, Image.Resampling.NEAREST)
+    binary = np.where(np.array(mask_source) > 32, 255, 0).astype("uint8")
+    if float((binary > 0).mean()) < 0.0005:
+        raise ValueError("画笔没有画出有效区域")
+    return binary
+
+
+def _brush_geometry(image: Image.Image, binary):
+    """二值 mask → (归一化 bbox, 轮廓点, 透明抠图)。"""
+    import numpy as np
+
+    ys, xs = np.where(binary > 0)
+    width, height = image.size
+    left = int(xs.min())
+    top = int(ys.min())
+    right = min(width, int(xs.max()) + 1)
+    bottom = min(height, int(ys.max()) + 1)
+    bbox = (left / width, top / height, right / width, bottom / height)
+    points = _mask_to_outline(binary)
+    cutout = _masked_cutout(image, binary)
+    if points is None or cutout is None:
+        raise ValueError("画笔区域太小或无法提取轮廓，请画大一点")
+    return bbox, points, cutout
+
+
+def add_brush(
+    session: Session,
+    asset: Asset,
+    *,
+    kind: str,
+    mask_png: bytes,
+    frame_index: int = 0,
+    label: str = "",
+) -> Element:
+    """按画笔蒙版新建元素：蒙版决定 bbox、alpha 抠图与轮廓，不再走 GrabCut。"""
+    if not settings.elements_enabled:
+        raise ValueError("元素拆分未启用")
+    normalized = normalize_kind(kind)
+    if normalized is None:
+        raise ValueError("未知元素类型")
+    frame_path, frame_meta = frame_info_for_asset(asset, frame_index)
+    image = _load_image(frame_path)
+    binary = _brush_binary(mask_png, image.size)
+    bbox, points, cutout = _brush_geometry(image, binary)
+
+    crop = _crop(image, bbox)
+    directory = _element_dir(asset)
+    directory.mkdir(parents=True, exist_ok=True)
+    name = f"manual_brush_{normalized}_{uuid.uuid4().hex[:8]}.png"
+    path = directory / name
+    crop.convert("RGB").save(path, format="PNG")
+    element = Element(
+        asset_id=asset.id,
+        job_id=None,
+        frame_index=int(frame_meta.get("index") or 0),
+        timestamp=frame_meta.get("timestamp"),
+        kind=normalized,
+        label=(label.strip() or f"{ELEMENT_KIND_LABELS.get(normalized, normalized)}（画笔）")[:80],
+        bbox=format_bbox(bbox),
+        crop_path=_rel_data(path),
+        frame_path=_rel_data(frame_path),
+        confidence=None,
+        source="manual:brush",
+        search_status="pending",
+    )
+    session.add(element)
+    session.flush()
+    _save_outline(session, element, points, cutout, "brush")
+    session.commit()
+    session.refresh(element)
+    if settings.element_search_enabled:
+        search_element(session, element)
+    return element
+
+
+def refine_brush(
+    session: Session,
+    element: Element,
+    *,
+    mask_png: bytes,
+) -> Element:
+    """用画笔蒙版修边已有元素：更新 bbox/抠图/轮廓，清空旧来源后重检。"""
+    if not settings.elements_enabled:
+        raise ValueError("元素拆分未启用")
+    asset = session.get(Asset, element.asset_id)
+    if asset is None:
+        raise ValueError("元素所属素材不存在")
+    frame_path, frame_meta = frame_info_for_asset(asset, int(element.frame_index or 0))
+    image = _load_image(frame_path)
+    binary = _brush_binary(mask_png, image.size)
+    bbox, points, cutout = _brush_geometry(image, binary)
+
+    crop = _crop(image, bbox)
+    directory = _element_dir(asset)
+    directory.mkdir(parents=True, exist_ok=True)
+    name = f"manual_brush_refine_{element.kind}_{uuid.uuid4().hex[:8]}.png"
+    path = directory / name
+    crop.convert("RGB").save(path, format="PNG")
+
+    element.bbox = format_bbox(bbox)
+    element.crop_path = _rel_data(path)
+    element.frame_path = _rel_data(frame_path)
+    element.timestamp = frame_meta.get("timestamp") or element.timestamp
+    element.search_status = "pending"
+    element.search_note = ""
+    element.updated_at = utcnow()
+    session.add(element)
+    session.execute(delete(ElementMatch).where(ElementMatch.element_id == element.id))
+    session.flush()
+    _save_outline(session, element, points, cutout, "brush")
+    session.commit()
+    session.refresh(element)
+    if settings.element_search_enabled:
+        search_element(session, element)
+    return element
 
 
 def update_element(

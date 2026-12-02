@@ -16,6 +16,23 @@
   .overlay { position: absolute; inset: 0; z-index: 2; }
   .overlay.drawing { cursor: crosshair; }
   .overlay.drawing .box, .overlay.drawing .poly { pointer-events: none; }
+  #brush-canvas {
+    position: absolute; inset: 0; z-index: 4; width: 100%; height: 100%;
+    cursor: crosshair; touch-action: none;
+  }
+  #brush-canvas[hidden] { display: none; }
+  .brush-tools {
+    display: flex; flex-wrap: wrap; gap: 8px; align-items: center;
+    margin-top: 8px; padding: 8px 10px; border: 1px solid var(--line);
+    border-radius: 6px; background: var(--surface);
+  }
+  .brush-tools[hidden] { display: none; }
+  .brush-size { display: flex; align-items: center; gap: 6px;
+    font-size: 12px; color: var(--ink-2); }
+  .brush-size input { width: 120px; }
+  .brush-target { font-size: 12px; color: var(--accent); }
+  .brush-tools .btn[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); }
+  #brush-btn[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); }
   .outline-layer {
     position: absolute; inset: 0; width: 100%; height: 100%;
     overflow: visible; pointer-events: none;
@@ -63,15 +80,45 @@
   .stage-toolbar { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
   .stage-toolbar select { flex: 1; min-width: 140px; font-size: 12px; }
   .stage-toolbar .btn { flex: none; }
-  .element-col { min-width: 0; }
-  .element-toolbar { display: flex; justify-content: flex-end; padding: 10px 12px 0; }
-  .element-list { display: flex; flex-direction: column; gap: 12px; padding: 12px; }
+  .element-col {
+    min-width: 0; position: sticky; top: 64px;
+    max-height: calc(100vh - 80px); display: flex; flex-direction: column;
+  }
+  .element-toolbar {
+    display: flex; justify-content: space-between; align-items: center;
+    flex-wrap: wrap; gap: 8px; padding: 10px 12px 0;
+  }
+  .toolbar-actions { display: flex; flex-wrap: wrap; gap: 6px; }
+  .element-filters {
+    display: flex; flex-direction: column; gap: 6px; padding: 8px 12px 0;
+  }
+  .filter-row { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+  .filter-label { font-size: 11px; color: var(--ink-2); }
+  .filter-chip {
+    height: 24px; padding: 0 8px; border: 1px solid var(--line);
+    border-radius: 999px; background: transparent; color: var(--ink-2);
+    font: 11px/1 var(--sans); cursor: pointer;
+  }
+  .filter-chip.active { border-color: var(--ink); color: var(--ink); background: var(--bg); }
+  .element-list {
+    display: flex; flex-direction: column; gap: 12px; padding: 12px;
+    overflow-y: auto; min-height: 0; flex: 1 1 auto;
+  }
   .el-card {
     border: 1px solid var(--line); border-radius: var(--r); background: var(--surface);
     padding: 12px; display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 12px;
     transition: border-color 150ms var(--ease), box-shadow 150ms var(--ease);
   }
   .el-card.selected { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
+  .el-card.collapsed .el-body { display: none; }
+  .el-head-right { display: flex; flex-wrap: wrap; gap: 6px; align-items: center;
+    justify-content: flex-end; flex: 0 1 auto; }
+  .el-toggle { height: 24px; padding: 0 8px; font-size: 11px; }
+  .el-summary {
+    margin-top: 4px; font-size: 12px; color: var(--ink-2);
+    display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;
+    overflow: hidden; overflow-wrap: anywhere;
+  }
   .el-thumb {
     width: 104px; height: 104px; object-fit: contain;
     border: 1px solid var(--line); border-radius: 4px; background: #f4f4f0;
@@ -81,10 +128,13 @@
       repeating-conic-gradient(#ecebe6 0 25%, #ffffff 0 50%) 0 0 / 12px 12px;
   }
   .el-main { min-width: 0; }
-  .el-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
-  .el-head-left { display: flex; gap: 8px; align-items: flex-start; min-width: 0; }
-  .el-check { margin-top: 3px; flex: none; }
-  .el-kind { font-weight: 600; font-size: 14px; }
+  .el-head { display: flex; align-items: baseline; justify-content: space-between;
+    flex-wrap: wrap; gap: 4px 8px; }
+  .el-head-left { display: flex; gap: 8px; align-items: flex-start; min-width: 0;
+    flex: 0 1 auto; }
+  .el-check { width: auto; min-height: 0; margin-top: 3px; flex: none; }
+  .el-kind { font-weight: 600; font-size: 14px; white-space: nowrap;
+    overflow: hidden; text-overflow: ellipsis; }
   .el-label { color: var(--ink-2); font-size: 12px; overflow-wrap: anywhere; }
   .el-meta { margin-top: 4px; color: var(--ink-2); font: 11px/1.6 var(--mono); }
   .el-note { margin-top: 4px; color: var(--ink-2); font-size: 12px; }
@@ -201,6 +251,8 @@
   @media (max-width: 900px) {
     .elements-layout { grid-template-columns: 1fr; }
     .stage-panel { position: static; }
+    .element-col { position: static; max-height: none; }
+    .element-list { overflow: visible; }
   }
 </style>
 {% endblock %}
@@ -320,6 +372,7 @@
       <div class="stage" id="stage">
         <img id="stage-img" src="/api/assets/{{ asset.id }}/frame" alt="素材源图">
         <div class="overlay" id="overlay"></div>
+        <canvas id="brush-canvas" hidden aria-label="画笔蒙版"></canvas>
       </div>
       <div class="stage-toolbar">
         <select id="new-kind" aria-label="新元素类型">
@@ -328,9 +381,22 @@
           {% endfor %}
         </select>
         <button class="btn" id="draw-btn" type="button">框选新增</button>
+        <button class="btn" id="brush-btn" type="button">画笔新增</button>
         <button class="btn" id="merge-btn" type="button">合并选中</button>
         <button class="btn" id="rebuild-btn" type="button">重新拆分</button>
         <button class="btn" id="search-all-btn" type="button">检索全部</button>
+      </div>
+      <div class="brush-tools" id="brush-tools" hidden>
+        <span class="brush-target" id="brush-target"></span>
+        <label class="brush-size">笔刷
+          <input type="range" id="brush-size" min="4" max="80" value="24">
+          <span id="brush-size-value">24</span>
+        </label>
+        <button class="btn" id="brush-eraser" type="button" aria-pressed="false">橡皮擦</button>
+        <button class="btn" id="brush-undo" type="button">撤销</button>
+        <button class="btn" id="brush-clear" type="button">清空</button>
+        <button class="btn primary" id="brush-apply" type="button">生成元素</button>
+        <button class="btn" id="brush-cancel" type="button">退出画笔</button>
       </div>
       <p class="statusline" id="page-status" role="status" aria-live="polite"></p>
     </div>
@@ -342,7 +408,15 @@
       <span class="meta" id="element-count">{{ elements|length }} 个</span>
     </header>
     <div class="element-toolbar">
-      <button class="btn" id="compact-toggle" type="button">显示全部元素</button>
+      <div class="toolbar-actions">
+        <button class="btn" id="expand-all" type="button">展开全部</button>
+        <button class="btn" id="collapse-all" type="button">收起全部</button>
+        <button class="btn" id="compact-toggle" type="button">显示全部元素</button>
+      </div>
+    </div>
+    <div class="element-filters" id="element-filters" aria-label="筛选元素">
+      <div class="filter-row" id="kind-filters"></div>
+      <div class="filter-row" id="risk-filters"></div>
     </div>
     <div class="element-list" id="element-list"></div>
   </section>
@@ -394,6 +468,15 @@
     selectedIds: new Set(),
     splitSourceId: null,
     compact: true,
+    kindFilter: "all",
+    riskFilter: "all",
+    expanded: new Set(),
+    brushMode: false,
+    brushEraser: false,
+    brushDrawing: null,
+    brushUndo: [],
+    brushTargetId: null,
+    brushLoading: false,
   };
 
   const stage = document.getElementById("stage");
@@ -404,6 +487,15 @@
   const countEl = document.getElementById("element-count");
   const stripCount = document.getElementById("strip-count");
   const kindSelect = document.getElementById("new-kind");
+  const brushCanvas = document.getElementById("brush-canvas");
+  const brushCtx = brushCanvas.getContext("2d");
+  const brushTools = document.getElementById("brush-tools");
+  const brushBtn = document.getElementById("brush-btn");
+  const brushSize = document.getElementById("brush-size");
+  const brushSizeValue = document.getElementById("brush-size-value");
+  const brushEraserBtn = document.getElementById("brush-eraser");
+  const brushApplyBtn = document.getElementById("brush-apply");
+  const brushTarget = document.getElementById("brush-target");
 
   function el(tag, cls, text) {
     const node = document.createElement(tag);
@@ -741,14 +833,23 @@
 
   function setSelected(id) {
     state.selectedId = id;
+    state.expanded.add(id);
     renderBoxes();
     renderCards();
     const card = document.querySelector(`.el-card[data-id="${id}"]`);
     if (card) card.scrollIntoView({ block: "nearest", behavior: "smooth" });
   }
 
+  function riskLevelOf(item) {
+    return (item.risk && item.risk.level) || "unchecked";
+  }
+
   function visibleElement(item) {
-    return !state.compact || PRIMARY_KINDS.has(item.kind);
+    const filtering = state.kindFilter !== "all" || state.riskFilter !== "all";
+    if (!filtering && state.compact && !PRIMARY_KINDS.has(item.kind)) return false;
+    if (state.kindFilter !== "all" && item.kind !== state.kindFilter) return false;
+    if (state.riskFilter !== "all" && riskLevelOf(item) !== state.riskFilter) return false;
+    return true;
   }
 
   function renderBoxes() {
@@ -956,9 +1057,11 @@
   function card(item) {
     const risk = item.risk || { level: null, label: "未检查", rights: [] };
     const riskLevel = risk.level || "unchecked";
+    const expanded = state.expanded.has(item.id);
     const article = el("article",
       "el-card risk-" + riskLevel
-      + (item.id === state.selectedId ? " selected" : ""));
+      + (item.id === state.selectedId ? " selected" : "")
+      + (expanded ? "" : " collapsed"));
     article.dataset.id = item.id;
 
     const thumb = el("img", "el-thumb");
@@ -988,10 +1091,34 @@
     if (item.label) leftText.append(el("div", "el-label", item.label));
     left.append(check, leftText);
     head.append(left);
-    head.append(el("span", "risk-badge risk-" + riskLevel,
+    const right = el("div", "el-head-right");
+    right.append(el("span", "risk-badge risk-" + riskLevel,
       risk.label || RISK_LABELS[riskLevel] || "未检查"));
-    head.append(el("span", "el-meta", STATUS_LABELS[item.search_status] || item.search_status));
+    right.append(el("span", "el-meta", STATUS_LABELS[item.search_status] || item.search_status));
+    const toggle = el("button", "btn el-toggle", expanded ? "收起" : "展开");
+    toggle.type = "button";
+    toggle.setAttribute("aria-expanded", String(expanded));
+    toggle.addEventListener("click", (event) => {
+      event.stopPropagation();
+      const isExpanded = state.expanded.has(item.id);
+      if (isExpanded) state.expanded.delete(item.id);
+      else state.expanded.add(item.id);
+      article.classList.toggle("collapsed", isExpanded);
+      toggle.textContent = isExpanded ? "展开" : "收起";
+      toggle.setAttribute("aria-expanded", String(!isExpanded));
+    });
+    right.append(toggle);
+    head.append(right);
     main.append(head);
+
+    const summaryText = (risk.reasons && risk.reasons[0])
+      || (risk.rights || []).map((rightItem) => rightItem.detail).find(Boolean)
+      || (item.matches && item.matches.length
+        ? item.matches.length + " 条公开来源"
+        : item.search_note || "");
+    if (summaryText) main.append(el("div", "el-summary", summaryText));
+
+    const body = el("div", "el-body");
 
     const meta = el("div", "el-meta");
     meta.append(el("span", null, "帧 " + item.frame_index));
@@ -1003,10 +1130,10 @@
       meta.append(el("span", null, "置信 " + item.confidence.toFixed(2)));
     }
     meta.append(el("span", null, "来源 " + item.source));
-    main.append(meta);
-    if (item.search_note) main.append(el("div", "el-note", item.search_note));
+    body.append(meta);
+    if (item.search_note) body.append(el("div", "el-note", item.search_note));
     if (risk.unchecked && risk.unchecked.length) {
-      main.append(el("div", "el-note", "含未检查：" + risk.unchecked.join("、")));
+      body.append(el("div", "el-note", "含未检查：" + risk.unchecked.join("、")));
     }
     if (risk.rights && risk.rights.length) {
       const box = el("div", "risk-rights");
@@ -1028,15 +1155,15 @@
       if (notApplicable.length) {
         box.append(el("div", "el-note", "不涉及：" + notApplicable.join("、")));
       }
-      main.append(box);
+      body.append(box);
     } else if (risk.reasons && risk.reasons.length) {
       const reasons = el("ul", "risk-reasons");
       for (const reason of risk.reasons.slice(0, 3)) reasons.append(el("li", null, reason));
-      main.append(reasons);
+      body.append(reasons);
     }
-    if (risk.action) main.append(el("div", "el-note", "建议：" + risk.action));
-    main.append(matchList(item));
-    main.append(officialPanel(item));
+    if (risk.action) body.append(el("div", "el-note", "建议：" + risk.action));
+    body.append(matchList(item));
+    body.append(officialPanel(item));
 
     if (risk.chains && risk.chains.length) {
       const details = el("details", "risk-chains");
@@ -1049,7 +1176,7 @@
           + "：" + (chain.detail || "")));
         details.append(row);
       }
-      main.append(details);
+      body.append(details);
     }
 
     const actions = el("div", "el-actions");
@@ -1069,14 +1196,19 @@
     const splitBtn = el("button", "btn", "拆分");
     splitBtn.type = "button";
     splitBtn.addEventListener("click", () => {
+      if (state.brushMode) exitBrush();
       state.splitSourceId = item.id;
       setDrawMode(true);
       setStatus("拖框拆出新元素；点「退出框选」取消");
     });
-    actions.append(searchBtn, locateBtn, splitBtn, deleteBtn);
-    main.append(actions);
+    const refineBrushBtn = el("button", "btn", "画笔修边");
+    refineBrushBtn.type = "button";
+    refineBrushBtn.addEventListener("click", () => enterBrush(item.id));
+    actions.append(searchBtn, locateBtn, splitBtn, refineBrushBtn, deleteBtn);
+    body.append(actions);
 
-    main.append(editPanel(item));
+    body.append(editPanel(item));
+    main.append(body);
     article.append(thumb, main);
     return article;
   }
@@ -1138,15 +1270,74 @@
     return details;
   }
 
+  function renderFilterRow(row, label, entries, current, onPick) {
+    row.replaceChildren();
+    row.append(el("span", "filter-label", label));
+    for (const [value, text, count] of entries) {
+      const chip = el("button", "filter-chip" + (current === value ? " active" : ""),
+        text + " " + count);
+      chip.type = "button";
+      chip.dataset.value = value;
+      chip.addEventListener("click", () => onPick(value));
+      row.append(chip);
+    }
+  }
+
+  function renderFilters() {
+    const kindRow = document.getElementById("kind-filters");
+    const riskRow = document.getElementById("risk-filters");
+    if (!kindRow || !riskRow) return;
+    const kindCounts = new Map();
+    const riskCounts = new Map();
+    for (const item of state.elements) {
+      kindCounts.set(item.kind, (kindCounts.get(item.kind) || 0) + 1);
+      const level = riskLevelOf(item);
+      riskCounts.set(level, (riskCounts.get(level) || 0) + 1);
+    }
+    const kindEntries = [["all", "全部", state.elements.length]];
+    for (const [kind, count] of kindCounts) {
+      kindEntries.push([kind, KIND_LABELS[kind] || kind, count]);
+    }
+    renderFilterRow(kindRow, "类型", kindEntries, state.kindFilter, (value) => {
+      state.kindFilter = value;
+      renderBoxes();
+      renderCards();
+    });
+    const riskEntries = [["all", "全部", state.elements.length]];
+    for (const level of ["high", "medium", "review", "low", "unchecked"]) {
+      if (riskCounts.get(level)) {
+        riskEntries.push([level, RISK_LABELS[level] || level, riskCounts.get(level)]);
+      }
+    }
+    renderFilterRow(riskRow, "等级", riskEntries, state.riskFilter, (value) => {
+      state.riskFilter = value;
+      renderBoxes();
+      renderCards();
+    });
+  }
+
   function renderCards() {
+    renderFilters();
     list.replaceChildren();
     const visible = state.elements.filter(visibleElement);
     const hidden = state.elements.length - visible.length;
     if (!visible.length) {
       const empty = el("div", "empty-state");
-      empty.append(el("p", null, "还没有拆出元素。"));
-      empty.append(el("p", null, "点「框选新增」在图上拖一个框，或点「重新拆分」。"));
-      if (hidden) empty.append(el("p", null, "另有 " + hidden + " 个文字/装饰元素已折叠。"));
+      if (state.elements.length) {
+        empty.append(el("p", null, "当前筛选下没有元素。"));
+        const reset = el("button", "btn", "清除筛选");
+        reset.type = "button";
+        reset.addEventListener("click", () => {
+          state.kindFilter = "all";
+          state.riskFilter = "all";
+          renderBoxes();
+          renderCards();
+        });
+        empty.append(reset);
+      } else {
+        empty.append(el("p", null, "还没有拆出元素。"));
+        empty.append(el("p", null, "点「框选新增」在图上拖一个框，或点「重新拆分」。"));
+      }
       list.append(empty);
     } else {
       const ordered = [...visible].sort((left, right) => {
@@ -1157,14 +1348,11 @@
       for (const item of ordered) list.append(card(item));
       if (hidden) {
         list.append(el("div", "el-note",
-          "已折叠 " + hidden + " 个文字/装饰元素；点「显示全部元素」查看。"));
+          "当前筛选/精简视图隐藏 " + hidden + " 个元素。"));
       }
     }
-    countEl.textContent = (state.compact ? visible.length + " / " + state.elements.length
-      : state.elements.length) + " 个";
-    stripCount.textContent = state.compact
-      ? visible.length + "/" + state.elements.length
-      : String(state.elements.length);
+    countEl.textContent = visible.length + " / " + state.elements.length + " 个";
+    stripCount.textContent = visible.length + "/" + state.elements.length;
     renderSummary(state.risk);
   }
 
@@ -1203,7 +1391,214 @@
       : "");
   }
 
-  document.getElementById("draw-btn").addEventListener("click", () => setDrawMode(!state.drawMode));
+  function brushPoint(event) {
+    const rect = brushCanvas.getBoundingClientRect();
+    const scale = brushCanvas.width / Math.max(1, rect.width);
+    return {
+      x: (event.clientX - rect.left) / Math.max(1, rect.width) * brushCanvas.width,
+      y: (event.clientY - rect.top) / Math.max(1, rect.height) * brushCanvas.height,
+      scale,
+    };
+  }
+
+  function drawBrushDot(point) {
+    brushCtx.globalCompositeOperation = state.brushEraser ? "destination-out" : "source-over";
+    brushCtx.fillStyle = "rgba(29, 78, 216, 0.45)";
+    brushCtx.beginPath();
+    brushCtx.arc(point.x, point.y,
+      Math.max(1, Number(brushSize.value) * point.scale / 2), 0, Math.PI * 2);
+    brushCtx.fill();
+  }
+
+  function drawBrushLine(from, to, scale) {
+    brushCtx.globalCompositeOperation = state.brushEraser ? "destination-out" : "source-over";
+    brushCtx.strokeStyle = "rgba(29, 78, 216, 0.45)";
+    brushCtx.lineWidth = Math.max(1, Number(brushSize.value) * scale);
+    brushCtx.lineCap = "round";
+    brushCtx.lineJoin = "round";
+    brushCtx.beginPath();
+    brushCtx.moveTo(from.x, from.y);
+    brushCtx.lineTo(to.x, to.y);
+    brushCtx.stroke();
+  }
+
+  async function prefillBrush(targetId) {
+    const item = state.elements.find((entry) => entry.id === targetId);
+    const name = item
+      ? item.kind_label + (item.label ? " · " + item.label : "")
+      : "选中元素";
+    brushTarget.textContent = "修边：" + name;
+    const img = new Image();
+    img.src = `/api/elements/${targetId}/cutout`;
+    try {
+      await img.decode();
+    } catch (error) {
+      brushTarget.textContent = "修边：" + name + "（没有可用的现有轮廓）";
+      return;
+    }
+    brushCtx.save();
+    brushCtx.globalCompositeOperation = "source-over";
+    brushCtx.drawImage(img, 0, 0, brushCanvas.width, brushCanvas.height);
+    brushCtx.globalCompositeOperation = "source-in";
+    brushCtx.fillStyle = "rgba(29, 78, 216, 0.45)";
+    brushCtx.fillRect(0, 0, brushCanvas.width, brushCanvas.height);
+    brushCtx.restore();
+  }
+
+  async function enterBrush(targetId = null) {
+    if (!image.naturalWidth || !image.naturalHeight) {
+      setStatus("源图还没加载完，稍后再试");
+      return;
+    }
+    if (state.drawMode) setDrawMode(false);
+    state.brushMode = true;
+    state.brushTargetId = targetId;
+    state.brushLoading = Boolean(targetId);
+    const scale = Math.min(1, 1600 / Math.max(image.naturalWidth, image.naturalHeight));
+    brushCanvas.width = Math.max(1, Math.round(image.naturalWidth * scale));
+    brushCanvas.height = Math.max(1, Math.round(image.naturalHeight * scale));
+    brushCtx.clearRect(0, 0, brushCanvas.width, brushCanvas.height);
+    state.brushUndo = [];
+    brushCanvas.hidden = false;
+    brushTools.hidden = false;
+    brushApplyBtn.textContent = targetId ? "保存修边" : "生成元素";
+    brushBtn.setAttribute("aria-pressed", "true");
+    if (targetId) {
+      brushTarget.textContent = "修边：加载现有轮廓…";
+      setStatus("画笔修边：正在加载当前轮廓…");
+      brushApplyBtn.disabled = true;
+      await prefillBrush(targetId);
+      state.brushLoading = false;
+      brushApplyBtn.disabled = false;
+      setStatus("画笔修边：涂掉多余部分或补上缺失部分，完成后点「保存修边」");
+    } else {
+      brushTarget.textContent = "新增元素";
+      setStatus("画笔模式：在图上涂抹要选的区域，可用橡皮擦修正，完成后点「生成元素」");
+    }
+  }
+
+  function exitBrush() {
+    state.brushMode = false;
+    state.brushTargetId = null;
+    state.brushLoading = false;
+    state.brushDrawing = null;
+    brushCanvas.hidden = true;
+    brushTools.hidden = true;
+    brushTarget.textContent = "";
+    brushApplyBtn.textContent = "生成元素";
+    brushBtn.setAttribute("aria-pressed", "false");
+    brushCtx.clearRect(0, 0, brushCanvas.width, brushCanvas.height);
+    setStatus("");
+  }
+
+  function clearBrush() {
+    state.brushUndo.push(brushCtx.getImageData(0, 0, brushCanvas.width, brushCanvas.height));
+    if (state.brushUndo.length > 12) state.brushUndo.shift();
+    brushCtx.clearRect(0, 0, brushCanvas.width, brushCanvas.height);
+  }
+
+  function undoBrush() {
+    const previous = state.brushUndo.pop();
+    if (!previous) {
+      setStatus("没有可撤销的笔画");
+      return;
+    }
+    brushCtx.putImageData(previous, 0, 0);
+  }
+
+  brushCanvas.addEventListener("pointerdown", (event) => {
+    if (!state.brushMode || state.brushLoading) return;
+    event.preventDefault();
+    state.brushUndo.push(brushCtx.getImageData(0, 0, brushCanvas.width, brushCanvas.height));
+    if (state.brushUndo.length > 12) state.brushUndo.shift();
+    const point = brushPoint(event);
+    state.brushDrawing = { last: point, scale: point.scale };
+    brushCanvas.setPointerCapture(event.pointerId);
+    drawBrushDot(point);
+  });
+  brushCanvas.addEventListener("pointermove", (event) => {
+    if (!state.brushMode || !state.brushDrawing) return;
+    const point = brushPoint(event);
+    drawBrushLine(state.brushDrawing.last, point, point.scale);
+    state.brushDrawing.last = point;
+  });
+  brushCanvas.addEventListener("pointerup", (event) => {
+    state.brushDrawing = null;
+    if (brushCanvas.hasPointerCapture(event.pointerId)) {
+      brushCanvas.releasePointerCapture(event.pointerId);
+    }
+  });
+  brushCanvas.addEventListener("pointercancel", () => { state.brushDrawing = null; });
+
+  brushBtn.addEventListener("click", () => {
+    if (state.brushMode) exitBrush();
+    else enterBrush();
+  });
+  document.getElementById("brush-cancel").addEventListener("click", exitBrush);
+  document.getElementById("brush-clear").addEventListener("click", clearBrush);
+  document.getElementById("brush-undo").addEventListener("click", undoBrush);
+  brushSize.addEventListener("input", () => {
+    brushSizeValue.textContent = brushSize.value;
+  });
+  brushEraserBtn.addEventListener("click", () => {
+    state.brushEraser = !state.brushEraser;
+    brushEraserBtn.setAttribute("aria-pressed", state.brushEraser ? "true" : "false");
+  });
+  brushApplyBtn.addEventListener("click", async () => {
+    if (!state.brushMode) return;
+    const pixels = brushCtx.getImageData(0, 0, brushCanvas.width, brushCanvas.height).data;
+    let painted = false;
+    for (let index = 3; index < pixels.length; index += 4) {
+      if (pixels[index] > 0) {
+        painted = true;
+        break;
+      }
+    }
+    if (!painted) {
+      setStatus(state.brushTargetId
+        ? "修边区域为空：至少保留一块要选中的区域"
+        : "先用画笔涂抹出要选的区域");
+      return;
+    }
+    const targetId = state.brushTargetId;
+    const mask = brushCanvas.toDataURL("image/png");
+    brushApplyBtn.disabled = true;
+    setStatus(targetId ? "保存画笔修边中…" : "按画笔蒙版生成元素中…");
+    try {
+      const response = await fetch(
+        targetId
+          ? `/api/elements/${targetId}/brush`
+          : `/api/assets/${ASSET_ID}/elements/brush`,
+        {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(
+            targetId
+              ? { mask }
+              : { kind: kindSelect.value, mask, frame_index: 0 },
+          ),
+        },
+      );
+      const payload = await response.json().catch(() => ({}));
+      if (!response.ok) {
+        throw new Error(payload.detail || (targetId ? "画笔修边失败" : "画笔新增失败"));
+      }
+      const savedId = payload.id || targetId;
+      exitBrush();
+      await refresh();
+      if (savedId) setSelected(savedId);
+      setStatus(targetId ? "已保存画笔修边" : "已按画笔生成元素");
+    } catch (error) {
+      setStatus(error.message || "画笔操作失败");
+    } finally {
+      brushApplyBtn.disabled = false;
+    }
+  });
+
+  document.getElementById("draw-btn").addEventListener("click", () => {
+    if (state.brushMode) exitBrush();
+    setDrawMode(!state.drawMode);
+  });
   document.getElementById("merge-btn").addEventListener("click", async () => {
     const ids = [...state.selectedIds];
     if (ids.length < 2) {
@@ -1230,6 +1625,22 @@
       state.compact = !state.compact;
       compactBtn.textContent = state.compact ? "显示全部元素" : "精简视图";
       renderBoxes();
+      renderCards();
+    });
+  }
+  const expandAllBtn = document.getElementById("expand-all");
+  if (expandAllBtn) {
+    expandAllBtn.addEventListener("click", () => {
+      for (const item of state.elements.filter(visibleElement)) {
+        state.expanded.add(item.id);
+      }
+      renderCards();
+    });
+  }
+  const collapseAllBtn = document.getElementById("collapse-all");
+  if (collapseAllBtn) {
+    collapseAllBtn.addEventListener("click", () => {
+      state.expanded.clear();
       renderCards();
     });
   }

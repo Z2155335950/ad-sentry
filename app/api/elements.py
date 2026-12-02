@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+import base64
+import binascii
 import csv
 import io
 from pathlib import Path
@@ -117,6 +119,18 @@ class ElementIn(BaseModel):
     label: str = ""
 
 
+class BrushIn(BaseModel):
+    kind: str
+    mask: str
+    frame_index: int = 0
+    label: str = ""
+
+
+class BrushRefineIn(BaseModel):
+    mask: str
+    label: str = ""
+
+
 class ElementPatch(BaseModel):
     kind: str | None = None
     bbox: str | None = None
@@ -160,6 +174,68 @@ def add_element(
         raise HTTPException(status_code=400, detail=str(exc)) from exc
     except Exception as exc:
         raise HTTPException(status_code=500, detail=f"新增元素失败：{exc}") from exc
+    return elements.element_payload(session, element)
+
+
+def _decode_brush_mask(value: str) -> bytes:
+    encoded = (value or "").strip()
+    if encoded.startswith("data:"):
+        if "," not in encoded:
+            raise HTTPException(status_code=400, detail="画笔蒙版不是有效的 data URL")
+        encoded = encoded.split(",", 1)[1]
+    try:
+        mask_png = base64.b64decode(encoded, validate=True)
+    except (binascii.Error, ValueError) as exc:
+        raise HTTPException(
+            status_code=400, detail="画笔蒙版不是有效的 base64 PNG"
+        ) from exc
+    if not mask_png:
+        raise HTTPException(status_code=400, detail="画笔蒙版为空")
+    if len(mask_png) > 8 * 1024 * 1024:
+        raise HTTPException(status_code=413, detail="画笔蒙版超过 8MB")
+    return mask_png
+
+
+@router.post("/api/assets/{asset_id}/elements/brush")
+def add_brush_element(
+    asset_id: int,
+    payload: BrushIn,
+    session: Session = Depends(get_session),
+):
+    """按画笔蒙版新增元素；蒙版是透明底 PNG data URL。"""
+    asset = _asset_or_404(session, asset_id)
+    mask_png = _decode_brush_mask(payload.mask)
+    try:
+        element = elements.add_brush(
+            session,
+            asset,
+            kind=payload.kind,
+            mask_png=mask_png,
+            frame_index=payload.frame_index,
+            label=payload.label,
+        )
+    except ValueError as exc:
+        raise HTTPException(status_code=400, detail=str(exc)) from exc
+    except Exception as exc:
+        raise HTTPException(status_code=500, detail=f"画笔新增失败：{exc}") from exc
+    return elements.element_payload(session, element)
+
+
+@router.post("/api/elements/{element_id}/brush")
+def refine_brush_element(
+    element_id: int,
+    payload: BrushRefineIn,
+    session: Session = Depends(get_session),
+):
+    """用画笔蒙版修边已有元素：更新 bbox/抠图/轮廓并重检。"""
+    element = _element_or_404(session, element_id)
+    mask_png = _decode_brush_mask(payload.mask)
+    try:
+        element = elements.refine_brush(session, element, mask_png=mask_png)
+    except ValueError as exc:
+        raise HTTPException(status_code=400, detail=str(exc)) from exc
+    except Exception as exc:
+        raise HTTPException(status_code=500, detail=f"画笔修边失败：{exc}") from exc
     return elements.element_payload(session, element)
 
 
