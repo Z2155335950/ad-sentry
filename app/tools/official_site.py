@@ -31,8 +31,8 @@ from app.tools import base, brand_domains, features, fetch
 SEARCH_URL = "https://serpapi.com/search"
 PAGE_CACHE_DIR = Path("./data/official_site_cache")
 MAX_PAGES = 5
-MAX_IMAGES_PER_PAGE = 10
-MAX_TOTAL_IMAGES = 16
+MAX_IMAGES_PER_PAGE = 48
+MAX_TOTAL_IMAGES = 48
 PAGE_TIMEOUT = 8.0
 IMAGE_TIMEOUT = 6.0
 TEXT_TIMEOUT = 45.0

@@ -29,6 +29,8 @@ BRAND_DOMAINS: dict[str, tuple[str, ...]] = {
     "华为": ("huawei.com", "huawei.cn"),
     "小米": ("mi.com", "mi.com.cn", "xiaomi.com"),
     "OPPO": ("oppo.com", "oppo.cn"),
+    "荣耀": ("honor.com",),
+    "理想": ("lixiang.com",),
     "vivo": ("vivo.com", "vivo.com.cn"),
     "霸王茶姬": (
         "chagee.com",

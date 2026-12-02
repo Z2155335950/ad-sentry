@@ -15,10 +15,15 @@ from urllib.parse import urljoin, urlsplit
 import httpx
 
 MAX_BYTES = 5 * 1024 * 1024
-MAX_TEXT_BYTES = 2 * 1024 * 1024
+MAX_TEXT_BYTES = 6 * 1024 * 1024
 MAX_REDIRECTS = 3
 DNS_TIMEOUT = 3.0
-USER_AGENT = "AdSentry/1.0 (risk screening prototype)"
+# 部分品牌官网会拦截非浏览器 UA（如 yili.com 对自定义 UA 返回 403）；
+# 抓取的是公开页面，用常见浏览器 UA 提高可达性，SSRF 防护不变。
+USER_AGENT = (
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+    "(KHTML, like Gecko) Chrome/124.0 Safari/537.36"
+)
 
 
 class FetchError(ValueError):

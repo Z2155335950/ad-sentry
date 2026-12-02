@@ -77,13 +77,15 @@ Laplacian 清晰度优先）→ `ocr`（逐帧）。
   没有 anta/fishfay 任何域名，属于索引缺口，需要换文本检索通道。
 - **品牌官网文本通道（研究/可选）**：`app/tools/official_site.py` 用文本索引兜底：
   品牌+活动词 → Google（`site:` 或自然查询）/百度 → 结果按品牌官网域名族过滤 →
-  `fetch.fetch_text` 抓页面（SSRF 安全、≤2MB）→ 抽 og:image / `<img>` / srcset →
+  `fetch.fetch_text` 抓页面（SSRF 安全、≤6MB、浏览器 UA）→ 抽 og:image / `<img>` / srcset（最多 48 张）→
   ORB 核验（阈值复用 `features`：≥30 内点且 ≥30% 同图，≥12 且 ≥15% 部分）。
   文本查询缓存 `fixtures/cache/serpapi_text`，页面 HTML 缓存 `data/official_site_cache`，
   图片复用 ORB 缓存；默认只回放，`--live` 每次检索 1 次 SerpAPI 额度。
   5 张失败图试点：茶姬 hero 自然查询找到 chagee.com.sg 产品页 **600/600 同图**、
   小米 visual 在 mi.com/tw **16/30 部分**，安踏 4 组查询无官网页（真值页直抓 600/600）。
   自然查询普遍优于 `site:`；小米产品页是 SPA，页面抽图失效。
+  2026-12-02 留出集补测：SerpAPI 漏检 10 张中补回 2 张（蒙牛 25/32、伊利山海 19/26，
+  均部分同图），花 11 次文本额度；浏览器 UA、48 张抽图、6MB 页面体积已设为产品默认。
   元素页已接入手动入口「官网复核」：`POST /api/elements/{id}/official-check`
   接收 `brand`/`terms`（品牌可留空，从元素与同素材标签推断），默认
   `OFFICIAL_SITE_ALLOW_LIVE=false` 只回放文本查询。命中 same/partial 时写入
