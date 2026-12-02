@@ -66,6 +66,10 @@ fixtures/eval_blind/digitaling_public_ads/manifest_draft.jsonl
 fixtures/eval_blind/digitaling_public_ads/manifest_draft_scored.jsonl
 fixtures/eval_blind/digitaling_public_ads/draft_annotation.md
 fixtures/eval_blind/china_public_ads/images/*
+fixtures/eval_blind/holdout_public_ads/images/*
+!fixtures/eval_blind/holdout_public_ads/images/.gitkeep
+holdout_serpapi_report.md
+holdout_serpapi_report.json
 fixtures/eval_blind/clean_real_ads/images/*
 fixtures/eval_blind/clean_real_ads/contact_sheet.jpg
 fixtures/eval_blind/nypl_public_ads/images/*

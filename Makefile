@@ -4,7 +4,7 @@ else
 PYTHON ?= .venv/Scripts/python.exe
 endif
 
-.PHONY: p0 p1 p2 p3 p4 p5 p7 p8 eval eval-live eval-live-offline eval-blind eval-blind-real eval-blind-customer eval-blind-digitaling blind-set blind-real customer-import digitaling-import verify-0 verify-1 verify-2 verify-3 verify-4 verify-5 verify-6 verify-7 verify-8 demo local-demo demo-live demo-live-check cleanup test lint run fetch-matter fetch-logo-clip fetch-fastsam batch-check
+.PHONY: p0 p1 p2 p3 p4 p5 p7 p8 eval eval-live eval-live-offline eval-blind eval-blind-real eval-blind-customer eval-blind-digitaling eval-holdout eval-holdout-record blind-set blind-real customer-import digitaling-import verify-0 verify-1 verify-2 verify-3 verify-4 verify-5 verify-6 verify-7 verify-8 demo local-demo demo-live demo-live-check cleanup test lint run fetch-matter fetch-logo-clip fetch-fastsam batch-check
 
 # 下载可选 BiRefNet 抠图模型（约 224MB，不进仓库；缺失时自动回退 GrabCut）
 fetch-matter:
@@ -101,6 +101,14 @@ digitaling-import:
 
 eval-blind-digitaling:
 	$(PYTHON) -m app.eval.blind --manifest fixtures/eval_blind/digitaling_public_ads/manifest.jsonl --report-prefix eval_blind_digitaling_report
+
+# 留出集检索覆盖评测（30 张公开品牌官网图；--record 会消耗 30 次 SerpAPI 额度）
+eval-holdout:
+	$(PYTHON) scripts/eval_serpapi_blind.py --sources fixtures/eval_blind/holdout_public_ads/sources.json --report-prefix holdout_serpapi_report
+
+# 首次录制留出集（每张 1 次 SerpAPI 额度，共 30 次；录制后 eval-holdout 免费回放）
+eval-holdout-record:
+	$(PYTHON) scripts/eval_serpapi_blind.py --record --sources fixtures/eval_blind/holdout_public_ads/sources.json --report-prefix holdout_serpapi_report
 
 # Phase 7 验收：TTL 清理（记录 + 文件）+ 部署产物 + 五场景离线回放
 p7:
