@@ -37,7 +37,7 @@ from app.models import (
     Job,
     JobStatus,
 )
-from app.pipeline import asset_risk, extract
+from app.pipeline import asset_review, asset_risk, extract
 from app.pipeline import elements as elements_pipeline
 from app.pipeline.ingest import UnsupportedMedia, store_asset
 
@@ -237,10 +237,12 @@ def batch_status(batch_id: int, session: Session = Depends(get_session)):
     element_counts = _element_counts(session, asset_ids)
     summaries = asset_risk.latest_summaries(session, asset_ids)
     _backfill_summaries(session, items, jobs, summaries)
+    reviews = asset_review.latest_reviews(session, asset_ids)
 
     payload: list[dict] = []
     progress = {"queued": 0, "running": 0, "done": 0, "failed": 0}
     totals = {"high": 0, "medium": 0, "review": 0, "low": 0, "unchecked": 0}
+    review_totals = {"reviewed": 0, "todo": 0}
     needs_action = 0
 
     for item in items:
@@ -264,6 +266,14 @@ def batch_status(batch_id: int, session: Session = Depends(get_session)):
         for finding in findings:
             counts[finding.level] = counts.get(finding.level, 0) + 1
         summary = summaries.get(item.asset_id) if item.asset_id else None
+        review = reviews.get(item.asset_id) if item.asset_id else None
+        review_pending = (
+            asset_review.unresolved(
+                asset_review.merge_items(summary, review.items)
+            )
+            if review is not None and summary is not None
+            else 0
+        )
         if status == JobStatus.done.value and summary is not None:
             summary_level = summary.get("level") or "review"
             top = {"high": "P0", "medium": "P2", "review": "P3", "low": None}.get(
@@ -279,6 +289,10 @@ def batch_status(batch_id: int, session: Session = Depends(get_session)):
         if status == JobStatus.done.value:
             key = summary_level or ("high" if top in {"P0", "P1"} else "low")
             totals[key] = totals.get(key, 0) + 1
+            if review is not None:
+                review_totals["reviewed"] += 1
+            else:
+                review_totals["todo"] += 1
 
         payload.append(
             {
@@ -293,6 +307,9 @@ def batch_status(batch_id: int, session: Session = Depends(get_session)):
                 "counts": counts,
                 "finding_count": len(findings),
                 "element_count": element_counts.get(item.asset_id, 0) if item.asset_id else 0,
+                "thumb_url": (
+                    f"/api/assets/{item.asset_id}/thumb" if item.asset_id else None
+                ),
                 "summary_level": summary_level,
                 "summary_label": (summary or {}).get("label"),
                 "verdict": (summary or {}).get("verdict"),
@@ -300,6 +317,17 @@ def batch_status(batch_id: int, session: Session = Depends(get_session)):
                 "complete": (summary or {}).get("complete"),
                 "unchecked": (summary or {}).get("unchecked", [])[:3],
                 "unchecked_count": len((summary or {}).get("unchecked") or []),
+                "review_decision": review.decision if review else None,
+                "review_short": (
+                    asset_review.DECISION_SHORT.get(review.decision) if review else None
+                ),
+                "review_label": (
+                    asset_review.DECISION_LABELS.get(review.decision) if review else None
+                ),
+                "review_reviewer": review.reviewer if review else "",
+                "review_note": (review.note or "")[:120] if review else "",
+                "review_updated_at": _iso(review.updated_at) if review else None,
+                "review_unresolved": review_pending,
                 "started_at": _iso(job.started_at) if job else None,
                 "finished_at": _iso(job.finished_at) if job else None,
             }
@@ -322,6 +350,7 @@ def batch_status(batch_id: int, session: Session = Depends(get_session)):
             "failed": progress.get(JobStatus.failed.value, 0),
         },
         "totals": totals,
+        "review_totals": review_totals,
         "needs_action": needs_action,
         "items": payload,
     }
@@ -375,6 +404,38 @@ def _first_source(session: Session, finding: Finding) -> str:
     return ""
 
 
+@router.get("/api/assets/{asset_id}/thumb")
+def asset_thumb(
+    asset_id: int,
+    session: Session = Depends(get_session),
+):
+    """批次表用的轻量缩略图：图片缩到 160px，视频取首帧；不返回原图。"""
+    asset = session.get(Asset, asset_id)
+    if asset is None:
+        raise HTTPException(status_code=404, detail="素材不存在")
+    try:
+        path, _meta = elements_pipeline.frame_info_for_asset(asset, 0)
+    except Exception as exc:  # noqa: BLE001 - 视频抽帧等失败按无缩略图处理
+        raise HTTPException(status_code=404, detail=f"缩略图不可用：{exc}") from exc
+    if not path.is_file() or not elements_pipeline.allowed_path(path):
+        raise HTTPException(status_code=404, detail="缩略图不可用")
+    from PIL import Image
+
+    try:
+        with Image.open(path) as image:
+            image = image.convert("RGB")
+            image.thumbnail((160, 160))
+            buffer = io.BytesIO()
+            image.save(buffer, format="JPEG", quality=80)
+    except Exception as exc:  # noqa: BLE001 - 损坏文件不拖垮批次页
+        raise HTTPException(status_code=404, detail=f"缩略图不可用：{exc}") from exc
+    return Response(
+        content=buffer.getvalue(),
+        media_type="image/jpeg",
+        headers={"Cache-Control": "public, max-age=3600"},
+    )
+
+
 @router.get("/api/batch/{batch_id}/export.csv")
 def export_batch_csv(batch_id: int, session: Session = Depends(get_session)):
     batch = _batch_or_404(session, batch_id)
@@ -397,7 +458,15 @@ def export_batch_csv(batch_id: int, session: Session = Depends(get_session)):
             "主要依据",
             "未检查项",
             "结论完整",
+            "人工定级",
+            "复核人",
+            "复核时间",
+            "复核备注",
         ]
+    )
+
+    reviews = asset_review.latest_reviews(
+        session, [item.asset_id for item in items if item.asset_id is not None]
     )
 
     for item in items:
@@ -416,13 +485,20 @@ def export_batch_csv(batch_id: int, session: Session = Depends(get_session)):
         summary_complete = (
             ("是" if summary.get("complete") else "否") if summary else ""
         )
+        review = reviews.get(asset.id) if asset is not None else None
+        review_columns = [
+            asset_review.DECISION_SHORT.get(review.decision, "") if review else "",
+            review.reviewer if review else "",
+            asset_review.local_time(review.updated_at) if review else "",
+            (review.note or "").replace("\n", " ") if review else "",
+        ]
 
         if asset is None or job is None:
             writer.writerow(
                 [
                     filename, "失败", "", "", "", item.error or "任务不存在",
                     metadata_text, "", "", summary_label, summary_reasons,
-                    summary_unchecked, summary_complete,
+                    summary_unchecked, summary_complete, *review_columns,
                 ]
             )
             continue
@@ -431,7 +507,7 @@ def export_batch_csv(batch_id: int, session: Session = Depends(get_session)):
                 [
                     filename, "失败", "", "", "", job.error or "任务失败",
                     metadata_text, "", "", summary_label, summary_reasons,
-                    summary_unchecked, summary_complete,
+                    summary_unchecked, summary_complete, *review_columns,
                 ]
             )
             continue
@@ -471,6 +547,7 @@ def export_batch_csv(batch_id: int, session: Session = Depends(get_session)):
                         summary_reasons,
                         summary_unchecked,
                         summary_complete,
+                        *review_columns,
                     ]
                 )
             continue
@@ -503,6 +580,7 @@ def export_batch_csv(batch_id: int, session: Session = Depends(get_session)):
                     summary_reasons,
                     summary_unchecked,
                     summary_complete,
+                    *review_columns,
                 ]
             )
             continue
@@ -527,6 +605,7 @@ def export_batch_csv(batch_id: int, session: Session = Depends(get_session)):
                     summary_reasons,
                     summary_unchecked,
                     summary_complete,
+                    *review_columns,
                 ]
             )
             continue
@@ -535,7 +614,7 @@ def export_batch_csv(batch_id: int, session: Session = Depends(get_session)):
             [
                 filename, "通过", "未发现风险信号", "未找到公开来源", "", "",
                 metadata_text, "", "", summary_label, summary_reasons,
-                summary_unchecked, summary_complete,
+                summary_unchecked, summary_complete, *review_columns,
             ]
         )
 

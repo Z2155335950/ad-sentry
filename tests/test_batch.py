@@ -103,6 +103,23 @@ def test_batch_csv_exports_rows_and_header():
         assert any(label in text for label in ("高", "中", "低", "通过", "失败"))
 
 
+def test_batch_thumb_returns_small_jpeg():
+    with TestClient(app) as client:
+        uploaded = client.post(
+            "/api/upload",
+            files={"file": ("thumb.png", _png_bytes("teal"), "image/png")},
+        )
+        assert uploaded.status_code == 200
+        asset_id = uploaded.json()["asset_id"]
+
+        thumb = client.get(f"/api/assets/{asset_id}/thumb")
+        assert thumb.status_code == 200
+        assert thumb.headers["content-type"].startswith("image/jpeg")
+        assert len(thumb.content) > 100
+        with Image.open(io.BytesIO(thumb.content)) as image:
+            assert image.width <= 160 and image.height <= 160
+
+
 def test_batch_retry_requeues_failed_job():
     with TestClient(app) as client:
         response = client.post(

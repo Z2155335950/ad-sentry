@@ -1879,6 +1879,10 @@ def split_frame(
             ):
                 continue
             area_ratio = area / max(1, image.width * image.height)
+            # 太小的前景组件不当产品：水花/碎片会被 GrabCut 当显著性前景，
+            # 但面积不足以支撑「产品主体」，交给后面的未识别前景处理。
+            if area_ratio < settings.element_product_min_area:
+                continue
             is_flat = _component_is_flat(image, component)
             if is_flat and not (
                 area_ratio >= 0.2
@@ -2016,7 +2020,19 @@ def split_frame(
         if _overlaps_boxes(component_bbox, occupied, iou=0.2, contains=True):
             continue
         is_flat = _component_is_flat(image, component_mask)
-        if is_flat or decoration_count < KIND_LIMITS[ElementKind.decoration.value]:
+        area_ratio = _area / max(1, image.width * image.height)
+        # 大块未分类前景和过小碎片都不再冒充「装饰」：装饰只留给平坦形状/
+        # 高饱和色块（_decoration_candidates）和中等大小的非平坦组件。
+        if area_ratio > 0.20 or (
+            area_ratio < settings.element_product_min_area and not is_flat
+        ):
+            if other_count >= KIND_LIMITS[ElementKind.other.value]:
+                continue
+            kind = ElementKind.other.value
+            label = "未识别前景"
+            confidence = 0.20
+            other_count += 1
+        elif is_flat or decoration_count < KIND_LIMITS[ElementKind.decoration.value]:
             kind = ElementKind.decoration.value
             label = "装饰元素"
             confidence = 0.35

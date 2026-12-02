@@ -17,6 +17,7 @@ from functools import lru_cache
 from pathlib import Path
 
 from app.config import settings
+from app.tools import trademark
 
 logger = logging.getLogger(__name__)
 
@@ -166,7 +167,8 @@ def claim_signals(
                     "term": term,
                     "severity": severity,
                     "note": note,
-                    "bbox": line.get("bbox"),
+                    # OCR 行给的是 list；Evidence.bbox 是逗号字符串，先归一化。
+                    "bbox": trademark.format_bbox(line.get("bbox")),
                     "t_start": frame.get("timestamp"),
                 }
     if not grouped:

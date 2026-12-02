@@ -3,12 +3,22 @@
 import json
 from pathlib import Path
 
+import numpy as np
+import pytest
 from app.config import settings
 from app.tools import base, celebrity
 from app.tools.signals import celebrity_signals, face_present_signals
 
 FRAME = {"index": 1, "scene_index": 1, "timestamp": 3.5}
 ROOT = Path(__file__).resolve().parents[1]
+HOLDOUT = ROOT / "fixtures" / "eval_blind" / "holdout_public_ads" / "images"
+
+
+def _bgr(color: tuple[int, int, int]) -> np.ndarray:
+    from PIL import Image
+
+    rgb = np.asarray(Image.new("RGB", (100, 100), color))
+    return rgb[:, :, ::-1].copy()
 
 
 def test_normalize_response_builds_bbox_and_confidence():
@@ -119,3 +129,50 @@ def test_face_present_is_p2_without_name():
     kinds = {ev["kind"] for ev in signal["evidence"]}
     assert {"metadata", "bbox", "timestamp"} <= kinds
     assert "rekognition" not in json.dumps(signal, ensure_ascii=False).lower()
+
+
+def test_skin_ratio_separates_water_and_face():
+    water = _bgr((220, 235, 245))
+    skin = _bgr((220, 170, 140))
+    assert celebrity._skin_ratio(water) < 0.01
+    assert celebrity._skin_ratio(skin) > 0.5
+
+
+def test_face_verification_rejects_water_and_edges():
+    water = _bgr((220, 235, 245))
+    skin = _bgr((220, 170, 140))
+    assert celebrity._face_verified(water, 25, 25, 50, 50) is False
+    assert celebrity._face_verified(skin, 25, 25, 50, 50) is True
+    assert celebrity._face_verified(skin, 0, 25, 50, 50) is False
+
+
+@pytest.mark.skipif(
+    not (HOLDOUT / "honor_700_kv_water.jpg").exists(),
+    reason="缺少本机留出集图片（不入库）",
+)
+def test_water_ad_false_face_is_filtered():
+    assert celebrity.detect_faces(HOLDOUT / "honor_700_kv_water.jpg") == []
+
+
+@pytest.mark.skipif(
+    not (HOLDOUT / "avatr_07_kv_person.jpg").exists(),
+    reason="缺少本机留出集图片（不入库）",
+)
+def test_real_face_is_kept():
+    assert len(celebrity.detect_faces(HOLDOUT / "avatr_07_kv_person.jpg")) == 1
+
+
+@pytest.mark.skipif(
+    not (HOLDOUT / "honor_700_kv_water.jpg").exists(),
+    reason="缺少本机留出集图片（不入库）",
+)
+def test_water_ad_does_not_emit_tiny_product():
+    from app.pipeline import elements
+
+    candidates = elements.split_frame(HOLDOUT / "honor_700_kv_water.jpg")
+    products = [c for c in candidates if c.kind == "product"]
+    assert all(
+        (c.bbox[2] - c.bbox[0]) * (c.bbox[3] - c.bbox[1])
+        >= settings.element_product_min_area
+        for c in products
+    )

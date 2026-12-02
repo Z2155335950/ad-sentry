@@ -9,6 +9,9 @@ from datetime import timedelta
 from app.models import (
     Asset,
     AssetLicense,
+    AssetReview,
+    Batch,
+    BatchItem,
     Campaign,
     Detection,
     Evidence,
@@ -69,6 +72,18 @@ def test_cleanup_cascades_expired_asset(tmp_path):
     session.add(ToolCall(job_id=job.id, tool="logo"))
     session.add(FeishuEvent(message_id="om_cleanup", job_id=job.id))
     session.add(Campaign(asset_id=expired.id, platform="tiktok"))
+    session.add(AssetReview(asset_id=expired.id, decision="high", reviewer="tester"))
+    batch = Batch(total=1)
+    session.add(batch)
+    session.flush()
+    session.add(
+        BatchItem(
+            batch_id=batch.id,
+            job_id=job.id,
+            asset_id=expired.id,
+            filename="old.png",
+        )
+    )
     session.commit()
 
     result = cleanup_expired(session=session, data_dir=tmp_path)
@@ -88,6 +103,8 @@ def test_cleanup_cascades_expired_asset(tmp_path):
         Detection,
         Job,
         AssetLicense,
+        AssetReview,
+        BatchItem,
         Campaign,
         ToolCall,
         FeishuEvent,

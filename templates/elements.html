@@ -108,6 +108,44 @@
     font-size: 12px; color: var(--ink-2);
   }
   .risk-summary .top { flex-basis: 100%; font-size: 12px; color: var(--ink-2); }
+  .review-panel {
+    padding: 0; margin-bottom: 16px; border-left: 3px solid var(--accent);
+    scroll-margin-top: 72px;
+  }
+  .review-panel .panel-head { padding: 12px 16px 0; }
+  .review-body { padding: 8px 16px 16px; display: flex; flex-direction: column; gap: 10px; }
+  .review-intro { margin: 0; font-size: 12px; color: var(--ink-2); }
+  .review-items { display: flex; flex-direction: column; gap: 6px; }
+  .review-items-head {
+    display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  }
+  .review-items-head .btn { height: 26px; padding: 0 9px; font-size: 12px; }
+  .review-item {
+    display: flex; gap: 10px; justify-content: space-between; align-items: flex-start;
+    padding: 8px 10px; border: 1px solid var(--line); border-radius: 4px;
+    transition: border-color 150ms var(--ease), background 150ms var(--ease);
+  }
+  .review-item.state-ok { border-color: var(--p2); background: rgba(15, 118, 110, 0.05); }
+  .review-item.state-na { opacity: 0.72; }
+  .review-item-text { font-size: 12px; line-height: 1.55; overflow-wrap: anywhere; }
+  .review-item-states { display: flex; gap: 6px; flex: none; }
+  .review-item-states .btn { height: 26px; padding: 0 9px; font-size: 12px; }
+  .review-item-states .btn.active { background: var(--ink); border-color: var(--ink); color: var(--surface); }
+  .review-form {
+    display: grid; grid-template-columns: 180px 180px minmax(0, 1fr);
+    gap: 10px; align-items: end;
+  }
+  .review-form .wide { grid-column: 1 / -1; }
+  .review-form textarea { min-height: 54px; }
+  .review-actions {
+    grid-column: 1 / -1; display: flex; flex-wrap: wrap;
+    gap: 8px; align-items: center;
+  }
+  .review-actions .meta { font-size: 12px; color: var(--ink-2); }
+  @media (max-width: 700px) {
+    .review-form { grid-template-columns: 1fr; }
+    .review-item { flex-direction: column; }
+  }
   .meta-strip {
     display: flex; flex-wrap: wrap; gap: 8px; align-items: center;
     padding: 10px 16px; margin-bottom: 16px; font-size: 12px; color: var(--ink-2);
@@ -189,6 +227,48 @@
 
 <section class="panel risk-summary" id="risk-summary" aria-live="polite"></section>
 
+<section class="panel review-panel" id="review" aria-label="人工复核">
+  <header class="panel-head">
+    <h2>人工复核</h2>
+    <span class="meta" id="review-status">未复核</span>
+  </header>
+  <div class="review-body">
+    <p class="review-intro" id="review-intro">
+      系统结论只说明机器查到了什么。请逐项确认下面的问题，再给出人工定级；
+      定级低于系统结论或仍有待确认项时，需要写明依据。
+    </p>
+    <div class="review-items-head">
+      <span class="meta">待确认项</span>
+      <button class="btn" id="review-ack-all" type="button">全部标为已核实</button>
+    </div>
+    <div class="review-items" id="review-items"></div>
+    <div class="review-form">
+      <label class="field"><span>人工定级</span>
+        <select id="review-decision">
+          <option value="">请选择人工定级</option>
+          <option value="high">高风险 · 不建议投放</option>
+          <option value="medium">中风险 · 需补证/修改</option>
+          <option value="low">低风险 · 可投放</option>
+          <option value="review">待确认 · 无法判定</option>
+        </select>
+      </label>
+      <label class="field"><span>审核人</span>
+        <input id="review-reviewer" maxlength="40" placeholder="姓名或工号">
+      </label>
+      <div class="field">
+        <span>备注（无待确认项且不低于系统结论时可留空）</span>
+        <textarea id="review-note" maxlength="2000"
+          placeholder="例：肖像授权书见附件；已与投放确认素材来源…"></textarea>
+      </div>
+      <div class="review-actions">
+        <button class="btn primary" id="review-submit" type="button">保存人工定级</button>
+        <button class="btn" id="review-reset" type="button" hidden>撤销复核</button>
+        <span class="meta" id="review-message" role="status"></span>
+      </div>
+    </div>
+  </div>
+</section>
+
 <details class="panel el-edit" id="asset-official" aria-label="整图官网复核">
   <summary>整图官网复核（文本检索 + ORB）</summary>
   <div class="edit-grid">
@@ -259,6 +339,7 @@
   const SEARCH_MODE = {{ search_mode | tojson }};
   const INITIAL_ELEMENTS = {{ elements | tojson }};
   const INITIAL_RISK = {{ risk_summary | tojson }};
+  const INITIAL_REVIEW = {{ review | tojson }};
   const DOMAIN_LABELS = {
     stock: "版权图库", official: "品牌官网", social: "社交媒体",
     news: "新闻网站", ecommerce: "电商", blog: "博客", unknown: "其他/未知",
@@ -288,6 +369,7 @@
   const state = {
     elements: INITIAL_ELEMENTS,
     risk: INITIAL_RISK,
+    review: INITIAL_REVIEW,
     drawMode: false,
     selectedId: null,
     selectedIds: new Set(),
@@ -326,7 +408,12 @@
     const main = el("div", "risk-summary-main");
     main.append(el("span", "risk-badge risk-" + level,
       summary.label || RISK_LABELS[level] || "未检查"));
-    main.append(el("span", null, "汇总结论"));
+    main.append(el("span", null, "系统汇总结论"));
+    if (state.review && state.review.decision) {
+      main.append(el("span", "risk-badge risk-" + state.review.decision,
+        "人工定级 · " + (state.review.decision_short
+          || RISK_LABELS[state.review.decision] || state.review.decision)));
+    }
     main.append(el("span", "meta",
       `${summary.elements || 0} 个元素 · ${summary.unique_sources || 0} 个独立来源 · `
       + `${summary.with_source || 0}/${summary.elements || 0} 个有可点来源`));
@@ -376,6 +463,168 @@
       box.append(top);
     }
     if (summary.action) box.append(el("div", "top", summary.action));
+    const hasProduct = (state.elements || []).some((item) => item.kind === "product");
+    if (!hasProduct) {
+      box.append(el("div", "top",
+        "未识别出产品主体：当前没有产品元素，建议人工框选或重新拆分。"));
+    }
+  }
+
+  function reviewTime(iso) {
+    if (!iso) return "";
+    const date = new Date(iso);
+    if (Number.isNaN(date.getTime())) return "";
+    return date.toLocaleString("zh-CN", {
+      month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit",
+    });
+  }
+
+  function updateReviewHeader() {
+    const review = state.review;
+    const status = document.getElementById("review-status");
+    const intro = document.getElementById("review-intro");
+    if (review && review.decision) {
+      status.textContent = "已复核 · " + review.decision_short
+        + " · " + review.reviewer + " · " + reviewTime(review.updated_at)
+        + (review.unresolved ? " · " + review.unresolved + " 项待确认" : "");
+    } else {
+      status.textContent = "未复核";
+    }
+    if (review && review.stale) {
+      intro.textContent = "系统结论在人工复核后发生了变化，建议重新确认清单后再保存一次。";
+    } else {
+      intro.textContent = "系统结论只说明机器查到了什么。请逐项确认下面的问题，再给出人工定级；"
+        + "定级低于系统结论或仍有待确认项时，需要写明依据。";
+    }
+  }
+
+  function renderReviewItems() {
+    const box = document.getElementById("review-items");
+    box.replaceChildren();
+    const items = (state.review && state.review.items) || [];
+    if (!items.length) {
+      box.append(el("div", "el-note", "没有需要逐项确认的问题；可直接给出人工定级。"));
+      return;
+    }
+    items.forEach((item, index) => {
+      const row = el("div", "review-item state-" + (item.state || "open"));
+      row.dataset.index = String(index);
+      row.append(el("div", "review-item-text", item.label || item.key));
+      const actions = el("div", "review-item-states");
+      for (const [value, label] of [["ok", "已核实"], ["na", "不适用"]]) {
+        const button = el("button", "btn" + (item.state === value ? " active" : ""), label);
+        button.type = "button";
+        button.addEventListener("click", () => {
+          item.state = item.state === value ? "open" : value;
+          renderReviewItems();
+          updateReviewHeader();
+        });
+        actions.append(button);
+      }
+      row.append(actions);
+      box.append(row);
+    });
+  }
+
+  function renderReview(review, options = {}) {
+    state.review = review || null;
+    const fillForm = options.fillForm !== false;
+    renderReviewItems();
+    updateReviewHeader();
+    const decision = document.getElementById("review-decision");
+    const reviewer = document.getElementById("review-reviewer");
+    const note = document.getElementById("review-note");
+    const message = document.getElementById("review-message");
+    if (fillForm) {
+      decision.value = (review && review.decision) || "";
+      reviewer.value = (review && review.reviewer)
+        || localStorage.getItem("adsentry.reviewer") || "";
+      note.value = (review && review.note) || "";
+      message.textContent = "";
+    }
+    document.getElementById("review-reset").hidden = !(review && review.decision);
+  }
+
+  function wireReview() {
+    const submit = document.getElementById("review-submit");
+    const reset = document.getElementById("review-reset");
+    const decision = document.getElementById("review-decision");
+    const reviewer = document.getElementById("review-reviewer");
+    const note = document.getElementById("review-note");
+    const message = document.getElementById("review-message");
+    if (!submit) return;
+
+    const ackAll = document.getElementById("review-ack-all");
+    if (ackAll) {
+      ackAll.addEventListener("click", () => {
+        for (const item of (state.review && state.review.items) || []) {
+          item.state = "ok";
+        }
+        renderReviewItems();
+        updateReviewHeader();
+        message.textContent = "已全部标为已核实，记得保存人工定级";
+      });
+    }
+
+    submit.addEventListener("click", async () => {
+      if (!decision.value) {
+        message.textContent = "请选择人工定级";
+        return;
+      }
+      const who = reviewer.value.trim();
+      if (!who) {
+        message.textContent = "请填写审核人";
+        return;
+      }
+      const items = ((state.review && state.review.items) || []).map((item) => ({
+        key: item.key, label: item.label, state: item.state || "open",
+      }));
+      submit.disabled = true;
+      message.textContent = "保存中…";
+      try {
+        const response = await fetch(`/api/assets/${ASSET_ID}/review`, {
+          method: "PUT",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            decision: decision.value,
+            reviewer: who,
+            note: note.value.trim(),
+            items,
+          }),
+        });
+        const data = await response.json().catch(() => ({}));
+        if (!response.ok) throw new Error(data.detail || "保存失败");
+        localStorage.setItem("adsentry.reviewer", who);
+        renderReview(data);
+        renderSummary(state.risk);
+        message.textContent = "已保存人工定级：" + (data.decision_short || decision.value);
+        setStatus("人工复核已保存");
+      } catch (error) {
+        message.textContent = error.message || "保存失败";
+      } finally {
+        submit.disabled = false;
+      }
+    });
+
+    reset.addEventListener("click", async () => {
+      if (!confirm("撤销人工定级后，这张素材会回到「未复核」，确定？")) return;
+      message.textContent = "撤销中…";
+      try {
+        const response = await fetch(`/api/assets/${ASSET_ID}/review`, { method: "DELETE" });
+        if (!response.ok) {
+          const data = await response.json().catch(() => ({}));
+          throw new Error(data.detail || "撤销失败");
+        }
+        const fresh = await fetch(`/api/assets/${ASSET_ID}/review`);
+        const data = await fresh.json().catch(() => ({}));
+        renderReview(data);
+        renderSummary(state.risk);
+        message.textContent = "已撤销人工定级";
+        setStatus("已撤销人工定级");
+      } catch (error) {
+        message.textContent = error.message || "撤销失败";
+      }
+    });
   }
 
   function safeHref(url) {
@@ -825,8 +1074,10 @@
     if (!response.ok) throw new Error(data.detail || "刷新失败");
     state.elements = data.elements || [];
     state.risk = data.risk_summary || state.risk;
+    state.review = data.review || null;
     renderBoxes();
     renderCards();
+    renderReview(state.review, { fillForm: false });
   }
 
   async function runAction(url, options, pendingText) {
@@ -954,6 +1205,14 @@
 
   renderBoxes();
   renderCards();
+  renderReview(state.review);
+  wireReview();
+  if (location.hash === "#review") {
+    // 汇总块由 JS 渲染，锚点跳转要等布局稳定后再校正一次
+    const jump = () => document.getElementById("review").scrollIntoView({ block: "start" });
+    requestAnimationFrame(jump);
+    setTimeout(jump, 250);
+  }
 
   (function wireAssetOfficial() {
     const btn = document.getElementById("asset-official-btn");

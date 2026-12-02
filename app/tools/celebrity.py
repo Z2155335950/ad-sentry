@@ -14,6 +14,7 @@ import hashlib
 import hmac
 import json
 import logging
+import threading
 from datetime import UTC, datetime
 from pathlib import Path
 
@@ -26,6 +27,74 @@ logger = logging.getLogger(__name__)
 
 COST_PER_IMAGE_USD = 0.001
 MIN_FACE_PIXELS = 32
+
+_SKIN_LOWER = (0, 133, 77)
+_SKIN_UPPER = (255, 173, 127)
+_eye_cascade = None
+_eye_lock = threading.Lock()
+
+
+def _skin_ratio(bgr) -> float:
+    """YCrCb 肤色占比；用于过滤 Haar 在水花/纹理上的误报。"""
+    import cv2
+
+    ycrcb = cv2.cvtColor(bgr, cv2.COLOR_BGR2YCrCb)
+    mask = cv2.inRange(ycrcb, _SKIN_LOWER, _SKIN_UPPER)
+    return float((mask > 0).mean())
+
+
+def _eye_count(bgr) -> int:
+    """人脸框上半部的双眼计数；低肤色（黑白/蓝调）人像的兜底证据。"""
+    global _eye_cascade
+    try:
+        import cv2
+
+        if _eye_cascade is None:
+            path = Path(cv2.data.haarcascades) / "haarcascade_eye_tree_eyeglasses.xml"
+            _eye_cascade = cv2.CascadeClassifier(str(path))
+        if _eye_cascade.empty():
+            return 0
+        gray = cv2.cvtColor(bgr, cv2.COLOR_BGR2GRAY)
+        height, width = gray.shape[:2]
+        upper = gray[: max(1, int(height * 0.65)), :]
+        size = max(8, min(upper.shape[:2]) // 6)
+        with _eye_lock:
+            eyes = _eye_cascade.detectMultiScale(upper, 1.1, 4, minSize=(size, size))
+        return len(eyes)
+    except Exception:
+        return 0
+
+
+def _face_verified(image, x: int, y: int, width: int, height: int) -> bool:
+    """Haar 框的二次验证：贴边、肤色或双眼，至少一项通过。
+
+    Haar 没有置信度，水花、纹理和画面边缘的图案会产生误报。这里保留
+    「肤色足够」或「双眼齐全」的框；两者都没有的框不生成人物元素，也不出
+    肖像权信号。阈值可配，黑白/蓝调人像可关闭验证或调低肤色阈值。
+    """
+    if not settings.celebrity_face_verify:
+        return True
+    img_h, img_w = image.shape[:2]
+    margin_x = int(settings.celebrity_face_edge_margin * img_w)
+    margin_y = int(settings.celebrity_face_edge_margin * img_h)
+    if (
+        x <= margin_x
+        or y <= margin_y
+        or x + width >= img_w - margin_x
+        or y + height >= img_h - margin_y
+    ):
+        return False
+    crop = image[y : y + height, x : x + width]
+    if crop.size == 0:
+        return False
+    if _skin_ratio(crop) >= settings.celebrity_face_min_skin:
+        return True
+    if (
+        settings.celebrity_face_min_eyes > 0
+        and _eye_count(crop) >= settings.celebrity_face_min_eyes
+    ):
+        return True
+    return False
 
 
 def detect_faces(image_path: str | Path) -> list[str]:
@@ -52,10 +121,16 @@ def detect_faces(image_path: str | Path) -> list[str]:
         logger.debug("人脸检测不可用 %s: %s", image_path, exc)
         return []
     boxes = []
+    rejected = 0
     for x, y, w, h in faces:
+        if not _face_verified(image, int(x), int(y), int(w), int(h)):
+            rejected += 1
+            continue
         boxes.append(
             f"{x / width:.3f},{y / height:.3f},{(x + w) / width:.3f},{(y + h) / height:.3f}"
         )
+    if rejected:
+        logger.debug("人脸二次验证过滤 %s：%d 个框", image_path, rejected)
     return boxes
 
 

@@ -10,7 +10,16 @@ from pathlib import Path
 from fastapi import FastAPI
 from fastapi.staticfiles import StaticFiles
 
-from app.api import admin_ledger, batch, demo, elements, feishu, review, upload
+from app.api import (
+    admin_ledger,
+    asset_review,
+    batch,
+    demo,
+    elements,
+    feishu,
+    review,
+    upload,
+)
 from app.config import settings
 from app.db import init_db
 from app.workers.cleanup import cleanup_loop
@@ -55,6 +64,7 @@ if _evidence_dir.is_dir():
 app.include_router(upload.router)
 app.include_router(batch.router)
 app.include_router(review.router)
+app.include_router(asset_review.router)
 app.include_router(elements.router)
 app.include_router(admin_ledger.router)
 app.include_router(feishu.router)

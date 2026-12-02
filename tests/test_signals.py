@@ -103,6 +103,20 @@ def test_ad_claim_hard_term_is_p2_with_bbox():
     assert by_term["ad_claim:领先"]["level"] == "P3"
 
 
+def test_ad_claim_list_bbox_is_normalized_for_evidence():
+    out = claims.claim_signals(
+        [
+            {
+                "timestamp": 0.0,
+                "ocr": [{"text": "国家级品质", "bbox": [0.1, 0.1, 0.5, 0.2]}],
+            }
+        ]
+    )
+    assert len(out) == 1
+    bbox_ev = next(ev for ev in out[0]["evidence"] if ev["kind"] == "bbox")
+    assert bbox_ev["bbox"] == "0.1000,0.1000,0.5000,0.2000"
+
+
 def test_ad_claim_skips_ordinal_and_short_terms():
     assert claims.find_terms("第一季度上新") == []
     out = claims.claim_signals(

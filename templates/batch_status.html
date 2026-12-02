@@ -52,6 +52,8 @@
     <button class="btn filter" type="button" data-filter="action" aria-pressed="false">需处理（高）</button>
     <button class="btn filter" type="button" data-filter="medium" aria-pressed="false">中风险</button>
     <button class="btn filter" type="button" data-filter="review" aria-pressed="false">待确认 / 未检查</button>
+    <button class="btn filter" type="button" data-filter="todo" aria-pressed="false">待人工复核</button>
+    <button class="btn filter" type="button" data-filter="reviewed" aria-pressed="false">已人工定级</button>
     <button class="btn filter" type="button" data-filter="pass" aria-pressed="false">通过 / 低</button>
     <button class="btn filter" type="button" data-filter="failed" aria-pressed="false">失败</button>
   </nav>
@@ -64,13 +66,14 @@
             <th>素材</th>
             <th>状态</th>
             <th>汇总结论</th>
+            <th>人工定级</th>
             <th>主要依据</th>
             <th>未检查</th>
             <th>元素</th>
           </tr>
         </thead>
         <tbody id="rows">
-          <tr><td colspan="6" class="batch-empty">加载中…</td></tr>
+          <tr><td colspan="7" class="batch-empty">加载中…</td></tr>
         </tbody>
       </table>
     </div>
@@ -102,6 +105,13 @@
   .batch-table tbody tr:first-child td { border-top: 0; }
   .batch-table .num { text-align: right; font-family: var(--mono); font-variant-numeric: tabular-nums; }
   .batch-name { font-weight: 580; overflow-wrap: anywhere; }
+  .batch-table td:first-child { min-width: 250px; }
+  .batch-row-main { display: flex; gap: 10px; align-items: flex-start; }
+  .batch-thumb { width: 56px; height: 56px; border-radius: 4px; border: 1px solid var(--line);
+    object-fit: cover; background: var(--bg); flex: 0 0 auto; }
+  .batch-thumb.placeholder { display: flex; align-items: center; justify-content: center;
+    font-size: 11px; color: var(--ink-2); }
+  .batch-row-text { min-width: 0; }
   .batch-reason { max-width: 360px; color: var(--ink-2); overflow-wrap: anywhere; }
   .batch-sub { margin-top: 2px; font-size: 12px; color: var(--ink-2); }
   .batch-sub.err { color: var(--p0); }
@@ -120,6 +130,12 @@
     border-radius: 3px; font-size: 12px; color: var(--ink-2); }
   .batch-empty { padding: 24px 12px; text-align: center; color: var(--ink-2); }
   .batch-table .link-arrow { color: var(--accent); }
+  .level-link { text-decoration: none; }
+  .batch-review-todo {
+    display: inline-block; padding: 2px 8px; border: 1px dashed var(--accent);
+    border-radius: 3px; color: var(--accent); font-size: 12px; text-decoration: none;
+  }
+  .batch-review-todo:hover { background: var(--bg); }
 </style>
 {% endblock %}
 
@@ -159,6 +175,15 @@
     return detail ? base + " · " + detail : base;
   }
 
+  function fmtTime(iso) {
+    if (!iso) return "";
+    const date = new Date(iso);
+    if (Number.isNaN(date.getTime())) return "";
+    return date.toLocaleString("zh-CN", {
+      month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit",
+    });
+  }
+
   function el(tag, cls, text) {
     const node = document.createElement(tag);
     if (cls) node.className = cls;
@@ -174,6 +199,8 @@
     if (filter === "action") return level === "high";
     if (filter === "medium") return level === "medium";
     if (filter === "review") return level === "review" || level === "unchecked" || !level;
+    if (filter === "todo") return row.status === "done" && !row.review_decision;
+    if (filter === "reviewed") return row.status === "done" && !!row.review_decision;
     if (filter === "pass") return level === "low";
     return true;
   }
@@ -184,14 +211,30 @@
     tr.dataset.level = row.top_level || "";
 
     const nameCell = el("td");
-    nameCell.append(el("div", "batch-name", row.filename));
+    const rowMain = el("div", "batch-row-main");
+    if (row.thumb_url) {
+      const thumb = el("img", "batch-thumb");
+      thumb.src = row.thumb_url;
+      thumb.alt = (row.filename || "素材") + " 缩略图";
+      thumb.loading = "lazy";
+      thumb.addEventListener("error", () => {
+        thumb.replaceWith(el("div", "batch-thumb placeholder", "无图"));
+      });
+      rowMain.append(thumb);
+    } else {
+      rowMain.append(el("div", "batch-thumb placeholder", "无图"));
+    }
+    const rowText = el("div", "batch-row-text");
+    rowText.append(el("div", "batch-name", row.filename));
     const sub = el("div", "batch-sub");
     sub.textContent = row.job_id ? "任务 #" + row.job_id : "";
     if (row.error) {
       sub.textContent = row.error;
       sub.className = "batch-sub err";
     }
-    nameCell.append(sub);
+    rowText.append(sub);
+    rowMain.append(rowText);
+    nameCell.append(rowMain);
     tr.append(nameCell);
 
     const statusCell = el("td");
@@ -206,10 +249,21 @@
 
     const level = summaryLevel(row);
     const levelCell = el("td");
+    const reviewHref = row.asset_id
+      ? "/assets/" + row.asset_id + "/elements#review" : null;
     if (row.status === "done") {
       if (level) {
-        levelCell.append(el("span", "level-badge " + level,
-          row.summary_label || SUMMARY_LABELS[level] || level));
+        const badge = el("span", "level-badge " + level,
+          row.summary_label || SUMMARY_LABELS[level] || level);
+        if (reviewHref) {
+          const link = el("a", "level-link");
+          link.href = reviewHref;
+          link.title = "进入人工复核";
+          link.append(badge);
+          levelCell.append(link);
+        } else {
+          levelCell.append(badge);
+        }
         if (row.complete === false) {
           levelCell.append(el("div", "batch-sub", "结论不完整"));
         }
@@ -222,6 +276,34 @@
       levelCell.textContent = "—";
     }
     tr.append(levelCell);
+
+    const reviewCell = el("td");
+    if (row.status === "done") {
+      if (row.review_decision) {
+        const link = el("a", "level-link");
+        link.href = reviewHref;
+        link.title = row.review_label || "人工定级";
+        link.append(el("span", "level-badge " + row.review_decision,
+          row.review_short || SUMMARY_LABELS[row.review_decision] || row.review_decision));
+        reviewCell.append(link);
+        const meta = [row.review_reviewer, fmtTime(row.review_updated_at)]
+          .filter(Boolean).join(" · ");
+        if (meta) reviewCell.append(el("div", "batch-sub", meta));
+        if (row.review_unresolved > 0) {
+          reviewCell.append(el("div", "batch-sub", row.review_unresolved + " 项仍待确认"));
+        }
+      } else if (reviewHref) {
+        const link = el("a", "batch-review-todo", "去复核 →");
+        link.href = reviewHref;
+        reviewCell.append(link);
+        reviewCell.append(el("div", "batch-sub", "未人工定级"));
+      } else {
+        reviewCell.textContent = "—";
+      }
+    } else {
+      reviewCell.textContent = "—";
+    }
+    tr.append(reviewCell);
 
     const reasonCell = el("td", "batch-reason");
     const reasons = row.reasons || [];
@@ -275,12 +357,22 @@
     action.append(el("b", null, String(data.needs_action || 0)));
     statsEl.append(action);
 
+    const reviewTotals = data.review_totals || {};
+    const todo = el("span");
+    todo.append("待人工复核 ");
+    todo.append(el("b", null, String(reviewTotals.todo || 0)));
+    statsEl.append(todo);
+    const reviewed = el("span");
+    reviewed.append("已人工定级 ");
+    reviewed.append(el("b", null, String(reviewTotals.reviewed || 0)));
+    statsEl.append(reviewed);
+
     rowsEl.replaceChildren();
     const items = (data.items || []).filter((row) => rowMatches(row, currentFilter));
     if (!items.length) {
       const tr = el("tr");
       const td = el("td", "batch-empty", total ? "当前筛选下没有素材" : "批次为空");
-      td.colSpan = 6;
+      td.colSpan = 7;
       tr.append(td);
       rowsEl.append(tr);
     } else {

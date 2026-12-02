@@ -257,6 +257,26 @@ class ElementOutline(SQLModel, table=True):
     created_at: datetime = Field(default_factory=utcnow)
 
 
+class AssetReview(SQLModel, table=True):
+    """素材级人工复核结论：审核员对系统「待确认」项的最终定级。
+
+    和 Finding 的 ``ReviewAction`` 分开：后者是逐条信号确认，本表是
+    「这张素材到底能不能投」的素材级结论，批次页和 CSV 直接读它。
+    """
+
+    id: int | None = Field(default=None, primary_key=True)
+    asset_id: int = Field(foreign_key="asset.id", index=True, unique=True)
+    decision: str = Field(default="", index=True)
+    reviewer: str = Field(default="", sa_column=Column(Text))
+    note: str = Field(default="", sa_column=Column(Text))
+    # [{"key": "right:portrait", "label": "...", "state": "open|ok|na"}]
+    items: list | None = Field(default=None, sa_column=Column(JSON))
+    # 复核时的系统结论快照；之后系统结论变化时提示「结论已更新」
+    system_level: str = ""
+    created_at: datetime = Field(default_factory=utcnow)
+    updated_at: datetime = Field(default_factory=utcnow)
+
+
 class LicenseRecord(SQLModel, table=True):
     id: int | None = Field(default=None, primary_key=True)
     licensor: str = ""

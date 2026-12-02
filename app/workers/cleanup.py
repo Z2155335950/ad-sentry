@@ -23,6 +23,8 @@ from app.db import engine, init_db
 from app.models import (
     Asset,
     AssetLicense,
+    AssetReview,
+    BatchItem,
     Campaign,
     Detection,
     Element,
@@ -159,7 +161,15 @@ def cleanup_expired(
                     delete(ElementMatch).where(ElementMatch.element_id.in_(element_ids))
                 )
             session.execute(delete(Element).where(Element.asset_id == asset.id))
+            # 人工复核与批次项都引用素材/任务；先清掉，否则父表删除会被外键挡住
+            session.execute(
+                delete(AssetReview).where(AssetReview.asset_id == asset.id)
+            )
+            session.execute(delete(BatchItem).where(BatchItem.asset_id == asset.id))
             if job_ids:
+                session.execute(
+                    delete(BatchItem).where(BatchItem.job_id.in_(job_ids))
+                )
                 session.execute(delete(ToolCall).where(ToolCall.job_id.in_(job_ids)))
                 session.execute(
                     delete(FeishuEvent).where(FeishuEvent.job_id.in_(job_ids))

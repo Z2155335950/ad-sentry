@@ -135,6 +135,13 @@ class Settings(BaseSettings):
     tool_music_windows: int = 3
     music_window_seconds: float = 10.0
     celebrity_min_confidence: float = 0.80
+    # 本地 Haar 人脸误报验证：肤色占比 / 双眼 / 贴边三者至少一项通过才保留。
+    # Haar 本身没有置信度，水花、纹理、边缘图案会被误判成人脸；30 张留出集
+    # 实测 52 个框里 8 个肤色≈0（HONOR 水花图已肉眼确认是假脸）。
+    celebrity_face_verify: bool = True
+    celebrity_face_min_skin: float = 0.02
+    celebrity_face_min_eyes: int = 2
+    celebrity_face_edge_margin: float = 0.004
 
     # 词表与政策 RAG（Phase 3）
     watchlists_dir: Path = Path("./data/watchlists")
@@ -198,6 +205,9 @@ class Settings(BaseSettings):
     # 元素框占画面比例超过阈值时不再独立检索：裁剪已接近整图，结果会和整图重复。
     element_person_max_search_area: float = 0.50
     element_product_max_search_area: float = 0.70
+    # 产品组件最小前景面积：低于该值不输出产品主体，避免把水花/碎片当产品；
+    # 元素页会提示「未识别出产品主体」。按 mask 面积计，不是 bbox 面积。
+    element_product_min_area: float = 0.01
     # GrabCut 工作分辨率上限；只影响拆分速度，不改变落盘原图
     element_cutout_max_side: int = 640
     element_grabcut_side: int = 512

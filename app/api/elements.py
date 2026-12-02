@@ -17,7 +17,7 @@ from app.api.review import DISCLAIMER
 from app.config import settings
 from app.db import get_session
 from app.models import ELEMENT_KIND_LABELS, Asset, Element, ElementOutline
-from app.pipeline import asset_risk, elements, extract, official_check
+from app.pipeline import asset_review, asset_risk, elements, extract, official_check
 from app.tools import brand_domains, features, fetch, official_site
 from app.workers import postprocess
 
@@ -53,12 +53,16 @@ def _payloads(session: Session, items: list[Element]) -> list[dict]:
 
 
 def _summary(session: Session, asset: Asset, items: list[Element]) -> dict:
+    summary = asset_risk.assess_summary(session, asset.id, elements=items)
     return {
         "asset_id": asset.id,
         "search_mode": elements.element_search_mode(),
         "search_hint": elements.search_mode_hint(),
         "count": len(items),
-        "risk_summary": asset_risk.assess_summary(session, asset.id, elements=items),
+        "risk_summary": summary,
+        "review": asset_review.payload(
+            asset_review.get_review(session, asset.id), summary
+        ),
         "elements": _payloads(session, items),
     }
 
@@ -74,13 +78,17 @@ def element_page(
     postprocess.schedule(asset.id)
     extraction = extract.load_extraction(asset.sha256) or {}
     metadata = extraction.get("metadata") or {}
+    summary = asset_risk.assess_summary(session, asset.id, elements=items)
     return templates.TemplateResponse(
         request,
         "elements.html",
         {
             "asset": asset,
             "elements": _payloads(session, items),
-            "risk_summary": asset_risk.assess_summary(session, asset.id, elements=items),
+            "risk_summary": summary,
+            "review": asset_review.payload(
+                asset_review.get_review(session, asset.id), summary
+            ),
             "kind_labels": ELEMENT_KIND_LABELS,
             "search_mode": elements.element_search_mode(),
             "search_hint": elements.search_mode_hint(),
@@ -382,6 +390,13 @@ def export_elements_csv(
     buffer = io.StringIO()
     writer = csv.writer(buffer, lineterminator="\n")
     summary = asset_risk.assess_summary(session, asset.id, elements=items)
+    review = asset_review.get_review(session, asset.id)
+    review_columns = [
+        asset_review.DECISION_SHORT.get(review.decision, "") if review else "",
+        review.reviewer if review else "",
+        asset_review.local_time(review.updated_at) if review else "",
+        (review.note or "").replace("\n", " ") if review else "",
+    ]
     writer.writerow(
         [
             "文件名",
@@ -397,6 +412,10 @@ def export_elements_csv(
             "主要依据",
             "未检查项",
             "结论完整",
+            "人工定级",
+            "复核人",
+            "复核时间",
+            "复核备注",
         ]
     )
     summary_reasons = "；".join(summary.get("reasons") or [])
@@ -430,6 +449,7 @@ def export_elements_csv(
                 summary_reasons,
                 summary_unchecked,
                 "是" if summary.get("complete") else "否",
+                *review_columns,
             ]
         )
     body = "﻿" + buffer.getvalue()
