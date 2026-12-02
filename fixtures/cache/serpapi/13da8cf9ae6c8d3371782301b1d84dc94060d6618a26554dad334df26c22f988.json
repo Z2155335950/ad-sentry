@@ -1,0 +1,429 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://baike.baidu.com/en/item/R&T/3365517",
+      "title": "R&T（A sanitary ware brand under Xiamen R&T Sanitary Ware ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1w4V-Ix_LOkv-0pn6W2tgOKEL0SKA-bsmhw&s",
+      "image": "https://gbaike-image.cdn.bcebos.com/0d338744ebf81a4c510f01f58c727759252dd42a08cc/0d338744ebf81a4c510f01f58c727759252dd42a08cc_url?x-bce-process=image/format,f_auto/resize,m_lfit,w_400,limit_1",
+      "source": "baike.baidu.com"
+    },
+    {
+      "url": "https://www.taobao.com/list/item/Y0hGZVZyVHhzRG56ZjNsQ0tlbXRCUT09.htm",
+      "title": "瑞尔特联名店专属拍样链接请勿自行下单需同品牌确认明细后下单 ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNVy4oOP0WH9tPUi0VxgwITRbEwyb2PQH2Pg&s",
+      "image": "https://img.alicdn.com/imgextra/i3/3402329517/O1CN01lM4SFh2KAqJMYm3l3_!!0-item_pic.jpg",
+      "source": "Taobao"
+    },
+    {
+      "url": "https://baike.baidu.com/item/瑞尔特/64050080",
+      "title": "瑞尔特_百度百科",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSg-AK6wY7FEuTa23xsc6YaptvP3swSDZ4dUA&s",
+      "image": "https://bkimg.cdn.bcebos.com/pic/0d338744ebf81a4c510f01f58c727759252dd42a08cc?x-bce-process=image/resize,m_lfit,w_536,limit_1/quality,Q_70",
+      "source": "百度百科"
+    },
+    {
+      "url": "https://www.shb.ltd/",
+      "title": "售后宝_基于AI的智能客户服务平台_智能客户服务管理系统_售后 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3-gWmXKt5hJA8chrCtGVBzu9bnrYsECOklQ&s",
+      "image": "https://www.shb.ltd/static/images/0401/编组 6备份@3x(7).png",
+      "source": "www.shb.ltd"
+    },
+    {
+      "url": "https://baike.baidu.com/item/水爱/61939634",
+      "title": "水爱_百度百科",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2JtTug1_IK5ImwoMxArwH9btylrBr3oUw9w&s",
+      "image": "https://bkimg.cdn.bcebos.com/pic/08f790529822720e0cf392b69a921d46f21fbe097d7f?x-bce-process=image/resize,m_lfit,w_536,limit_1/quality,Q_70",
+      "source": "百度百科"
+    },
+    {
+      "url": "https://rt-home.com/",
+      "title": "瑞尔特-懂智能马桶才选瑞尔特",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0aE0pTswY-bbM8UsIykNs4mq_im6zq63tkA&s",
+      "image": "https://static.ltdcdn.com/images/qrcode.jpg?_v=202611301831",
+      "source": "rt-home.com"
+    },
+    {
+      "url": "https://www.rtplumbing.com/index/product/detail/id/211.html",
+      "title": "瑞尔特官网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUIsE7Arino2i6qUY_L5PX0GasD-MysVE3-g&s",
+      "image": "https://static.rtplumbing.com/uploads/20220407/90b89462b21dceb79b6cd3153675447b.jpg",
+      "source": "瑞尔特官网"
+    },
+    {
+      "url": "https://www.rtplumbing.com/index/periodic/report.html?page=3",
+      "title": "瑞尔特官网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTditj5xjPs8ffemtqZNi2LoMC8p5T_64c6sQ&s",
+      "image": "https://static.rtplumbing.com/uploads/20211231/9c6fe3327d15e8107fa4502a3a9b0716.jpg",
+      "source": "瑞尔特官网"
+    },
+    {
+      "url": "https://www.rtplumbing.com/index/product/detail/id/202.html",
+      "title": "瑞尔特官网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkxF6KG0oIyP3DhQcmw8jIxbwconRoA3FRjg&s",
+      "image": "https://static.rtplumbing.com/uploads/20220124/60116b4cc0114950fbbd8e94fb8fc4c2.jpg",
+      "source": "瑞尔特官网"
+    },
+    {
+      "url": "https://www.rtplumbing.com/index/product/detail/id/180.html",
+      "title": "瑞尔特官网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1FY0pQHA_n7lX7J1Nj9AthS4vNKChgx6CFQ&s",
+      "image": "https://static.rtplumbing.com/uploads/20220124/180a745c647cc5a22d82ffdb15486a08.jpg",
+      "source": "瑞尔特官网"
+    },
+    {
+      "url": "https://www.rtplumbing.com/index/product/detail/id/243.html",
+      "title": "瑞尔特官网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRL-W34z6NMty8w0qukwkXkJvvR6Y_TgyyNGg&s",
+      "image": "https://static.rtplumbing.com/uploads/20220125/6f4b7de27a5b434211987df31951696a.jpg",
+      "source": "瑞尔特官网"
+    },
+    {
+      "url": "https://www.rtplumbing.com/index/product/detail/id/135.html",
+      "title": "瑞尔特官网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcST-fPNoLK1GdWy7CHnSR6M9xqxvXrOhgCPSQ&s",
+      "image": "https://static.rtplumbing.com/uploads/20220121/9413952cfd0207edf6fcffc80b917b60.jpg",
+      "source": "瑞尔特官网"
+    },
+    {
+      "url": "https://www.zhihu.com/tardis/zm/art/459792817",
+      "title": "2024年智能马桶选购攻略，高性价比智能马桶推荐（附科勒/TOTO ...",
+      "match_type": "similar",
+      "domain_kind": "blog",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_AXYT0Q7NhoI8pzRMS5aqBQvmnBtVbDKNMw&s",
+      "image": "https://picx.zhimg.com/v2-75029d1fa09f3c21e71096f9e64df895_1440w.jpg?consumer=ZHI_MENG",
+      "source": "www.zhihu.com"
+    },
+    {
+      "url": "https://www.rtplumbing.com/index/product/detail/id/244.html",
+      "title": "瑞尔特官网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTey3WuOSzPExjyBinVDvNUEWbbKOf9VCYZAA&s",
+      "image": "https://static.rtplumbing.com/uploads/20220125/95ad236ade306c1a8734c8ab4ac6e62f.jpg",
+      "source": "瑞尔特官网"
+    },
+    {
+      "url": "https://www.rtplumbing.com/",
+      "title": "瑞尔特官网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEsbFcgvl0Fs5Q6CrGj88FfeB7lmSt350MlQ&s",
+      "image": "https://static.rtplumbing.com/uploads/20211231/fe6bd45920cad14da5c7c765f977e042.jpg",
+      "source": "www.rtplumbing.com"
+    },
+    {
+      "url": "https://tracxn.com/d/companies/rt/__DOVCFp8lrWMN27zJFF0NNJ8XHvcAv0ZVfOG4-CpgL2Q",
+      "title": "R&T - 2026 Company Profile & Competitors - Tracxn",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKXPlA_OdJG9ZefXmeK93SO7qxXVZQuUrQEA&s",
+      "image": "https://cdn.tracxn.com/images/seo/social/companies/rt-overview-1757345392092.webp",
+      "source": "Tracxn"
+    },
+    {
+      "url": "https://www.pharnexcloud.com/zixun/sx_3834",
+      "title": "限时免费：就在月底，第三届生物医药创新者峰会议题预览_摩熵医药",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7zhzxVyRWAKO3ng_TkXBirXy6OBXI0ruu6Q&s",
+      "image": "https://oss-personal-public.bcpmdata.com/images/illustrations/202110/26/98bb0e2f292030ac0fe3235068328853.jpg",
+      "source": "摩熵医药"
+    },
+    {
+      "url": "https://www.linkedin.com/company/zhongshan-refine-top-co",
+      "title": "Zhongshan Refine&Top Co.,Ltd. | LinkedIn",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPtxwgC_ECJVTPjj9yvR296hC37uJpWgNuzA&s",
+      "image": "https://media.licdn.com/dms/image/v2/D560BAQGo6YraAJC2hw/company-logo_200_200/B56Zhfck9NHkAQ-/0/1753947984179/zhongshan_refine_top_co_logo?e=2147483647&v=beta&t=SJRlzmayJmEcKVeOrUtOxvAonPk0KlMfBKB5Q3BRuTM",
+      "source": "LinkedIn"
+    },
+    {
+      "url": "https://plib.rtplumbing.com/",
+      "title": "登录页面-瑞尔特对外系统",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWj1zuMS3o2sLXlAXEwicSrsBF-XWRhWPdfQ&s",
+      "image": "https://plib.rtplumbing.com/Resources/images/瑞尔特 .png",
+      "source": "plib.rtplumbing.com"
+    },
+    {
+      "url": "http://www.rtplumbing.com/index/product/detail/id/153.html",
+      "title": "瑞尔特官网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4nbN9t2UJo5DM3SwGGVEHhQvnJ9lSlzvsHw&s",
+      "image": "https://static.rtplumbing.com/uploads/20220121/b0ec851258ff2ada9cd291b1bd746bac.jpg",
+      "source": "瑞尔特官网"
+    },
+    {
+      "url": "https://www.rtplumbing.com/index/brand/introduce.html",
+      "title": "瑞尔特官网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-dyivlN7TCZlckQOhFvtjazqoG0VGO_dAAQ&s",
+      "image": "https://www.rtplumbing.com/uploads/20211109/65f1d325272cd11a641098b3ca3d7c2e.jpg",
+      "source": "瑞尔特官网"
+    },
+    {
+      "url": "https://zhuanlan.zhihu.com/p/659967751",
+      "title": "智能马桶品牌知识」：TOTO/科勒/松下/箭牌/九牧/恒洁/海尔/瑞尔 ...",
+      "match_type": "similar",
+      "domain_kind": "blog",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCRcfqWnDWlgwJKH9WIkF2nWxnhfypv4oNQA&s",
+      "image": "https://pica.zhimg.com/v2-66072b0f6a4b77adc576d04160c3cf7c_1440w.jpg",
+      "source": "知乎专栏"
+    },
+    {
+      "url": "https://ketoanthuanphatvn.com/en/home/",
+      "title": "Kế Toán Thuận Phát",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsx747_lCMcetsF4ux7MdbSzpTsMnKqgLhVQ&s",
+      "image": "https://ketoanthuanphatvn.com/wp-content/uploads/2026/01/a56b30edly8hnzruoesfbj20m80m8jrx.jpg",
+      "source": "Kế Toán Thuận Phát"
+    },
+    {
+      "url": "https://cn.linkedin.com/company/shengli-oilfield-r&t-group",
+      "title": "Shengli Oilfield R&T Group | 领英",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgftXDQ5rPaFObsYxyXvuQWhqbaVx7XOXbBw&s",
+      "image": "https://media.licdn.com/dms/image/v2/C4D0BAQHSgEelXr-BNQ/company-logo_200_200/company-logo_200_200/0/1631338680638?e=2147483647&v=beta&t=mOtak0jSovSaTFzLjgdAato8qfnxzN8c41cOM6uuBSo",
+      "source": "领英"
+    },
+    {
+      "url": "http://www.best-polymer.com/",
+      "title": "厦门集优新材料有限公司",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8URfCee6OO--cbkYx3XVwu__xL9Q_bmk38w&s",
+      "image": "http://www.best-polymer.com/SdwlUploads/Ab/t_5f64503428f8e.png",
+      "source": "www.best-polymer.com"
+    },
+    {
+      "url": "https://baike.baidu.com/en/item/JET INTERNATIONAL LOGISTICS CO. , LTD/660789",
+      "title": "JET INTERNATIONAL LOGISTICS CO. , LTD（A company engaged in ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWUTxc02A_uTWbBLfGVxLxW8sSpzyHFJqSXw&s",
+      "image": "https://gbaike-image.cdn.bcebos.com/eac4b74543a98226cffc38844acfae014a90f603bd49/eac4b74543a98226cffc38844acfae014a90f603bd49_16_9?x-bce-process=image/format,f_auto",
+      "source": "百度百科"
+    },
+    {
+      "url": "https://m.baike.com/wikiid/7195511343164047397",
+      "title": "京东商城- 抖音百科",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfxC26Gcl9CUMr9WLtnQCEAGW4pj7eMJ2rqg&s",
+      "image": "https://p3-sdbk2-media.byteimg.com/tos-cn-i-xv4ileqgde/ad2b223e50cb4549a8c6c9882c5e3bbc~tplv-xv4ileqgde-resize-w:750.image",
+      "source": "抖音百科- 互动百科"
+    },
+    {
+      "url": "https://www.taobao.com/list/item/WWhBNjlOZktFZHV1Ukd6cTRKZ1Q2Zz09.htm",
+      "title": "全自动电商封纸箱胶带折盖十字工字型捆扎快递纸箱封箱打包神器 ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFqFgqc08PcebwHfm5PdaaSui50vOuDODfpA&s",
+      "image": "https://img.alicdn.com/imgextra/i4/2827437676/O1CN01eb55yI26ZfIVYezQF_!!2827437676.jpg",
+      "source": "Taobao.com"
+    },
+    {
+      "url": "https://www.lyidea.com/news/318.html",
+      "title": "极兔速递LOGO标志设计图，速递行业VI设计及介绍",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS721oy30ltJh6pLDbt3cyPoxQCVxNcRoQ7Bw&s",
+      "image": "https://www.lyidea.com/uploads/allimg/20250809/1-250P9122052L9.jpg",
+      "source": "力语LOGO设计,力语VI设计"
+    },
+    {
+      "url": "http://www.luffabenz.com/",
+      "title": "路福（深圳）科技有限公司",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSA3Vfc99sZSycvBAMeLAPHGspEm9Tjeu_znA&s",
+      "image": "http://www.luffabenz.com/images/jd.png",
+      "source": "www.luffabenz.com"
+    },
+    {
+      "url": "https://www.facebook.com/p/RT-Group-100070413180789/",
+      "title": "R&T Group",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBUTof7ZCsSb3oP_UpgN-1mbzewcO-dxn7Dg&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=100070413180789",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://baike.baidu.com/item/京东MALL/62045321",
+      "title": "京东MALL（京东集团综合类消费商业体）_百度百科",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmA5952zFPeZVSe0Hly7hyuKaBhMesyUZgAg&s",
+      "image": "https://bkimg.cdn.bcebos.com/pic/b17eca8065380cd791234d91d719ba345982b2b72b03?x-bce-process=image/format,f_auto/quality,Q_80/resize,m_lfit,limit_1,h_700",
+      "source": "百度百科"
+    },
+    {
+      "url": "https://m.gxxndz.com/product/47.html",
+      "title": "信息技术服务与数据处理的业务架构解析产品大全广西讯纳电子科技 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxMLCs9SVpHoaf9rZ1PKG7w12zOnSwf1WdwA&s",
+      "image": "http://m.gxxndz.com/uploads/image_134237/202609/21/44240aa47c9252a2966e971d0569de25-500x500.jpg",
+      "source": "广西讯纳电子科技有限公司"
+    },
+    {
+      "url": "https://www.syntrans.com/fujian-branch",
+      "title": "Fujian Branch – ShangHai Syntrans International Logistics Co Ltd",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSw2NNrWBy6eGBei4gfAtC0lvAp6YkkEQYieA&s",
+      "image": "https://b3134554.assetcdn.net/2.0/3134554/wp-content/uploads/2022/12/SYNTRANS-logo-15.jpg?lossy=1&strip=1&webp=1",
+      "source": "ShangHai Syntrans International Logistics Co Ltd"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=xzOdZ6JQcaw",
+      "title": "京东商城app抓包加密逆向解析- YouTube",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwoCJe7RnUr_9pYt2PC5MW5qWddFW0LUYtWw&s",
+      "image": "https://i.ytimg.com/vi/xzOdZ6JQcaw/maxresdefault.jpg",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://www.sj51.net/75937.html",
+      "title": "百事可乐logo矢量标志素材- 设计无忧网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrkeQoj2qVwhRvxrrFJBG15prLZoVz_iwmEg&s",
+      "image": "https://www.sj51.net/wp-content/uploads/2024/01/2024011715554461-750x500.png",
+      "source": "设计无忧网"
+    },
+    {
+      "url": "https://downloadfile.ltdcdn.com/uploadfilev3/file/0/16/222/2026-11/17950814005cee7d985a7d0df6b6d0dc64a77369c4.pdf",
+      "title": "卫康光学官网与小程序构建自主私域",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTHrXta_MJd9KyInvJrAkSzsTlS_1E14UwWA&s",
+      "image": "x-raw-image:///888ceac0109a5c4b3c6dfedd5ef9ecba9d38450107e2a835241b192967738fdb",
+      "source": "营销枢纽Ltd.com CDN内容分发网络"
+    },
+    {
+      "url": "https://www.facebook.com/p/JT-International-Logistic-Guangxi-100086958911997/",
+      "title": "J&T International Logistic Guangxi | Nanning",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9S9PcpqrjK6B4LVCBH1UCYy77a41FcI1oew&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=122834003958563",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://sw.wuhan.gov.cn/xwdt/gzdt/202605/t20260513_2763909.shtml",
+      "title": "京东MALL光谷店：打造区域商业新标杆，科技零售正青春",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuXVZxEU861r5xi_kFUVzzb3sepmxsLuGokw&s",
+      "image": "https://sw.wuhan.gov.cn/xwdt/gzdt/202605/W020260513413270806445_ORIGIN.png",
+      "source": "武汉市商务局"
+    },
+    {
+      "url": "https://www.dainichi-net.co.jp/company/news/48099/",
+      "title": "カンタンお手入れ」が「省エネ」につながる！ハイブリッド式加湿 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXo7MCmzoE-oVdOaIf9j8fEf_clKu-IZ50IQ&s",
+      "image": "https://www.dainichi-net.co.jp/image/products/icon/icon_rxt.svg",
+      "source": "ダイニチ工業"
+    },
+    {
+      "url": "https://www.sohu.com/a/400425928_120209831",
+      "title": "净化网络空间】微信群现“京东红包“？假的！_搜狐网",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVxnntk7wNP5XkJQfoGfoKwGk1etK96D7qqA&s",
+      "image": "https://p7.itc.cn/q_70/images03/20200608/f2a4a63e0e364562b831dd6d5262a39b.png",
+      "source": "搜狐"
+    },
+    {
+      "url": "https://baike.baidu.com/item/京东科技/65929024",
+      "title": "京东科技_百度百科",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzOpdicbaT9UjP8mBjG-MSkTmbnB97Hq4ZSQ&s",
+      "image": "https://bkimg.cdn.bcebos.com/pic/8718367adab44aed2e731f41d1469001a18b87d64d59?x-bce-process=image/resize,m_lfit,w_536,limit_1/quality,Q_70",
+      "source": "百度百科"
+    },
+    {
+      "url": "https://baike.baidu.com/item/京东微联/16844624",
+      "title": "京东微联_百度百科",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSK5l3HDCfFCZ67JAv2F9zrjzGJDdC2nFyQwQ&s",
+      "image": "https://bkimg.cdn.bcebos.com/pic/960a304e251f95cadf1103d9cf177f3e660952fc?x-bce-process=image/resize,m_lfit,w_536,limit_1/quality,Q_70",
+      "source": "百度百科"
+    },
+    {
+      "url": "https://baike.baidu.com/item/京东万象/19885238",
+      "title": "京东万象_百度百科",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfa60ibPWfZ6wulJByS72_sOtQeu7pJdA2nQ&s",
+      "image": "https://bkimg.cdn.bcebos.com/pic/0824ab18972bd4072d5f5acc76899e510fb30962?x-bce-process=image/resize,m_lfit,w_536,limit_1/quality,Q_70",
+      "source": "百度百科"
+    },
+    {
+      "url": "https://elsewhere.news/sourcecodecapital/mahui-congratulations-to-mahui-member-jt-express-on-its-list",
+      "title": "码刻｜祝贺码荟成员极兔速递上市香港联交所主板| elsewhere",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIDL9MUYXKAK94wDcyev_9QfpjnfNhGbqhMg&s",
+      "image": "https://kkcktdhgzddmdjdjoenc.supabase.co/storage/v1/object/public/media/images/c4605ab7-093c-40ec-aff0-1b7b742a1154/a941d45df508.jpg",
+      "source": "elsewhere.news"
+    },
+    {
+      "url": "https://acien-nl.com/en/member/jt-international-logistics/",
+      "title": "J&T International Logistics | The Association of Chinese ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtMXoYf6jd7SKb4QO3Rl2I38kNpKFI0x-j0g&s",
+      "image": "https://acien-nl.com/wp-content/uploads/2023/04/624c4e21a01a4195921fa818_JT.jpg",
+      "source": "acien-nl.com"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "search_type": "all",
+    "recorded_at": "2026-12-01T21:51:42",
+    "query_sha256": "13da8cf9ae6c8d3371782301b1d84dc94060d6618a26554dad334df26c22f988",
+    "source_path": "D:/ai game creat/ad-sentry/data/rehearsal_data/elements/25b069ee71318e90bab76215361351e42e4a046bd381e3acbc083fb39b43b73d/f00_logo_02_03e622.png",
+    "exact_matches": 0,
+    "visual_matches": 60,
+    "latency_s": 6.721
+  }
+}

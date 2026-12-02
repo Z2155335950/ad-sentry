@@ -17,6 +17,7 @@ from app.api import (
     demo,
     elements,
     feishu,
+    image_search_settings,
     review,
     upload,
 )
@@ -68,4 +69,5 @@ app.include_router(asset_review.router)
 app.include_router(elements.router)
 app.include_router(admin_ledger.router)
 app.include_router(feishu.router)
+app.include_router(image_search_settings.router)
 app.include_router(demo.router)

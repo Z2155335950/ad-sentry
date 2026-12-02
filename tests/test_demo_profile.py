@@ -10,7 +10,7 @@ def test_demo_profile_is_explicit_online_and_has_no_key():
     assert profile["TOOLS_MODE"] == "live"
     assert profile["IMAGE_SEARCH_PROVIDER"] == "serpapi"
     assert profile["SERPAPI_CACHE_ONLY"] == "false"
-    assert profile["ELEMENT_SEARCH_STRATEGY"] == "fast"
+    assert profile["ELEMENT_SEARCH_STRATEGY"] == "manual"
     assert "SERPAPI_API_KEY" not in profile
     assert demo_profile.check(profile, {"SERPAPI_API_KEY": "x"}, {}) == []
 

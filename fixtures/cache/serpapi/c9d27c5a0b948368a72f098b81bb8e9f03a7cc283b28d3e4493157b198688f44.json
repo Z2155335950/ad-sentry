@@ -1,0 +1,530 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://www.yougou.com/c-lining/sku-ahsw753-yg101705228.shtml",
+      "title": "李宁AHSW753棕色】LI-NING李宁2026年男子长袖文化衫长袖T恤AHSW753-3",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSfMTR6lErX-5p8z3xBGX1B4qxGqrnjUkH1g&s",
+      "image": "https://i1.ygimg.cn/pics/lining/2026/yg101705228/yg101705228_01_m.jpg?2",
+      "source": "买好鞋,上优购"
+    },
+    {
+      "url": "https://www.musinsa.com/products/6056254",
+      "title": "골스튜디오(GOALSTUDIO) GFC 26 WOVEN TRAINING PULLOVER ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJHHzhInG-fyGDINFX-FuX1V8HD9L5WdKarA&s",
+      "image": "https://image.msscdn.net/images/goods_img/20260225/6056254/6056254_17720086104592_500.jpg",
+      "source": "무신사"
+    },
+    {
+      "url": "https://www.neweracap.com.au/products/san-francisco-giants-mlb-all-star-game-sweatshirt",
+      "title": "San Francisco Giants MLB All-Star Game Sweatshirt – New Era ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuMYZFxEyzcDTyFjzZRwsXeCIQ-V2S0xfn6g&s",
+      "image": "https://www.neweracap.com.au/cdn/shop/files/14742083_1.jpg?v=1776648849&width=600",
+      "source": "New Era Cap Australia"
+    },
+    {
+      "url": "https://signal-brand.com/products/thorn-burgundy-crewneck",
+      "title": "THORN BURGUNDY CREWNECK – Signal Brand",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShsUcJaCRtO4clY5wNw0PyGJqAiFDTSFP_qQ&s",
+      "image": "https://signal-brand.com/cdn/shop/files/2CBE110E-2F52-450D-B878-1B3F47EC8E14_1600x.jpg?v=1757974929",
+      "source": "Signal Brand"
+    },
+    {
+      "url": "https://www.nonameshop2014.com/products/mlb-major-league-baseball-embroidered-logo-henley-collar-long-sleeve-three-styles-unisex-100415751",
+      "title": "MLB 美國職棒大聯盟刺繡Logo 亨利領長袖三款(男/女同款)",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTqC9lnsHXE95Q_RALT8gxVFZjVSZF0wAD2Q&s",
+      "image": "https://shoplineimg.com/5b796023ae8a3a0011d89929/69a28fd4a2c562f312ca19d3/800x.jpg?",
+      "source": "NoName Shop"
+    },
+    {
+      "url": "https://www.ebay.co.uk/itm/287520544786",
+      "title": "BEN DAVIS Mens Maroon Graphic Long Sleeve Crew Neck ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhgG6tW699zYVMnPc6bcNj59ecDFXXsR97Rw&s",
+      "image": "https://i.ebayimg.com/images/g/VdoAAeSw2RBqfGTf/s-l400.jpg",
+      "source": "eBay UK"
+    },
+    {
+      "url": "https://www.instagram.com/p/De7SdIFEzcy/",
+      "title": "병히 | 미드 업데이트 반팔 M 10,000원 | Instagram",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaePncuOXjnuI8DjqyfLHmEX1xfSoNeWMsvA&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3980632851578695355",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.goat.com/apparel/aime-leon-dore-unisphere-fleece-long-sleeve-tee-grape-jam-ss23wt034-grap",
+      "title": "Buy Aimé Leon Dore Unisphere Fleece Long-Sleeve Tee ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXCUt607-LIiDjkKePY4DRfQXndVf0Gxf-WA&s",
+      "image": "https://image.goat.com/attachments/product_template_additional_pictures/images/085/739/046/medium/1158648_01.jpg.jpeg",
+      "source": "GOAT"
+    },
+    {
+      "url": "https://www.spiritjersey.com/products/do-your-part-emerald-city-exclusive-spirit-jersey",
+      "title": "Do your Part! Cryptid Troopers Spirit Jersey®",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUMN2cyptvEeIcRxMOPZ0vjeK-zllmrXwwGQ&s",
+      "image": "https://www.spiritjersey.com/cdn/shop/files/do-your-part-cryptid-troopers-spirit-jersey-j047032323-608xsm-323634.jpg?v=1742357645&width=1280",
+      "source": "Spirit Jersey"
+    },
+    {
+      "url": "https://eu.brixton.com/products/embroidered-heavyweight-oversized-crew-port",
+      "title": "Men's Embroidered Heavyweight Oversized Crew in Port ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8n-XnRHxNIFZqOOfWfCmiHF1Y89r6Pi5Msg&s",
+      "image": "https://eu.brixton.com/cdn/shop/files/ftyin5a2bl3myurmddru_642874c7-8751-4e18-989e-08eb5e268cb7.jpg?v=1778524934&width=1318",
+      "source": "Brixton Europe"
+    },
+    {
+      "url": "https://goldenkings.jp/2026-27_CJ_RGK_item/",
+      "title": "CJコラボ_2026-27 | 琉球ゴールデンキングス",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-SgsUkh_VqmybUvgNKlrJKyUwTVF6FxtwpQ&s",
+      "image": "https://goldenkings.bl.kuroco-img.app/v=1794824581/files/user/26-27 CJLP02.jpeg",
+      "source": "琉球ゴールデンキングス"
+    },
+    {
+      "url": "https://www.tvdmv.com/product/dmv-tv-original-loops-series-gold-sweater/",
+      "title": "DMV TV Original Loops series gold long sleeve shirt – DMV TV",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6moX7myDxxCIUwIEorhtEUl2xq8ksBCiDGA&s",
+      "image": "https://i0.wp.com/www.tvdmv.com/wp-content/uploads/2026/01/2649421961258693717_2048.jpeg?fit=2048,2048&ssl=1",
+      "source": "DMV TV"
+    },
+    {
+      "url": "https://www.trendyol.ae/reflect-studio/mertens-ciro-supersoft-hoodie-black-p-938762367",
+      "title": "Reflect Studio Mertens & Ciro Supersoft Hoodie - Black - Price",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHPUoaBu1g0JIKQr9tdlJkVAC2fML5SekS_g&s",
+      "image": "https://cdn.dsmcdn.com/mnresize/420/620/ty1939/prod/QC_ENRICHMENT/20260723/17/8c5e841b-095d-37a8-8cf8-97d02102a41c/1_org_zoom.jpg",
+      "source": "Trendyol UAE"
+    },
+    {
+      "url": "https://demebeta.com/product/db-미니멀-엠블럼-롱-슬리브-와인/33/",
+      "title": "DB 미니멀 엠블럼 롱 슬리브 (와인) - demebeta",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSi7q9pSHHy7HB2OKAUsQOt8LLbxfmLuPILg&s",
+      "image": "https://ecimg.cafe24img.com/pg3297b49515939072/demebeta0/web/product/big/20260918/47238db809481f3970133c036730fc1a.jpg",
+      "source": "demebeta.com"
+    },
+    {
+      "url": "https://stacathletics.athsolutions.shop/product/classic-longsleeve-tee-297_2031_0_19837_260880?collection=stacathletics-w-basketball-2031&collectionTitle=St.+Thomas+Aquinas+College+-+WOMEN'S+BASKETBALL+Shop",
+      "title": "St. Thomas Aquinas Spartans Classic Longsleeve Tee - Maroon ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSi9sCP0mipcUdHyEQHtkvHV4eh0KoeNSfSbg&s",
+      "image": "https://cdn.shopify.com/s/files/1/0640/1019/1072/files/297_2031_0_19837_260880.jpg?v=1788474379",
+      "source": "St. Thomas Aquinas College - Athletic Solutions"
+    },
+    {
+      "url": "https://us.carhartt-wip.com/en-us/products/l-s-chase-t-shirt-dark-navy-gold-1662",
+      "title": "Carhartt WIP Chase Long Sleeve T-Shirt | Dark Navy ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBD55t68BmJqpQk_5KnT1r4sQjGjmSurs3-w&s",
+      "image": "https://cdn.shopify.com/s/files/1/2193/5809/files/I026392_3XE_XX-ST-01.jpg?v=1793791517",
+      "source": "Carhartt WIP"
+    },
+    {
+      "url": "https://www.zumiez.com/empyre-hammer-time-burgundy-long-sleeve-pocket-t-shirt.html",
+      "title": "Empyre Hammer Time Burgundy Long Sleeve Pocket T-Shirt | Zumiez",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgf7v61liSoBvgnVbyyAZEEhUkNL99UklPaw&s",
+      "image": "https://scene7.zumiez.com/is/image/zumiez/product_main_medium/Empyre-Hammer-Time-Burgundy-Long-Sleeve-Pocket-T-Shirt-_391933-front-US.jpg",
+      "source": "Zumiez"
+    },
+    {
+      "url": "https://shop-list.com/women/ungrid/112352779601/",
+      "title": "RUSSELL別注 ロゴロングスリーブTee[品番：MKSW0054472]｜Ungrid ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtq0aN6cxGSHg9-3nQRBfM6ecUNTR7t-SDYA&s",
+      "image": "https://cdn.shop-list.com/res/up/shoplist/shp/__thum370__/mark-styler/112352779601/39.jpg",
+      "source": "Shoplist"
+    },
+    {
+      "url": "https://starrwesternwear.com/products/carhartt-mens-fr-graphic-t-shirt-port-104130-prt",
+      "title": "Carhartt Mens FR Graphic T-Shirt | Port | Shop Now",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEv79PuWuMz-CK2g7TCej8-X_YLccAReYCog&s",
+      "image": "https://starrwesternwear.com/cdn/shop/files/Carhartt-Mens-FR-Graphic-T-Shirt-Port-104130-PRT__S_1_grande.jpg?v=1763695649",
+      "source": "Starr Western Wear"
+    },
+    {
+      "url": "https://www.musinsa.com/products/7216585",
+      "title": "미드업데이트(MIDUPDATE) Essential Cotton Long Sleeve T ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTuC1GoX7J6wUPFzxfkFStgH-rvmgnUGNrnQ&s",
+      "image": "https://image.msscdn.net/thumbnails/images/2026/09/01/1fcc00282db3424d9a91e43f0b7b07ce.jpg",
+      "source": "무신사"
+    },
+    {
+      "url": "https://www.scenebyicefire.com/products/sc-laurel-ls-classic-tee-gry",
+      "title": "SC LAUREL LS CLASSIC TEE // GRY",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTN2kaM2FLJ6r08IDce2mg57Cah5uNnvqydlQ&s",
+      "image": "https://shoplineimg.com/672c3cbb24202e001ef05841/6afd190450af22240516b6a4/3860x.jpg?",
+      "source": "Scene by Ice Fire"
+    },
+    {
+      "url": "https://www.elementbrand.lu/ffnc-tech-purple-long-sleeves-technical-t-shirt-for-men/ELYKT00188-PRK0.html",
+      "title": "FFNC Tech - Men's Purple Long Sleeves Technical T-shirt ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_jF_6uRilb7ohOO34eo_bnI6OhXyvf55KwA&s",
+      "image": "https://images.napali.app/global/element-products/all/default/medium-large/elykt00188_element,w_prk0_frt4.jpg",
+      "source": "Element"
+    },
+    {
+      "url": "https://www.asos.com/carhartt-wip/carhartt-wip-american-script-long-sleeve-t-shirt-in-dark-burgundy/prd/211063607",
+      "title": "Carhartt WIP American Script long sleeve t-shirt in dark ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNQwdD7URIyF0E7m0wWgOg_oXsfBVA8_u-LQ&s",
+      "image": "https://images.asos-media.com/products/carhartt-wip-american-script-long-sleeve-t-shirt-in-dark-burgundy/211063607-2?$n_640w$&wid=513&fit=constrain",
+      "source": "ASOS"
+    },
+    {
+      "url": "https://www.neweracap.com.au/products/chicago-cubs-mlb-team-logo-sweatshirt-blue",
+      "title": "Chicago Cubs MLB Team Logo Sweatshirt Blue – New Era Cap ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXXJRp5UEQJkK3wRj9TR0H6v01NRWfPvCuGA&s",
+      "image": "https://www.neweracap.com.au/cdn/shop/files/14742083_1.jpg?v=1776648849&width=160",
+      "source": "New Era Cap Australia"
+    },
+    {
+      "url": "https://www.wayofwade.com/en-sg/products/wade-sweatshirt-awdw533-2",
+      "title": "Wade Sweatshirt in Burgundy | Air Layer | Way of Wade",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXatPvZxxu9BzvmG_gaBWLdr4HUT2Pwpc_5A&s",
+      "image": "https://cdn.shopify.com/s/files/1/0561/8398/0187/files/01_e68e5106-c2d9-4140-aae3-3e078e50b87a.jpg?v=1793086810",
+      "source": "Way of Wade"
+    },
+    {
+      "url": "https://www.carhartt-wip.com/p/l-s-painter-shirt-black-heavy-stone-splatter-761",
+      "title": "Carhartt WIP L/S Painter Shirt, Black | Official Online Store",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQv0XIDPjIy1ech8pC8pd9gyrXSNvSafjR9pg&s",
+      "image": "https://cdn.media.amplience.net/i/carhartt_wip/I026392_3XE_XX-OF-01?$OF$=&w=3840&fmt=auto&qlt=default",
+      "source": "Carhartt WIP"
+    },
+    {
+      "url": "https://swannies.co/products/minnesota-mitch-crewneck",
+      "title": "University of Minnesota Golf Crewneck | Swannies – Swannies Golf",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNlyS6gxpLm5n4mptrTGIUizEoxp1JgsBCVg&s",
+      "image": "http://swannies.co/cdn/shop/files/minnesota-mitch-crewneck__1_no-R_1.png?v=1793806776",
+      "source": "Swannies Golf"
+    },
+    {
+      "url": "https://karepango.com/pages/collections",
+      "title": "Series – Karepango",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQl8QAdcY8mL057KRBT_1NY4FvcsIVL2DlYRw&s",
+      "image": "https://karepango.com/cdn/shop/files/BURGUNDYSWEATER.png?v=1792123431&width=1254",
+      "source": "Karepango"
+    },
+    {
+      "url": "https://moponline.mitsui-shopping-park.com/ec/p/1109700000417?mallColor=0825",
+      "title": "BIG BLOCK EMB L/S TEE｜ハフのアウトレット通販｜三井 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsM6h6bxCc5ehBvhOxOtY3CDwRnYnmZvgIHg&s",
+      "image": "https://mitsui-shopping-park.com/ec/ecstatic/product/color/1109700000417_0825.jpg?height=450&width=375",
+      "source": "三井アウトレットパーク オンライン - 三井ショッピングパーク"
+    },
+    {
+      "url": "https://www.onedayonly.co.za/products/men-s-crew-sweater-20240325",
+      "title": "48% off on Holmes Brothers Men's Crew Sweater | OneDayOnly",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSZEhLQ1nPmEJpUBf51PIEBuDp7QbkMC7U1g&s",
+      "image": "https://odo-cdn.imgix.net/catalog/product/171/145/1711458315.8491.jpeg?auto=compress,format&w=800&h=800&bg=fff&fit=fill",
+      "source": "OneDayOnly"
+    },
+    {
+      "url": "https://www.adidas.com/us/arizona-state-sun-devils-mens-1-2-zip-golf-jacket/KS2027.html",
+      "title": "adidas ARIZONA STATE SUN DEVILS MEN'S 1/2 ZIP GOLF JACKET ...",
+      "match_type": "similar",
+      "domain_kind": "official",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhDXe4SGEWRK4xuhDfjfS7SrFnpJbfTyxR-w&s",
+      "image": "https://assets.adidas.com/images/w_500,f_auto,q_auto/c183c89e5b044fa2b20d4f13279d7948_9366/ARIZONA_STATE_SUN_DEVILS_MENS_1-2_ZIP_GOLF_JACKET_Burgundy_KS2027_01_00_standard.jpg",
+      "source": "Adidas",
+      "note": "品牌官网域名（adidas）"
+    },
+    {
+      "url": "https://jtv.tv/basketball-men-mott-cc-vs-jackson-college-1-26-24-photo-gallery/",
+      "title": "Basketball Men Mott CC vs Jackson College 1-26-24 | Photo ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAjgsORRQOER5MwOxhGEoIqJvbGZmPxvO_EA&s",
+      "image": "https://jtv.tv/wp-content/uploads/cache/2024/01/20240126-IMG_1164/1534025186.jpg",
+      "source": "JTV Jackson"
+    },
+    {
+      "url": "https://www.brandevolutionswest.com/shop-3",
+      "title": "Golden Youth Basketball | brandevolutionswest",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaC0IrTLZzf2h-PjjcZDWodgL41eNZGgzpbw&s",
+      "image": "https://static.wixstatic.com/media/69a817_d5912ae3d9364ff0adaf796f8f2a7e72~mv2.png/v1/fill/w_434,h_520,al_c,lg_1,q_85,enc_avif,quality_auto/69a817_d5912ae3d9364ff0adaf796f8f2a7e72~mv2.png",
+      "source": "Brand Evolutions West"
+    },
+    {
+      "url": "https://www.onlybasketballelite.com/",
+      "title": "Basketball | OBE Only Basketball Elite",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR000VBhTRd5_qCuto0pzfPDHUXXaXIhka1nQ&s",
+      "image": "https://static.wixstatic.com/media/c20386_1e7ec11c2b2c49c380e80c237cd1e86d~mv2.png/v1/crop/x_0,y_0,w_1170,h_1006/fill/w_280,h_280,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/c20386_1e7ec11c2b2c49c380e80c237cd1e86d~mv2.png",
+      "source": "www.onlybasketballelite.com"
+    },
+    {
+      "url": "https://www.sas.co.nz/product/liston-college-leavers-retro-jersey-2026/",
+      "title": "LISTON COLLEGE LEAVERS RETRO JERSEY 2026 – SAS Sport",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1eDZXK3ZBcL99cUpryK62CZqU3pTYaGHnxg&s",
+      "image": "https://www.sas.co.nz/wp-content/uploads/2026/08/Jersey-F-1.png",
+      "source": "SAS Sport"
+    },
+    {
+      "url": "https://www.target.com/p/nfl-washington-commanders-men-39-s-champion-long-sleeve-t-shirt-l/-/A-95089046?TCID=OGS&AFID=google&CPNG=Sports&adgroup=353-0",
+      "title": "NFL Washington Commanders Men's Champion Long Sleeve T-Shirt ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLvWgoz47SGEDks-x7fGHanQBm3aYJ-nDimA&s",
+      "image": "https://target.scene7.com/is/image/Target/GUEST_8122aad7-d15a-42ce-b6bc-5d87f008c425",
+      "source": "Target"
+    },
+    {
+      "url": "https://street-files.com/collections/mens-t-shirts",
+      "title": "Men's T-Shirts",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUNUdrXOpHDB9IONOD918QMFWD8ROXAGw7MQ&s",
+      "image": "https://street-files.com/cdn/shop/files/woodbird_wbbaine_ls_acid_tee_washed_fudge_brown_02.webp?v=1795596703&width=1080",
+      "source": "Street-Files"
+    },
+    {
+      "url": "https://www.kingschoolstore.com/core-fleece-crewneck-sweatshirt-youth.html",
+      "title": "Core Fleece Crewneck Sweatshirt - Youth - King School Store",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsKw8K9cos4OAPK-q04U_J_kMRul4suLiyhQ&s",
+      "image": "https://cdn.shoplightspeed.com/shops/639494/files/71497395/1600x2048x1/port-co-core-fleece-crewneck-sweatshirt-youth.jpg",
+      "source": "King School Store"
+    },
+    {
+      "url": "https://sundevils.athsolutions.shop/product/mens-fresh-short-sleeve-tee-221_18425_174585_1599348_259517",
+      "title": "Arizona State Men's Fresh Short Sleeve Tee - Maroon : adidas ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1dXDXYlNjLuxu0kTvtEtCU7YUTq5BzdHRkw&s",
+      "image": "https://cdn.shopify.com/s/files/1/0640/1019/1072/files/221_18425_174585_1599350_259801.jpg?v=1791330367",
+      "source": "Athletic Solutions"
+    },
+    {
+      "url": "https://www.adidas.com/us/arizona_state_university-long_sleeve_shirts",
+      "title": "Arizona State University - Long Sleeve Shirts | adidas US",
+      "match_type": "similar",
+      "domain_kind": "official",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_ODXg3h9MoIJIzTdP3kZo7fzhk0DNSy3rYQ&s",
+      "image": "https://assets.adidas.com/images/w_383,h_383,f_auto,q_auto,fl_lossy,c_fill,g_auto/aabdd2cfdde844cba8c4218bc3059469_9366/Arizona_State_Sun_Devils_NCAA_Long_Sleeve_Pregame_T-Shirt_Burgundy_KG4108_01_00_standard.jpg",
+      "source": "Adidas",
+      "note": "品牌官网域名（adidas）"
+    },
+    {
+      "url": "https://vicnz.com/products/wing-ls-tee-ash",
+      "title": "MINI WING LS TEE – VIC APPAREL",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAUyqdazyF-28hWmdAb2FcttsQYakFhSJALQ&s",
+      "image": "https://vicnz.com/cdn/shop/files/w7_44015b32-ff4a-4a29-9e6a-4d808f0cb116.jpg?v=1713528259&width=1946",
+      "source": "VIC APPAREL"
+    },
+    {
+      "url": "https://pfcvintage.com/products/2019-2020-psg-paris-saint-germain-nike-crew-top",
+      "title": "2019-2020 PSG Paris Saint Germain Nike Crew Top – PFC Vintage",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4mOuDpRJUtMHGIOOBmBK-mx4WWvndaMRKjQ&s",
+      "image": "https://pfcvintage.com/cdn/shop/files/pfc-vintage-classic-retro-football-soccer-shirts-jerseys_518.jpg?v=1794527930&width=700",
+      "source": "PFC Vintage"
+    },
+    {
+      "url": "https://www.walmart.com/ip/PTAHDUS-FR-Shirts-Men-7-1oz-Flame-Resistant-Clothing-Long-Sleeve-FRC-Shirts-NPFA2112-100-Cotton-Welding-Fire-Retardant-Clothes-7-1oz-Burgundy-Small/1005267542",
+      "title": "PTAHDUS FR Shirts for Men, 7.1oz Flame Resistant Clothing ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrQ_bhCUDewRF_ElO1am5XrBBdLvQ5sWYjwg&s",
+      "image": "https://i5.walmartimages.com/asr/3c5253bf-b9c1-4e0b-9bf2-3306b2a556ef.0380b8062fd7a39dfe659c63200d6116.jpeg?odnHeight=768&odnWidth=768&odnBg=FFFFFF",
+      "source": "Walmart"
+    },
+    {
+      "url": "https://urinatingtree.store/products/ten-years-in-sportsball-long-sleeve-tour-tee",
+      "title": "TEN YEARS IN SPORTSBALL\" Long-Sleeve Tour Tee | The Merch Tree",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQI5NggC8ut9CpaWoeVhcFWPVT8KZhTZDD6yw&s",
+      "image": "https://imgproxy.fourthwall.dev/P7QDCwJWpT9JyDb8YziHLcGl-K-tv5k65ZYrM1sPR_M/w:1920/sm:1/enc/rKFUKaMuKtjRhM0T/LSX9yWPfEWDUYx5H/XfCCf4U6MJX4JLrv/3xSkMppkahyJaKQZ/gGPQZlsZ3Rzrw8xW/V98dg0CSRIdKWtv4/CAQjjvYeJ9KqQiJf/Y5S3mryEX5XMfzQ7/xiix3I3MQt4TL2NL/7Y3Mr7GYn05avioL/mBoh95QMHrAar4ts/Rh58fmehbvv3DOzL/NUGmAN2oUVTMfFJ_/ruQIgGJeiciRkk7x/RIDQNQRsmT8.jpg",
+      "source": "The Merch Tree"
+    },
+    {
+      "url": "https://southernmarsh.com/products/crescent-moon-downpourdry-performance-pullover-lsu-retro-tiger",
+      "title": "Crescent Moon DownpourDRY Performance Pullover - LSU - Retro ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvgghLnTAgTPFiqOLFey-6N5dIQkuUc260Zw&s",
+      "image": "https://southernmarsh.com/cdn/shop/files/OCMP_PRP_LSUVTG1_P_1_1160x.png?v=1758208132",
+      "source": "Southern Marsh"
+    },
+    {
+      "url": "https://www.jb-collision.com/shop/p/jb-burgundy-crew-neck-sweater",
+      "title": "JB Burgundy Sweater — JB COLLISION",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThJX9U1AkaWw3OZN-ctISySzLgiqhep_dTBg&s",
+      "image": "https://images.squarespace-cdn.com/content/v1/666a381c190cc70436981edc/280810f9-fdaa-4016-809e-c76d5fe084ff/6B026D29-0F73-40BA-BC71-90703BB43296.jpeg?format=2500w",
+      "source": "JB COLLISION"
+    },
+    {
+      "url": "https://eliteelevensporting.com/products/afl-x-ee-retro-1-4-zip-brisbane-2026",
+      "title": "AFL x EE Retro 1/4 Zip - Brisbane – Elite Eleven",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWGEgdtZlQkkcGVaSi2Xp2PL2D1E6fng93WA&s",
+      "image": "https://eliteelevensporting.com/cdn/shop/files/AFL11209.jpg?v=1779833255&width=1080",
+      "source": "Elite Eleven"
+    },
+    {
+      "url": "https://www.footlocker.com/product/model/adidas-basketball-single-jersey-long-sleeve-t-shirt-mens/486393.html",
+      "title": "adidas Basketball Single Jersey Long Sleeve T-Shirt - Men's ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROc4eT88hnFhFkZPVwRwKJXubMQtHOQKCfDg&s",
+      "image": "https://assets.footlocker.com/is/image/FLDM/KR2097_03",
+      "source": "Foot Locker"
+    },
+    {
+      "url": "https://www.shopncaasports.com/mens-champion-maroon-minnesota-golden-gophers-delay-packable-half-zip-jacket/p-135504332795460014+z-96-3354903472",
+      "title": "Men's Champion Maroon Minnesota Golden Gophers Delay ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdav4x2JgXwzcTp3xUfWY-aheB8QeNvQLmvQ&s",
+      "image": "https://images.footballfanatics.com/minnesota-golden-gophers/mens-champion-maroon-minnesota-golden-gophers-delay-packable-half-zip-jacket_ss5_p-204056203+pv-1+u-tv0tywyg6iiuemfziavh+v-sebrp3cxz5cqtfsiavny.jpg?_hv=2&w=1018",
+      "source": "Fanatics"
+    },
+    {
+      "url": "https://www.amazon.com/stores/page/740A6671-A391-4EF7-8875-A8A492EE9D6E",
+      "title": "Amazon.com: PTAHDUS: FR Clothing",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQnRkKpza5fR8oDy88EfP-ZukTbqJDRpnJwg&s",
+      "image": "https://m.media-amazon.com/images/I/31fu4e-LN1L.jpg",
+      "source": "Amazon.com"
+    },
+    {
+      "url": "https://www.asos.com/carhartt-wip/carhartt-wip-american-script-long-sleeve-t-shirt-in-burgundy/prd/208923853",
+      "title": "Carhartt WIP american script long sleeve t-shirt in burgundy ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjvgwBU_2oH82kbL1MM_hScnHkpzl0Lw_ytQ&s",
+      "image": "https://images.asos-media.com/products/carhartt-wip-american-script-long-sleeve-t-shirt-in-burgundy/208923853-4?$n_640w$&wid=513&fit=constrain",
+      "source": "ASOS"
+    },
+    {
+      "url": "https://shop.com/products/9287980777621/26-27-polo",
+      "title": "Lions Clubs D303 Shop 26-27 Polo恤 - Shop",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRilmIx8Mt5rKu4267ctFS3AdxFIQy2OCAKtg&s",
+      "image": "https://cdn.shopify.com/s/files/1/0252/1776/1362/files/LionPolo_01.jpg?v=1788278104",
+      "source": "Shop"
+    },
+    {
+      "url": "https://www.islandrecords.com/products/maroon-59-jersey-long-sleeve",
+      "title": "Maroon '59 Jersey Long Sleeve - Island Records Official Store",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbggwWZ1rNEW1DjirkYKM201IN746BcTxMkQ&s",
+      "image": "http://www.islandrecords.com/cdn/shop/products/mens-long-sleeve-shirt-maroon-front-64cd1f8beb6c5.png?v=1697675632",
+      "source": "Island Records"
+    },
+    {
+      "url": "https://supersklep.sk/i243177-triko-turbokolor-lightning-burgundy",
+      "title": "Triko Turbokolor Lightning - vínovo červená (burgundy)",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNTALUsaJoji2l93o6irTkaDbklLl2WtbXfw&s",
+      "image": "https://static.supersklep.sk/885688-triko-turbokolor-lightning-burgundy.jpg?width=960",
+      "source": "SUPERSKLEP"
+    },
+    {
+      "url": "https://www.carhartt-wip.com/p/american-script-sweatshirt-amarone-1516",
+      "title": "Carhartt WIP American Script Sweatshirt, Amarone | Official ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTea1wcpzactiH1vLTgzsDF5-IrAFZLUHFo_w&s",
+      "image": "https://cdn.media.amplience.net/i/carhartt_wip/I025475_826_XX-OF-03?$OF$=&fmt=auto&w=3840&qlt=default",
+      "source": "Carhartt WIP"
+    },
+    {
+      "url": "https://www.dickssportinggoods.com/p/pro-standard-mens-washington-commanders-drop-shoulder-fleece-crewneck-sweatshirt-26promfangmfct2wvd0lg/26promfangmfct2wvd0lg",
+      "title": "Pro Standard Men's Washington Commanders Drop Shoulder ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTboVte2Mp4ITzNW_uCNiExdyJrKdbbzUAj1g&s",
+      "image": "https://dks.scene7.com/is/image/GolfGalaxy/FWR5412287-WNE_TEAMCOLOR_BCK_s63zy7j9?qlt=70&wid=780&hei=780&fmt=pjpeg&op_sharpen=1&fit=constrain",
+      "source": "DICK'S Sporting Goods"
+    },
+    {
+      "url": "https://shop.gophersports.com/mens-champion-maroon-minnesota-golden-gophers-delay-packable-half-zip-jacket/p-138848220528796681+z-98-652307396",
+      "title": "Men's Champion Maroon Minnesota Golden Gophers Delay ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEnd-QZ8Zi3jjnus8lm1wQR13WjXDjz0dr8g&s",
+      "image": "https://images.footballfanatics.com/minnesota-golden-gophers/mens-champion-maroon-minnesota-golden-gophers-delay-packable-half-zip-jacket_ss5_p-204056203+pv-3+u-tv0tywyg6iiuemfziavh+v-czumpyzepz6xn8fhv0xf.jpg?_hv=2&w=600",
+      "source": "Golden Gophers Fan Shop"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "search_type": "all",
+    "recorded_at": "2026-12-02T15:21:18",
+    "query_sha256": "c9d27c5a0b948368a72f098b81bb8e9f03a7cc283b28d3e4493157b198688f44",
+    "source_path": "D:/ai game creat/ad-sentry/fixtures/eval_blind/holdout_public_ads/images/lining_kv_fashion.jpg",
+    "exact_matches": 0,
+    "visual_matches": 60,
+    "latency_s": 5.51
+  }
+}

@@ -378,3 +378,13 @@ def test_live_search_merges_exact_only_for_whole(monkeypatch, tmp_path):
     element = websearch.live_search(path, scope="element")
     assert [match["url"] for match in element["matches"]] == ["https://a.example/x"]
     assert calls["exact"] == 1
+
+
+def test_recent_search_counter_tracks_live_searches_only():
+    serpapi.reset_recent_searches()
+    assert serpapi.recent_search_count() == 0
+    serpapi._note_search()
+    serpapi._note_search()
+    assert serpapi.recent_search_count() == 2
+    assert serpapi.recent_search_count(window=0.0) == 0
+    serpapi.reset_recent_searches()

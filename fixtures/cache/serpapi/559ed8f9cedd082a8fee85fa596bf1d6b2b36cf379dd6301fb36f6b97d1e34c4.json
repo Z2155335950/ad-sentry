@@ -1,0 +1,548 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://www.sina.cn/news/detail/5364501550989701.html",
+      "title": "易梦玲雪场穿搭：粉色与白色羽绒服的冬日氛围|易梦玲|迪桑特|阿 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwtRr-ZpYz4BHWB33Ib9jzd-ToF4ofYNnrMg&s",
+      "image": "http://wx4.sinaimg.cn/middle/006JlM0Ogy1iizj8rbpxlj32bc334u14.jpg",
+      "source": "新浪"
+    },
+    {
+      "url": "https://phenixstore.com/zh-hant/products/psw262p71",
+      "title": "WOMENS】ESSENTIAL SUITS / Essential 套裝/ phenix 滑雪服26AW ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRokufHASdmk_GnHfaqFKSx-mmWOJQ5fgT8cQ&s",
+      "image": "https://phenixstore.com/cdn/shop/files/pk_7_11bbe048-86d1-44da-9e40-db452552d8b6_1500x.jpg?v=1790320834",
+      "source": "phenix（フェニックス）公式通販| phenix Online Store"
+    },
+    {
+      "url": "https://www.hktvmall.com/hktv/zh/main/駱駝官方旗艦店/s/C0435001/時尚服飾/男士服飾/外套-大褸/風褸/駱駝夾棉衝鋒衣男女款防風防水外套加絨加厚戶外進藏旅遊登山服裝/p/C0435001_S_5659072129389_H",
+      "title": "內地直送| 駱駝夾棉衝鋒衣男女款防風防水外套加絨加厚戶外進藏 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpskn0nl1nySSE81_PmLxmW9SipTeAddCB5Q&s",
+      "image": "https://cdn-media.hktvmall.com/hktv-mms/HKTV/mms/uploadProductImage/d03f/cdae/e64b/NsbNqpNhfa20250915164357_1200.png",
+      "source": "HKTVmall"
+    },
+    {
+      "url": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=p0200265348235",
+      "title": "Wildland 荒野女防水3in1+羽絨兩件式外套《雲朵粉》】0B32917 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4BJ5rKmaJwzDiVndN-saq8JVkfQBZo5tfng&s",
+      "image": "https://live.staticflickr.com/65535/55010243390_88255d78cc_b.jpg",
+      "source": "Yahoo購物中心"
+    },
+    {
+      "url": "https://24h.pchome.com.tw/prod/DICFZB-A900G9OTT",
+      "title": "BLACKYAK 女SPREE防水外套(霧紫/象牙色)-防水透濕科技都會時尚 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCcyEeb4MTQ28FC0OJzas0I0De39ENKSPn6w&s",
+      "image": "https://img.pchome.com.tw/cs/items/DICFZBA900G9OTT/i010014_1682562972.jpg?width=640",
+      "source": "PChome 24h購物- PChome Online"
+    },
+    {
+      "url": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=p0200265348232",
+      "title": "Wildland 荒野女彈性防水3in1+羽絨兩件式外套《裸霧粉 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQniqeL6t-HAEt7xt3-yp9p33GGetYSBv3RpA&s",
+      "image": "https://live.staticflickr.com/65535/55009935566_4d37630e50_b.jpg",
+      "source": "Yahoo購物中心"
+    },
+    {
+      "url": "https://www.columbiasportswear.pt/en_TR/195979509590.html",
+      "title": "Women's Highland Summit™ Waterproof Ski Jacket |",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkcBnz3o3kNJEISKBljT9Cgqayakwhnl5iGA&s",
+      "image": "https://media.columbia.com/i/columbia/2050961_626_a6_om?w=1280&h=1344&fmt=auto",
+      "source": "Columbia Sportswear"
+    },
+    {
+      "url": "https://www.tw.coupang.com/products/TECTOP探拓戶外女款1445212鵝絨兩件式外套-衝鋒衣、90%鵝絨、防風防水透濕、黑金圓點熱能反射-594801552424969",
+      "title": "TECTOP探拓戶外女款1445212鵝絨兩件式外套衝鋒衣、90%鵝絨、防風 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMv3h-H9u3zxCT6EK3qtRsrbhCEWtQ34Quog&s",
+      "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/q89/image/vendor_inventory/83fd/37daa250d2af023b938facfebe03965b9d3a8acb890ec8571979af27e6f1.jpg",
+      "source": "酷澎"
+    },
+    {
+      "url": "https://guangtao.taobao.com/product-79e5df2a84d4ae9950eb0a9d1a36a42858c2fe6a2b0e12fa294bbb81f1c73fde.html",
+      "title": "南恩RECCO滑雪外套-南恩RECCO滑雪外套促销价格、南恩RECCO滑雪 ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTO-W5E5hZuSEsBUXOfelkEtwm-4_F1h9fGLQ&s",
+      "image": "https://g-search3.alicdn.com/img/bao/uploaded/i4/i3/2314574045/O1CN01SfdydEusCYJ2vH2e_!!4611686018427386077-0-item_pic.jpg",
+      "source": "淘宝逛一逛"
+    },
+    {
+      "url": "https://tw.buy.yahoo.com/gdsale/BLACK-YAK-女-SPREE防水外套-霧紫-象牙色-春夏-運動外套-登山-健行-機能-跑步-10528848.html",
+      "title": "BLACKYAK 韓國女SPREE防水外套[霧紫/象牙色]春夏運動外套登山 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAeDfGjbeiJG3l3hbJNXeTYfT925yrqmeAvQ&s",
+      "image": "https://img.yec.tw/zp/MerchandiseSpec/371CACB4A5-SP-13648549.jpg",
+      "source": "Yahoo購物中心"
+    },
+    {
+      "url": "https://www.alpinus.eu/en/women-s-alpinus-bergamo-softshell-jacket,3,3680,127119",
+      "title": "Women's Softshell Jacket Alpinus Bergamo - Sklep turystyczny ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUfI96Reiz_Z4YWkhRkC2RxCeaIPMLKhPK1A&s",
+      "image": "https://www.alpinus.eu/en/img/3301001/kurtka-damska-softshell-alpinus-bergamo",
+      "source": "Alpinus"
+    },
+    {
+      "url": "https://www.bosidengfashion.com/products/womens-all-weather-jacket-2212-b250512212y",
+      "title": "Women's All-Weather Jacket – Windproof + Waterproof | BOSIDENG",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTV5XzuZMwLfsyF8b3iUGMH-jfl6BKDqe1k1w&s",
+      "image": "https://www.bosidengfashion.com/cdn/shop/files/bosideng-ss25-women-s-all-weather-jacket-2212-1155759268.jpg?v=1744589976&width=2048",
+      "source": "Bosideng"
+    },
+    {
+      "url": "https://www.rakuten.com.tw/shop/ocean-hill/product/R002003270031/?l-id=tw_search_product_thumbnail_12",
+      "title": "Wildland 荒野女防水羽絨兩件式外套粉/ 0B32919-221 | 川山岳海 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-oHN4RaA58ICSFHkhytEcIBUDF-V_NEudSw&s",
+      "image": "https://img.feebee.tw/i/hcXf-vnQ2nMYju3zhWAvnJEeXJ6VdNqMrmYHOzV5_bg/372/aHR0cHM6Ly90c2hvcC5yMTBzLmNvbS9iMmQvOTVhLzAzODkvOGNjNC81MWU4LzI3N2MvZWJmNi80ZWNkZjZiOWJmODRmYjc4OTUzYzBmLmpwZw.webp",
+      "source": "樂天市場"
+    },
+    {
+      "url": "https://m.shein.com/us/Women's-3-In-1-Outdoor-Jacket-With-Down-Liner-–-Waterproof-Winter-Mountaineering-Coat-p-567399973.html?cdn_rsite=cf&ref=www&rep=dir&ret=mus",
+      "title": "CAMEL CROWN Women's 3-In-1 Outdoor Jacket With Down Liner ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwcfGh5Bl1i5rA1RvdeDqRh5TR6D7zieWhQQ&s",
+      "image": "https://img.ltwebstatic.com/v4/j/spmp/2026/08/20/42/1787196904b3f0d5813ec06ffabee4223224b40c05_thumbnail_750x999.webp",
+      "source": "Shein"
+    },
+    {
+      "url": "https://shopee.tw/【Wildland-荒野-女-防水3in1-羽絨兩件式外套《雲朵粉》】0B32917-機能外套-保暖外套-i.75613795.48554004439",
+      "title": "Wildland 荒野女防水3in1+羽絨兩件式外套《雲朵粉》】0B32917 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR00PbITPpgFYjPqJSa-wYrfeTxsFi1n0RDRg&s",
+      "image": "https://down-tw.img.susercontent.com/file/tw-11134275-81zto-mix6a50q6u4lca",
+      "source": "蝦皮購物"
+    },
+    {
+      "url": "https://tianlan.cyberbiz.co/products/0b32919-228",
+      "title": "荒野WildLand】女3效能_可拆兩件式防水透氣保暖羽絨外套(可套接 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQc5krgoYmZMy-9GCUQlnefia1aBfTBFPnskQ&s",
+      "image": "https://cdn-general.cybassets.com/s/files/30580/ckeditor/pictures/content_0f1a0115-b1e5-4ead-bfb9-be638c46bf51.jpg",
+      "source": "天嵐戶外用品（登山.露營.旅遊） - CYBERBIZ"
+    },
+    {
+      "url": "https://www.dandaoutdoor.com/Outdoor clothing/4345/detail-1ed2c9d0-cea3-11f0-8fce-f5141a0ae507?page=1",
+      "title": "丹大戶外【Wildland】荒野女防水3in1+羽絨兩件式外套0B32917 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYtamdrAAoc1NXdpd0Gq59d4RF1GsTAVMceA&s",
+      "image": "https://images.yep.com.tw/thumbnai/692d72a9aa5f6/",
+      "source": "丹大戶外登山露營車泊旅遊用品館"
+    },
+    {
+      "url": "https://www.oneboy.com.tw/Common/m/Main/Shop/itemList.aspx?&smfp=2&ctl00$edtSearch=fc 26 dollars Visit Buyfc26coins.com for latest FC 26 coins news..4s1w",
+      "title": "ONE BOY官方購物網",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFpiUUAI2wrhDNMbq1gI3AqfMRboWzkybRww&s",
+      "image": "https://www.yuting.idv.tw/OneBoyInc/image/20261001Y-F/scan/262653N.jpg",
+      "source": "ONE BOY官方購物網"
+    },
+    {
+      "url": "https://post.m.smzdm.com/p/a3m02r77/",
+      "title": "一件顶三件！这件冲锋衣羽绒服太懂打工人的冬天了",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxlXilSYZrHg3nKvab0M9FgBMGIuGs5mjviQ&s",
+      "image": "https://am.zdmimg.com/202609/17/6aab46d880dbf9958.png_e600.jpg",
+      "source": "post.m.smzdm.com"
+    },
+    {
+      "url": "https://www.lazada.com.my/products/anta-fluorine-free-water-repellent-fleece-lined-winter-womens-commuting-jacket-i15001565071-s128664298071.html",
+      "title": "ANTA | Fluorine-free Water Repellent Fleece-lined Winter ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfQLEumuvfiPtaBIECwQvrx569Sa-vT1F9Tw&s",
+      "image": "https://img.lazcdn.com/g/ff/kf/S5c907c2b9b604f87a5835459f7394b45s.jpg_960x960q80.jpg_.webp",
+      "source": "Lazada Malaysia"
+    },
+    {
+      "url": "https://www.tw.coupang.com/products/衝鋒外套-鋪棉外套-防寒外套-石墨烯發熱外套-情侶外套-連帽外套-防寒防風外套-冬天外套-滑雪服-登山外套-616673157431310",
+      "title": "衝鋒外套鋪棉外套防寒外套石墨烯發熱外套情侶外套連帽外套防寒 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0wcFplwDTg_AUoupEY16MDtwqN4IU19Uzeg&s",
+      "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/vendor_inventory/a8df/4c85e26a9479abfc7f303c4b47bba0ac6751cec6649002c943deba8d18db.jpg",
+      "source": "酷澎"
+    },
+    {
+      "url": "https://shopee.tw/【WIWI】石墨烯極暖衝鋒衣2.0(男女共版-M-5XL)衝鋒外套-防風外套-騎車外套-連帽外套-防水外套-風衣外套-i.75623431.24286892956",
+      "title": "WIWI】石墨烯極暖衝鋒衣2.0(男女共版M-5XL)衝鋒外套防風外套騎車 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAuiZSLTleUXrwsQAGhyIbjCY-FMODh-E5wQ&s",
+      "image": "https://down-tw.img.susercontent.com/file/tw-11134207-7rasd-m14zqxryrra086",
+      "source": "蝦皮購物"
+    },
+    {
+      "url": "https://www.lazada.sg/products/camel-outdoor-womens-waterproof-hiking-jacket-female-3-in-1-detachable-plus-velvet-thick-coat-i2520365962.html",
+      "title": "Camel Outdoor Women's Waterproof Hiking Jacket Female 3-in-1 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGkak-8_giPKI9uiboMkyTKdMQaSZsWZXRfg&s",
+      "image": "https://img.lazcdn.com/g/p/f53fef2c88da6436e982d42eddcc6f51.jpg_960x960q80.jpg_.webp",
+      "source": "Lazada Singapore"
+    },
+    {
+      "url": "https://m.byn.kr/shop/detail.php?hta_brand=blackyak&pno=6ED492871B68B31189BCB84ADBFE1E96&rURL=https://m.byn.kr/shop/big_section.php?hta_brand=blackyak&hta_brand=blackyak&page=11&hta_brand=blackyak&cno1=1052&sort=1&page=11&hta_brand=blackyak&cno1=1052&sort=1&ctype=1&cno1=1052",
+      "title": "BYN 블랙야크 공식몰",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmr7z0O_Hseb1AR-US8cU6QjjdxjYOTBOLKg&s",
+      "image": "http://picweb.blackyak.com/workbook/2024_BY/1BYGJF4501_AP/1BYGJF4501_AP_WDetail_view_860_D1.jpg",
+      "source": "BYN 블랙야크 공식몰"
+    },
+    {
+      "url": "https://www.alibaba.com/product-detail/Pelliot-Outdoor-Single-Layer-Jacket-for_1601382719258.html",
+      "title": "For Pelliot 2025 New Model Single Layer Women's Jacket ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTAcZ17Dnw8RJCIFrcvHWpk8col48P96fbPA&s",
+      "image": "https://sc04.alicdn.com/kf/H60d668b8a51e4f42a85f3fec86b203b5k.png",
+      "source": "Alibaba"
+    },
+    {
+      "url": "https://gomall.fashion/product/nepa-tr-3-0-airgram-thermo-down-jacket/",
+      "title": "เช่าเสื้อขนห่าน NEPA สีชมพู มีฮู้ด | GO Mall",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbjvZxlN0uDPn0ZsxlxVQwSTOz78VOE86PJA&s",
+      "image": "https://gomall.fashion/wp-content/uploads/2025/09/R25NPT0005-pink-hooded-puffer-jacket-8-scaled.jpg",
+      "source": "GO Mall"
+    },
+    {
+      "url": "https://www.alibaba.com/product-detail/PELLIOT-spring-outdoor-women-s-windproof_1601360486804.html",
+      "title": "PELLIOT Spring Outdoor Women's Windproof Hiking Full Seam ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMf3Gv0YkunuER_dx-irKpJ2zkH6i6xbejIw&s",
+      "image": "https://s.alicdn.com/@sc04/kf/H099973a91e7b48b2bc799edf0749fc1es/200979368/H099973a91e7b48b2bc799edf0749fc1es.jpg",
+      "source": "Alibaba.com"
+    },
+    {
+      "url": "https://guangtao.taobao.com/product-e087a793a89751ea92de26823172770da81de2631e957ac773b3a91f6b385d3b.html",
+      "title": "杰奥短款鹅绒羽绒服-杰奥短款鹅绒羽绒服促销价格、杰奥短款鹅绒 ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyBJ2ISOf_I1nNgBIgqj9Am_nXdKvoZzvmZA&s",
+      "image": "https://g-search2.alicdn.com/img/bao/uploaded/i4/i2/467271356/O1CN018kY0HG1Lt69t3utzD_!!4611686018427387580-0-item_pic.jpg_360x360q90.jpg_.webp",
+      "source": "淘宝逛一逛"
+    },
+    {
+      "url": "https://wiki.smzdm.com/p/eyvy8x1/",
+      "title": "CAMEL 骆驼三合一冲锋衣防风防水户外运动外套进藏旅游登山服 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStpMWgzitVB0pyEznc6IAmby_Kdep8aarBlw&s",
+      "image": "https://y.zdmimg.com/202511/16/6919b41fbddd68445.jpg_a640.jpg",
+      "source": "百科- 什么值得买"
+    },
+    {
+      "url": "https://tw.buy.yahoo.com/gdsale/The-North-Face-W-ALTIER-DOWN-TRI-AP-女-兩件式外套-NF0A8G-11927015.html",
+      "title": "The North Face W ALTIER DOWN TRI - AP 女兩件式外套 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTswA1chcY6h7NoEsmLJIpOod3fheyWzefmKA&s",
+      "image": "https://img.yec.tw/zp/MerchandiseImages/BCDB42BA8E-SP-21702291.jpg",
+      "source": "Yahoo購物中心"
+    },
+    {
+      "url": "https://www.lazada.com.my/products/pioneer-camp-blue-bird-windbreaker-jackets-womens-hooded-non-detachable-moderate-cml_ghw523099-i14985351698.html",
+      "title": "PIONEER CAMP Blue Bird Windbreaker Jackets Women's Hooded ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqc4i1CQecp8gjx3BItUR-N3FhLS-QXl08Sw&s",
+      "image": "https://laz-img-sg.alicdn.com/p/d61c2eae41de86bdde4401e125aa6710.jpg",
+      "source": "Lazada Malaysia"
+    },
+    {
+      "url": "https://www.etmall.com.tw/i/100003945408",
+      "title": "凝夜紫】駱駝3514系列沖鋒衣男女三合一戶外防水登山服紫色外套 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdUKxWuh-F6y2cjqfap_ZgOE2JPJ_YaDTOOw&s",
+      "image": "https://img.alicdn.com/imgextra/i2/648476316/O1CN01fwpdQF1wWmgObzbc9_!!648476316.jpg",
+      "source": "東森購物"
+    },
+    {
+      "url": "https://wiki.smzdm.com/p/w7z0q98/",
+      "title": "Columbia哥伦比亚户外女子钛金系列金点防水冲锋衣滑雪服WR5023 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScrWYuoHzwHUIVgQ-ZcHnp3UhDPWSrFx81Gw&s",
+      "image": "https://qny.smzdm.com/202311/28/6564f9fbd4f844782.jpg",
+      "source": "百科- 什么值得买"
+    },
+    {
+      "url": "https://us.shein.com/YOMEGO-Women-S-3-In-1-Ski-Jacket-Sports-Hooded-Winter-Coat-Windproof-Snow-Jacket-Solid-Color-Long-Sleeve-With-Zipper-Pockets-For-Winter-Sports-Skiing-p-283497305.html",
+      "title": "YOMEGO Women'S 3-In-1 Ski Jacket, Sports Hooded Winter Coat ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSihVYYoWOTwzZ2LC7aZsBBy3hcSwZP3nMXMQ&s",
+      "image": "https://img.ltwebstatic.com/v4/j/spmp/2025/11/17/73/176334526063aa3a700ef5f05996215fe567f9e23e_thumbnail_750x999.webp",
+      "source": "Shein"
+    },
+    {
+      "url": "https://jack1t.com/en-us/products/womens-pink-windbreaker-atlas-lightweight-dusty-pink",
+      "title": "women's pink windbreaker | Atlas Lightweight Windbreaker ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJ4XHKVu7bWVPQlY4AwFTKC4XWunXKMGbsww&s",
+      "image": "https://jack1t.com/cdn/shop/files/W111OUA11005P08_ATLASWINDBREAKER_DUSTYPINK-04.jpg?v=1772538498&width=1200",
+      "source": "JACK1T"
+    },
+    {
+      "url": "https://phenixstore.com/zh-hant/collections/skijacket",
+      "title": "滑雪外套- phenix 網路商店",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAEcFRhBWse5lSjpD-qOblqPe4OqUSHjUu_Q&s",
+      "image": "https://phenixstore.com/cdn/shop/files/pk_7_11bbe048-86d1-44da-9e40-db452552d8b6_1200x.jpg?v=1790320834",
+      "source": "phenix（フェニックス）公式通販| phenix Online Store"
+    },
+    {
+      "url": "https://www.instagram.com/p/DDPOGqES5KZ/",
+      "title": "Keep her warm and adventure-ready this winter ⛄ ❄️ Our ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCCDRF7HFWTcmvqU8sllMRCMQQoFbceDQIIg&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3514572751648828597",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.jd.com/brand/13186e8f6ce1063d2ba5.html",
+      "title": "万龙八易滑雪品牌及商品-万龙八易滑雪品牌推荐- 京东",
+      "match_type": "similar",
+      "domain_kind": "official",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJ1DzQw8ERZ5pB6hr0HAYob9KqtdcvMRDSsA&s",
+      "image": "https://img12.360buyimg.com/n1/jfs/t1/525982/3/1352/86260/6aa36fa2Fcec510a4/00834b04b0ca8f08.jpg",
+      "source": "www.jd.com",
+      "note": "品牌官网域名（京东）"
+    },
+    {
+      "url": "https://m.yami.com/us/en/p/hiking-mountaineering-hooded-jacket-warm-windproof-outdoor-coat-for-men-and-women-pink-xxl-1-piece/3180035911?bu_type=recommendation&module_name=itempage&index=14&scene=item_detail&main_item=3028634531&source_type=enter_item_detail&track=rec-itempage-14-3180035911&st_bu_type=rec&st_module_name=itempage",
+      "title": "Hiking mountaineering hooded jacket warm windproof outdoor ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtKfzvMLWxZhkZIganQXnuqGM6nV4mRoovXw&s",
+      "image": "https://cdn.yamibuy.net/item/03046c7f109a666cbca6d3da5569fbd7_640x640.webp",
+      "source": "Yami"
+    },
+    {
+      "url": "https://www.natgeostore.com.tw/products/女裝-adelie-涼感彈性連帽外套-粉紅色",
+      "title": "女裝ADELIE 涼感彈性連帽外套- 粉紅色｜台灣國家地理服飾官方網站",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFJBxZvpn1UlbzZuiJMYIdYFBkQo-oA8RRYA&s",
+      "image": "https://img.shoplineapp.com/media/image_clips/69cce087471e0a10914339e4/original.jpg?1775034503=&owner_id=637c859dd14052009b051c6e",
+      "source": "國家地理服飾"
+    },
+    {
+      "url": "https://www.etmall.com.tw/i/100003949947",
+      "title": "駱駝戶外紫玫紅色沖鋒衣女暴雨防水防風外套男三合一可拆卸登山服 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQH56Rcdj3X-84WA3U6pque4C-IHF0oxCVGg&s",
+      "image": "https://img.alicdn.com/imgextra/i4/648476316/O1CN01ZRavMv1wWmgNiIRBJ_!!648476316.jpg",
+      "source": "東森購物"
+    },
+    {
+      "url": "https://www.lulufanatics.com/item/100358/lululemon-rain-rebel-jacket-pink-haze",
+      "title": "Lululemon Rain Rebel Jacket - Pink Haze - lulu fanatics",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTs4VSPelKsIF4CPwEcn6p6dppnkR92Mn83Cg&s",
+      "image": "https://storage.googleapis.com/lulu-fanatics/product/100358/1280/lululemon-rain-rebel-jacket-pink-haze-069005-535829.jpg",
+      "source": "lulu fanatics"
+    },
+    {
+      "url": "https://us.strobebrand.com/product/aura-ski-jacket-sakura-pink-womens/",
+      "title": "Aura Ski Jacket Sakura Pink - Women's - Strobe",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAPsxf5h7f79-Zie_R2pSRhwqaGCPyBdSW4w&s",
+      "image": "https://cdn.strobebrand.com/content/uploads/2024/10/strobe-ski-jacket-aura-sakura-pink.jpg",
+      "source": "Strobe - Ski & snowboard wear"
+    },
+    {
+      "url": "https://www.walmart.com/ip/Womens-Rain-Jackets-Ndbuld-Women-s-Fashion-Solid-Color-Long-Sleeve-Pocket-Zipper-Outdoor-Waterproof-Rain-Jackets-Windbreaker-Coat-Pink-XXXL/20480155091",
+      "title": "Womens Rain Jackets Ndbuld Women's Fashion Solid Color Long ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtwK_HXChKF72yMU34hBSccmL_54pWmYJLOQ&s",
+      "image": "https://i5.walmartimages.com/asr/f3423cf9-3a61-4168-a608-e8f2309c109d.242d49c270ed663a0e861e30e8dccecd.jpeg?odnHeight=768&odnWidth=768&odnBg=FFFFFF",
+      "source": "Walmart"
+    },
+    {
+      "url": "https://www.didriksons.com/us/p/tilde-jacket-505244-oyster-lilac",
+      "title": "Tilde Jacket undefined | Didriksons",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREJt1kdgkXYW8PPvmBt-GsKH-nxmMzEqTQQA&s",
+      "image": "https://media.enad.io/a06f57a7-3a95-43fc-9657-955aab5a9ebb/idLBEe-JkJiaU.png?width=1600",
+      "source": "Didriksons"
+    },
+    {
+      "url": "https://www.amazon.com/Century-Star-Lightweight-Waterproof-Windbreaker/dp/B0FD9NZX52",
+      "title": "Amazon.com: Century Star Womens Rain Jacket Waterproof with ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRL2iUALwoFhIhpmXyGishPL7HRjAG-cf_3-g&s",
+      "image": "https://m.media-amazon.com/images/S/aplus-media-library-service-media/0133aaaf-cfd6-4121-bbd6-8462aef1212a.__CR0,0,600,450_PT0_SX600_V1___.jpg",
+      "source": "Amazon.com"
+    },
+    {
+      "url": "https://peterglenn.com/roxy-highridge-hoody-shell-snowboard-jacket-women-s/",
+      "title": "Roxy Highridge Hoody Shell Snowboard Jacket (Women's ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGtod45qOkVwlhlIvVOVVifpQlS_FT3PlZag&s",
+      "image": "https://cdn11.bigcommerce.com/s-gvjzgt2kex/images/stencil/1280x1280/products/8681/198479/144519_DETAIL_3_RSC_RSCMBO__76097.1762204053.jpg?c=1",
+      "source": "Peter Glenn"
+    },
+    {
+      "url": "https://wiki.smzdm.com/list/kqv46x2/p212/",
+      "title": "防风冲锋衣报价_防风冲锋衣大全第212页-什么值得买",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLOH6bjLSb0vqRzhY_EBf0hdmPTyiBfVFkBw&s",
+      "image": "https://y.zdmimg.com/202511/23/692201c8e5b6b320.png_a200.jpg",
+      "source": "商品百科- 什么值得买"
+    },
+    {
+      "url": "https://outdoorramble.com/products/outdoor-mens-assault-jacket-heat-seal-warm-waterproof-mountaineering",
+      "title": "Outdoor Men's Assault Jacket Heat Seal Warm Waterproof ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0nkb6E0ROvsrvY5gXbR1DBF-4AUSJD51ujw&s",
+      "image": "https://oss-cf.cjdropshipping.com/product/2024/09/08/03/c6d760ca-a4d4-4d66-bede-2c21251813db_trans.jpeg",
+      "source": "OutdoorRamble"
+    },
+    {
+      "url": "https://www.sportshopen.com/en-se/article/marta-wns-parka-3/A141976_I11/",
+      "title": "MARTA WNS PARKA 3 Women Jackets from Didriksons - Sportshopen",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRmW9-eS65E1k1EU8wSJS2zL3BGaJMbPllww&s",
+      "image": "https://res.cloudinary.com/dzngc9xlm/image/upload/v1749745944/wuv5jumn41rthqr01fvp.jpg",
+      "source": "Sportshopen"
+    },
+    {
+      "url": "https://altoffdogwear.com/products/altoff-summit-shell",
+      "title": "Waterproof Dog Raincoat for Rainy Walks | ALTOFF",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWFXu8XWQwKj1JwaTc1BEiEbPjOGf8Gpn1pA&s",
+      "image": "https://altoffdogwear.com/cdn/shop/files/71F8EF55-7A7F-4125-9CD1-486429D58761-47682-00004823EEC23D3E-1-1-square.jpg?v=1761402170&width=1946",
+      "source": "ALTOFF Dogwear"
+    },
+    {
+      "url": "https://www.amazon.com/GIISAM-Waterproof-Lightweight-Windproof-Windbreaker/dp/B0B1HPYTY6",
+      "title": "Amazon.com: GIISAM Raincoat Women Lightweight Ladies Rain ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjFRZlmsSM7JId6pZ3scW6sRm-tyviSLAKKA&s",
+      "image": "https://m.media-amazon.com/images/I/814LKb2qXNL._AC_UY1000_.jpg",
+      "source": "Amazon.com"
+    },
+    {
+      "url": "https://www.columbiasportswear.pt/en_PL/2155982.html?dwvar_2155982_color=829",
+      "title": "Women's Street Commuter™ 3L Waterproof Jacket |",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfrIfcs852GAwi0XF9cIDy9P-VNPJLbkItpQ&s",
+      "image": "https://media.columbia.com/i/columbia/2155982_829_lf1?w=768&h=806&fmt=auto",
+      "source": "Columbia Sportswear"
+    },
+    {
+      "url": "https://www.instagram.com/p/DWiR-B9EXTv/",
+      "title": "NEW ARRIVALS 【極透氣防曬冰磁外套3.0】 一穿降溫，全新升級 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9qPUtlz8FH-1oF6BEjPDfUPwCh4U_hFsSXg&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3864723985825620359",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.major-made.com/product?saleid=2609300002&colorid=058",
+      "title": "七代多機能登峰外套-素款| MAJOR MADE",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSD7V1_3ZPpL3eZFsYigsVOMuaQ2BJgZJuy1A&s",
+      "image": "https://photo.major-made.com/images/majormade/2026/09/0930/012609001/pk/1-2.jpg",
+      "source": "MAJOR MADE"
+    },
+    {
+      "url": "https://freecountry.com/products/womens-plus-size-x2o-packable-rain-jacket?variant=53152588038509",
+      "title": "Women's Plus Size X2O Packable Rain Jacket – Free Country",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8I8H9MTHmgzG3AKkmBVu3G5s8tlg9fS9OsQ&s",
+      "image": "https://freecountry.com/cdn/shop/files/481LOS5162X_CAMEO_069_FC.jpg?v=1774278657&width=3000",
+      "source": "Free Country"
+    },
+    {
+      "url": "https://www.ebay.com/itm/286014037385",
+      "title": "New THE NORTH FACE WOMENS GORE-TEX HIKER JACKET NJ2GQ82C ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFdV6GdvbBJ6GHTTT5aechZHFKfhRdoraxrw&s",
+      "image": "https://i.ebayimg.com/images/g/QMYAAOSwKS9mvw88/s-l1200.jpg",
+      "source": "eBay"
+    },
+    {
+      "url": "https://grandoutdoorgear.com/products/winter-cotton-padded-coat-shell-jacket-fleece-lined-cold-resistant-windproof-waterproof-antifouling-outdoor",
+      "title": "Winter Cotton-Padded Jacket – Fleece-Lined, Windproof ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRr_4h8TUOeGeLKVKPnbGOFSqC8CaNQ8_QqAA&s",
+      "image": "https://oss-cf.cjdropshipping.com/product/2024/11/12/04/448d98e2-3392-41b8-b012-25a3c82c3ce0_trans.jpeg",
+      "source": "GrandOutdoorGear.com"
+    },
+    {
+      "url": "https://www.adidas.com/us/terrex-multi-2.5-layer-climaproof-rain-jacket/KF9882.html",
+      "title": "adidas Terrex Multi 2.5 Layer CLIMAPROOF Rain Jacket ...",
+      "match_type": "similar",
+      "domain_kind": "official",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0e1lq0qiushbSdb6VgT_txVXtRVwc0EmhDQ&s",
+      "image": "https://assets.adidas.com/images/w_600,f_auto,q_auto/4840f31febc44c458fad312a818891db_9366/Terrex_Multi_2.5_Layer_CLIMAPROOF_Rain_Jacket_Purple_KF9882_23_hover_model.jpg",
+      "source": "Adidas",
+      "note": "品牌官网域名（adidas）"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "search_type": "all",
+    "recorded_at": "2026-12-01T21:49:03",
+    "query_sha256": "559ed8f9cedd082a8fee85fa596bf1d6b2b36cf379dd6301fb36f6b97d1e34c4",
+    "source_path": "D:/ai game creat/ad-sentry/data/rehearsal_data/elements/4466a6cb6f866570ce97949c4686b88b7f6bbec92ebe3629f9c16c32bc14d017/f00_person_01_9bd9fb.png",
+    "exact_matches": 0,
+    "visual_matches": 60,
+    "latency_s": 10.634
+  }
+}

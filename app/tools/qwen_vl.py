@@ -307,6 +307,8 @@ def chat(data_uri: str, prompt: str) -> str:
             }
         ],
         "temperature": 0,
+        # 输出只有元素 JSON，限 1024 token 防模型跑偏时无限生成
+        "max_tokens": 1024,
     }
     response = httpx.post(
         url,

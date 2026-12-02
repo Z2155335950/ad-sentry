@@ -1697,3 +1697,267 @@ def test_product_refine_skips_small_or_unavailable(monkeypatch):
     )
     monkeypatch.setattr(elements.fastsam, "available", lambda: False)
     assert elements._product_refine(image, [big]) == [big]
+
+
+def test_manual_mode_marks_pending_without_search(monkeypatch):
+    init_db()
+    with Session(engine) as session:
+        asset = Asset(
+            sha256="c1" * 32,
+            media_type="image",
+            path=str(COMPOSITE_IMAGE),
+            width=640,
+            height=480,
+        )
+        session.add(asset)
+        session.commit()
+        session.refresh(asset)
+        element = Element(
+            asset_id=asset.id,
+            kind="product",
+            bbox="0.20,0.20,0.80,0.80",
+            label="产品主体",
+            crop_path=str(COMPOSITE_IMAGE),
+            frame_path=str(COMPOSITE_IMAGE),
+        )
+        session.add(element)
+        session.commit()
+        session.refresh(element)
+
+        calls: list[int] = []
+        monkeypatch.setattr(elements, "element_search_mode", lambda: "live")
+        monkeypatch.setattr(settings, "element_search_strategy", "manual")
+        monkeypatch.setattr(
+            elements,
+            "search_element",
+            lambda _s, item, runtime=None, *, on_stage=None: calls.append(item.id),
+        )
+
+        elements._search_elements(session, [element], asset=asset)
+
+        assert calls == []
+        session.refresh(element)
+        assert element.search_status == "pending"
+        assert "人工补搜" in (element.search_note or "")
+
+
+def test_manual_mode_leaves_unattributed_for_human(monkeypatch):
+    init_db()
+    with Session(engine) as session:
+        asset = Asset(
+            sha256="c2" * 32,
+            media_type="image",
+            path=str(COMPOSITE_IMAGE),
+            width=640,
+            height=480,
+        )
+        session.add(asset)
+        session.commit()
+        session.refresh(asset)
+        product = Element(
+            asset_id=asset.id,
+            kind="product",
+            bbox="0.20,0.20,0.80,0.80",
+            label="产品主体",
+            crop_path=str(COMPOSITE_IMAGE),
+            frame_path=str(COMPOSITE_IMAGE),
+        )
+        logo = Element(
+            asset_id=asset.id,
+            kind="logo",
+            bbox="0.70,0.10,0.90,0.25",
+            label="LOGO",
+            crop_path=str(COMPOSITE_IMAGE),
+            frame_path=str(COMPOSITE_IMAGE),
+        )
+        session.add(product)
+        session.add(logo)
+        session.commit()
+        session.refresh(product)
+        session.refresh(logo)
+
+        calls: list[int] = []
+        monkeypatch.setattr(elements, "element_search_mode", lambda: "live")
+        monkeypatch.setattr(settings, "element_search_strategy", "manual")
+        monkeypatch.setattr(
+            elements,
+            "search_element",
+            lambda _s, item, runtime=None, *, on_stage=None: calls.append(item.id),
+        )
+        monkeypatch.setattr(
+            elements.websearch,
+            "search_image",
+            lambda *_args, **_kwargs: base.ToolResult(
+                tool="image_search", status="ok", data={"matches": []}
+            ),
+        )
+
+        elements.run_fast_element_search(session, [product, logo], asset=asset)
+
+        assert calls == []
+        session.refresh(product)
+        session.refresh(logo)
+        assert product.search_status == "manual"
+        assert logo.search_status == "manual"
+        assert "人工补搜" in (product.search_note or "")
+
+
+def test_search_suggestions_prioritize_unsearched_key_elements(monkeypatch):
+    monkeypatch.setattr(settings, "element_suggest_max", 8)
+    monkeypatch.setattr(settings, "element_fast_target_kinds", "product,person,logo")
+    product = Element(
+        asset_id=1,
+        kind="product",
+        bbox="0.10,0.10,0.40,0.40",
+        search_status="manual",
+    )
+    person = Element(
+        asset_id=1,
+        kind="person",
+        bbox="0.50,0.10,0.70,0.50",
+        search_status="not_searched",
+    )
+    logo = Element(
+        asset_id=1,
+        kind="logo",
+        bbox="0.75,0.10,0.85,0.18",
+        search_status="manual",
+    )
+    searched = Element(
+        asset_id=1,
+        kind="logo",
+        bbox="0.10,0.60,0.20,0.68",
+        search_status="empty",
+    )
+    text = Element(
+        asset_id=1,
+        kind="text",
+        bbox="0.20,0.70,0.60,0.78",
+        search_status="manual",
+    )
+    result = elements.search_suggestions([searched, text, logo, person, product])
+    assert [item.kind for item in result] == ["product", "person", "logo"]
+
+
+def test_search_selected_searches_only_given_elements(monkeypatch):
+    init_db()
+    with Session(engine) as session:
+        asset = Asset(
+            sha256="c3" * 32,
+            media_type="image",
+            path=str(COMPOSITE_IMAGE),
+        )
+        session.add(asset)
+        session.commit()
+        session.refresh(asset)
+        first = Element(asset_id=asset.id, kind="product", bbox="0.1,0.1,0.3,0.3")
+        second = Element(asset_id=asset.id, kind="logo", bbox="0.7,0.1,0.8,0.2")
+        session.add(first)
+        session.add(second)
+        session.commit()
+        session.refresh(first)
+        session.refresh(second)
+
+        calls: list[int] = []
+        monkeypatch.setattr(elements, "element_search_mode", lambda: "live")
+        monkeypatch.setattr(settings, "element_search_concurrency", 1)
+        monkeypatch.setattr(
+            elements,
+            "search_element",
+            lambda _s, item, runtime=None, *, on_stage=None: calls.append(item.id),
+        )
+
+        elements.search_selected(session, [first, second])
+
+        assert calls == [first.id, second.id]
+
+
+def test_manual_search_endpoint_rejects_asset_wide_search(monkeypatch):
+    init_db()
+    with Session(engine) as session:
+        asset = Asset(
+            sha256="c4" * 32,
+            media_type="image",
+            path=str(COMPOSITE_IMAGE),
+        )
+        session.add(asset)
+        session.commit()
+        session.refresh(asset)
+        element = Element(asset_id=asset.id, kind="product", bbox="0.2,0.2,0.6,0.6")
+        session.add(element)
+        session.commit()
+
+        monkeypatch.setattr(elements, "element_search_mode", lambda: "live")
+        monkeypatch.setattr(settings, "element_search_strategy", "manual")
+        with TestClient(app) as client:
+            response = client.post(f"/api/assets/{asset.id}/elements/search")
+        assert response.status_code == 400
+        assert "element_ids" in response.json()["detail"]
+
+
+def test_manual_search_endpoint_searches_selected(monkeypatch):
+    init_db()
+    with Session(engine) as session:
+        asset = Asset(
+            sha256="c5" * 32,
+            media_type="image",
+            path=str(COMPOSITE_IMAGE),
+        )
+        session.add(asset)
+        session.commit()
+        session.refresh(asset)
+        first = Element(asset_id=asset.id, kind="product", bbox="0.1,0.1,0.3,0.3")
+        second = Element(asset_id=asset.id, kind="logo", bbox="0.7,0.1,0.8,0.2")
+        session.add(first)
+        session.add(second)
+        session.commit()
+        session.refresh(first)
+        session.refresh(second)
+
+        calls: list[list[int]] = []
+        monkeypatch.setattr(elements, "element_search_mode", lambda: "live")
+        monkeypatch.setattr(settings, "element_search_strategy", "manual")
+        monkeypatch.setattr(
+            elements,
+            "search_selected",
+            lambda _s, items, runtime=None, *, on_stage=None: calls.append(
+                [item.id for item in items]
+            ),
+        )
+        with TestClient(app) as client:
+            response = client.post(
+                f"/api/assets/{asset.id}/elements/search",
+                json={"element_ids": [first.id]},
+            )
+        assert response.status_code == 200
+        assert calls == [[first.id]]
+
+
+def test_element_page_shows_manual_budget_panel(monkeypatch):
+    init_db()
+    with Session(engine) as session:
+        asset = Asset(
+            sha256="c6" * 32,
+            media_type="image",
+            path=str(COMPOSITE_IMAGE),
+        )
+        session.add(asset)
+        session.commit()
+        session.refresh(asset)
+        element = Element(
+            asset_id=asset.id,
+            kind="logo",
+            bbox="0.7,0.1,0.8,0.2",
+            search_status="manual",
+        )
+        session.add(element)
+        session.commit()
+
+        monkeypatch.setattr(elements, "element_search_mode", lambda: "live")
+        monkeypatch.setattr(settings, "element_search_strategy", "manual")
+        with TestClient(app) as client:
+            page = client.get(f"/assets/{asset.id}/elements")
+        assert page.status_code == 200
+        assert "省额度模式" in page.text
+        assert "补搜建议" in page.text
+        assert "搜索需人工确认" in page.text or "外部补搜需要人工确认" in page.text

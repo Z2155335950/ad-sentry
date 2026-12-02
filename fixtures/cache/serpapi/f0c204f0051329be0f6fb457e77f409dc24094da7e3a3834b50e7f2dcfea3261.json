@@ -1,0 +1,438 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://www.yami.com/us/zh/p/body-sculpting-cream-30g-thin-legs-and-waist-shaping-to-create-a-slim-figure/3025055481",
+      "title": "【中国直邮】 美国适乐肤身体乳C乳持久保湿补水修护乳液神经 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhVLUEiD8xLfEoCP8rqwCDUaWgMgcLUA34Ow&s",
+      "image": "https://cdn.yamibuy.net/item/453e46b11a1cd3d089a4632211a42006_640x640.webp",
+      "source": "Yami"
+    },
+    {
+      "url": "https://www.amazon.com/-/zh_TW/CeraVe-乾性肌膚日常保濕乳，身體乳液與臉部保濕霜，含玻尿酸與神經醯胺，日常保濕，無香料、無油，19-盎司（約-538-6-玻酸、乾性皮膚乳液、皮膚屏障修復、神經酰胺保濕霜、男女適用、無香料、無油/dp/B07RK4HST7",
+      "title": "Amazon.com: CeraVe 乾性肌膚日常保濕乳，身體乳液與臉部保濕霜 ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRA1z_BmSKLDlJCUUjqzveIv_QgWR3Ird392Q&s",
+      "image": "https://m.media-amazon.com/images/I/61X1Z7PM4xL._AC_UF1000,1000_QL80_.jpg",
+      "source": "Amazon.com"
+    },
+    {
+      "url": "https://www.yami.com/us/zh/p/niacinamide-repairing-moisturizing-cream-85g/5022795111",
+      "title": "美国适乐肤【48H持久保湿冰淇淋质地】神经酰胺屏障修护润肤霜C霜 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7cNcDWkSyR8LsLqqguadoJwAIpYX2Eq_nWw&s",
+      "image": "https://cdn.yamibuy.net/item/288918070bc9e172170cb3ed8efbfc36_750x750.webp",
+      "source": "Yami"
+    },
+    {
+      "url": "https://www.facebook.com/CeraVeHK/posts/點解有人話用親-cerave都會用盡最後一滴唔知喎不過唔使聽我講好唔好用下面係啲產品資料同埋專利技術嘢想知就睇唔想知就-skip直接試一支cerave全線產品採/1694927642642569/",
+      "title": "點解有人話用親CeraVe，都會用盡最後一滴？】 唔知喎⋯⋯ 不過唔 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoF5g9hHVh5IixAgi0t2SnSxW8wW_xlqenqQ&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1694926192642714",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://www.theplace.shop/p/100059311S_S_TP-DLF-RFR1205",
+      "title": "山姆會員商店適樂芙(CeraVe)神經醯胺屏障修護潤膚乳473mL*2+30mL ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-tZqcfs1FqR_jAYEVh9Dj-puAegFUviLqfQ&s",
+      "image": "https://cdn-images.theplace.shop/ThePlace/HKTV-merchant-management-system/uploadProductImage/c4cf/f552/e5b6/mjmjTmqVmX20251205023137_600.jpg",
+      "source": "ThePlace"
+    },
+    {
+      "url": "https://www.ubereats.com/product/b/452d646b-1e8f-5dda-b4f6-4f49ca7987f9",
+      "title": "CeraVe適樂膚長效清爽保濕乳473ml雙入年度組_WSN Delivery Near ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbvyjI9IwKQrAKhNoNxBsr4ls_msPC9Se_fQ&s",
+      "image": "https://tb-static.uber.com/prod/image-proc/processed_images/8dfa962506b52c0877520902368237d3/e0b5f48f76ed66702f2c6f7df0cab2dd.jpeg",
+      "source": "Uber Eats"
+    },
+    {
+      "url": "https://www.walmart.com/ip/CeraVe-Oil-Control-Moisturizing-Gel-Cream-Face-Moisturizer-To-Rebalance-Oily-Skin-3-fl-oz/5321181732",
+      "title": "CeraVe, Oil Control Moisturizing Gel-Cream, 3 fl oz, Matte ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGlKs_K68qYxxCUQUgau71oAxM5yaqPfFQQQ&s",
+      "image": "https://i5.walmartimages.com/asr/4943bf69-a10f-46a5-9d2e-c3b433159f05.d2dbed74a1a88b93c5a158a6e47b6a87.png?odnHeight=768&odnWidth=768&odnBg=FFFFFF",
+      "source": "Walmart"
+    },
+    {
+      "url": "https://www.hellopharmacy.com.tw/zh-TW/products/ceravecerave-long-lasting-refreshing-moisturizing-lotion-473-mlcan-88ml-gift-value-set",
+      "title": "適樂膚CeraVe 】適樂膚長效清爽保濕乳473 mL/罐(加量組) ｜立赫 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRu9dUI4nWkqzHCP2T5L2wcgH5jExJV2KFSJw&s",
+      "image": "https://cdn-general.cybassets.com/media/W1siZiIsIjI1OTY3L3Byb2R1Y3RzLzQ2NDcxNTQwLzE3MTU1ODcxODhfZjBiYWFkMTQ0YzVlMDU2ZGUzZjEuanBlZyJdLFsicCIsInRodW1iIiwiMjA0OHgyMDQ4Il1d.jpeg?sha=4cf9f21238428d85",
+      "source": "立赫連鎖藥局"
+    },
+    {
+      "url": "https://www.weixinrx.com/products/長效清爽保濕乳-贈-泡沫潔膚露",
+      "title": "CeraVe適樂膚】長效清爽保濕乳473ml/236ml(臉部/身體乳液)贈泡沫 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRu-txv8E-Ir52Kr6tKGfY56p1QeAcHEFgBVw&s",
+      "image": "https://shoplineimg.com/5b8ce891af6fe90005f4de40/6b054aaeff716e78eaa0998e/800x.jpg?",
+      "source": "唯新藥妝"
+    },
+    {
+      "url": "https://guangtao.taobao.com/product-011fbc3d67edc421ac1970878ce378d6420d0761757b789e87b005d6f859d7b7.html",
+      "title": "CeraVe止痒身体乳-CeraVe止痒身体乳促销价格、CeraVe止痒身体乳 ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4uoM2rg5W0o_O6GOEwuOQ-w3jVnlxA9xOYQ&s",
+      "image": "https://g-search3.alicdn.com/img/bao/uploaded/i4/i2/3408021492/O1CN01KaJ0fz1MtO4N5kiqU_!!3408021492.jpg",
+      "source": "淘宝逛一逛"
+    },
+    {
+      "url": "https://shopee.tw/CeraVe-長效清爽保濕乳-473ml-88ml-長效潤澤修護霜-340ml-超級修復乳-適樂膚-i.77339908.9527581887",
+      "title": "CeraVe 長效清爽保濕乳473ml 88ml 長效潤澤修護霜340ml 超級修復 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqHFQo-nelDFY6Yzn9m1GnxypDy2_7cZ0ZXw&s",
+      "image": "https://down-tw.img.susercontent.com/file/tw-11134207-820l6-msasl056rrwl64",
+      "source": "蝦皮購物"
+    },
+    {
+      "url": "https://www.clickoncare.com/zh-hant/products/cerave-moisturising-lotion-for-dry-skin-473ml",
+      "title": "CeraVe 乾性肌膚保濕乳液，473毫升– ClickOnCare",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYBsA-daIBuo7PCEShB50p5c37SlpWLzb57Q&s",
+      "image": "https://www.clickoncare.com/cdn/shop/files/1_3f5ba376-bd79-42d4-8f80-88c442abacd0.jpg?v=1714234348&width=1000",
+      "source": "ClickOnCare"
+    },
+    {
+      "url": "https://us.oliveyoung.com/products/UA20543854",
+      "title": "CeraVe Moisturizing Cream 12 oz.(340g) | OLIVE YOUNG US",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiVo-UY7s9dkCQhNJIeNnHVGaleZYgN5UiAA&s",
+      "image": "https://use-image.oliveyoung.com/images/prd/3606000537729/thumbnail/742a3881-23a3-43d9-b863-760bf9cccb6e.png?RS=1000X1000&AR=0&QT=85&SF=webp",
+      "source": "olive young"
+    },
+    {
+      "url": "https://mall.iopenmall.tw/016586/index.php?action=product_detail&prod_no=P1658602728627",
+      "title": "『現貨代購』   Cerave 適樂膚長效清爽保濕乳473ml 台灣公司貨",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfEc1qAoXxoGU2ft886Kk-WQylmroc6AClkQ&s",
+      "image": "https://mall.iopenmall.tw/website/uploads_product/website_16586/P1658602728627_1_117636002.jpeg?hash=69455",
+      "source": "iOPEN Mall"
+    },
+    {
+      "url": "https://www.watsons.com.hk/zh-cn/cerave-长效保湿修复乳-473ml-185-周年增量装/p/BP_824908",
+      "title": "CERAVE 长效保湿修复乳473ML (185 周年增量装) | 面部护理|香港 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSI4Bf4m7PoN38ZytZ6BYdkVwWQUams3fWYLA&s",
+      "image": "https://medias.watsons.com.hk/publishing/WTCHK-824908-front-zoom.jpg?version=1784089926",
+      "source": "屈臣氏"
+    },
+    {
+      "url": "https://www.facebook.com/CeraVeHK/posts/唔通又-before-after-咩-轉個角度打下燈開足美顏磨皮個個都做到戲劇化嘅-before-after-啦健康嘅肌膚唔係靠影相p圖而係日積月累養出嚟嘅真實/1709592954509371/",
+      "title": "😎唔通又Before & After 咩💕】 ✨📷轉個角度、打下燈、開足美顏 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkT3Fdvaj1b96qQCNLXJKQXqDwovG4G23gxg&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1709583524510314",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://guangtao.taobao.com/product-5199d9a6ab6e7ee938c8f2917805fb76550a7ec9f1a088be531918aa88701fa0.html",
+      "title": "CeraVe保湿乳液-CeraVe保湿乳液促销价格、CeraVe保湿乳液品牌- 淘宝",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYdyIMHVnN-CSuBD1V1ba86imfzfcauSsvuw&s",
+      "image": "https://g-search3.alicdn.com/img/bao/uploaded/i4/i1/59092042/O1CN01nwLI6IcbYVC1chua_!!59092042.jpg",
+      "source": "淘宝逛一逛"
+    },
+    {
+      "url": "https://gmonline.twglobalmall.com/product/2EC0120310001139",
+      "title": "CeraVe 適樂膚】長效清爽保濕乳236ml*2+水楊酸煥膚淨嫩潔膚露 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzEuc49FUXyj2PeQV-nmA54VcBtR3r0mBO9Q&s",
+      "image": "https://dwfavn5d0m4r1.cloudfront.net/App_Images/750/ChannelProduct/2026/0417/m_39fdcba1-92db-461f-b9d0-a59cf3b42840.jpg.webp",
+      "source": "Global Mall 環球Online - 環球購物中心"
+    },
+    {
+      "url": "https://www.bestofferhk.com/products/cerave-daily-moist-lotion-236ml",
+      "title": "CeraVe - 長效保濕修復乳236ml",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvKnk8G5h5zkBf9RflFV9TXqkLpEQHOHpc-g&s",
+      "image": "https://img.shoplineapp.com/media/image_clips/65a65ea78ee9cf0014715851/original.jpg?1705402023",
+      "source": "www.bestofferhk.com"
+    },
+    {
+      "url": "https://www.mashup.com.tw/052328888tcl/?page=product_shop3&p_id=127613",
+      "title": "戴昌隆皮膚科診所-CeraVe適樂膚長效清爽保濕乳液",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFflzyt5graL71elSykdMuUFfXAaRchgC4bw&s",
+      "image": "https://b.ecimg.tw/items/DDCN01A9009Q49P/i010001_1550814137.jpg",
+      "source": "Mashup"
+    },
+    {
+      "url": "https://www.watsons.com.hk/zh-cn/cerave-长效保湿修复乳-236ml/p/BP_244339",
+      "title": "CERAVE 长效保湿修复乳236ml | 身体护理|香港屈臣氏",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRIr68R8Z-N08pjZtjVhv4zUVdULpu0BkY8Q&s",
+      "image": "https://medias.watsons.com.hk/publishing/WTCHK-244339-side-zoom.jpg?version=1709740208",
+      "source": "屈臣氏"
+    },
+    {
+      "url": "https://www.bgdrug.com.tw/products/07352611",
+      "title": "CeraVe 適樂膚長效潤澤修護霜177ml 新高橋健康線上購BRIDGE DRUG",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4Z7j5zAlUqHXLGc_vz1_UUe_Ko6Wr4img9w&s",
+      "image": "https://cdn-general.cybassets.com/s/files/32364/ckeditor/pictures/content_9c5942c4-a97c-4240-97f2-ae903eab6bb6.jpg",
+      "source": "新高橋藥局"
+    },
+    {
+      "url": "https://www.walgreens.com/store/c/cerave-oil-control-moisturizing-gel-cream,-face-moisturizer-for-oily-skin-fragrance-free/ID=300449180-product",
+      "title": "CeraVe Oil Control Moisturizing Gel-Cream Unscented | Walgreens",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9EsrEgvhSU91hX36ahs6TyAkzN1Sa4jFSjA&s",
+      "image": "https://pics.walgreens.com/prodimg/670956/5_900.jpg",
+      "source": "Walgreens"
+    },
+    {
+      "url": "https://www.accw365.com/index/details/index/id/52345/sid/93872",
+      "title": "澳图云仓-CeraVe适乐肤神经酰胺屏障修护润肤乳清爽质地473ml 蓝色",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmbGPP3OC2QaV4xluRes91Ztop8NfkcWcmeg&s",
+      "image": "http://ximg.kjg168.com/Public/uploads/Img/20231113/6551b35bead3b_800.jpg",
+      "source": "澳图云仓"
+    },
+    {
+      "url": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=p0614183746750",
+      "title": "CeraVe適樂膚長效清爽保濕乳88ml (清爽保濕) | 化妝水| Yahoo ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCvF6Msbat_GDbQWxSp6U3r2drnZsQxa906w&s",
+      "image": "https://img.yec.tw/cl/api/res/1.2/wDKqkvVQkvCsrOg9tBOd4g--/YXBwaWQ9eXR3bWFsbDtoPTYwMDtxPTEwMDt3PTYwMA--/https://img.yec.tw/fy/b1c1/item/p0614183746750-item-bbd3xf4x0800x0800-m.jpg",
+      "source": "Yahoo購物中心"
+    },
+    {
+      "url": "https://www.cerave.hk/our-products/moisturisers/daily-moisturizing-lotion",
+      "title": "CeraVe長效保濕修復乳",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRF8DZgnNVn3m1QeqfM_beb8zJFXhTVkpm65Q&s",
+      "image": "https://www.cerave.hk/-/media/Project/Loreal/BrandSites/CeraVe/Master/CeraveAPAC/Hong-Kong/Shared/packshots/moisturising-lotion-16oz-new.png?h=559&la=zh-HK&w=447&hash=ADE013D47271AC2D497423527CECF25386A42136",
+      "source": "CeraVe.hk"
+    },
+    {
+      "url": "https://www.shoprite.com/product/cerave-oil-control-moisturizing-gelcream-3-fl-oz-id-03606000626577",
+      "title": "CeraVe Oil Control Moisturizing Gel-Cream, 3 fl oz - ShopRite",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAsMDqHhuMrKxK2wEh3nD2WjQho1iwFbFdEw&s",
+      "image": "https://storage.googleapis.com/images-prs-prd-c7e7986.prs.prd.v8.commerce.mi9cloud.com/product-images/zoom/03606000626577_66",
+      "source": "ShopRite"
+    },
+    {
+      "url": "https://www.samsclub.com/ip/cerave-am-pm-facial-moisturizing-lotion-multipack-3-oz-2-pk/17003718299",
+      "title": "CeraVe AM/PM Facial Moisturizing Lotion Multipack, 3 oz., 2 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9w6KTc50U-K1Az_DKvr9uaNLeHHxsTnCNbw&s",
+      "image": "https://i5.samsclubimages.com/asr/fcc204f6-650f-4dcc-b26c-ccbb19230872.bf61290a6e40dd6ba96d95786ba3473c.jpeg",
+      "source": "Sam's Club"
+    },
+    {
+      "url": "https://wiki.smzdm.com/p/384jo14/",
+      "title": "CeraVe 适乐肤护肤套装(神经酰胺屏障修护润肤乳236ml+烟酰胺修护 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZFscMHGbyteU3xnipBLhMZ4Skq9gbpTLDRw&s",
+      "image": "https://y.zdmimg.com/202304/19/643f8107dab631231.png_a640.jpg",
+      "source": "百科- 什么值得买"
+    },
+    {
+      "url": "https://www.cvs.com/shop/cerave-oil-control-moisturizing-gel-cream-3-oz-prodid-557677",
+      "title": "CeraVe Oil Control Moisturizing Gel-Cream, 3 OZ - CVS Pharmacy",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaQfI_PguT1F5v3LH7SGstMLrjZr2xa0hwaw&s",
+      "image": "https://www.cvs.com/bizcontent/merchandising/productimages/high_res/360600062657_4.jpg?im=Resize=(300,300),aspect=ignore",
+      "source": "CVS"
+    },
+    {
+      "url": "https://www.sweetcare.com/us/cerave-moisturizing-lotion-face-body-dry-skin-p-007778ve?st=01",
+      "title": "Moisturizing Lotion for Face and Body - CeraVe | Buy at ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqlzLsf2KA6ep_RK2nE4jNTkW8wTH_Xlz1_w&s",
+      "image": "https://static.sweetcare.com/img/prd/488/v-638750553004454576/cerave-007778ve_05.webp",
+      "source": "SweetCare"
+    },
+    {
+      "url": "https://dealderma.com/products/cerave-moisturizing-cream-for-dry-to-very-dry-skin-50ml-formulated-with-3-essential-ceramides-and-hyaluronic-acid-non-comedogenic-moisturizer-for-face-and-body",
+      "title": "CeraVe Moisturizing Cream For Dry To Very Dry Skin, 50 ml ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRx1S4UyBTzzQqeHfhcu1gleYOtvfYKLDyt3g&s",
+      "image": "http://dealderma.com/cdn/shop/files/1_8b524407-ed54-4ef1-97c0-93ff572b06f7.jpg?v=1748869453",
+      "source": "Dealderma"
+    },
+    {
+      "url": "https://www.amazon.com/CeraVe-Facial-Moisturizing-Lotion-Lightweight/dp/B00365DABC",
+      "title": "Amazon.com: CeraVe PM Daily Facial Moisturizer, Skin Care ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXCL3sw4bqbmcxstfCGCyElQxK2qPJmHW_FA&s",
+      "image": "https://m.media-amazon.com/images/I/81IjAW4F1YL._AC_UF350,350_QL80_.jpg",
+      "source": "Amazon.com"
+    },
+    {
+      "url": "https://www.brookshires.com/product/cerave-daily-moisturizing-lotion-12-fluid-ounce-id-03606000537743",
+      "title": "Cerave Daily Moisturizing Lotion - 12 Fluid Ounce - Brookshire's",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKnF709TVelTNU0Z7Fn865_VayMgx8_goTnA&s",
+      "image": "https://images.cdn.retail.brookshires.com/zoom/03606000537743_C1C1.jpeg",
+      "source": "Brookshire's"
+    },
+    {
+      "url": "https://exclusivebeautyclub.com/products/cerave-moisturizing-cream-for-dry-skin",
+      "title": "CeraVe Moisturizing Cream for Dry Skin | Hydrating Face ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIWQhS6aQcvzwUvI-WyzzRu8sX3lh7CJbByg&s",
+      "image": "https://exclusivebeautyclub.com/cdn/shop/products/cerave-moisturizing-cream-for-dry-skin-cerave-16-oz-pump-shop-at-exclusive-beauty-club-766707_medium.jpg?v=1749762876",
+      "source": "Exclusive Beauty Club"
+    },
+    {
+      "url": "https://shopee.tw/CeraVe適樂膚-長效清爽保濕乳236ml-473ml-1000ml-i.11432272.6256000461",
+      "title": "CeraVe適樂膚-長效清爽保濕乳236ml/473ml/1000ml | 蝦皮購物",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFWDCmKKh1kTdypXPpRlZqUgEI2d6FuVj7Vw&s",
+      "image": "https://down-tw.img.susercontent.com/file/9e43c591ef8fa0c3e491feacafffd536",
+      "source": "蝦皮購物"
+    },
+    {
+      "url": "https://www.instagram.com/p/DfEvjr7jHON/",
+      "title": "換季乾癢/粗糙/暗沉/泛紅又來鬧？ 許光漢首選CeraVe適樂膚最強 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfYT_ro1Sqd1i6BA5LaU0g-o6GuBUN23Xcig&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=4018545858811040794",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=MN0VVnQ_9YU",
+      "title": "適樂膚CeraVe 長效身體保濕系列- 120 小時極效保濕，速退粗糙 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvaWON1ja7pX_u1RigrZ-hS07-mJRmv2HNhw&s",
+      "image": "https://i.ytimg.com/vi/MN0VVnQ_9YU/mqdefault.jpg",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://thisisbeauty.us/ru/products/cerave-oil-control-face-gel-cream-3-fl-oz",
+      "title": "CeraVe Oil Control Face Gel Cream 3 fl oz",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_Lsv1YhEX81_EGZ21Efada2d7gPRaaXzFhA&s",
+      "image": "http://thisisbeauty.us/cdn/shop/files/GUEST_f8560d0a-48ed-459c-920b-3d019bc42772.jpg?v=1761854780",
+      "source": "This is Beauty US"
+    },
+    {
+      "url": "https://www.facebook.com/ceravetaiwan/photos/1228590339063252/",
+      "title": "🎉 適樂膚醫美科研霸主🎉 美國No.1... - CeraVe 適樂膚Taiwan",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaYDrSCXUAxHRM5qbR9HiIYQUeA2yEnJYILQ&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1228590339063252",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://www.theplace.shop/p/100065331S_S_3337875597395",
+      "title": "CeraVe 適樂膚長效保濕修復乳473ml｜一研日韓百貨",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT80lQ2qJ4v0FnaXTbfantfMQ314LKBybZxww&s",
+      "image": "https://cdn-images.theplace.shop/ThePlace/HKTV-merchant-management-system/uploadProductImage/b609/453c/3ac2/QdwAUcamlD20260217124641_600_600.jpg",
+      "source": "ThePlace"
+    },
+    {
+      "url": "https://www.walmart.com/ip/CeraVe-PM-Niacinamide-Hyaluronic-Acid-Facial-Moisturizer-for-All-Skin-Types-3-fl-oz/184657985",
+      "title": "CeraVe, Night Moisturizer, 3 oz, Fragrance-Free, Sensitive ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFPrpAdbolPREQ5MiHlZPbXTdcv_3ZibSR6Q&s",
+      "image": "https://i5.walmartimages.com/asr/6c01d380-9ce6-4794-8d5c-2c4ef7d6f24e.a6dfe95fc269fc49748e8db25d16436d.jpeg?odnHeight=768&odnWidth=768&odnBg=FFFFFF",
+      "source": "Walmart"
+    },
+    {
+      "url": "https://beaut.taobao.com/topic/shentiru_56/53582b6d1d19ebb1376c7be8c28e3984.html",
+      "title": "全家都能用的润肤好物，CERAVE神酰C乳让我家每天都像在SPA_身体 ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4n2atIhHUhfnLlRKsFPhHAo8jp00zHoeUvw&s",
+      "image": "https://img.alicdn.com/imgextra/i1/2452946080/O1CN01HAjeZV1umh8e8AZxx_!!2452946080.png",
+      "source": "美妆"
+    },
+    {
+      "url": "https://cosmetis.com/en/cerave-moisturizing-lotion-refill-473ml",
+      "title": "Cerave Moisturising Lotion Loção Hidratante Recarga 473ml",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAzDandu25gWOeerOb06-ChnK0XyknHITEKw&s",
+      "image": "https://cosmetis.com/media/catalog/product/cache/8357f3cfca25f65dc286e017d4e3bdcd/c/e/cerave_lo_ohidratanterecarga.jpg",
+      "source": "Cosmetis"
+    },
+    {
+      "url": "https://www.watsons.com.hk/zh-cn/cerave-长效保湿修复乳-473ml/p/BP_244338",
+      "title": "CERAVE 长效保湿修复乳473ml | 身体护理|香港屈臣氏",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQC0pig3Toz87J1OLowQe-nGE6Q4X4ha-U52A&s",
+      "image": "https://medias.watsons.com.hk/publishing/WTCHK-807353-front-prodcat.jpg?version=1761666630",
+      "source": "屈臣氏"
+    },
+    {
+      "url": "https://us.oliveyoung.com/products/UA10445966",
+      "title": "CeraVe Intensive Moisturizing Lotion 8 fl. oz.(237ml ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREygyiFB4hlCvgqVkHQejsq5W7uAQ39L5HPQ&s",
+      "image": "https://use-image.oliveyoung.com/images/prd/temp-65cfe597-bf5b-424e-a13e-a0eaa67cf010/detail/68b7f2cc-e80c-45c9-bbf2-7c1f3a4cafd4.jpg?AR=0&QT=85&SF=webp",
+      "source": "olive young"
+    },
+    {
+      "url": "https://www.pharmamarket.eu/en/cerave-moisturising-lotion-refill-473-ml.html",
+      "title": "CeraVe Moisturising Lotion Refill | 473 ml | PharmaMarket",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfEcm1tHW2V1HbEcUTnS-Qdf90rt8XLS97Lg&s",
+      "image": "https://www.pharmamarket.eu/media/catalog/product/cache/3fba745dcec88e97bfe808bedc471260/3/9/3978dd9cf9f7f40099be474df25a7b67c6dd576a_en_US.jpg",
+      "source": "PharmaMarket"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "search_type": "all",
+    "recorded_at": "2026-12-01T22:04:31",
+    "query_sha256": "f0c204f0051329be0f6fb457e77f409dc24094da7e3a3834b50e7f2dcfea3261",
+    "source_path": "D:/ai game creat/ad-sentry/data/rehearsal_data/elements/214a5369b03a9a54376a5a9dbd142282ca347d0afe7d356a950e47a2ada97077/f00_product_01_0ce555.png",
+    "exact_matches": 0,
+    "visual_matches": 60,
+    "latency_s": 9.523
+  }
+}

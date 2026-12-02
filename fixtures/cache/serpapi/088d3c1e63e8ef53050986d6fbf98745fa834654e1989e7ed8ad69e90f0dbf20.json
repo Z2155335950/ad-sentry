@@ -1,0 +1,519 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://us.trip.com/moments/detail/paris-308-143053941/",
+      "title": "Strike a Pose: Iconic Eiffel Tower Moments in Paris! \\|Trip.com ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTE-EC-8ueoDON8xhM6n94fbGJcYsrwZGTOCw&s",
+      "image": "https://ak-d.tripcdn.com/images/1mi0f224x98mcnm7s7315_Q90.jpg?proc=source/trip",
+      "source": "Trip.com"
+    },
+    {
+      "url": "https://www.facebook.com/ShaneFilanNewsSkyNewsClaire/posts/sorry-eiffel-tower-theres-a-new-attraction-in-town-️-shane-filan/1734095794943203/",
+      "title": "Sorry Eiffel Tower, there's a new attraction in town ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvEWO1ikj50O_H0IiaGbeP2lQuISs7ftdtkA&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=560352338818815",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Eiffel_tower_paris_france.jpg",
+      "title": "File:Eiffel tower paris france.jpg - Wikimedia Commons",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4-Zb1zqpogDWB0IT6UypH6qh7bX0RkAkQBg&s",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/be/Eiffel_tower_paris_france.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "source": "Wikimedia Commons - Wikimedia.org"
+    },
+    {
+      "url": "https://uk.trip.com/things-to-do/detail/108996086/",
+      "title": "Eiffel Tower second floor + elevator to the top walking tour ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlngYU-w7giv4tMIZs-x7gTsZeZjXiR089Yw&s",
+      "image": "https://ak-d.tripcdn.com/images/0354v12000tnq2mpw5BCE_Z_1000_0.jpg?proc=resize/m_z,w_1000;crop/m_c,w_1000,h_1000,x_0,y_0,DD72",
+      "source": "Trip.com"
+    },
+    {
+      "url": "https://www.dealmoon.com/post/3243468",
+      "title": "🇫🇷和埃菲尔铁塔合照📸（附不费脚机位） | 社区旅行精选",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbai0eJAfaXhOL4AgS57Wzyyif7WAhwVQQBw&s",
+      "image": "https://imgcache.dealmoon.com/fsvrugccache.dealmoon.com/us2607/ugc/3e6/f77/707/6f02f8304d0181610ecaa75x1080x1620x306.jpeg_1280_1280_3_12a8.jpeg",
+      "source": "Dealmoon"
+    },
+    {
+      "url": "https://www.instagram.com/p/DS2nK1iEViY/",
+      "title": "In S05E06, a L'Oréal Paris commercial is filmed on the Pont ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReM1FAaUnX9Svg_HQH1Jrz6LBHarn2vjPZ8w&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3798395528917653013",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Heart_of_paris.jpg",
+      "title": "File:Heart of paris.jpg - Wikimedia Commons",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlFvxL5WudAESXWn-cGY2X4tBpym-yTLOy6A&s",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Heart_of_paris.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "source": "Wikimedia Commons - Wikimedia.org"
+    },
+    {
+      "url": "https://pontianakpost.jawapos.com/ragam/2606180017/museum-louvre-paris-saksi-bisu-ribuan-tahun-sejarah-yang-masih-memikat-dunia",
+      "title": "Museum Louvre Paris, Saksi Bisu Ribuan Tahun Sejarah yang ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJY_ACMii7McxYahXTMmCXJ5bKEIBQn5O4rg&s",
+      "image": "https://cdn-jjmn.jawapos.com/images/4/2026/06/18/syafaruddin-daeng-usman-dan-istri-dengan-latar-menara-eiffel-di-paris-PtIkj.webp",
+      "source": "Pontianak Post - Jawa Pos"
+    },
+    {
+      "url": "https://www.dreamstime.com/view-eiffel-tower-paris-france-august-pont-d-iena-jena-bridge-popular-tourist-point-to-create-selfie-against-image282963252",
+      "title": "The View of the Eiffel Tower, Paris, France Editorial ...",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4gafrPeEzrdxa6GuEV7DAQdyvPawx1FdNZQ&s",
+      "image": "https://thumbs.dreamstime.com/z/view-eiffel-tower-paris-france-august-pont-d-iena-jena-bridge-popular-tourist-point-to-create-selfie-against-282963252.jpg",
+      "source": "Dreamstime"
+    },
+    {
+      "url": "https://www.cntraveler.com/story/skateboarding-in-paris-france",
+      "title": "In the Streets of Paris, Skateboarding Is Catching Big Air ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1tw_VCfGC3gZnDH5WvtkBrNHo7I1Im-WWkw&s",
+      "image": "https://media.cntraveler.com/photos/669577fc9396721a1c9ba3a8/master/w_1600,c_limit/PARIS%20-%20Olympics%20%C2%A9%20Joann%20Pai_Paris%20Walk-05170.jpg",
+      "source": "Condé Nast Traveler"
+    },
+    {
+      "url": "https://www.facebook.com/kathryn.b.fitzgerald/",
+      "title": "Kathryn Brinkley Cowen (@kathryn.b.fitzgerald) • Facebook ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrGdVG1uLYLIvwnJBpJ_jvWrYis0LP4v6QOw&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=617143666",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://www.instagram.com/p/DaaLZu5gLos/",
+      "title": "The Eiffel Tower beautifully photographed by @patrickcolpron ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjztrElctYZKdgKAOov2N0t-Zw2KVsKU9VTw&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3996918358836926187",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.eurostar.com/us-en/train/brussels-to-paris",
+      "title": "Brussels to Paris direct train | Eurostar tickets (Thalys)",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSjyvDrx9Rt1h2b5P24bW9N9TM8e4zozkFwQ&s",
+      "image": "https://cdn.sanity.io/images/1wyn2xo2/cms-production/ffa5c1eac62729439af1304ed93847ea56c50e5e-2272x1128.jpg?fp-x=0.5&fp-y=0.690714908456844&w=800&h=640&q=100&fit=crop&crop=focalpoint&auto=format",
+      "source": "Eurostar"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:从战神广场看埃菲尔铁塔.jpg",
+      "title": "File:从战神广场看埃菲尔铁塔.jpg - Wikimedia Commons",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3IfJa4qOR2GAXkIt-ZBkk_Fho4PUXKQxsig&s",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c2/从战神广场看埃菲尔铁塔.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "source": "Wikimedia Commons - Wikimedia.org"
+    },
+    {
+      "url": "https://www.tripadvisor.com/Attraction_Review-g187147-d33318282-Reviews-JBD_Paris_tour-Paris_Ile_de_France.html",
+      "title": "JBD Paris tour (France): Address, Phone Number - Tripadvisor",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPQABocaEx7BLo0cjLV20mqO-sUvyAPBFcTw&s",
+      "image": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/15/d8/66/e5.jpg",
+      "source": "Tripadvisor"
+    },
+    {
+      "url": "https://www.instagram.com/p/DYHkx6oFAY9/",
+      "title": "Not gonna lie…Paris was pure magic 🇫🇷✨ Midnight sparkles ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKUpxwf9E9cRU7XIurB8rBJjGMRGVgRZOZoQ&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3893241860957596655",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.linkedin.com/posts/annette-young-050b55174_olympic-paris-parisolympics-activity-7206729535982108672-S7dU",
+      "title": "olympic #paris #parisolympics #parity #equalityinsport ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuK26Q02sGjFBuURTp0TnRV1IMBey6u_LcGA&s",
+      "image": "https://media.licdn.com/dms/image/v2/D4E05AQFVBITfvaJnPQ/videocover-low/videocover-low/0/1718218214962?e=2147483647&v=beta&t=lqlRJVeEFJgvD6R1jBoRftcuwcOqRxI5PLGMYA-QNN0",
+      "source": "LinkedIn"
+    },
+    {
+      "url": "https://unsplash.com/photos/the-eiffel-tower-towers-over-a-crowded-park-d9j63P-HDqE",
+      "title": "The eiffel tower towers over a crowded park - Free Photo on ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZhbO0AdKfTs4qDiqNrMKhntfKRveWAt6-Ww&s",
+      "image": "https://images.unsplash.com/photo-1660132756483-f1c10ecb2c86?ixlib=rb-4.1.0",
+      "source": "Unsplash"
+    },
+    {
+      "url": "https://www.facebook.com/chefbobbyrobby/posts/paris-photo-dump-part-uno-1-paris-france-eiffel-summerineurope-nickyyjamm-lourde/122244244544199283/",
+      "title": "Paris photo dump part uno 1️⃣ 🇫🇷🥐 #paris #france ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzyqzKPIKO-f5vJTkLmy_lY0V-bJ_ne3XDsw&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=122244244532199283",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://www.threads.com/@bai.jiang__/post/DPPoG93CFRJ/一年一度的粉色巴黎鐵塔",
+      "title": "一年一度的粉色巴黎鐵塔💗",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzdUNwPwvVRhMmMcf_bHX5IPSjS0vOxRVM-w&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/threads/DPPoG93CFRJ/0/image.jpg",
+      "source": "Threads"
+    },
+    {
+      "url": "https://www.tiktok.com/@faizantahir349/video/7694933328528428340",
+      "title": "Paris Eiffel Tower Tour | TikTok",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzqp_D8RwS7fQxmwyklrhYh5PJAcTWnOv4LQ&s",
+      "image": "https://www.tiktok.com/api/img/?itemId=7694933328528428340&location=0&aid=1988",
+      "source": "TikTok"
+    },
+    {
+      "url": "https://unsplash.com/photos/people-standing-near-eiffel-tower-during-daytime-8Du4GS1nn7c",
+      "title": "People standing near eiffel tower during daytime - Free ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfRo-SF1grPN1s8pxlacd4tWJASbhcOvWccw&s",
+      "image": "https://images.unsplash.com/photo-1593176507419-1cb51a633c36?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA=",
+      "source": "Unsplash"
+    },
+    {
+      "url": "https://www.tiktok.com/@dangleberrries/video/7298727335673597202",
+      "title": "Paris Through My Eyes Cinematic Experience | TikTok",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfu88ohaTqV5guazJN8Mt5bsgQZW90jE9laA&s",
+      "image": "https://www.tiktok.com/api/img/?itemId=7298727335673597202&location=0&aid=1988",
+      "source": "TikTok"
+    },
+    {
+      "url": "https://english.news.cn/europe/20260815/73eb4ddb3f064248bf4e6a353351d96b/c.html",
+      "title": "Heatwave hits Paris-Xinhua",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwpXB2KLeN-oIJq__padkMKYniTRpYjn7leA&s",
+      "image": "https://english.news.cn/europe/20260815/73eb4ddb3f064248bf4e6a353351d96b/2026081573eb4ddb3f064248bf4e6a353351d96b_20260815edf139453da74d6492f617a58574d95a.jpg",
+      "source": "Xinhua"
+    },
+    {
+      "url": "https://www.instagram.com/p/DeUnaF4Af9x/",
+      "title": "On our Europe trip….we decided we were just so close, we ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsnxF17jeII6s2k9rKhxxBsLfirRILFrKkYA&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=4004999256460095131",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://unsplash.com/photos/the-eiffel-tower-towering-over-the-city-of-paris-bQFZkBLJDHI",
+      "title": "The eiffel tower towering over the city of paris - Free ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTa9UAvCcXx4lTMUcyI9qoE2L2F_epU6Vs1Mw&s",
+      "image": "https://images.unsplash.com/photo-1686317517473-b749cb5d89ed?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA=",
+      "source": "Unsplash"
+    },
+    {
+      "url": "https://www.tripadvisor.com/Attraction_Review-g187147-d1991147-Reviews-Pont_d_Iena-Paris_Ile_de_France.html",
+      "title": "Pont d'Iena - All You SHOULD Know Before Going (2026 Reviews)",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxebHc6aLnIKjuVHURhavadTN_ZigKlKv_DQ&s",
+      "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/32/78/0c/ef/caption.jpg?w=1100&h=1100&s=1",
+      "source": "Tripadvisor"
+    },
+    {
+      "url": "https://www.klook.com/zh-CN/activity/107558-join-seine-river-cruise-lunch-dinner-paris/",
+      "title": "塞纳河游船与巴黎午餐或晚餐- Klook",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXjAtMXxTdUJRlovlI8-Qcv-Ahj0kBRVD7eg&s",
+      "image": "https://res.klook.com/images/fl_lossy.progressive,q_65/c_fill,w_1295,h_728/w_80,x_15,y_15,g_south_west,l_Klook_water_br_trans_yhcmh3/activities/ouecewc6f4veg9fr6ylq/塞纳河游船与巴黎午餐或晚餐.jpg",
+      "source": "Klook"
+    },
+    {
+      "url": "https://www.instagram.com/p/DbOTI7pEX70/",
+      "title": "Why would anyone want a d*ck as big as the Eiffel Tower?",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvJZWQpgODiV-G1lP1F5ax7LmDYs5Ja0UJbg&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3949176565354794921",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://sergeramelliphotos.com/paris/photo/706156/19884066/eiffel-tower-sparkling-at-dusk-with-bridge-view",
+      "title": "Eiffel Tower Sparkling at Dusk with Bridge View - Paris ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOIRHyuhfOOGA7LQgPNsOVv2Q_v2_fI_Spsg&s",
+      "image": "https://stored-cf-wm.slickpic.com/hr/MjQ4NDkxYzVkNTRiZjk,/20230405/MTk4ODQwNjY1NWNj/pn/1600/eiffel-tower-sparkling-dusk-bridge.webp",
+      "source": "Serge Ramelli Photography"
+    },
+    {
+      "url": "https://www.kkday.com/en-sg/product/612832",
+      "title": "Sightseeing Cruise with Champagne from Notre-Dame de Paris ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-1gi2FH53z2hs2_EpJArO4gn_AleUeZf_lw&s",
+      "image": "https://image.kkday.com/v2/image/get/h_650,c_fit/s1.kkday.com/product_612832/20260906182308_2WdKH/jpg",
+      "source": "KKday"
+    },
+    {
+      "url": "https://www.asiae.co.kr/cn/article/2026102519005684021",
+      "title": "欧洲夏令时结束……法国、德国与韩国时差为8小时- 阿视亚经济",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsEhkM2yd9cNrS1lumbZK8ofZ2uu1adTXFig&s",
+      "image": "https://cphoto.asiae.co.kr/listimglink/1/2024060112184892409_1717211928.jpg",
+      "source": "www.asiae.co.kr"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Eifelturm_Paris.jpg",
+      "title": "File:Eifelturm Paris.jpg - Wikimedia Commons",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7Zr04adXfqr830I8s6dtQlbRceyTcoznuUg&s",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Eifelturm_Paris.jpg/500px-Eifelturm_Paris.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20251116150041",
+      "source": "Wikimedia Commons - Wikimedia.org"
+    },
+    {
+      "url": "https://stlouispatina.com/the-eiffel-tower-a-critical-moment-in-architectural-history/",
+      "title": "The Eiffel Tower: A Critical Moment in Architectural History ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZV0vPYWjz8-_WY9Pk2QAy9m_VvKAQeHBzqA&s",
+      "image": "https://i0.wp.com/stlouispatina.com/wp-content/uploads/2022/10/Copyright-St.-Louis-Patina-2772.jpg?ssl=1",
+      "source": "St. Louis Patina"
+    },
+    {
+      "url": "https://unsplash.com/photos/eiffel-tower-with-bridge-and-river-on-a-sunny-day-lb8p-TePHzQ",
+      "title": "Eiffel tower with bridge and river on a sunny day - Free ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtBSNRclSzRnBcOIw_4mbhL1QNEvsTHME7yQ&s",
+      "image": "https://images.unsplash.com/photo-1756623586068-25f5e8fcfdfd?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA=",
+      "source": "Unsplash"
+    },
+    {
+      "url": "https://www.gettyimages.com/videos/what-country-is-the-eiffel-tower-in",
+      "title": "287 What Country Is The Eiffel Tower In Videos, Clips and ...",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVGCz4LA_7RppTpNli1Q3tkw2G9oabj5scyA&s",
+      "image": "https://media.gettyimages.com/id/2282963378/video/paris-france-the-eiffel-tower-one-of-the-most-iconic-landmarks-in-the-french-capital-closed.jpg?s=640x640&k=20&c=KtboPMbU5iy6stzHJ9nAyw2YfZGTL44tOcI0t-L3O24=",
+      "source": "Getty Images"
+    },
+    {
+      "url": "https://www.theguardian.com/world/2023/aug/15/two-us-tourists-found-sleeping-paris-eiffel-tower",
+      "title": "Two US tourists found sleeping in Eiffel Tower after hopping ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUzJMgf4NDs4jH9U7bvR840Ok050seRaD8jg&s",
+      "image": "https://i.guim.co.uk/img/media/0bd738b8e8f364bfdf6fa6ab8e2bb86cdf8d97e2/0_250_7029_4219/master/7029.jpg?width=1200&height=900&quality=85&auto=format&fit=crop&s=761e1668e728d90b24859f1fd75b48a7",
+      "source": "The Guardian"
+    },
+    {
+      "url": "https://www.facebook.com/61568200165478/posts/love-paris-france-️loveparisbeautifulday/122117779046606672/",
+      "title": "Love Paris France ❤️🗼 #loveparis #beautifulday",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0UsqP7YU9XIHmE90pSdJeVX_gny48fIoyEQ&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=122117779010606672",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://www.alamy.com/paris-september-20-tourists-walk-on-a-viewing-platform-in-front-of-the-eiffel-tower-on-september-20-2013-in-paris-the-eiffel-tower-is-one-of-the-image341723696.html",
+      "title": "PARIS - SEPTEMBER 20: Tourists walk on a viewing platform in ...",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbUB2ELlzE3SEQT9dbhRHAouaC6Z99AfWnkQ&s",
+      "image": "https://c8.alamy.com/comp/2ARXT1M/paris-september-20-tourists-walk-on-a-viewing-platform-in-front-of-the-eiffel-tower-on-september-20-2013-in-paris-the-eiffel-tower-is-one-of-the-2ARXT1M.jpg",
+      "source": "Alamy"
+    },
+    {
+      "url": "https://www.interpressnews.ge/en/article/115330-france-enlists-georgia-as-red-zone-country/",
+      "title": "France enlists Georgia as \"red zone\" country | News agency ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqMzLAAVDN862Im7m_ZEK1Y8Y_rWHL60n_dw&s",
+      "image": "https://cdn2.ipn.ge/media/__thumbs__/uploads/2021/07-17/safrangeti.webp",
+      "source": "www.interpressnews.ge"
+    },
+    {
+      "url": "https://www.paristickets.com/eiffel-tower/eiffel-tower-at-night/",
+      "title": "Eiffel Tower at Night | What to See & Do",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKd6aE9WzxIqDbYutqzd5l7bSFV06JHB2_Tw&s",
+      "image": "https://cdn-imgix.headout.com/media/images/f46bda790a5698a60b588d24038bc484-23604---Paris---Eiffel-Tower-Guided-Tour--Summit-or-Second-Floor---011.jpg",
+      "source": "Paris Tickets"
+    },
+    {
+      "url": "https://www.kkday.com/zh-tw/product/584207",
+      "title": "巴黎：艾菲爾鐵塔登頂門票及導覽｜法國- KKday",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1VY5pDeLhQGJZyO0M1MvnU7N6dHw4___SbA&s",
+      "image": "https://image.kkday.com/v2/image/get/c_fill,h_240,q_55,t_webp,w_393/s1.kkday.com/product_584207/20260515014105_Rao6F/jpg",
+      "source": "KKday"
+    },
+    {
+      "url": "https://www.instagram.com/p/C93gQbGP8-J/",
+      "title": "𝐃𝐈𝐃 𝐘𝐎𝐔 𝐊𝐍𝐎𝐖 ... That it was on the front patio of ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYJAVFo4mGjTogDAXTqFsnhD9k-YSjKme3vw&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3420344308107038601",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.chosun.com/english/sports-en/2026/08/07/VTMHHMYPPRANLDNZRVZKFENY6E/",
+      "title": "Diver's Eiffel Tower Routine at European Championships",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxkWu4HcpjxOaHiRxIBOitSXHAF2tbVtSQuA&s",
+      "image": "https://www.chosun.com/resizer/v2/X5C4NLP7DNASBM43GKTHO4MYCA.png?auth=3717e872af3f41a340ab489f402027e89966f66fa954bd091620fbf913717d31&width=1264&height=421&smart=true",
+      "source": "www.chosun.com"
+    },
+    {
+      "url": "https://www.gettyimages.com/detail/photo/looking-up-at-the-eiffel-tower-in-paris-france-royalty-free-image/2182258047?slot=14",
+      "title": "Looking Up At The Eiffel Tower In Paris France High-Res ...",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTG-M3yHSMJsjgQoLD3b9BqpkbgSYWWfy1dow&s",
+      "image": "https://media.gettyimages.com/id/2182258047/photo/looking-up-at-the-eiffel-tower-in-paris-france.jpg?s=612x612&w=gi&k=20&c=4W_mH46hXT7QpUV6WAcaJpFJ2YHOc-ZTfKKEHugxU2M=",
+      "source": "Getty Images"
+    },
+    {
+      "url": "https://www.dreamstime.com/editorial-photo-long-exposure-eiffel-tower-seine-river-dusk-paris-august-night-port-debilly-trocadero-august-paris-france-image41446071",
+      "title": "Long Exposure of Eiffel Tower and Seine River at Dusk ...",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSv2-_Oaj3k0pDKOXUAmNPPmRDozK-UAAvRfA&s",
+      "image": "https://thumbs.dreamstime.com/z/long-exposure-eiffel-tower-seine-river-dusk-paris-august-night-port-debilly-trocadero-august-paris-france-41446071.jpg",
+      "source": "Dreamstime"
+    },
+    {
+      "url": "https://www.ocregister.com/2024/07/19/can-paris-reboot-the-olympic-games/",
+      "title": "Can Paris reboot the Olympic Games? – Orange County Register",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThfTUleGGvJnahb0MuqsHFdzNLdrz1GMUnUw&s",
+      "image": "https://www.ocregister.com/wp-content/uploads/2024/07/LDN-L-OLY-OVERVIEW-0721-KB15.jpg",
+      "source": "Orange County Register"
+    },
+    {
+      "url": "https://www.snapchat.com/@syedalijee?locale=zh-Hans",
+      "title": "Ali Jee (@syedalijee) | Snapchat 故事、聚光灯和特效镜头",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5JJda6yT-Vco-6TTx7Z1xLdPIsWpdIw07TQ&s",
+      "image": "https://bolt-gcdn.sc-cdn.net/u/LFCFpcgbFfkQXXns1HwDQ.256.IRZXSOY?mo=GkYaCTIBdEgCUC5gAVCgAVoQRGZMYXJnZVRodW1ibmFpbKIBEAiAAiILEgAqB0lSWlhTT1miARAImgoiCxIAKgdJUlpYU09Z&uc=46",
+      "source": "Snapchat"
+    },
+    {
+      "url": "https://www.dispatch.com/story/lifestyle/travel/2018/08/02/eiffel-tower-closed-amid-strike/6514708007/",
+      "title": "Eiffel Tower closed amid strike by workers over tourists' long ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNeCOd-2ifkNARK-7Zy8Mn4avaYRK-ZK83UQ&s",
+      "image": "https://www.dispatch.com/gcdn/authoring/2018/08/02/NCOD/ghows-OH-a51b35ac-5fb7-4b8b-afeb-0b78a03510e5-b436187e.jpeg?crop=513,682,x255,y0",
+      "source": "The Columbus Dispatch"
+    },
+    {
+      "url": "https://www.istockphoto.com/photo/detail-of-eiffel-tower-north-west-side-with-its-engraved-names-seguin-lalande-tresca-gm1539346826-525644651",
+      "title": "Detail Of Eiffel Tower North West Side With Its Engraved ...",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOPbMk4OJGkybppkF5ww0_RfFw3pfKzHCsNA&s",
+      "image": "https://media.istockphoto.com/id/1539346826/photo/detail-of-eiffel-tower-north-west-side-with-its-engraved-names-seguin-lalande-tresca-poncelet.jpg?s=1024x1024&w=is&k=20&c=aRxZTsto1aA7BX2prfBU3H7P4d39VY0pqh_4yjRhoiA=",
+      "source": "iStock"
+    },
+    {
+      "url": "https://www.lego.com/en-us/product/eiffel-tower-10307",
+      "title": "Eiffel tower 10307 | LEGO® Icons | Buy online at the ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtOX1Q_lSjceKUiEWKDpqIZXsquVCXpmXKKQ&s",
+      "image": "https://www.lego.com/cdn/cs/set/assets/blt0e2b04c977a2dc2a/10307.png?fit=bounds&format=jpg&quality=80&width=1500&height=1500&dpr=1",
+      "source": "LEGO"
+    },
+    {
+      "url": "https://gocity.com/zh-hans/paris/things-to-do/complete-guide-to-using-go-city-paris-passes",
+      "title": "Go City 巴黎通票包含内容完整指南| Go City®",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_YZwbFM2a-6fL1wzN0X7ugsiqOXx4JsK4Cw&s",
+      "image": "https://res.cloudinary.com/dtljonz0f/image/upload/c_auto,ar_4:3,w_3840,g_auto/f_auto/q_auto/v1/View_of_eiffel_tower_ss_non-editorial_inivte?_a=BAVHyiGg0",
+      "source": "Go City"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Eiffel_Tower,_Paris_(France)_-_panoramio_(2).jpg",
+      "title": "File:Eiffel Tower, Paris (France) - panoramio (2).jpg ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRP2KyBLunK0nXb4bzfShn_BMh3MxV1q991-g&s",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Eiffel_Tower,_Paris_(France)_-_panoramio_(2).jpg/3840px-Eiffel_Tower,_Paris_(France)_-_panoramio_(2).jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+      "source": "Wikimedia Commons - Wikimedia.org"
+    },
+    {
+      "url": "https://www.tiktok.com/@craftedbyczy/video/7696640742818696454",
+      "title": "Awkward Eiffel Tower Trend Attempt as a Camera Shy Student ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQghCE5w0YqIAUESthZDLqUk_k-IfQ0vrPegg&s",
+      "image": "https://www.tiktok.com/api/img/?itemId=7696640742818696454&location=0&aid=1988",
+      "source": "TikTok"
+    },
+    {
+      "url": "https://www.instagram.com/p/DY4_QdUERy2/",
+      "title": "the Eiffel Tower in Paris is really giant in real life, I ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-RkeEUyIRU0FFhM1QIqPeGLeINpCiqwcI3g&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3907147937410853652",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.facebook.com/photo.php?fbid=122114886159518813&set=gm.1537983585060535&type=3",
+      "title": "Paris France 🇫🇷❤️🗼",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsSITcYMbGvz0-DojmYZsue6i9YLXiqyGeKw&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1226796045864316",
+      "source": "Facebook"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "search_type": "all",
+    "recorded_at": "2026-12-01T22:04:58",
+    "query_sha256": "088d3c1e63e8ef53050986d6fbf98745fa834654e1989e7ed8ad69e90f0dbf20",
+    "source_path": "D:/ai game creat/ad-sentry/data/rehearsal_data/elements/49c5b2b74ba27c75bb8b07a63b4a46a32dee902b55a88499acb0e91b18b6f351/f00_product_00_9160ba.png",
+    "exact_matches": 0,
+    "visual_matches": 60,
+    "latency_s": 6.713
+  }
+}

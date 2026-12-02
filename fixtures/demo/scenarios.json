@@ -7,7 +7,7 @@
       "summary": "图库照片 + 合成人像 + 背景音乐，一张卡片三条信号",
       "media": "fixtures/media/risk_ad_10s.mp4",
       "media_type": "video",
-      "expected": "P0 版权图像；P2 人脸提示；P2 BGM",
+      "expected": "高风险版权图像；中风险人脸提示；中风险 BGM",
       "campaign": {
         "platform": "tiktok",
         "market": "SEA",
@@ -97,7 +97,7 @@
       "summary": "BGM 识别命中，但挂接的授权已过期，信号抬升到 P1",
       "media": "fixtures/media/sample_15s.mp4",
       "media_type": "video",
-      "expected": "logo P0；BGM 授权已过期 → P1（附 license 证据）",
+      "expected": "logo 高风险；BGM 授权已过期 → 高风险（附 license 证据）",
       "campaign": {
         "platform": "tiktok",
         "market": "SEA",
@@ -199,7 +199,7 @@
       "summary": "用户提供的 AI 球鞋图：单路 logo 命中 P2 + 水印触发 P3",
       "media": "fixtures/library/images/干扰1.png",
       "media_type": "image",
-      "expected": "P2 疑似 Nike 标识（单路 mock）；P3 AI 标注义务",
+      "expected": "中风险疑似 Nike 标识（单路 mock）；待确认 AI 标注义务",
       "campaign": {
         "platform": "tiktok",
         "market": "SEA",
@@ -256,7 +256,7 @@
       "kind": "batch",
       "title": "历史素材批量巡检",
       "summary": "汇总四条演示素材的风险分布，生成待处理清单",
-      "expected": "4 条素材 · 7 条信号：P0=2，P1=1，P2=3，P3=1；P0/P1 共 3 条",
+      "expected": "4 条素材 · 7 条信号：高风险 3，中风险 3，待确认 1",
       "findings": []
     }
   ]

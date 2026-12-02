@@ -79,10 +79,6 @@ def load_clauses() -> tuple[list[dict], dict[str, dict]]:
     return _load_cached(str(path), path.stat().st_mtime)
 
 
-def clause_count() -> int:
-    return len(load_clauses()[0])
-
-
 _bm25_cache: tuple[float, BM25Plus, list[dict]] | None = None
 
 

@@ -4,10 +4,11 @@ from __future__ import annotations
 
 import csv
 import io
+from functools import lru_cache
 from pathlib import Path
 
 from fastapi import APIRouter, Depends, HTTPException, Query, Request
-from fastapi.responses import HTMLResponse, Response
+from fastapi.responses import FileResponse, HTMLResponse, Response
 from fastapi.templating import Jinja2Templates
 from sqlmodel import Session
 
@@ -20,6 +21,7 @@ from app.pipeline.report import build_card
 
 BASE_DIR = Path(__file__).resolve().parents[2]
 templates = Jinja2Templates(directory=str(BASE_DIR / "templates"))
+HOLDOUT_PATH = BASE_DIR / "fixtures" / "demo" / "holdout_30.json"
 
 router = APIRouter()
 
@@ -140,7 +142,80 @@ def demo_index(request: Request):
     return templates.TemplateResponse(
         request,
         "demo.html",
-        {"scenarios": public_scenarios(), "disclaimer": DISCLAIMER},
+        {
+            "scenarios": public_scenarios(),
+            "disclaimer": DISCLAIMER,
+            "holdout_available": HOLDOUT_PATH.is_file(),
+        },
+    )
+
+
+@lru_cache(maxsize=1)
+def _load_holdout() -> dict | None:
+    if not HOLDOUT_PATH.is_file():
+        return None
+    import json
+
+    return json.loads(HOLDOUT_PATH.read_text(encoding="utf-8"))
+
+
+@router.get("/demo/holdout", response_class=HTMLResponse)
+def demo_holdout(request: Request):
+    _require_demo()
+    dataset = _load_holdout()
+    if dataset is None:
+        raise HTTPException(status_code=404, detail="30 张回放数据未生成")
+    return templates.TemplateResponse(
+        request,
+        "demo_holdout.html",
+        {"dataset": dataset, "items": dataset.get("items") or [], "disclaimer": DISCLAIMER},
+    )
+
+
+@router.get("/demo/replay30", response_class=HTMLResponse)
+def demo_replay30(request: Request):
+    """30 张真实检测入口：直接复用批量上传页，走完整链路，不做预录回放。
+
+    注意：结果是否真实取决于启动配置——需要 ``TOOLS_MODE=live``（离线可用
+    ``--env-file .env.offline-real``），默认的 ``make run`` 是 mock。
+    """
+    return templates.TemplateResponse(
+        request,
+        "batch.html",
+        {
+            "disclaimer": DISCLAIMER,
+            "max_upload_mb": settings.max_upload_mb,
+            "batch_max_files": settings.batch_max_files,
+        },
+    )
+
+
+@router.get("/demo/holdout/thumb/{index}")
+def demo_holdout_thumb(index: int):
+    _require_demo()
+    dataset = _load_holdout()
+    items = (dataset or {}).get("items") or []
+    if index < 0 or index >= len(items):
+        raise HTTPException(status_code=404, detail="素材不存在")
+    item = items[index]
+    source = (BASE_DIR / str(item.get("image") or "")).resolve()
+    if not source.is_file() or not source.is_relative_to(BASE_DIR.resolve()):
+        raise HTTPException(status_code=404, detail="本地图片缺失")
+
+    cache_dir = Path(settings.data_dir) / "demo_holdout_thumbs"
+    cache_dir.mkdir(parents=True, exist_ok=True)
+    cache = cache_dir / f"{item.get('sha256') or index}.jpg"
+    if not cache.is_file():
+        from PIL import Image
+
+        with Image.open(source) as image:
+            image = image.convert("RGB")
+            image.thumbnail((560, 560), Image.Resampling.LANCZOS)
+            image.save(cache, format="JPEG", quality=82)
+    return FileResponse(
+        cache,
+        media_type="image/jpeg",
+        headers={"Cache-Control": "public, max-age=86400"},
     )
 
 

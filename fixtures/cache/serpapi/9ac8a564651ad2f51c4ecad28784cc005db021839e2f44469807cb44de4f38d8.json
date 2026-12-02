@@ -1,0 +1,529 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://www.taobao.com/list/item/aEZGM3dGVHFMaUoxRVZSTHNMcnVzQT09.htm",
+      "title": "松下猛火电炒锅家用分体式大容量电热煮火锅多功能一体不沾炒菜锅 ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPNsg0OVcg-7ODTxpWBeIkhfHUXkMJM17tWA&s",
+      "image": "https://img.alicdn.com/imgextra/i3/2220391984972/O1CN01mNONf91mbEKEx1Pn1_!!2220391984972.jpg",
+      "source": "Taobao"
+    },
+    {
+      "url": "https://www.etmall.com.tw/i/100006800098",
+      "title": "didinika迪迪尼卡生肖龍龍寶寶輔食鍋煎煮一體嬰兒專用不粘鍋奶鍋 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmVotJ86KPySqJCGLGcl2l98dfsjmjvGhOZQ&s",
+      "image": "https://media.etmall.com.tw/nximg/00100006800/100006800098/100006800098-3_xxl.jpg?t=22696083872",
+      "source": "東森購物"
+    },
+    {
+      "url": "https://www.etmall.com.tw/i/100004203238",
+      "title": "韓式烤肉盤家用戶外麥飯石鐵板燒盤卡式爐烤盤不粘鍋電磁爐煎 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-zXwaBTruhkTY-V7lRrxlpdV7WINhfJZZTw&s",
+      "image": "https://media.etmall.com.tw/nximg/00100004203/100004203238/100004203238-4_xxl.jpg?t=22310867133",
+      "source": "東森購物"
+    },
+    {
+      "url": "https://www.etmall.com.tw/i/100006538900",
+      "title": "手工鐵鍋家用平底煎炒鍋傳統老式無涂層不粘鍋牛排手抓餅鍋|煎鍋 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIZBQ7mZ4frStN9wHMRysos4roKFYC-UhfkQ&s",
+      "image": "https://media.etmall.com.tw/nximg/00100006538/100006538900/100006538900-2_xxl.jpg?t=22600403503",
+      "source": "東森購物"
+    },
+    {
+      "url": "https://goods.taobao.com/t/ranqizao_5836/0512dcf2355d28ca1a85e17ac57813af.html",
+      "title": "null老板57B9A-D2P防干烧灶具值得买吗？🔥-燃气灶-淘宝好物网",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrpQbN0ej9gXW0YtexbPwZFTgoORhMake_WA&s",
+      "image": "https://img.alicdn.com/imgextra/i1/2208636043241/O1CN01RzmRRv1ZoQlRjikWB_!!2208636043241.jpg",
+      "source": "淘宝好物网- Taobao"
+    },
+    {
+      "url": "https://ffp.airchina.com.cn/app/product/detail?id=799372",
+      "title": "凤凰知音",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSawohlHcifn3g6BeMBtL2QPf0iQcG_jCTdg&s",
+      "image": "https://static.airchina.com.cn/upload/t/lBExlsYW9PsvVBATambztw0Y7Ic=/filters:format(webp)/img/20251104/1762223918397025874.jpg",
+      "source": "凤凰知音"
+    },
+    {
+      "url": "https://www.xnbl.net/mall/show-9268.html",
+      "title": "新农伯乐网美的电火锅多功能一体锅家用电煮锅电炒菜电炒锅烤肉 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkf8JLtnESpmn7fL7bQ_uyG1sau86tZe1flw&s",
+      "image": "http://www.xnbl.net/file/upload/202312/15/140533827811.png",
+      "source": "新农伯乐网"
+    },
+    {
+      "url": "https://www.tw.coupang.com/products/MEYER-美亞-BAUHAUS革新紅導磁平煎鍋-156555475369988",
+      "title": "MEYER 美亞陶瓷不沾IH爐適用BAUHAUS革新紅導磁平煎鍋20cm 1個 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0yl5UfuFuMLtMJKhmFW9mjURnzBhW09HGjQ&s",
+      "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/q89/image/retail/images/87854925399516-e15cd4b9-bcd2-401e-b6e3-12b4337bda8a.png",
+      "source": "酷澎"
+    },
+    {
+      "url": "https://shopee.ph/Huidangjia-non-coated-cast-iron-electric-skillet-electric-pancake-pan-household-flat-bottomed-pancake-frying-pan-deepened-multi-functional-pan-i.1908893746.45465463938",
+      "title": "Huidangjia non-coated cast iron electric skillet, electric ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVjLtZ4AaxfqzQzIbIOzpM78jj5TvmzWcmFQ&s",
+      "image": "https://down-ph.img.susercontent.com/file/sg-11134201-8258r-mri399g280sl39",
+      "source": "Shopee Philippines"
+    },
+    {
+      "url": "https://www.etmall.com.tw/i/100005341712",
+      "title": "冬日圍爐煮茶烤火爐套裝家用室內煮茶器新款2026全套燒水壺電陶爐 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCknwUvQCmE9r6P-a-NypNWOwNyXB7wNLR3g&s",
+      "image": "https://media.etmall.com.tw/nximg/00100005341/100005341712/100005341712-2_xxl.jpg?t=22200001941",
+      "source": "東森購物"
+    },
+    {
+      "url": "https://www.jd.com/chanpin/2750882.html",
+      "title": "豪华电饼铛】价格_豪华电饼铛图片- 京东",
+      "match_type": "similar",
+      "domain_kind": "official",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNcQwoAipn-O8j_Ncvkk6Crp3HQx0mlQGQSg&s",
+      "image": "https://img14.360buyimg.com/n7/jfs/t1/505722/20/11342/194330/6a914f28F789066a9/0083320320c01b7c.jpg",
+      "source": "www.jd.com",
+      "note": "品牌官网域名（京东）"
+    },
+    {
+      "url": "https://www.etmall.com.tw/i/100006117599",
+      "title": "蘇泊爾平底不粘鍋煎鍋家用炒菜鍋煎餅煎蛋煎餃子電磁爐燃氣比價用 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdQ4zPnjqHtqj7fQfn7obUcYGXIneT-sVfdQ&s",
+      "image": "https://media.etmall.com.tw/nximg/00100006117/100006117599/100006117599_xxl.jpg?t=22838596939",
+      "source": "東森購物"
+    },
+    {
+      "url": "https://www.smzdm.com/p/49823268/",
+      "title": "透明雨披_Biaze 毕亚兹YS37 一次性雨衣多少钱-什么值得买",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqigUd6Kdf3mMB7Vk0xp8LerAoC5iDbpBP1g&s",
+      "image": "https://y.zdmimg.com/202609/23/6ab32ee467a206000.jpg_d480.jpg",
+      "source": "什么值得买"
+    },
+    {
+      "url": "https://m.yami.com/us/zht/p/cooking-pot-non-stick-32cm/3029286741/detail",
+      "title": "美國本土出貨】愛仕達炒鍋炒菜鍋第三代旋風不銹無塗層鑄鐵鍋平底 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSag1lXeGqqnqKhddBTCTvji7bLJElF0wEIMg&s",
+      "image": "https://cdn.yamibuy.net/item/01951857a81afc9c96c41444d30a4726_0x0.webp",
+      "source": "Yami"
+    },
+    {
+      "url": "https://www.rakuten.com.tw/shop/xxyx/product/6awenycis/",
+      "title": "台灣公司可開發票】志高煲仔爐商用四六八眼燃氣爐灶3468多頭節能 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThHzBnA1RaTxqNAHHkvkO3vaSDdUmKSI09Fg&s",
+      "image": "https://shop.r10s.com/13f/2b1/200c/4431/9e25/fc81/3ba4/4a6aa090860c1e0c22e7c2.jpg",
+      "source": "樂天市場"
+    },
+    {
+      "url": "https://www.yami.com/us/zh/p/waist-shape-cushion-1pcs/3028768751?scene=item_category.item&bu_type=display&module_name=cms_component_theme&index=10&content=www.yamibuy.com/zh/c/home/10&track=category-10-51-3028768751&pg=1",
+      "title": "中国直邮】 柏意煎药壶智能煎药4.5L 全自动养生罐陶瓷电砂锅中药 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQj_oUof8xTrgvyOcgbZHvjsYMqhfh6ZLxnRg&s",
+      "image": "https://cdn.yamibuy.net/item/d407bd09f30c50c39d6a14dad897359e_0x0.webp",
+      "source": "Yami"
+    },
+    {
+      "url": "https://k.sina.cn/article_1827303897_6cea71d9019009dpb.html",
+      "title": "全能烹饪不挑锅，这样的炉具你不来一套？_新浪新闻",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT98E-ZbwHMX5BrnZpzgmdbzB4FHtEhmMgH0w&s",
+      "image": "http://k.sinaimg.cn/n/translate/247/w669h378/20180628/lkkO-heqpwqy2789737.jpg/w700d1q75cms.jpg",
+      "source": "新浪"
+    },
+    {
+      "url": "https://wiki.smzdm.com/list/kynrx51/p12/",
+      "title": "铁锅不粘锅报价_铁锅不粘锅大全第12页-什么值得买",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS__Y1VmtJCDbuyNrKF8AxSmc-IU-l1o4mKHw&s",
+      "image": "https://qny.smzdm.com/202402/23/65d84ae1a1f0a9975.jpg_a200.jpg",
+      "source": "百科- 什么值得买"
+    },
+    {
+      "url": "https://m.yami.com/zht/p/high-pressure-pot-6l/3029194931/detail",
+      "title": "中國直郵】 Tefal特福不沾煎鍋紅點鍋25cm 平底鍋煎餅盤煎餅鍋 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRk4BauWxS4Ook_qN99GVSE1XH4CjWzYi_m-w&s",
+      "image": "https://cdn.yamibuy.net/itemdescription/e79dadad0ee6edf4fca0d94158fbb7d1_0x0.webp",
+      "source": "Yami"
+    },
+    {
+      "url": "https://www.facebook.com/100054615497125/photos/344985533906783/",
+      "title": "不爱做饭？那是你锅没选对！ 159元💰九阳多功能电煮锅3L 👏涮焖 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtLjnDnZjCTRnVzuyzB6D_HCqnjTWyVoYHSg&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=344985453906791",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://www.kinlongcloud.com/goods/show?itemCode=164403000380&boothCode=life",
+      "title": "NOLTE 赫曼德帝诺德不粘锅套装HMD-9739_坚朗云采",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa2cbpM4gCCvqaDTMbEnHMXnEKiRvwwmPqrQ&s",
+      "image": "https://img.kinlongcloud.com/product/1684123594/843bee09-0d41-45cc-9557-d9b40dfa7797.jpeg?watermark/1/image/aHR0cDovL2tpbmxvbmdjbG91ZC0xMzAxMzI0MjIwLmNvcy5hcC1ndWFuZ3pob3UubXlxY2xvdWQuY29tL2Jhc2UvMTY1NTk1MjMzOS8xNTY2ZTUyNy1iNzAzLTRhNzctYTFhYy0wY2JiNWQyMTRkNWIucG5n/gravity/southeast/batch/1/degree/135/dissolve/80/",
+      "source": "坚朗云采"
+    },
+    {
+      "url": "https://www.etmall.com.tw/i/100006714524",
+      "title": "章丘手工鐵鍋家用平底煎炒鍋傳統老式無涂層不粘鍋牛排手抓餅鍋 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR84OdVbOaP39fbnYFHXdXweFmI55g6O9PcJA&s",
+      "image": "https://media.etmall.com.tw/nximg/00100006714/100006714524/100006714524-2_xxl.jpg?t=22666275545",
+      "source": "東森購物"
+    },
+    {
+      "url": "https://ffp.airchina.com.cn/app/product/detail?id=802198",
+      "title": "凤凰知音",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6bjF9oqWb_M6eX66O0vCI9gyZFtVIF5XCvg&s",
+      "image": "https://static.airchina.com.cn/upload/t/g_iWAdLQYWkcJeINRBpUAxLGHRc=/filters:format(webp)/img/20251110/1762753269988039517.jpg",
+      "source": "凤凰知音"
+    },
+    {
+      "url": "https://pxbox.es.pxmart.com.tw/product/58740",
+      "title": "ASD 愛仕達】新廚系列不沾平煎鍋(32cm) - 全聯全電商",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhhmcj5oH0ghvsw-3CIps2Pp0vf7LggQC-Ew&s",
+      "image": "https://b2eimg.pxec.com.tw/Vendor/200001/371531486174457b8063ec614b40ada1.jpg",
+      "source": "全電商- 全聯"
+    },
+    {
+      "url": "https://www.fotile.com/product/10094.html",
+      "title": "JZT-01-TK...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR82-QwfkpTUoI3O0pNJmfawi2kkZZGmIGWMw&s",
+      "image": "https://hsimage.fotile.com/202410221506039857637.jpg",
+      "source": "方太官网"
+    },
+    {
+      "url": "https://ffp.airchina.com.cn/app/product/detail?from=searchPage&id=865096",
+      "title": "凤凰知音",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXgXpQrZKDzBJgCoYF_Qkhgr8k-Y-hNU12Ug&s",
+      "image": "https://static.airchina.com.cn/upload/t/gsFtR7g1EkoEL-NZsjJFxeYuP_s=/filters:format(webp)/img/20260519/1779172390062048112.jpg",
+      "source": "凤凰知音"
+    },
+    {
+      "url": "https://wiki.smzdm.com/p/gyeje6d/",
+      "title": "梵皓平底锅不粘锅加深煎锅316不锈钢煎蛋烙饼牛排煎锅电磁炉燃气 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOtyN3-oP7ZfS02XY1h-VzZCp8jnS6Vr_CnQ&s",
+      "image": "https://qny.smzdm.com/202404/22/662641a3cc8247597.jpg",
+      "source": "百科- 什么值得买"
+    },
+    {
+      "url": "https://www.meyer.com.tw/products/ih導磁不沾深炒鍋24cm33l",
+      "title": "IH導磁不沾深炒鍋24CM/3.3L",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAjjxCWhduXJAKSZR-yVxMlbjknnJC7N7LHQ&s",
+      "image": "https://img.shoplineapp.com/media/image_clips/650128f96b790e0023eb8616/original.jpg?1694574840",
+      "source": "美亞鍋具官方旗艦店"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1DUWSzKEwp/",
+      "title": "万家乐猛火燃气双灶家用灶具嵌入式煤气炉头双眼灶双高火灶台一级 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHpkke4qcq4FKGc_yIcZcHbwVSl6Dwqv-XKQ&s",
+      "image": "https://i2.hdslb.com/bfs/archive/a25f954e93653c0c5176165291d887b4d3276b96.jpg@384w_216h_1c",
+      "source": "Bilibili"
+    },
+    {
+      "url": "https://100eby.com/site/products/id/357/seller_id/0",
+      "title": "武汉幺零零网络科技有限公司",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyR0RG5w2fhM0M-nkJtjLUJr788Ttttuv9kw&s",
+      "image": "https://100eby.com/upload/detail/20251211/20251211104300352.jpg",
+      "source": "武汉幺零零网络科技有限公司"
+    },
+    {
+      "url": "https://www.whycools.cn/product/1300100A.html",
+      "title": "卡萨帝银河C6燃气灶JZT-C6G82IGU9防干烧",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRctnKAhOzUA5lgkda0q76AFzhbvS5QGak8jA&s",
+      "image": "http://www.whycools.cn/picproduct/20240911-091012.jpg",
+      "source": "华克斯电器"
+    },
+    {
+      "url": "https://www.etmall.com.tw/i/100006715555",
+      "title": "鑄鐵煎鍋鐵鍋平底鍋牛排不粘鍋0涂層炒鍋煎蛋煎餅鍋家用烙餅鍋|煎 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl8AETlcJuUxGd7HwNXA_IghlOztNhFzsRQA&s",
+      "image": "https://media.etmall.com.tw/nximg/00100006715/100006715555/100006715555-2_xxl.jpg?t=22666446040",
+      "source": "東森購物"
+    },
+    {
+      "url": "https://www.lazada.sg/products/rongchuan-mini-stainless-steel-steamer-rack-home-use-i13826595553-s124829429531.html?from_gmc=1&fl_tag=1",
+      "title": "RONGCHUAN | Mini Stainless Steel Steamer Rack Home Use ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCDn92QSSYNyVQyZznNFx2f1cZReRaqfqcDQ&s",
+      "image": "https://img.lazcdn.com/g/ff/kf/S2a38c67b7c444e779fd279bbc25e65cfw.jpg_960x960q80.jpg_.webp",
+      "source": "Lazada Singapore"
+    },
+    {
+      "url": "https://www.phoenixmiles.com/app/product/detail?id=921923",
+      "title": "凤凰知音",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRX7fN8wK7UhzzrTZsILOdlY3iZ35VODqF6Eg&s",
+      "image": "https://static.airchina.com.cn/upload/t/Hnhm8-U4bfwjMrofRQwu-qzpo6o=/filters:format(webp)/img/20260828/1787885151541014568.jpg",
+      "source": "凤凰知音"
+    },
+    {
+      "url": "https://ffp.airchina.com.cn/app/product/detail?id=648492",
+      "title": "凤凰知音",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfNrFUnRhsluWULiG-6XOuMGUc_9w_iCn4LA&s",
+      "image": "https://static.airchina.com.cn/upload/t/kv8Ew5yrxaLBUOfI2WybBI-zYW8=/filters:format(webp)/img/20250121/1737451783026080344.jpg",
+      "source": "凤凰知音"
+    },
+    {
+      "url": "https://post.m.smzdm.com/p/a035pnow/",
+      "title": "燃气灶打火“哒哒”不停？为什么会一直响？不可忽视的关键问题！",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhRYEglJfA1vlTkpNkfqVuiCxVx5SShZVAVQ&s",
+      "image": "https://am.zdmimg.com/202604/29/69f1bf6d0f8ad9695.png_e600.jpg",
+      "source": "post.m.smzdm.com"
+    },
+    {
+      "url": "https://www.sohu.com/a/382165836_120532822",
+      "title": "燃气灶自动熄火处理方法_搜狐网",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpCuA33BKyBeeVn-pwWv5jfORJxgVByYsYNg&s",
+      "image": "http://5b0988e595225.cdn.sohucs.com/images/20200322/f10813e2eb274815909ef20d50cbe1bf.jpeg",
+      "source": "搜狐"
+    },
+    {
+      "url": "https://shop.suning.com/30000130/10227432.html",
+      "title": "九阳苏宁自营旗舰店_九阳苏宁自营电磁炉-苏宁易购官网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaIVRQn_MQABn7woDk3RLxf7NpQghZgs4rpA&s",
+      "image": "https://image.suning.cn/uimg/sop/commodity/926429810169430235944690_x.jpg",
+      "source": "苏宁易购"
+    },
+    {
+      "url": "https://ffp.airchina.com.cn/app/product/detail?id=817542",
+      "title": "凤凰知音",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5okEYN1RPkO_L7qCflot5nKpqtq1YWyCZTQ&s",
+      "image": "https://static.airchina.com.cn/upload/t/Go_qPKbyc2su66UBXES9fQZIOcw=/filters:format(webp)/img/20251215/1765768681539038751.png",
+      "source": "凤凰知音"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1qvNn6qE4o/",
+      "title": "安吉尔台式净饮机T1价低头部主播95折家用净水器反渗透净热一体机 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUPOFxSF5QwARbgGrccXRVk_bcKL0yiv8JAQ&s",
+      "image": "https://i2.hdslb.com/bfs/archive/c3b2109a1d9566ba73a345207c5e64a4d0c94ffd.jpg@384w_216h_1c",
+      "source": "Bilibili"
+    },
+    {
+      "url": "https://post.m.smzdm.com/p/a4xpo6wx/",
+      "title": "燃气灶“关小火”不要往关闭方向拧，大多数人都用错了，埋藏隐患",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSISp6G-iUvukem6LtB8fbpndC3vx4AIrQ2Ng&s",
+      "image": "https://qnam.smzdm.com/202410/10/67072d496dec03821.jpg_e1080.jpg",
+      "source": "post.m.smzdm.com"
+    },
+    {
+      "url": "https://www.germanpoolestore.com/en/products/gih-dd38b-2800w",
+      "title": "Built-In Induction-Ceramic Hybrid Cooker GIH-DD38B-2...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWOTG-JfbczZpuUV6U4H4SSJ-ckK7z0v14DQ&s",
+      "image": "https://img.shoplineapp.com/media/image_clips/67c51184c19c5e0011c5fe38/original.png?1740968321",
+      "source": "www.germanpoolestore.com"
+    },
+    {
+      "url": "https://www.xnbl.net/mall/show-8900.html",
+      "title": "新农伯乐网美的凹面电磁炉家用大功率爆炒炒菜专用凹形电池炉电磁 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-Lt0CS-r5WthmYnDlDUO7CO823xUVfBWyGA&s",
+      "image": "http://www.xnbl.net/file/upload/202312/14/154746137811.png",
+      "source": "新农伯乐网"
+    },
+    {
+      "url": "https://www.zencosmos.com.tw/2019/05/science/18876/",
+      "title": "杜絕廚房人為火災e+自動關為你自動關閉爐火| 禪天下ZenCosmos",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJu05eIrTJjx54AQXbp7812xYHq82YdP0vTg&s",
+      "image": "https://cdn.zencosmos.com.tw/wp-content/uploads/2019/05/旋鈕.jpg",
+      "source": "禪天下"
+    },
+    {
+      "url": "https://tw.buy.yahoo.com/gdsale/Tefal法國特福-Daisy系列28CM不沾小炒鍋-適用電磁爐-玻璃蓋-11557067.html",
+      "title": "Tefal法國特福Daisy系列28CM不沾小炒鍋(適用電磁爐)+玻璃蓋| 炒 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUs43gvLpeqfL6JokPtVrRr_uJwIqAh4Go7A&s",
+      "image": "https://img.yec.tw/zp/MerchandiseSpec/450C40C9BD-SP-19518511.jpg",
+      "source": "Yahoo購物中心"
+    },
+    {
+      "url": "https://news.suning.com/wtoutiao/witem2_6632299930.html",
+      "title": "十款上蒸下煮电蒸锅品质把控榜推荐-苏宁头条",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPLCGhhaBtvBJRrDQXoRJ1eug8fMiAKtvPbg&s",
+      "image": "https://imgservice.suning.cn/uimg1/b2c/image/-aTZIB9Qk0yQKATpKTdqvQ.jpg_800w_800h_4e",
+      "source": "苏宁易购"
+    },
+    {
+      "url": "https://shopee.tw/【E-自動關】瓦斯爐安全開關-定時自動熄火-超值聯名版-CN02-(兩入特惠價)-i.21668010.26329384241",
+      "title": "E+自動關】瓦斯爐安全開關定時自動熄火超值聯名版CN02 (兩入特惠 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTv980IQTa-C5jxLaGhwYobf-8LNBcRdpQopQ&s",
+      "image": "https://down-tw.img.susercontent.com/file/tw-11134207-7rbk7-m7a8vx0uvd1634",
+      "source": "蝦皮購物"
+    },
+    {
+      "url": "https://asdtw.com/product/asd美式原礦系列不沾煎鍋26cm/",
+      "title": "ASD美式原礦系列不沾煎鍋26cm – ASD愛仕達",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoN7yHuZVJV0yTs1we6X8QCp7mdO6SIPMXgg&s",
+      "image": "https://cdn-ilebggc.nitrocdn.com/uegRJbbAnMCHVXbGBVGcJYlnwlDEMsBK/assets/images/optimized/rev-675f1c7/asdtw.com/wp-content/uploads/2025/09/300013-ASD美式原礦系列不沾煎鍋26cm-3-600x600.jpg",
+      "source": "ASD愛仕達"
+    },
+    {
+      "url": "https://www.germanpoolestore.com/products/gih-dd28b-2800w",
+      "title": "嵌入式雙頭電磁電陶爐GIH-DD28B-2800W",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReFa7nVFipdz7krmFkvnQIN42lfbBWqGtFbw&s",
+      "image": "https://img.shoplineapp.com/media/image_clips/67c93f11656742000fcb7458/original.png?1741242127",
+      "source": "www.germanpoolestore.com"
+    },
+    {
+      "url": "https://shop.fudian-bank.com/ccmall/product/productDetail?productId=72370",
+      "title": "富滇银行信用卡商城",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiiCD0rmmF_5USD_5CV7XwwJRgXqceRZLIgQ&s",
+      "image": "https://img.leagcard.com/ccimg/group1/M00/1A/4C/CpYJXmYYyEWAYBJuAAxKbbzc134197.jpg",
+      "source": "富滇银行信用卡商城"
+    },
+    {
+      "url": "https://guangtao.taobao.com/topic-184682529",
+      "title": "桌面厨房双温控-淘宝逛一逛",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxjijqIKZAaMKBSzKRtnCmJeYNLQ0I7Jy3mg&s",
+      "image": "https://img.alicdn.com/imgextra/i4/6000000003242/O1CN01pINRjZ1ZotAb2xu6K_!!6000000003242-2-pc_page_gen_ai.png",
+      "source": "淘宝逛一逛- Taobao"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=HiREx-EMh1E",
+      "title": "煤气灶\\燃气灶具自动熄火保护操作演示.Gas stove\\range stove ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEiaDplSbzVSCfoXX50iemd-0-I-ortmxb4A&s",
+      "image": "https://i.ytimg.com/vi/HiREx-EMh1E/hqdefault.jpg",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://www.lazada.com.ph/products/pdp-i15675358828.html",
+      "title": "Midea | Home High Power Slim Induction Cooker Cooking & Hot ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvPjcMQN7bPIYDYGseFgpiFu70Fp84xrPeRQ&s",
+      "image": "https://img.lazcdn.com/g/ff/kf/S342d8591b0494cd59d4f2c6bb6e1c942C.jpg_960x960q80.jpg_.webp",
+      "source": "Lazada Philippines"
+    },
+    {
+      "url": "https://wiki.smzdm.com/p/5qvpy30/",
+      "title": "Midea 美的JK34E101Y 电饼铛【报价价格评测怎么样】-什么值得买",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZY47eSGe9PpMH7MLa-DOdUyJJ6YPNeRdPtg&s",
+      "image": "https://y.zdmimg.com/202406/29/667fddd1231eb5356.jpg",
+      "source": "百科- 什么值得买"
+    },
+    {
+      "url": "https://www.facebook.com/jhaoding/videos/有防乾燒的瓦斯爐就可以放心忘記關火嗎-答案是當然不行-很多人以為買了防乾燒瓦斯爐就不用擔心忘記關火其實防乾燒跟定時關火是兩種不同的安全功能喔-防乾燒-最後一道安/3140510229624413/",
+      "title": "🔥 有防乾燒的瓦斯爐，就可以放心忘記關火嗎？ 答案是：當然不行 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJK4cHRnmeJOV-GbIc7s1dlcSPORr2qMdoYQ&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=3140510229624413&get_thumbnail=1",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=HUImhIAiuss",
+      "title": "【小火子】瓦斯爐定時開關器—使用步驟- YouTube",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKGAtiDqEZnL6v9ccqgTVggMpNIst49MUqpQ&s",
+      "image": "https://i.ytimg.com/vi/HUImhIAiuss/mqdefault.jpg",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://90sheji.com/tupian/mengmengzhutu.html",
+      "title": "萌萌主图设计模板_萌萌主图图片大全_免费下载-90设计网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4bpdBz2B5Bat7qMdbOxq-RfECU8UblaZElg&s",
+      "image": "https://image.90sheji.com/tupian/2025/08/17/6d9e3644baa30363ea639fc740dfdf39.webp?v=20250825&imageMogr2/thumbnail/315x/crop/!x465-0a0/auto-orient/interlace/1/sharpen/1",
+      "source": "90设计"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "search_type": "all",
+    "recorded_at": "2026-12-01T21:52:37",
+    "query_sha256": "9ac8a564651ad2f51c4ecad28784cc005db021839e2f44469807cb44de4f38d8",
+    "source_path": "D:/ai game creat/ad-sentry/data/rehearsal_data/elements/7b116725cab9476251b722ac7f0ae0c40b37675f9c96a00128e5a5237c5ca3f7/f00_product_00_71f147.png",
+    "exact_matches": 0,
+    "visual_matches": 59,
+    "latency_s": 6.9
+  }
+}

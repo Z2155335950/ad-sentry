@@ -6,6 +6,7 @@ import base64
 import binascii
 import csv
 import io
+import logging
 from pathlib import Path
 from urllib.parse import urlsplit
 
@@ -19,12 +20,21 @@ from app.api.review import DISCLAIMER
 from app.config import settings
 from app.db import get_session
 from app.models import ELEMENT_KIND_LABELS, Asset, Element, ElementOutline
-from app.pipeline import asset_review, asset_risk, elements, extract, official_check
-from app.tools import brand_domains, features, fetch, official_site
+from app.pipeline import (
+    asset_review,
+    asset_risk,
+    elements,
+    extract,
+    official_check,
+    planner,
+)
+from app.tools import brand_domains, features, fetch, official_site, websearch
 from app.workers import postprocess
 
 BASE_DIR = Path(__file__).resolve().parents[2]
 templates = Jinja2Templates(directory=str(BASE_DIR / "templates"))
+
+logger = logging.getLogger(__name__)
 
 router = APIRouter()
 
@@ -54,12 +64,38 @@ def _payloads(session: Session, items: list[Element]) -> list[dict]:
     return [elements.element_payload(session, element) for element in items]
 
 
+def _plan_for(session: Session, asset: Asset, items: list[Element]) -> dict:
+    """读本素材的调度计划；旧素材没有计划时按当前规则补建一条。"""
+    plan = planner.load(session, asset.id)
+    if plan is not None:
+        return plan
+    try:
+        plan = planner.build(session, asset, None, None, items)
+        planner.save(session, asset, None, plan)
+        return plan
+    except Exception:  # noqa: BLE001 - 计划只用于解释，失败不拖垮页面
+        logger.warning("asset %s 调度计划补建失败", asset.id, exc_info=True)
+        return {}
+
+
 def _summary(session: Session, asset: Asset, items: list[Element]) -> dict:
     summary = asset_risk.assess_summary(session, asset.id, elements=items)
+    calls_per_element = 2 if websearch.exact_pass_enabled("element") else 1
+    suggestions = [
+        elements.suggestion_payload(element)
+        for element in elements.search_suggestions(items)
+    ]
     return {
         "asset_id": asset.id,
         "search_mode": elements.element_search_mode(),
         "search_hint": elements.search_mode_hint(),
+        "search_strategy": elements.search_strategy(),
+        "manual_mode": elements.manual_mode(),
+        "suggestions": suggestions,
+        "paid_calls_per_element": calls_per_element,
+        "recent_search_count": websearch.recent_search_count(),
+        "search_hourly_limit": settings.serpapi_hourly_limit,
+        "plan": _plan_for(session, asset, items),
         "count": len(items),
         "risk_summary": summary,
         "review": asset_review.payload(
@@ -67,6 +103,15 @@ def _summary(session: Session, asset: Asset, items: list[Element]) -> dict:
         ),
         "elements": _payloads(session, items),
     }
+
+
+def _refresh_summary(session: Session, asset: Asset, items: list[Element] | None = None) -> dict:
+    """人工补搜后重算并落库汇总，保证批次页/CSV 与元素页口径一致。"""
+    items = items if items is not None else elements.list_elements(session, asset.id)
+    summary = asset_risk.assess_summary(session, asset.id, elements=items)
+    job_id = next((item.job_id for item in items if item.job_id is not None), None)
+    asset_risk.store_summary(session, asset, job_id, summary)
+    return summary
 
 
 @router.get("/assets/{asset_id}/elements", response_class=HTMLResponse)
@@ -80,20 +125,25 @@ def element_page(
     postprocess.schedule(asset.id)
     extraction = extract.load_extraction(asset.sha256) or {}
     metadata = extraction.get("metadata") or {}
-    summary = asset_risk.assess_summary(session, asset.id, elements=items)
+    data = _summary(session, asset, items)
     return templates.TemplateResponse(
         request,
         "elements.html",
         {
             "asset": asset,
-            "elements": _payloads(session, items),
-            "risk_summary": summary,
-            "review": asset_review.payload(
-                asset_review.get_review(session, asset.id), summary
-            ),
+            "elements": data["elements"],
+            "risk_summary": data["risk_summary"],
+            "review": data["review"],
             "kind_labels": ELEMENT_KIND_LABELS,
-            "search_mode": elements.element_search_mode(),
-            "search_hint": elements.search_mode_hint(),
+            "search_mode": data["search_mode"],
+            "search_hint": data["search_hint"],
+            "search_strategy": data["search_strategy"],
+            "manual_mode": data["manual_mode"],
+            "suggestions": data["suggestions"],
+            "paid_calls_per_element": data["paid_calls_per_element"],
+            "recent_search_count": data["recent_search_count"],
+            "search_hourly_limit": data["search_hourly_limit"],
+            "plan": data["plan"],
             "metadata": metadata,
             "metadata_summary": metadata.get("summary") or "",
             "disclaimer": DISCLAIMER,
@@ -112,11 +162,26 @@ def list_asset_elements(
     return _summary(session, asset, items)
 
 
+@router.get("/api/assets/{asset_id}/plan")
+def asset_plan(
+    asset_id: int,
+    session: Session = Depends(get_session),
+):
+    """本素材的规则版调度决策（只读；旧素材缺失时补建）。"""
+    asset = _asset_or_404(session, asset_id)
+    items = _ensure(session, asset)
+    return _plan_for(session, asset, items)
+
+
 class ElementIn(BaseModel):
     kind: str
     bbox: str
     frame_index: int = 0
     label: str = ""
+
+
+class ElementSearchIn(BaseModel):
+    element_ids: list[int] | None = None
 
 
 class BrushIn(BaseModel):
@@ -297,14 +362,29 @@ def rebuild_elements(
 @router.post("/api/assets/{asset_id}/elements/search")
 def search_asset_elements(
     asset_id: int,
+    payload: ElementSearchIn | None = None,
     session: Session = Depends(get_session),
 ):
     asset = _asset_or_404(session, asset_id)
     items = elements.list_elements(session, asset.id)
+    if payload is not None and payload.element_ids:
+        wanted = set(payload.element_ids)
+        selected = [item for item in items if item.id in wanted]
+        if not selected:
+            raise HTTPException(status_code=400, detail="没有匹配到要补搜的元素")
+        elements.search_selected(session, selected)
+        _refresh_summary(session, asset)
+        return _summary(session, asset, elements.list_elements(session, asset.id))
+    if elements.manual_mode():
+        raise HTTPException(
+            status_code=400,
+            detail="manual 模式下请传入 element_ids，或在元素页勾选后补搜",
+        )
     if not items or not any(item.source != "manual" for item in items):
         items = _ensure(session, asset)
     else:
         items = elements.search_all(session, asset)
+    _refresh_summary(session, asset, items)
     postprocess.schedule(asset.id)
     return _summary(session, asset, items)
 
@@ -348,6 +428,9 @@ def search_one_element(
 ):
     element = _element_or_404(session, element_id)
     elements.search_element(session, element)
+    asset = session.get(Asset, element.asset_id)
+    if asset is not None:
+        _refresh_summary(session, asset)
     session.refresh(element)
     return elements.element_payload(session, element)
 

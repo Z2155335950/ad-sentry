@@ -2,28 +2,19 @@
 {% block title %}批次 #{{ batch.id }} · 素材哨兵{% endblock %}
 {% block footer_mark %}ADSENTRY / BATCH {{ batch.id }}{% endblock %}
 
-{% block topbar %}
-<div class="statusbar">
-  <div class="shell statusbar-inner" aria-label="批次状态">
-    <a class="brandmark" href="/" aria-label="检测台首页">
-      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-        <rect x="3.5" y="3.5" width="17" height="17" rx="4" stroke="currentColor" stroke-width="1.5"/>
-        <circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.5"/>
-        <path d="M12 6v2M12 16v2M6 12h2M16 12h2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-      </svg>
-    </a>
-    <span class="vsep" aria-hidden="true"></span>
-    <div class="sfield">
-      <span class="slabel">批次 #{{ batch.id }}</span>
-      <span class="svalue" id="strip-status">加载中…</span>
-    </div>
-    <a class="btn strip-btn" href="/batch">新建批次</a>
-  </div>
+{% block statusfields %}
+<div class="sfield">
+  <span class="slabel">批次 #{{ batch.id }}</span>
+  <span class="svalue" id="strip-status">加载中…</span>
 </div>
 {% endblock %}
 
+{% block statusactions %}
+<a class="btn" href="/batch">新建批次</a>
+{% endblock %}
+
 {% block content %}
-<div class="workbench">
+<div class="workbench batch-workbench">
   <div class="page-head">
     <h1>批次 #{{ batch.id }}</h1>
     <p class="lede">逐条排队检测；完成后按等级筛选、进入元素页复核，或导出批量 CSV。</p>
@@ -177,6 +168,56 @@
     border-radius: 3px; color: var(--accent); font-size: 12px; text-decoration: none;
   }
   .batch-review-todo:hover { background: var(--bg); }
+</style>
+<style>
+  /* —— 2026 refresh: wider table, scrollable wrap, modern filters —— */
+  .batch-workbench { max-width: 1280px; }
+  .batch-summary { padding: 20px; }
+  .batch-line b { font-size: 19px; }
+  .progress-track { height: 8px; border-radius: 999px; }
+  .progress-fill { border-radius: 999px; }
+  .batch-stats { margin-top: 12px; }
+  .batch-actions { margin-top: 14px; }
+  .review-queue-panel { border-radius: var(--r-md); }
+  .review-queue-head { padding: 14px 18px 0; }
+  .review-queue { padding: 12px 18px 16px; }
+  .queue-card { border-radius: var(--r-sm); padding: 9px; }
+  .queue-card:hover { border-color: var(--accent); box-shadow: var(--shadow-sm); }
+  .queue-thumb { width: 54px; height: 54px; border-radius: 8px; }
+  .batch-filters { gap: 7px; margin: 18px 0 12px; }
+  .batch-filters .filter {
+    height: 30px; padding: 0 11px; border-radius: 999px;
+    font-size: 12.5px; color: var(--muted); background: var(--surface);
+  }
+  .batch-filters .filter:hover { color: var(--ink); border-color: var(--line-strong); }
+  .batch-filters .filter[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); background: var(--accent-soft); }
+  .batch-filters .sort-toggle { margin-left: auto; }
+  .batch-table-panel { overflow: hidden; }
+  .batch-table-panel .table-wrap { overflow-x: auto; }
+  .batch-table { min-width: 1040px; }
+  .batch-table thead th {
+    padding: 11px 14px; background: var(--surface-muted);
+    font-size: 11.5px; letter-spacing: 0; color: var(--muted);
+  }
+  .batch-table td { padding: 12px 14px; font-size: 13px; }
+  .batch-table td:nth-child(2),
+  .batch-table td:nth-child(3),
+  .batch-table td:nth-child(4),
+  .batch-table td:nth-child(7) { white-space: nowrap; }
+  .batch-review-todo { white-space: nowrap; }
+  .batch-table tbody tr { transition: background-color 150ms var(--ease); }
+  .batch-table tbody tr:hover td { background: var(--surface-muted); }
+  .batch-table td:first-child { min-width: 230px; }
+  .batch-thumb { width: 50px; height: 50px; border-radius: 8px; }
+  .batch-name { font-weight: 600; }
+  .batch-sub { font-size: 11.5px; }
+  .batch-reason { max-width: 340px; font-size: 12.5px; line-height: 1.55; }
+  .level-badge { height: 22px; padding: 0 8px; border-radius: 7px; font-size: 11.5px; }
+  .batch-review-todo { border-radius: 7px; padding: 3px 8px; }
+  .batch-empty { padding: 32px 12px; }
+  @media (max-width: 700px) {
+    .batch-filters .sort-toggle { margin-left: 0; }
+  }
 </style>
 {% endblock %}
 

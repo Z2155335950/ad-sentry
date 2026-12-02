@@ -4,7 +4,7 @@ else
 PYTHON ?= .venv/Scripts/python.exe
 endif
 
-.PHONY: p0 p1 p2 p3 p4 p5 p7 p8 eval eval-live eval-live-offline eval-blind eval-blind-real eval-blind-customer eval-blind-digitaling eval-holdout eval-holdout-record blind-set blind-real customer-import digitaling-import verify-0 verify-1 verify-2 verify-3 verify-4 verify-5 verify-6 verify-7 verify-8 demo local-demo demo-live demo-live-check cleanup test lint run fetch-matter fetch-logo-clip fetch-fastsam batch-check
+.PHONY: p0 p1 p2 p3 p4 p5 p7 p8 eval eval-live eval-live-offline eval-blind eval-blind-real eval-blind-customer eval-blind-digitaling eval-holdout eval-holdout-record blind-set blind-real customer-import digitaling-import verify-0 verify-1 verify-2 verify-3 verify-4 verify-5 verify-6 verify-7 verify-8 demo local-demo demo-live demo-live-check demo-run demo-real demo-pack cleanup test lint acceptance run fetch-matter fetch-logo-clip fetch-fastsam batch-check
 
 # 下载可选 BiRefNet 抠图模型（约 224MB，不进仓库；缺失时自动回退 GrabCut）
 fetch-matter:
@@ -146,8 +146,24 @@ test:
 lint:
 	$(PYTHON) -m ruff check .
 
+# 端到端验收：真实留出集图片，离线跑单张 + 批量全流程（不耗外部额度）
+acceptance:
+	$(PYTHON) scripts/acceptance_check.py
+
 run:
 	$(PYTHON) -m uvicorn app.main:app --reload --port 8000
+
+# 离线演示回放：/demo 五个预置场景 + /demo/holdout 30 张；不联网
+demo-run:
+	DEMO_MODE=true $(PYTHON) -m uvicorn app.main:app --reload --port 8000
+
+# 离线真实检测：真实 OCR/拆分 + 本地图库 + 缓存回放；给 /batch 与 /demo/replay30 用
+demo-real:
+	$(PYTHON) -m uvicorn app.main:app --reload --port 8000 --env-file .env.offline-real
+
+# 打包 30 张留出集（图 + 清单 + 录屏说明）到 data/deliverables/
+demo-pack:
+	$(PYTHON) scripts/package_holdout_zip.py
 
 # 联网演示 profile 预检：只读 .env.demo/.env，不发网络请求
 demo-live-check:

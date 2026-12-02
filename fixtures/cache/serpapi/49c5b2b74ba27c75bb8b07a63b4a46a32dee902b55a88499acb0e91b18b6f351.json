@@ -1,0 +1,501 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://www.instagram.com/p/Dd3frbnDB4-/",
+      "title": "🙌 Petite YOYO, grande fierté On dit que YOYO peut tout ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrbBx64eAFy9LbMFWL_ncfRKAOQKjKY7RAMA&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3996802491093926794",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.instagram.com/p/DeZIXzXkrXQ/",
+      "title": "🙌 Tiny YOYO comes with great strength. It's said that YOYO ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRay6hn70rvHcx3OZE4zxxG-LtDokG0Cv-h4A&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=4006199134847640334",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://socialbeta.com/campaign/28693",
+      "title": "YOYO 去巴黎为中国设计「举高高」｜SocialBeta",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQ_I8Eo7qzbwQ90fi2JVVU3J1zRAJ8x6uF3g&s",
+      "image": "https://socialbeta.oss-cn-hangzhou.aliyuncs.com/upload/24325-1791605480.jpg",
+      "source": "SocialBeta"
+    },
+    {
+      "url": "https://www.sina.cn/news/detail/5352508870361555.html",
+      "title": "谁懂啊！在巴黎香街居然看到了一整排的YOYO！走两步，还偶遇到了 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSh99-CAf1TKzhQUkz6LYhlZbQbcZ80DIWLZQ&s",
+      "image": "http://wx1.sinaimg.cn/middle/76574607gy1ihxc9jals7j22dc35sb2c.jpg",
+      "source": "新浪"
+    },
+    {
+      "url": "https://www.sina.cn/news/detail/5350002551687214.html",
+      "title": "YOYO让世界看见中国设计# @名创优品YOYO奔赴巴黎时装周✨把中国 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSSMETOzSh8r4i7s6cNAcVj5Kec2PlTJx-QA&s",
+      "image": "http://wx2.sinaimg.cn/middle/008KHYIHly1ihpcezluzxj31jk11216t.jpg",
+      "source": "新浪"
+    },
+    {
+      "url": "https://www.pingwest.com/a/318450",
+      "title": "YOYO二度亮相巴黎时装周：千年瓷艺与潮玩IP的审美碰撞-品玩",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeIaJidBbLBlag2rcxw7OcqTtjQozyeXP0nQ&s",
+      "image": "https://cdn.pingwest.com/portal/2026/10/19/portal/2026/10/19/M8GHfrGh7EWXcp33Gc9_6rx74QG22Db3?x-oss-process=style/article-thumb-lg",
+      "source": "品玩"
+    },
+    {
+      "url": "https://www.tiktok.com/@minisofrance/photo/7690880166100225302",
+      "title": "YOYO Doll in Paris Showcasing Chinese Design and Brands | TikTok",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4fPP9_XIhx9D4fwbkYqjP8QXo38Bb8n1A1Q&s",
+      "image": "https://www.tiktok.com/api/img/?itemId=7690880166100225302&location=3&aid=1988&index=6",
+      "source": "TikTok"
+    },
+    {
+      "url": "https://en.yna.co.kr/view/RPR20261008008900353",
+      "title": "PRNewswire] MINISO'S Proprietary IP 'YOYO' Surpasses RMB 1 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvxr8AZP7RbMc47OBG0iIN8DmtSnspwyqmsw&s",
+      "image": "https://img4.yna.co.kr/etc/inner/PR/2026/10/08/RPR20261008008900353_02_i_P4.jpg",
+      "source": "Yonhap News Agency"
+    },
+    {
+      "url": "https://www.sina.cn/news/detail/5350001788322100.html",
+      "title": "当千年陶瓷遇上巴黎街头，YOYO 把中国设计穿成了高定礼服_新浪新闻",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYWp07rInr96lESOvSN0EFwUtJeIFpAtCW7A&s",
+      "image": "http://wx4.sinaimg.cn/middle/0088LF3Ogy1ihpcbkrv0dj34z73bj1kz.jpg",
+      "source": "新浪"
+    },
+    {
+      "url": "https://www.miniso.cn/brand/news_p9.html",
+      "title": "新闻资讯- 名创优品",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKRAzj_Rd77V3TOEFRe53CxRpsDitayaG9nQ&s",
+      "image": "https://www.miniso.cn/vancheerfile/images/2026/10/20261014095027561.jpg",
+      "source": "名创优品"
+    },
+    {
+      "url": "https://www.21jingji.com/article/20261021/herald/00265f95e09251f0b620d32f09b44eab.html",
+      "title": "YOYO“上天”又“出海”，名创优品支棱起来了？ - 21经济网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBvJmv7KU8GS61X8IIJMZ5So4R4pZl7jRS_Q&s",
+      "image": "https://img.21jingji.com/uploadfile/cover/20261020/cc62829b93b5b2f077c0fe7f67bbe1e0.png",
+      "source": "21财经"
+    },
+    {
+      "url": "https://retailboss.co/miniso-colombia-turns-purchase-rewards-into-a-salitre-magico-experience/",
+      "title": "MINISO Colombia Turns Purchase Rewards Into a Salitre Mágico ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7Ne8s9XcS9OfDgv73UDpsnnK7DLhHvl4aLA&s",
+      "image": "https://retailboss.co/wp-content/uploads/2026/10/miniso-colombia-turns-purchase-rewards-into-a-salitre-magico-experience-11.jpg",
+      "source": "RetailBoss"
+    },
+    {
+      "url": "https://www.ellechina.com/fashion/news/a68988482/miniso-and-caroline-hu-2026ss-paris-fashionweek/",
+      "title": "名创优品携手中国设计师Caroline Hú登陆2026春夏巴黎时装周",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHzo9rLh95EsFeXGwwSo1wcSuwG6GP4aAHpg&s",
+      "image": "https://hips.hearstchina.com/hmg-prod/images/微信图片-2025-10-09-232749-478-68e7d63c6a19d.jpg?resize=980:*",
+      "source": "ELLE China"
+    },
+    {
+      "url": "https://www.sohu.com/a/1086346599_122014422",
+      "title": "新消费派丨中国新消费IP出海从商品输出走向文化破圈_搜狐网",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT91KlnNKYwY7jjbWRTGptjuso6O-X7vY9Mqg&s",
+      "image": "https://q5.itc.cn/q_70/images03/20261011/3f80c9661fb546bfabc4d2ab6dc52d61.jpeg",
+      "source": "搜狐"
+    },
+    {
+      "url": "https://wavemakerglobal.com/platform-watch/yili-and-weibo-have-their-eyes-on-the-prize-this-olympics",
+      "title": "Yili and Weibo have their eyes on the prize this Olympics ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7T33RscZRR2bTRTLjA2TxSWUBbqnBNLp2ig&s",
+      "image": "https://wavemakerglobal.com/wp-content/uploads/2024/08/7985e12f67f2b4366746c62b5e158ef.jpg",
+      "source": "Wavemaker"
+    },
+    {
+      "url": "https://www.instagram.com/p/Dd3ipOfifmB/",
+      "title": "🙌 Tiny YOYO comes with great strength. It's said that YOYO ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_xi9knqo_Q-JyIKmzBg0JfW2gPadeBIjLjQ&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3996815538357127819",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.capital-hk.com/topics/mascot",
+      "title": "始創中心「法國運動狂熱」 聯乘本地人氣插畫拉筋熊打造法國體壇 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqS7MFAtRrm0W2HRz8HAa7tQ5I2HAvWeYy2g&s",
+      "image": "https://prd-cdn.capital-hk.com/wp-content/uploads/2024/07/4.-始創中心特別聯乘本地人氣插畫角色「拉筋熊」，把商場大堂打造成法國體壇盛事場景。場內佈置以象徵法國的藍白紅三色為主色調設計，並融入多個巴黎著名建築物及地標為背景。-267x400.jpg",
+      "source": "Capital 資本平台"
+    },
+    {
+      "url": "https://www.facebook.com/miniso/posts/tiny-yoyo-comes-with-great-strengh-its-said-that-yoyo-can-lift-up-anything-this/1558923082941313/",
+      "title": "🙌 Tiny YOYO comes with great strengh. It's said that YOYO ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRk3kHYFMYGDqaYzWXInjhM65vhuAEFyTepQ&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1558923052941316",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://www.tiktok.com/discover/molly-tea-miniso",
+      "title": "Molly Tea Miniso | TikTok",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOMvEu7NY3M58E9Fs1PH_kp09Joy51-st1qw&s",
+      "image": "https://www.tiktok.com/api/img/?itemId=7696108266132081941&location=0&aid=1988",
+      "source": "TikTok"
+    },
+    {
+      "url": "https://en.maisoncapital.com/sound/id/139/",
+      "title": "麦星内参| 潮玩正当时，看IP零售发展- NEWS - Maison Capital",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVOZyW5eXAKmyp1zTKqurcDizv-KLTSDnsnw&s",
+      "image": "https://www.maisoncapital.com/upload/202409/1727077627143225.jpg",
+      "source": "Maison Capital"
+    },
+    {
+      "url": "https://www.sina.cn/news/detail/5352221551888595.html",
+      "title": "当青瓷开片纹理遇上巴黎街头，这只小玩偶有点浪漫_新浪新闻",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7DSNrE1E7a9UQPqssRIOxo_d-TowhbF5JXQ&s",
+      "image": "http://wx2.sinaimg.cn/middle/007aOZ0Pgy1ihwf9g3e6jj318z0u0wla.jpg",
+      "source": "新浪"
+    },
+    {
+      "url": "https://www.yunbantianxia.com/product/48.html",
+      "title": "善美韶农以融湾出海之势，奏响“百千万工程”新乐章产品大全云南融 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRckKi6hhGKgM6w3eWg_ekPskdxBKXtA2fkWQ&s",
+      "image": "https://www.yunbantianxia.com/uploads/image_154257/202610/30/3d82f0c0660b695aad0d1a5039526a91-597x500.jpg",
+      "source": "云南融善科技有限公司"
+    },
+    {
+      "url": "https://www.4anet.com/p/01j3ym1xff2pn2sedzm9n62nyx",
+      "title": "名创优品携中国诗词亮相巴黎，应援中国运动健儿- 4A广告网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKKL5QCAYEZQh0-uhevWQXYSqTatfTgFjZSw&s",
+      "image": "https://media.4anet.com/media/12822/conversions/94f9h8dsXT-800.jpg",
+      "source": "4A广告网"
+    },
+    {
+      "url": "https://www.alumi-taiwan.com.tw/en/r35/",
+      "title": "R35 (3.5m) :: alumi Taiwan",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuZsa0U84lRahxKxTWNmG4hI4lhiJm0knkLQ&s",
+      "image": "https://36410ab3b3.clvaw-cdnwnd.com/e91d2815e22a95793c2cc11d84f84178/200005308-ebe78ebe7a/alumi-taiwan-S3502 (4).png?ph=36410ab3b3",
+      "source": "alumi Taiwan"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=WeSuZHAtddI",
+      "title": "YouTube",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9xrr33e7RwlPdnik2Jaq9yRQ8mX4oMKF4cw&s",
+      "image": "https://i.ytimg.com/vi/WeSuZHAtddI/mqdefault.jpg",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://news.qq.com/rain/a/20261012A05K4Q00",
+      "title": "IP拆解】YOYO 的十亿是货架铺出来的，可货架不会讲故事",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCIlBNFvVQTjvi3H5Juk3nghp-VSS8jlxc9Q&s",
+      "image": "https://inews.gtimg.com/om_bt/O7cwp5_V28ej5-R6rCIiwOjkV3tw9kC_mlyo-WohHN5IEAA/1000",
+      "source": "腾讯新闻"
+    },
+    {
+      "url": "https://www.totallicensing.com/bluey-and-bingo-arrive-in-paris-for-a-festive-celebration-of-family-fun-and-patisserie/",
+      "title": "Bluey and Bingo arrive in Paris for a festive celebration of ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWoNq8sfcY6B6AFSjcgv0T27OL4t2JpUJ3Qw&s",
+      "image": "https://www.totallicensing.com/wp-content/uploads/2026/11/Screenshot-2026-11-10-at-17.14.49.png",
+      "source": "Total Licensing"
+    },
+    {
+      "url": "https://thepost.ph/lifestyle/fashion-2/ruibuilt-sex-toy-collab-paris-fashion-week/",
+      "title": "RUIbuilt makes sex toys high fashion at Paris Fashion Week ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBcBb6zgdRsOVeDrvIf0kXtTJpduh27XnMbw&s",
+      "image": "https://thepost.ph/wp-content/uploads/2024/09/ruibuilt-sex-toy-1.jpg",
+      "source": "The Post Ph"
+    },
+    {
+      "url": "https://www.brandinginasia.com/miniso-expands-immersive-store-formats-with-new-openings-in-asia/",
+      "title": "MINISO Expands Immersive IP-Based Store Formats with New ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREP8XLpHXHZquOm4v4nie3uVmUsyWMzwvHKQ&s",
+      "image": "https://www.brandinginasia.com/wp-content/uploads/2026/04/Singapore-MINISO-FRIENDS-02.webp",
+      "source": "Branding in Asia"
+    },
+    {
+      "url": "https://pangjing.cn/6114952-2/",
+      "title": "YOYO 迈入10 亿元俱乐部，名创优品拿下“大结果” – 胖鲸",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAK7ObWtNGoviT85iwXI0eEIKNNy31Xu_L1Q&s",
+      "image": "https://cdn.pangjing.cn/files/2026/10/20261026104915378-scaled.jpeg",
+      "source": "胖鲸"
+    },
+    {
+      "url": "https://www.printbakery.com/bake/detail.html?product_no=8056&cate_no=255&display_group=1",
+      "title": "파리에서 부산을 만나다, 최혜지 개인전 'LIFE – BUSAN ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQsAttU9CoKhtQV7YLHAcis7O0a8WM-Hm_6Q&s",
+      "image": "https://cafe24.poxo.com/ec01/printbakery/gf5Q6CJIJey89+xjtfalx/iYBkd0NddhO0P8CG2oCmmptzvV5VKuGjkSNXKzWbyRTULyvkU3C98OMS6wCZrlQw==/_/web/upload/NNEditor/20231102/mobile/cbe9585d8a11f2011a3e397a03f17535_1698916167.png",
+      "source": "프린트베이커리"
+    },
+    {
+      "url": "https://www.facebook.com/hkgyls/posts/國釀只此青玉飄香巴黎奧運-2024the-chinese-national-wine-in-paris-olympics-2024learn-more-了解更多/839243348269388/",
+      "title": "國釀「只此青玉」飄香巴黎奧運2024 The Chinese National Wine ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWjtZ2K63EnuOVttAo7rhOwt2zDHeXq_IIKw&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1147535583215209&get_thumbnail=1",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://www.gettyimages.co.uk/photos/global-smurfs-day",
+      "title": "537 Global Smurfs Day Stock Photos and High-Res Images ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGPFp6jEFBdvh3EsCajt5jxIcAcenMV0wltw&s",
+      "image": "https://media.gettyimages.com/id/171119609/photo/countries-around-the-world-celebrate-global-smurfs-day-with-smurfy-events-across-the-globe.jpg?s=594x594&w=gi&k=20&c=eHHUQ-lofuAXZVYRW501RWSmrZreVp__yUP0BQedivM=",
+      "source": "Getty Images"
+    },
+    {
+      "url": "https://timeline.sohu.com/news/b2xSGxY1NY",
+      "title": "YOYO跑出2亿月销，名创优品的原创IP生意走到哪一步了？ - 搜狐时间线",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkD2EGupxEErvDg72wfDHO-IeNzr0Hkwh8jg&s",
+      "image": "https://n1.itc.cn/img7/adapt/wb/sohulife/2026/09/29/179067628991326996_664_2000.PNG",
+      "source": "时间线- 搜狐"
+    },
+    {
+      "url": "https://www.jceche.com/informationclass_12/",
+      "title": "国内案例-台州景川电子科技有限公司",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVIBX-Uw5JJpNw_6Ixeb3Y1DHngOg56JPRwQ&s",
+      "image": "https://www.jceche.com/UpLoadFile/image/20210930/6376862225720847751408191.jpg",
+      "source": "www.jceche.com"
+    },
+    {
+      "url": "https://www.threads.com/@jetsoeatplaybuy/post/DK9ZRtKy3DE/優惠情報-one-piece-x-miniso-全球首間聯名快閃店登陸moko-即日起至7月13日-打卡購物亮點-6米高海盜船登場沉浸式船艙體驗-草帽團11角色",
+      "title": "優惠情報| ONE PIECE x MINISO 全球首間聯名快閃店登陸MOKO ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkYKkWaDc0f_shEpJUz8J0AsbTzclbUNHxSA&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/threads/DK9ZRtKy3DE/0/image.jpg",
+      "source": "Threads"
+    },
+    {
+      "url": "https://www.ba-capital.com.cn/article/aha-1",
+      "title": "在奥运聚光灯下，体育营销与中国品牌出海路- 黑蚁资本BA Capital",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_pBJ9I7eDTWIMcR0DKSGwEdbtwNFuM4lASA&s",
+      "image": "https://media.ba-cap.com/aha_1_1_5_cafe691539.jpg",
+      "source": "黑蚁资本"
+    },
+    {
+      "url": "https://parkbin.hk/zh/articles/全球首間one-piece-miniso聯名快閃店6月空降moko",
+      "title": "Parkbin 泊邊好| 全球首間One Piece | MINISO聯名快閃店6月空降MOKO",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmSt-_th-ycZ6bqNg7MqZXHW1Zx3Rzpgiuqg&s",
+      "image": "https://parkbin.hk/Images/dc4782f40fc145d6c15c02ab6fdc1a4adc68d4ef894f1bc8eee44bf69d8c57bb?w=&h=",
+      "source": "Parkbin 泊邊好"
+    },
+    {
+      "url": "https://www.alamy.com/shanghai-china-08th-dec-2018-a-17-meter-tall-eiffel-tower-statue-can-be-seen-in-shanghai-credit-sipa-asiapacific-pressalamy-live-news-image228495670.html",
+      "title": "Shanghai, China. 08th Dec, 2018. A 17-meter-tall Eiffel ...",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRC7ea2tDP0SJl3B8o6ba_DcLRO7cyhPsgTfQ&s",
+      "image": "https://c8.alamy.com/comp/R7MTFJ/shanghai-china-08th-dec-2018-a-17-meter-tall-eiffel-tower-statue-can-be-seen-in-shanghai-credit-sipa-asiapacific-pressalamy-live-news-R7MTFJ.jpg",
+      "source": "Alamy"
+    },
+    {
+      "url": "https://6mirai.tokyo-midtown.com/en/creator/im_jibin/",
+      "title": "Im Jibin|ROPPONGI MIRAI KAIGI -In the city that connects the ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnsDDIbZdJ7j9iDVdln-5cZXPcqNp2xGGPEw&s",
+      "image": "https://6mirai.tokyo-midtown.com/en/creator/assets_c/2025/10/im_jibin_works_05-thumb-321x214-16329.jpg",
+      "source": "6mirai.tokyo-midtown.com"
+    },
+    {
+      "url": "https://www.gettyimages.in/detail/news-photo/dancers-perform-by-a-giant-smurf-character-as-part-of-news-photo/171104613",
+      "title": "Dancers perform by a giant Smurf character as part of Global ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSG5gdfghQCBQK-6riY8rnzikHxb76k1oVjGw&s",
+      "image": "https://media.gettyimages.com/id/171104613/photo/paris-france-dancers-perform-by-a-giant-smurf-character-as-part-of-global-smurfs-day.jpg?s=612x612&w=gi&k=20&c=faB7MUmUOFNJ_6vpkQ2SD53oGey8Ik2ECcbKSLQYwq4=",
+      "source": "Getty Images"
+    },
+    {
+      "url": "https://www.asuntoslegales.com.co/actualidad/la-sic-le-ordeno-a-miniso-yoi-y-dollarcity-que-brinden-la-informacion-de-sus-productos-3627954",
+      "title": "La SIC le ordenó a Miniso, Yoi y Dollarcity que brinden la ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcWRO-dWQrs-ebdW7LTQ-QpUtqLP9FvzwefA&s",
+      "image": "https://img.lalr.co/cms/2023/06/01100744/Miniso-LR.jpg",
+      "source": "Asuntos Legales"
+    },
+    {
+      "url": "https://www.guandian.cn/article/20260907/598066.html",
+      "title": "暑假多个商场客流创新高、销售双位数增长，K11以文化IP激活消费 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRt6XDMwLH0rysNb09KmtY2CilNv0lnZVZTrg&s",
+      "image": "https://www.guandian.cn/uploadfile9/2026/0907/20260907044041509.png",
+      "source": "观点网"
+    },
+    {
+      "url": "https://english.shanghai.gov.cn/en-LatestEvents/20260811/b18d28a247dc464e84c88ff0b7948ffa.html",
+      "title": "Summer events draw visitors to Xujiahui",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuLpLLbpxyiSmFrJpQ6BggMiUJTrOgtRxXEg&s",
+      "image": "https://english.shanghai.gov.cn/cmsres/40/40e9992933844ec9afd81b891a9eade8/ba0502ac24a6ff52f453fd3d1c6e81f3.png",
+      "source": "International Services Shanghai"
+    },
+    {
+      "url": "https://ent.tom.com/202507/4552075573.html",
+      "title": "切磋节上的尖叫与狂欢：《微笑一号店》不只有咖啡，还有“微笑 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwfcBZ9vBu2mPx5rfshW5objt7ZEbNGYSn2A&s",
+      "image": "https://imgs.tom.com/whyz/202507//4552075573/CONTENT96ffca358a08d23b.jpg",
+      "source": "TOM娱乐"
+    },
+    {
+      "url": "https://easy-peasy.ai/ai-image-generator/images/miniso-store-expansion-global-plush-products",
+      "title": "Miniso Store Expansion: Plush Product Paradise | AI Art ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnz8DySASzmA_niAlaLd8Wf88MaJKLEJxsLw&s",
+      "image": "https://media.easy-peasy.ai/e52f9156-91b6-44e6-b479-1fd1752efe6e/a2c892a3-3ea3-4e59-bada-83bf08dd23d4_medium.webp",
+      "source": "Easy-Peasy.AI"
+    },
+    {
+      "url": "https://www.behance.net/gallery/206382183/30",
+      "title": "小红书遛遛生活3.0 :: Behance",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvAFZyHEEyzbUp1kYcLrzBc8O1H7rM5MmpeA&s",
+      "image": "https://mir-s3-cdn-cf.behance.net/projects/404/3a1cf2206382183.Y3JvcCwxNjgzLDEzMTYsMCww.jpg",
+      "source": "Behance"
+    },
+    {
+      "url": "https://www.macaotourism.gov.mo/en/events/whatson/11695?month=202506",
+      "title": "POP MART MACAO CITYWALK - Macao Government Tourism Office",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbB5hC6SroYArh9Bk05InnhRJrjurPpP5Jlg&s",
+      "image": "https://whatson.macaotourism.gov.mo/upload/2025_06/17482231580.jpg",
+      "source": "Macao Government Tourism Office"
+    },
+    {
+      "url": "https://www.reddit.com/r/InfinityNikki/comments/1t626hp/merch_in_china/",
+      "title": "Merch in China : r/InfinityNikki",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLV4EF3m2cs7_lacB0IIRcNWbd5z_6Uz2gTg&s",
+      "image": "https://preview.redd.it/merch-in-china-v0-8wo97r0hrnzg1.jpg?width=640&crop=smart&auto=webp&s=34ea8c1dd91f8f265c88ad13360fa6a3efaf8a8c",
+      "source": "Reddit"
+    },
+    {
+      "url": "https://www.feelnet.uz/zh/blog",
+      "title": "洞察与博客| 乌兹别克斯坦全链路数字服务商| FEELNET (Chinese ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqNt2mDWU1I25uvRw4Q-0iFG4i9DvNeYODhw&s",
+      "image": "https://www.feelnet.uz/_next/image?url=https://cdn.sanity.io/images/dhxggrb8/production/eac4684db91966f6a755d126aa6b2eb138d8b789-1440x962.jpg?fit=max&auto=format&w=3840&q=75",
+      "source": "FEELNET"
+    },
+    {
+      "url": "https://www.trip.com/moments/detail/chongqing-158-148489329/",
+      "title": "The world's largest Mixue store is located in Chongqing ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTd1HnapQ7xTBHqv-FX3b9ss6u88RgPKJ8GKQ&s",
+      "image": "https://ak-d.tripcdn.com/images/1mi0r224x9a0y8f9n45FD_W_400_0_R5_Q90.jpg?proc=resize/m_z,w_375,h_0;format/f_webp,9C2E",
+      "source": "Trip.com"
+    },
+    {
+      "url": "https://m.thecover.cn/news_details.html?eid=4SntK3sMWVGH90qSdq8Jkw==",
+      "title": "迎新氛围感拉满！封面新闻“成工学院”频道亮相校园",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgX_WJRP0wwBkBvl4p4l_RoJXw46BKdh5ivg&s",
+      "image": "https://imgcdn.thecover.cn/newscontent-cc230f87-0a4a-45eb-b09f-defd67cd3faa-1788860679820.jpg?imageMogr2/auto-orient/thumbnail/1080x>/strip/quality/95/ignore-error/1|imageslim",
+      "source": "封面新闻"
+    },
+    {
+      "url": "https://techbuzzchina.substack.com/p/visual-report-jdcoms-jd-mall-strategy",
+      "title": "Visual Report: JD.com's JD Mall Strategy",
+      "match_type": "similar",
+      "domain_kind": "blog",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtkbxRX2Q249zSah00Awi_sYBEl6xXtxocCg&s",
+      "image": "https://substackcdn.com/image/fetch/$s_!7pOi!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https://substack-post-media.s3.amazonaws.com/public/images/b06a6594-b8e3-48b3-981e-0f999b3727ff_1200x546.jpeg",
+      "source": "Tech Buzz China Insider - Substack"
+    },
+    {
+      "url": "http://www.yulehezi.com/html/202607/14467.html",
+      "title": "无畏发声,自由绽放| 《乘风2026》圆满收官，赛灵蓝芩颗粒全程 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYpxMPhRAIWFcYG3TpQy1GMzXK7GVWyLy_ew&s",
+      "image": "http://objectmc2026.oss-cn-shenzhen.aliyuncs.com/yhdoc/202607/03/202607031630261964808466.jpeg",
+      "source": "娱乐盒子"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "search_type": "all",
+    "recorded_at": "2026-12-01T22:04:38",
+    "query_sha256": "49c5b2b74ba27c75bb8b07a63b4a46a32dee902b55a88499acb0e91b18b6f351",
+    "source_path": "D:/ai game creat/ad-sentry/fixtures/eval_blind/digitaling_public_ads/images/digitaling_17.png",
+    "exact_matches": 0,
+    "visual_matches": 60,
+    "latency_s": 7.115
+  }
+}

@@ -1,0 +1,447 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://www.semir.com/",
+      "title": "森马· 再造新常服- 森马集团",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRk-DBxsPU_9HzxcOrhW68SwvuTtSnpTGTN9w&s",
+      "image": "https://www.semir.com/assets/editorial/brand-intro-3-cover.webp",
+      "source": "www.semir.com"
+    },
+    {
+      "url": "https://www.facebook.com/semirmongol/photos/122111498013293879/",
+      "title": "Semir Mongolia - Semir Mongolia added a new photo — at...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxAg7_c8FP6pRBozZagBdJd0dCzvYMvhqzhA&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=122111498013293879",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://si.diesel.com/relaxed/relaxed-jeans-1996-d-sire-09p95-blue/A2340509P9506.html",
+      "title": "Women's Relaxed Jeans | Low Waist 1996 D-Sire | Dark Blue ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpIatYmymKv4UqyoM-Ie1bfOAKFc-5xpP9bQ&s",
+      "image": "https://si.diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw158b544f/images/large/A23405_09P95_06_C.jpg?q=80",
+      "source": "Diesel"
+    },
+    {
+      "url": "https://www.nordstromrack.com/s/free-people-block-party-pleated-boyfriend-jeans/8844330",
+      "title": "Free People Block Party Pleated Boyfriend Jeans (Women ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRx44-mRFqlYHUwkZv_uvgXtYkCY3OmF92S8g&s",
+      "image": "https://n.nordstrommedia.com/it/b4c6791c-d046-4021-b52c-59d27b1ca494.jpeg",
+      "source": "Nordstrom Rack"
+    },
+    {
+      "url": "https://www.fashionnova.com/products/sweet-stuff-charm-barrel-jeans",
+      "title": "Sweet Stuff Charm Barrel Jeans | Fashion Nova",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTz21XaG3x881z4TMTShZ6Iwq3-YIf5GYRyGw&s",
+      "image": "https://cdn.shopify.com/s/files/1/0293/9277/files/03-06-26_S1_12_25GM447_VintageWash_ZSR_AE_SS_10-14-36_13936_PXF.jpg?v=1773081603&width=461&height=691&crop=center",
+      "source": "Fashion Nova"
+    },
+    {
+      "url": "https://shop.com/products/14751500435822/xl-straight-jeans-last-thursday-blue",
+      "title": "Karen Walker XL Straight Jeans Last Thursday Blue - Shop",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStnG6qPLJUXF9LN9v0X3VogwwgX0WL_94HyQ&s",
+      "image": "https://cdn.shopify.com/s/files/1/0661/9411/2677/files/A8701-0030_LEVIS_XLSTRAIGHTJEANS_LASTTHURSDAY_A.jpg?v=1754961412",
+      "source": "Shop"
+    },
+    {
+      "url": "https://my.gentlewomanonline.com/products/1104228",
+      "title": "MODERN UTILITY TOP - GW25874 | GENTLEWOMAN ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJvHxWrFz5BvRtrasq6jcCFuLGhL0qU4C-zA&s",
+      "image": "https://my.gentlewomanonline.com/cdn/shop/files/1775204651505341.jpg?v=1778347607",
+      "source": "GENTLEWOMAN MALAYSIA"
+    },
+    {
+      "url": "https://fredahead.com/products/good-luck-mid-rise-barrel-jeans",
+      "title": "Good Luck Mid-Rise Barrel Jeans – Freda Head",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKO3aoEqXafz-JwW3Lpy1uPB_UuOQN9dU7Gg&s",
+      "image": "https://fredahead.com/cdn/shop/files/GoodLuckMid-RiseBarrelJeans1_2048x2048.webp?v=1776804052",
+      "source": "Freda Head"
+    },
+    {
+      "url": "https://ba-sh.com/us/p/blouse-laura-ecru-3667436068591.html",
+      "title": "Optical Illusion Blouse Laura Off-White // ba&sh US",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLynq9ReA8zqERyFFGvFB4FBF1p9oZqL_2kw&s",
+      "image": "https://ba-sh.com/dw/image/v2/BBTP_PRD/on/demandware.static/-/Sites-master-bash/default/dw5d7802fd/allImages/26SSV2/1H26LAUR_ECRU_1.jpg?sw=870&sh=1389&sm=fit&strip=false",
+      "source": "BA&SH"
+    },
+    {
+      "url": "https://projectisr.com/products/unlimited-mote-washed-paneled-wide-leg-jeans",
+      "title": "UNLIMITED MOTE Washed Paneled Wide-Leg Jeans",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSs_Lho7AqPGZFlIEyVEKJvvTcuc1hL-vLSvg&s",
+      "image": "https://projectisr.com/cdn/shop/files/2025-11-06214049_1.png?v=1767312073&width=1500",
+      "source": "projectisr"
+    },
+    {
+      "url": "https://en.moco.com/products/washed-wide-leg-jeans-mbf4jen033",
+      "title": "MO&Co. Women's Washed Wide-Leg Jeans",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxmUna0Z6U08hXIPB8dMrUmL65T5Xt__w6rQ&s",
+      "image": "https://en.moco.com/cdn/shop/files/MBF4JEN033S975.jpg?v=1789541360&width=1920",
+      "source": "MO&Co."
+    },
+    {
+      "url": "https://7forallmankind.com/en-uk/products/bonnie-barrel-in-denim-skyfrost",
+      "title": "BONNIE BARREL in Denim Skyfrost | 7 For All Mankind",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVrZAkq9bqyfwAoKGE738abA97nI6Kewl5jw&s",
+      "image": "https://7forallmankind.com/cdn/shop/files/7UF70E52_3NX_1.jpg?v=1784537124&width=1200",
+      "source": "7 For All Mankind"
+    },
+    {
+      "url": "https://www2.hm.com/en_us/productpage.1323075003.html",
+      "title": "Women's Washed denim blue Baggy Regular Waist Jeans | H&M US",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYnpRBOdr9MSaGPk4EqmNEnlYi49BmbTNATQ&s",
+      "image": "https://image.hm.com/assets/hm/9d/24/9d24e554548ee45ce7e7cb44c70c4fa302211d74.jpg?imwidth=2160",
+      "source": "H&M"
+    },
+    {
+      "url": "https://thefrankieshop.com/products/palmi-cropped-barrel-leg-jeans-medium-wash",
+      "title": "Palmi Cropped Barrel Leg Jeans - Medium Wash – The Frankie Shop",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThAnkNxvzVffZKr9uoEX7n9XCdO4bV4Of1mw&s",
+      "image": "https://thefrankieshop.com/cdn/shop/files/PALMI-CROPPED-BARREL-LEG-JEANS-MEDIUM-WASH-PACKSHOT.jpg?v=1787733398&width=1200",
+      "source": "The Frankie Shop"
+    },
+    {
+      "url": "https://www.fbrq.com/en-sea/products/hazel-vintage-deconstructed-barrel-leg-jeans-in-cotton-denim-washed-blue-denim",
+      "title": "Hazel Vintage Deconstructed Barrel Leg Jeans in 100% Cotton ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnMMk2gWOYn6D6KkQNB82RPrFzf0m86FCZXg&s",
+      "image": "https://www.fbrq.com/cdn/shop/files/hazel-vintage-deconstructed-barrel-leg-jeans-in-cotton-denim-washed-blue-denim-front-2-1791453439.webp?v=1791459156&width=128",
+      "source": "Fabrique"
+    },
+    {
+      "url": "https://us.weekendmaxmara.com/p-we5116106106003-wkdpanetto-cornflower-blue",
+      "title": "Cotton poplin shirt, cornflower blue | Weekend Max Mara",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpvKgAdjsK_eoStRLgtCGRAWGUxH-hxEtI_Q&s",
+      "image": "https://b2c-media.weekendmaxmara.com/sys-master/m0/WE/2026/2/WE5116106106/003/s3master/WE5116106106003-a-wkdpanetto_normal.jpg",
+      "source": "Weekend Max Mara"
+    },
+    {
+      "url": "https://id.diesel.com/en/woman/1996-dsire-relaxed-jeans/",
+      "title": "Diesel: 1996 D-Sire | Diesel Online Store",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQo2cOtqQBKf4QGP0BNHmEA2w7ZeVah4-dQUA&s",
+      "image": "https://id.diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw158b544f/images/large/A23405_09P95_06_C.jpg",
+      "source": "Diesel® Indonesia"
+    },
+    {
+      "url": "https://pipeandrow.com/products/agolde-rounded-baggy-jean-expression",
+      "title": "ROUNDED BAGGY JEANS - PIPE AND ROW",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRwft7P0jGlPBw5NqsWOBydXqVAlDgeoKqGg&s",
+      "image": "https://pipeandrow.com/cdn/shop/files/A333-1972-EXSS_FLAT_01_1071x1500.jpg?v=1777663155",
+      "source": "PIPE AND ROW"
+    },
+    {
+      "url": "https://us.manieredevoir.com/products/faye-wide-mid-rise-jeans-with-tie-waist-indigo",
+      "title": "Faye - Wide Mid Rise Jeans With Tie Waist - Indigo | Manière ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqUFwYCSJE8_w6jHcN-b9Xl58q4gIO9CBDmA&s",
+      "image": "https://us.manieredevoir.com/cdn/shop/files/MDV_0016_MDV1.1.jpg?v=1787650878&width=2000",
+      "source": "Maniere De Voir"
+    },
+    {
+      "url": "https://ba-sh.com/int/en/p/jeans-zoel-bluejeans-3664784946830.html",
+      "title": "Straight Leg Jeans Zoel Blue // ba&sh",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0xbhojErQsT5Z_2YUonBze0cVRYyYwQ3pCQ&s",
+      "image": "https://ba-sh.com/dw/image/v2/BBTP_PRD/on/demandware.static/-/Sites-master-bash/default/dw5e6db62b/allImages/26AW/1H25ZOEL_BLUEJEANS_1.jpg?sw=870&sh=1389&sm=fit&strip=false",
+      "source": "BA&SH"
+    },
+    {
+      "url": "https://modernmillieshop.com/products/wide-leg-panel-detail-jeans",
+      "title": "Wide Leg Panel Detail Jeans – Modern Millie",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjob5SGFmeTXuUAxhAR2xi3qKDh6sdsNY9Mw&s",
+      "image": "https://modernmillieshop.com/cdn/shop/files/5c9cdd852e9a0c5f8c864d76f62d863026a89be0b5cadcb56b024e170fd40360_large.webp?v=1783356968",
+      "source": "Modern Millie"
+    },
+    {
+      "url": "https://diesel.com/en-mx/flare/flare-jeans-1978-d-akemi-09l21-blue/A0362409L2101.html",
+      "title": "Women's Flare Jeans | Regular Waist 1978 D-Akemi | Medium ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzYvaV6AcGV_v3OSunpBeQ1czyKcKAXYO_Dw&s",
+      "image": "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dweee76be3/images/large/A03624_09L21_01_D.jpg",
+      "source": "Diesel"
+    },
+    {
+      "url": "https://us.weekendmaxmara.com/p-we5116096106001-wkdnuoro-white",
+      "title": "Cotton Oxford shirt, white | Weekend Max Mara",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBHYNyLc5eWoflN6T6s1KBygZd99bXhjnJZA&s",
+      "image": "https://b2c-media.weekendmaxmara.com/sys-master/m0/WE/2026/2/WE5116096106/001/s3master/WE5116096106001-a-wkdnuoro_thumbnail.jpg",
+      "source": "Weekend Max Mara"
+    },
+    {
+      "url": "https://fengchenwang.com/products/washed-denim-deconstructed-cargo-jeans",
+      "title": "VINTAGE WASHED DENIM DECONSTRUCTED JEANS",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-Vo_DVrCP2IEcLwk-_MO9n7rtwO9An1NXww&s",
+      "image": "https://fengchenwang.com/cdn/shop/files/1_4ae69c10-648a-44c6-9645-302bd4454428.png?v=1789623177",
+      "source": "Feng Chen Wang"
+    },
+    {
+      "url": "https://trendnotes.com/products/faux-denim-print-french-terry-wide-leg-pants-with-flared-hem",
+      "title": "Faux Denim Print French Terry Wide Leg Pants with Flared Hem ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkLZbLY8vZBK8Si-GppguggsL71gr73RsiCg&s",
+      "image": "https://trendnotes.com/cdn/shop/files/trendnotes_womens_wholesale_udpt1491_faux_denim_print_french_terry_wide_leg_pants_with_flared_hem-denim-05-05.jpg?v=1783851132&width=1080",
+      "source": "Trend Notes"
+    },
+    {
+      "url": "https://www.asos.com/us/free-people/free-people-lets-party-lace-insert-cardigan-in-ivory/prd/209173929",
+      "title": "Free People Let's Party lace insert cardigan in ivory | ASOS",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqR0qZ9t5QfugwYrneHzTjHQoJvEEHWaG-RA&s",
+      "image": "https://images.asos-media.com/products/free-people-lets-party-lace-insert-cardigan-in-ivory/209173929-2?$n_640w$&wid=513&fit=constrain",
+      "source": "ASOS"
+    },
+    {
+      "url": "https://ba-sh.com/us/p/jeans-zoel-bleachblue-3667436021817.html",
+      "title": "Straight Leg Jeans Zoel Blue // ba&sh US",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQP1hwxf4n1EAUlPBXG9bHaifANefFCKPEPmw&s",
+      "image": "https://ba-sh.com/on/demandware.static/-/Sites-master-bash/default/dwe004e1fe/allImages/26AW/1E26ZOEL_BLEACHBLUE_2.jpg",
+      "source": "BA&SH"
+    },
+    {
+      "url": "https://7forallmankind.com/en-be/products/bonnie-barrel-in-denim-deepflow",
+      "title": "BONNIE BARREL in Denim Deepflow | 7 For All Mankind",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3iPE3_qukKGX6JYkOjSGq3dr3gytIEpPPzA&s",
+      "image": "https://cdn.shopify.com/s/files/1/0557/0612/4373/files/7UF70B86_43W_1.jpg?v=1793792511",
+      "source": "7 For All Mankind"
+    },
+    {
+      "url": "https://www.freepeople.com/shop/chill-vibes-dropped-wide-leg-jeans/",
+      "title": "We The Free Chill Vibes Dropped Wide-Leg Jeans | Free People",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgwf744LVJon9v0Yzc559aAROW0Dzzy8ThSA&s",
+      "image": "https://images.urbndata.com/is/image/FreePeople/82692088_040_a/?$a15-pdp-detail-shot$&fit=constrain&qlt=80&wid=640",
+      "source": "Free People"
+    },
+    {
+      "url": "https://en.moco.com/products/barrel-leg-cotton-jeans-1",
+      "title": "MO&Co. Women's Barrel Leg Cotton Jeans",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOVzFJH-0hBrzaS-e16YcEQU30DY_gvbWdHQ&s",
+      "image": "https://en.moco.com/cdn/shop/files/MBE3JENT11S97_detail_02.jpg?v=1753933149&width=1920",
+      "source": "MO&Co."
+    },
+    {
+      "url": "https://projectisr.com/products/opicloth-distressed-spliced-barrel-leg-jeans",
+      "title": "OPICLOTH Distressed Spliced Barrel-Leg Jeans",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxVPrgznjcLPcjk98tUUVI-GF7B7l5vbWOSQ&s",
+      "image": "http://projectisr.com/cdn/shop/files/4_6e64c564-d302-4e5c-9c9d-83c29910c201.jpg?v=1731883459&width=2048",
+      "source": "projectisr"
+    },
+    {
+      "url": "https://jnby.com/products/jeans-jnby-lyocell-banana-cut-wide-leg-jeans",
+      "title": "Jeans / JNBY Lyocell Banana Cut Wide Leg Jeans",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSi3HR96_P7xvIU5a1yKPkQH727Nw4mjwjorA&s",
+      "image": "https://jnby.com/cdn/shop/files/Jeans_JNBY_Lyocell_Banana_Cut_Wide_Leg_Jeans_1.jpg?v=1793183213&width=800",
+      "source": "JNBY"
+    },
+    {
+      "url": "https://en.moco.com/collections/knitwear/products/layered-effect-wool-sweater-mbf4swt007",
+      "title": "MO&Co. Women's Layered Effect Wool Sweater",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgj9sZx_frdvvnAnyL8Ug1u3vB_JyPLy3PBQ&s",
+      "image": "https://en.moco.com/cdn/shop/files/MBF4SWT007W022.jpg?v=1789542793&width=1920",
+      "source": "MO&Co."
+    },
+    {
+      "url": "https://us.weekendmaxmara.com/p-we5976056106001-wkdsala-white",
+      "title": "Boxy-fit cotton T-shirt, white | Weekend Max Mara",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQc8AB1KTSfIzkrgP4IyGco_JuT2ts2O0OjgQ&s",
+      "image": "https://b2c-media.weekendmaxmara.com/sys-master/m0/WE/2026/2/WE5976056106/001/s3master/WE5976056106001-a-wkdsala_normal.jpg",
+      "source": "Weekend Max Mara"
+    },
+    {
+      "url": "https://ba-sh.com/int/en/p/jumper-beltane-ecrumarine-3667436087387.html",
+      "title": "Quarter-Zip Rollneck Jumper Beltane Ecru // ba&sh",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJTSM_qOvrbkUOd6H4YgGiBwcKJ65B7s8ckA&s",
+      "image": "https://ba-sh.com/dw/image/v2/BBTP_PRD/on/demandware.static/-/Sites-master-bash/default/dwe6f160e5/allImages/26AW/1H26BELT_ECRUMARINE_1.jpg?sw=870&sh=1389&sm=fit&strip=false",
+      "source": "BA&SH"
+    },
+    {
+      "url": "https://us.sportmax.com/p-sp2946036106002-spxbeato-white",
+      "title": "Long-sleeved viscose jersey top, white | Sportmax",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3Ys2Say2T-UbT_46I_ZLi92yWy5_MgIyqIw&s",
+      "image": "https://b2c-media.sportmax.com/sys-master/m0/SP/2026/2/SP2946036106/002/s3master/SP2946036106002-a-spxbeato_thumbnail.webp",
+      "source": "Sportmax"
+    },
+    {
+      "url": "https://innovaredenim.com/products/ima-plaid-tie-up-jeans",
+      "title": "Ima Plaid Tie Up Jeans – Innovare Denim",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQw89aM1uwAXtxiLuzZhLhWxmhygYOIrQBMHA&s",
+      "image": "https://img-va.myshopline.com/image/store/1761649936739/Ima-Plaid-Tie-Up-Jeans-(1).jpg?w=1200&h=1800",
+      "source": "Innovare Denim"
+    },
+    {
+      "url": "https://us.mavi.com/products/wendy-loose-straight-leg-in-mid-brushed-classic-denim",
+      "title": "Mavi Women's Wendy Loose Straight Leg In Mid Brushed Classic ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSN7pbHH0gdHqrxZ_wruyi3auJxkV7H84r_xw&s",
+      "image": "https://us.mavi.com/cdn/shop/files/GSlQRpXrqnG9ubo9EIZlHsHCGHcPaVmolPAeqjhn.jpg?v=1773159647&width=1200",
+      "source": "Mavi Jeans"
+    },
+    {
+      "url": "https://www.anthropologie.com/shop/citizens-of-humanity-tulip-high-rise-tapered-jeans2",
+      "title": "Citizens of Humanity Tulip High-Rise Tapered Jeans ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBawGb2HeJBD6ZAsXInPyZ7XRF7mrJus2LLg&s",
+      "image": "https://images.urbndata.com/is/image/Anthropologie/4122225551074_092_b?$a15-pdp-detail-shot$&fit=constrain&qlt=80&wid=640",
+      "source": "Anthropologie"
+    },
+    {
+      "url": "https://fi.diesel.com/en/relaxed/relaxed-jeans-1996-d-sire-09p95-blue/A2340509P9506.html",
+      "title": "Women's Relaxed Jeans | Low Waist 1996 D-Sire | Dark Blue ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzUeamscCAqn1VQyHoPyRWombdlc7UEfQwqw&s",
+      "image": "https://fi.diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw158b544f/images/large/A23405_09P95_06_C.jpg?q=80",
+      "source": "Diesel"
+    },
+    {
+      "url": "https://www2.hm.com/en_us/productpage.1314869004.html",
+      "title": "Women's Light denim blue Wren High Rise Wide Leg Jeans | H&M US",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVE6WE3kPRfH_FhXawPgGLp0C8jOm1y81jZA&s",
+      "image": "https://image.hm.com/assets/hm/9b/aa/9baa472b7213eecf40be6485d852490647ada7b3.jpg?imwidth=2160",
+      "source": "H&M"
+    },
+    {
+      "url": "https://www.bershka.com/us/juicy-couture-x-bershka-baggy-jeans-c0p232962114.html",
+      "title": "JUICY COUTURE x Bershka baggy jeans - Women | Bershka",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRj06hPKKwXDNa46i-Jc03UIeWovLrFAXxFhg&s",
+      "image": "https://static.bershka.net/assets/public/a0fe/4642/8fb041a2b607/8e8c53b700e0/03335335428-a2d/03335335428-a2d.jpg?ts=1790775548981&w=850&f=auto",
+      "source": "Bershka"
+    },
+    {
+      "url": "https://seventymochi.com/products/nina-jean-in-idaho",
+      "title": "Nina Jean In Idaho – seventy + mochi",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUNvxHDjYpuBrNLQfoDli5cvoDCi9eLqdeOg&s",
+      "image": "http://seventymochi.com/cdn/shop/files/080726seventy-Mochi00219-retouch.jpg?v=1787203505",
+      "source": "seventy + mochi"
+    },
+    {
+      "url": "https://ba-sh.com/us/p/jeans-mima-bluejeans-3664784736080.html",
+      "title": "Elastic Waist Jeans Mima Blue // ba&sh US",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGDeajt_xyACutefwKJZCWwlGfTIF8bA-_yg&s",
+      "image": "https://ba-sh.com/on/demandware.static/-/Sites-master-bash/default/dwb9946d2e/allImages/26AW/1E24MIMA_BLUEJEANS_1.jpg",
+      "source": "BA&SH"
+    },
+    {
+      "url": "https://innovaredenim.com/products/mainza-rhinestone-baggy-jeans",
+      "title": "Mainza Rhinestone Baggy Jeans – Innovare Denim",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkEhp7QLFuvxf0loH4hISxWmVtZ9IgygiSsQ&s",
+      "image": "https://img-va.myshopline.com/image/store/1761649936739/Mainza-Rhinestone-Baggy-Jeans-(1).jpg?w=1200&h=1800",
+      "source": "Innovare Denim"
+    },
+    {
+      "url": "https://en.moco.com/products/front-seams-wide-leg-jeans-mbf3jen033",
+      "title": "MO&Co. Women's Front Seams Wide Leg Jeans",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBehpxuKfWqX23p8uiO0Yq33v-L4DqKzp6CQ&s",
+      "image": "https://en.moco.com/cdn/shop/files/MBF3JEN033S976.jpg?v=1786351885&width=1920",
+      "source": "MO&Co."
+    },
+    {
+      "url": "https://www.freepeople.com/shop/denimist-remy-barrel-jeans/",
+      "title": "Denimist Remy Barrel Jeans | Free People",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfzv4Lw_weKo2uVSAqenZAIN5IRcSCGb7H3Q&s",
+      "image": "https://images.urbndata.com/is/image/FreePeople/110284890_047_c/?$a15-pdp-detail-shot$&fit=constrain&qlt=80&wid=640",
+      "source": "Free People"
+    },
+    {
+      "url": "https://ba-sh.com/us/p/shirt-cleo-bleu-3667436067976.html",
+      "title": "Patterned Shirt Cleo Blue // ba&sh US",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSSQ4C_cUqzRvIUlOpJ7V3Fn3HBobV84XWog&s",
+      "image": "https://ba-sh.com/on/demandware.static/-/Sites-master-bash/default/dw8f581cf7/allImages/26AW/1H26CLEO_BLEU_1.jpg",
+      "source": "BA&SH"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "search_type": "all",
+    "recorded_at": "2026-12-02T15:21:42",
+    "query_sha256": "20a605f40cd65d8ad1fe83c1348360a3caad923f65da82e98a534002add36b79",
+    "source_path": "D:/ai game creat/ad-sentry/fixtures/eval_blind/holdout_public_ads/images/semir_vertical_fashion.webp",
+    "exact_matches": 0,
+    "visual_matches": 60,
+    "latency_s": 6.506
+  }
+}

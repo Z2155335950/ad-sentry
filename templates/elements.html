@@ -32,6 +32,8 @@
   .brush-size input { width: 120px; }
   .brush-target { font-size: 12px; color: var(--accent); }
   .brush-tools .btn[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); }
+  .manual-strip { display: flex; flex-direction: column; gap: 6px; }
+  .manual-line { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; font-size: 13px; }
   #brush-btn[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); }
   .outline-layer {
     position: absolute; inset: 0; width: 100%; height: 100%;
@@ -206,6 +208,9 @@
   .review-auto { display: inline-flex; align-items: center; gap: 6px; }
   .review-auto[hidden] { display: none; }
   .review-auto input { width: auto; min-height: 0; }
+  .reviewer-row { display: flex; gap: 6px; align-items: center; }
+  .reviewer-row input { flex: 1; min-width: 0; }
+  .reviewer-row .btn { height: 32px; padding: 0 9px; font-size: 12px; white-space: nowrap; }
   @media (max-width: 700px) {
     .review-form { grid-template-columns: 1fr; }
     .review-item { flex-direction: column; }
@@ -255,34 +260,146 @@
     .element-list { overflow: visible; }
   }
 </style>
+<style>
+  /* —— 2026 refresh: verdict band + collapsed review + modern cards —— */
+  .elements-layout { gap: 20px; padding-top: 0; }
+  .stage-panel, .element-col { top: 112px; }
+  .element-col { max-height: calc(100vh - 132px); }
+  .stage-wrap { padding: 14px; }
+  .stage { display: block; }
+  .stage img { width: 100%; border-radius: var(--r-sm); background: var(--surface-muted); }
+  .panel-head { padding: 13px 18px; }
+  .element-toolbar { padding: 10px 14px 0; }
+  .toolbar-actions .btn, .stage-toolbar .btn { height: 30px; padding: 0 10px; font-size: 12.5px; }
+  .element-filters { padding: 8px 14px 0; gap: 7px; }
+  .filter-chip {
+    height: 26px; padding: 0 10px; border-radius: 999px;
+    font: 11.5px/1 var(--sans); color: var(--muted); background: var(--surface);
+  }
+  .filter-chip:hover { border-color: var(--ink); color: var(--ink); }
+  .filter-chip.active { border-color: var(--accent); color: var(--accent); background: var(--accent-soft); }
+  .element-list { gap: 10px; padding: 12px 14px 14px; }
+  .el-card { border-radius: var(--r-sm); padding: 12px; grid-template-columns: 96px minmax(0, 1fr); gap: 12px; }
+  .el-card:hover { border-color: var(--line-strong); }
+  .el-card.selected { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
+  .el-thumb { width: 96px; height: 96px; border-radius: 8px; background: var(--surface-muted); }
+  .el-kind { font-size: 13.5px; }
+  .el-summary { font-size: 12.5px; line-height: 1.55; }
+  .el-meta { font-size: 11px; color: var(--muted); }
+  .el-actions .btn { height: 28px; border-radius: 8px; }
+  .stage-toolbar select { min-width: 132px; }
+
+  .risk-summary { display: block; padding: 16px 18px; margin-bottom: 14px; }
+  .summary-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 18px; flex-wrap: wrap; }
+  .summary-main { min-width: 0; flex: 1 1 420px; }
+  .summary-main .risk-badge { height: 24px; font-size: 12px; padding: 0 9px; }
+  .summary-verdict {
+    margin-top: 7px; font-size: 14.5px; line-height: 1.55; color: var(--ink-2);
+    display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+  }
+  .summary-meta {
+    display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center;
+    margin-top: 8px; font-size: 12px; color: var(--muted);
+  }
+  .counts { display: flex; flex-wrap: wrap; gap: 6px; }
+  .risk-summary .count {
+    display: inline-flex; align-items: center; gap: 6px;
+    padding: 2px 8px 2px 3px; border: 1px solid var(--line); border-radius: 999px;
+    background: var(--surface); font-size: 12px; color: var(--ink-2);
+  }
+  .risk-summary .count .risk-badge { height: 20px; border: 0; background: transparent; padding: 0 4px; }
+  .risk-summary .count .risk-badge::before { display: none; }
+  .count-n { font-family: var(--mono); font-weight: 650; color: var(--ink); font-variant-numeric: tabular-nums; }
+  .summary-more { margin-top: 12px; border-top: 1px solid var(--line); padding-top: 8px; }
+  .summary-more summary {
+    display: flex; align-items: center; gap: 8px; cursor: pointer; list-style: none;
+    font-size: 12px; color: var(--muted);
+  }
+  .summary-more summary::-webkit-details-marker { display: none; }
+  .summary-more summary:hover { color: var(--ink); }
+  .summary-more-count {
+    display: inline-grid; place-items: center; min-width: 18px; height: 18px; padding: 0 5px;
+    border-radius: 999px; background: var(--surface-muted); border: 1px solid var(--line);
+    font: 600 10.5px/1 var(--mono);
+  }
+  .summary-more-body { display: flex; flex-direction: column; gap: 10px; padding-top: 10px; }
+  .summary-line { font-size: 12px; line-height: 1.6; color: var(--muted); }
+  .summary-label { font-size: 12px; color: var(--muted); margin-bottom: 6px; }
+  .reason-list { gap: 8px; }
+  .reason-item { padding: 7px 0 7px 10px; border-left: 2px solid var(--line); }
+  .reason-text { font-size: 12.5px; line-height: 1.6; max-width: 82ch; }
+  .reason-sources { font-size: 12px; margin-top: 4px; }
+  .summary-sources { display: flex; flex-wrap: wrap; gap: 8px; align-items: baseline; font-size: 12px; }
+  .reason-sources a, .summary-sources a { color: var(--accent); }
+  .rights .count { padding-right: 9px; }
+  .rights .risk-badge { border: 0; padding: 0 4px; height: 20px; }
+  .rights .risk-badge::before { display: none; }
+
+  .manual-strip { padding: 12px 16px; margin-bottom: 14px; gap: 6px; }
+  .manual-line { font-size: 12.5px; }
+  .plan-log { margin-bottom: 14px; }
+  .plan-log > summary {
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 12px; padding: 10px 16px; cursor: pointer; list-style: none;
+    font-size: 13px; font-weight: 600;
+  }
+  .plan-log > summary::-webkit-details-marker { display: none; }
+  .plan-log[open] > summary { border-bottom: 1px solid var(--line); }
+  .plan-body { padding: 10px 16px 14px; }
+  .plan-reasons {
+    margin: 8px 0 0; padding-left: 18px; font-size: 12px; line-height: 1.6;
+    color: var(--muted);
+  }
+  .plan-reasons li { margin-top: 4px; }
+  .plan-rule { color: var(--ink); margin-right: 4px; }
+  .review-panel { border-left: 3px solid var(--accent); margin-bottom: 14px; }
+  .review-summary {
+    display: flex; align-items: center; gap: 10px; padding: 12px 16px;
+    cursor: pointer; list-style: none;
+  }
+  .review-summary::-webkit-details-marker { display: none; }
+  .review-summary-title { font-size: 14px; font-weight: 620; }
+  .review-summary .meta { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .review-chevron { margin-left: auto; color: var(--muted); transition: transform 160ms var(--ease); flex: none; }
+  .review-details[open] .review-chevron { transform: rotate(180deg); }
+  .review-details[open] .review-summary { border-bottom: 1px solid var(--line); }
+  .review-body { padding: 12px 16px 16px; }
+  .review-intro { font-size: 12.5px; line-height: 1.6; }
+  .review-items { gap: 8px; }
+  .review-item { border-radius: 8px; padding: 9px 10px; }
+  .review-item-text { font-size: 12.5px; }
+  .review-form { grid-template-columns: 190px 200px minmax(0, 1fr); gap: 12px; }
+  .review-actions { margin-top: 2px; }
+  .meta-strip { padding: 10px 16px; margin-bottom: 14px; }
+  .el-edit { padding: 0 16px 10px; margin-bottom: 14px; }
+  .el-edit summary { padding: 12px 0 8px; }
+  .el-edit .edit-grid { margin-bottom: 8px; }
+  @media (max-width: 900px) {
+    .stage-panel, .element-col { position: static; }
+    .element-col { max-height: none; }
+    .summary-top { flex-direction: column; }
+    .summary-main { flex: none; }
+    .review-form { grid-template-columns: 1fr; }
+  }
+</style>
 {% endblock %}
-{% block topbar %}
-<div class="statusbar">
-  <div class="shell statusbar-inner" aria-label="元素拆分状态">
-    <a class="brandmark" href="/" aria-label="回到检测台">
-      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-        <rect x="3.5" y="3.5" width="17" height="17" rx="4" stroke="currentColor" stroke-width="1.5"/>
-        <circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.5"/>
-        <path d="M12 6v2M12 16v2M6 12h2M16 12h2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-      </svg>
-    </a>
-    <span class="vsep" aria-hidden="true"></span>
-    <div class="sfield">
-      <span class="slabel">素材</span>
-      <span class="svalue mono">{{ asset.sha256[:10] }}</span>
-    </div>
-    <div class="sfield">
-      <span class="slabel">元素</span>
-      <span class="svalue mono" id="strip-count">{{ elements|length }}</span>
-    </div>
-    <div class="sfield">
-      <span class="slabel">检索</span>
-      <span class="svalue">{{ search_hint }}</span>
-    </div>
-    <a class="btn" href="/api/assets/{{ asset.id }}/export.csv">导出 CSV</a>
-    <a class="btn strip-btn" href="/">检测台</a>
-  </div>
+{% block statusfields %}
+<div class="sfield">
+  <span class="slabel">素材</span>
+  <span class="svalue mono">{{ asset.sha256[:10] }}</span>
 </div>
+<div class="sfield">
+  <span class="slabel">元素</span>
+  <span class="svalue mono" id="strip-count">{{ elements|length }}</span>
+</div>
+<div class="sfield">
+  <span class="slabel">检索</span>
+  <span class="svalue">{{ search_hint }}</span>
+</div>
+{% endblock %}
+
+{% block statusactions %}
+<a class="btn" href="/api/assets/{{ asset.id }}/export.csv">导出 CSV</a>
 {% endblock %}
 
 {% block content %}
@@ -293,12 +410,45 @@
 
 <section class="panel risk-summary" id="risk-summary" aria-live="polite"></section>
 
+{% if manual_mode %}
+<section class="panel manual-strip" id="manual-strip" aria-live="polite">
+  <div class="manual-line">
+    <span class="risk-badge risk-low">省额度模式</span>
+    <span>自动元素补搜已关闭：整图反查与本地归属仍自动，外部补搜需要人工确认。</span>
+  </div>
+  <div class="manual-line meta" id="manual-counts">
+    建议补搜 {{ suggestions|length }} 个；最近一小时已发起 {{ recent_search_count }} 次外部搜索（参考上限 {{ search_hourly_limit }}）。
+  </div>
+</section>
+{% endif %}
+
+{% if plan %}
+<details class="panel plan-log" id="plan-log">
+  <summary>
+    <span>调度决策</span>
+    <span class="meta">{{ plan.decision_summary }}</span>
+  </summary>
+  <div class="plan-body">
+    <p class="meta" style="margin:0">{{ plan.headline }}</p>
+    <ul class="plan-reasons">
+      {% for reason in plan.reasons %}
+      <li><span class="plan-rule mono">{{ reason.rule }}</span>{{ reason.detail }}</li>
+      {% endfor %}
+    </ul>
+  </div>
+</details>
+{% endif %}
+
 <section class="panel review-panel" id="review" aria-label="人工复核">
-  <header class="panel-head">
-    <h2>人工复核</h2>
-    <span class="meta" id="review-status">未复核</span>
-  </header>
-  <div class="review-body">
+  <details class="review-details">
+    <summary class="review-summary">
+      <span class="review-summary-title">人工复核</span>
+      <span class="meta" id="review-status">未复核</span>
+      <span class="review-chevron" aria-hidden="true">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </span>
+    </summary>
+    <div class="review-body">
     <p class="review-intro" id="review-intro">
       系统结论只说明机器查到了什么。请逐项确认下面的问题，再给出人工定级；
       定级低于系统结论或仍有待确认项时，需要写明依据。
@@ -319,7 +469,11 @@
         </select>
       </label>
       <label class="field"><span>审核人</span>
-        <input id="review-reviewer" maxlength="40" placeholder="姓名或工号">
+        <span class="reviewer-row">
+          <input id="review-reviewer" maxlength="40" placeholder="姓名或工号">
+          <button class="btn" id="review-remember" type="button"
+            title="记住审核人，下次自动填入">记住</button>
+        </span>
       </label>
       <div class="field">
         <span>备注（无待确认项且不低于系统结论时可留空）</span>
@@ -335,7 +489,7 @@
         <span class="meta" id="review-message" role="status"></span>
       </div>
     </div>
-  </div>
+  </details>
 </section>
 
 <details class="panel el-edit" id="asset-official" aria-label="整图官网复核">
@@ -384,7 +538,12 @@
         <button class="btn" id="brush-btn" type="button">画笔新增</button>
         <button class="btn" id="merge-btn" type="button">合并选中</button>
         <button class="btn" id="rebuild-btn" type="button">重新拆分</button>
+        {% if manual_mode %}
+        <button class="btn" id="search-suggest-btn" type="button">补搜建议 ({{ suggestions|length }})</button>
+        <button class="btn" id="search-selected-btn" type="button">补搜勾选 (0)</button>
+        {% else %}
         <button class="btn" id="search-all-btn" type="button">检索全部</button>
+        {% endif %}
       </div>
       <div class="brush-tools" id="brush-tools" hidden>
         <span class="brush-target" id="brush-target"></span>
@@ -428,6 +587,13 @@
   const ASSET_ID = {{ asset.id }};
   const KIND_LABELS = {{ kind_labels | tojson }};
   const SEARCH_MODE = {{ search_mode | tojson }};
+  const SEARCH_HINT = {{ search_hint | tojson }};
+  const MANUAL_MODE = {{ manual_mode | tojson }};
+  const INITIAL_SUGGESTIONS = {{ suggestions | tojson }};
+  const PAID_CALLS_PER_ELEMENT = {{ paid_calls_per_element | tojson }};
+  const HOURLY_LIMIT = {{ search_hourly_limit | tojson }};
+  const RECENT_SEARCHES = {{ recent_search_count | tojson }};
+  const PAID_SEARCH = SEARCH_MODE === "live" && !String(SEARCH_HINT || "").includes("样例回放");
   const INITIAL_ELEMENTS = {{ elements | tojson }};
   const INITIAL_RISK = {{ risk_summary | tojson }};
   const INITIAL_REVIEW = {{ review | tojson }};
@@ -440,7 +606,7 @@
   const STATUS_LABELS = {
     pending: "待检索", ok: "已检索", empty: "未命中",
     unavailable: "不可用", off: "已关闭", error: "检索失败", whole: "整图级",
-    not_searched: "未检查",
+    not_searched: "未检查", manual: "待人工补搜",
   };
   const OUTLINE_LABELS = {
     grabcut: "自动轮廓", contour: "自动轮廓",
@@ -463,6 +629,8 @@
     elements: INITIAL_ELEMENTS,
     risk: INITIAL_RISK,
     review: INITIAL_REVIEW,
+    suggestions: INITIAL_SUGGESTIONS,
+    recentSearches: RECENT_SEARCHES,
     drawMode: false,
     selectedId: null,
     selectedIds: new Set(),
@@ -516,22 +684,48 @@
     }
     box.hidden = false;
     const level = summary.level || "unchecked";
-    const main = el("div", "risk-summary-main");
+
+    const top = el("div", "summary-top");
+    const main = el("div", "summary-main");
     main.append(el("span", "risk-badge risk-" + level,
       summary.label || RISK_LABELS[level] || "未检查"));
-    main.append(el("span", null, "系统汇总结论"));
+    main.append(el("p", "summary-verdict", summary.verdict || "系统汇总结论"));
+    const meta = [
+      `${summary.elements || 0} 个元素`,
+      `${summary.unique_sources || 0} 个独立来源`,
+      `${summary.with_source || 0}/${summary.elements || 0} 个有可点来源`,
+    ];
+    const metaRow = el("div", "summary-meta", meta.join(" · "));
     if (state.review && state.review.decision) {
-      main.append(el("span", "risk-badge risk-" + state.review.decision,
+      metaRow.append(el("span", "risk-badge risk-" + state.review.decision,
         "人工定级 · " + (state.review.decision_short
           || RISK_LABELS[state.review.decision] || state.review.decision)));
     }
-    main.append(el("span", "meta",
-      `${summary.elements || 0} 个元素 · ${summary.unique_sources || 0} 个独立来源 · `
-      + `${summary.with_source || 0}/${summary.elements || 0} 个有可点来源`));
-    box.append(main);
+    main.append(metaRow);
+    top.append(main);
 
-    if (summary.verdict) {
-      box.append(el("div", "top", summary.verdict));
+    const counts = el("div", "counts");
+    for (const key of ["high", "medium", "review", "low", "unchecked"]) {
+      const chip = el("span", "count");
+      chip.append(el("span", "risk-badge risk-" + key, RISK_LABELS[key]));
+      chip.append(el("span", "count-n", String((summary.counts || {})[key] || 0)));
+      counts.append(chip);
+    }
+    top.append(counts);
+    box.append(top);
+
+    const extras = [];
+    if (summary.rights && summary.rights.length) {
+      const rights = el("div", "counts rights");
+      for (const right of summary.rights) {
+        const chip = el("span", "count");
+        const rightLevel = right.level || (right.state === "unchecked" ? "unchecked" : "low");
+        chip.append(el("span", "risk-badge risk-" + rightLevel,
+          (right.label || RIGHT_LABELS[right.right] || right.right) + " · "
+          + (RISK_LABELS[rightLevel] || rightLevel)));
+        rights.append(chip);
+      }
+      extras.push(rights);
     }
     if (summary.reasons && summary.reasons.length) {
       const wrap = el("div", "summary-reasons");
@@ -581,10 +775,10 @@
         list.append(li);
       }
       wrap.append(list);
-      box.append(wrap);
+      extras.push(wrap);
     }
     if (summary.source_links && summary.source_links.length) {
-      const row = el("div", "top summary-sources");
+      const row = el("div", "summary-sources");
       row.append(el("span", "meta", "全部来源："));
       for (const source of summary.source_links.slice(0, 8)) {
         const href = safeHref(source.url);
@@ -596,50 +790,36 @@
         link.title = source.url;
         row.append(link);
       }
-      if (row.childElementCount > 1) box.append(row);
+      if (row.childElementCount > 1) extras.push(row);
     }
     if (summary.unchecked && summary.unchecked.length) {
-      box.append(el("div", "top", "未检查：" + summary.unchecked.slice(0, 5).join("；")));
+      extras.push(el("div", "summary-line", "未检查：" + summary.unchecked.slice(0, 5).join("；")));
     }
     if (summary.capability_gaps && summary.capability_gaps.length) {
-      box.append(el("div", "top",
+      extras.push(el("div", "summary-line",
         "能力边界：" + summary.capability_gaps.join("、") + " 暂不支持自动检测"));
     }
-
-    const counts = el("div", "counts");
-    for (const key of ["high", "medium", "review", "low", "unchecked"]) {
-      const chip = el("span", "count");
-      chip.append(el("span", "risk-badge risk-" + key, RISK_LABELS[key]));
-      chip.append(el("span", null, String((summary.counts || {})[key] || 0)));
-      counts.append(chip);
-    }
-    box.append(counts);
-
-    if (summary.rights && summary.rights.length) {
-      const rights = el("div", "counts");
-      for (const right of summary.rights) {
-        const chip = el("span", "count");
-        const rightLevel = right.level || (right.state === "unchecked" ? "unchecked" : "low");
-        chip.append(el("span", "risk-badge risk-" + rightLevel,
-          (right.label || RIGHT_LABELS[right.right] || right.right) + " · "
-          + (RISK_LABELS[rightLevel] || rightLevel)));
-        rights.append(chip);
-      }
-      box.append(rights);
-    }
-
     if (summary.top && summary.top.length) {
-      const top = el("div", "top");
-      top.textContent = "重点关注：" + summary.top.slice(0, 3).map((item) =>
+      extras.push(el("div", "summary-line", "重点关注：" + summary.top.slice(0, 3).map((item) =>
         `${item.risk_label} · ${item.kind_label}${item.label ? " · " + item.label : ""}`
-      ).join("；");
-      box.append(top);
+      ).join("；")));
     }
-    if (summary.action) box.append(el("div", "top", summary.action));
+    if (summary.action) extras.push(el("div", "summary-line", summary.action));
     const hasProduct = (state.elements || []).some((item) => item.kind === "product");
     if (!hasProduct) {
-      box.append(el("div", "top",
+      extras.push(el("div", "summary-line",
         "未识别出产品主体：当前没有产品元素，建议人工框选或重新拆分。"));
+    }
+
+    if (extras.length) {
+      const details = el("details", "summary-more");
+      const head = el("summary", null, "依据与能力边界");
+      head.append(el("span", "summary-more-count", String(extras.length)));
+      details.append(head);
+      const body = el("div", "summary-more-body");
+      for (const node of extras) body.append(node);
+      details.append(body);
+      box.append(details);
     }
   }
 
@@ -699,6 +879,26 @@
     });
   }
 
+  function savedReviewer() {
+    const local = localStorage.getItem("adsentry.reviewer");
+    if (local) return local;
+    const row = document.cookie.split("; ").find((item) => item.startsWith("adsentry_reviewer="));
+    if (!row) return "";
+    try {
+      return decodeURIComponent(row.split("=").slice(1).join("="));
+    } catch (error) {
+      return "";
+    }
+  }
+
+  function rememberReviewer(name) {
+    const who = String(name || "").trim();
+    if (!who) return;
+    localStorage.setItem("adsentry.reviewer", who);
+    // cookie 不区分端口：8021/8022/8032 都能读到同一个审核人
+    document.cookie = `adsentry_reviewer=${encodeURIComponent(who)}; path=/; max-age=31536000; SameSite=Lax`;
+  }
+
   function renderReview(review, options = {}) {
     state.review = review || null;
     const fillForm = options.fillForm !== false;
@@ -710,8 +910,8 @@
     const message = document.getElementById("review-message");
     if (fillForm) {
       decision.value = (review && review.decision) || "";
-      reviewer.value = (review && review.reviewer)
-        || localStorage.getItem("adsentry.reviewer") || "";
+      reviewer.value = (review && review.reviewer) || savedReviewer();
+      if (review && review.reviewer) rememberReviewer(review.reviewer);
       note.value = (review && review.note) || "";
       message.textContent = "";
     }
@@ -726,6 +926,19 @@
     const note = document.getElementById("review-note");
     const message = document.getElementById("review-message");
     if (!submit) return;
+
+    const rememberBtn = document.getElementById("review-remember");
+    const remember = () => {
+      const who = reviewer.value.trim();
+      if (!who) {
+        message.textContent = "先填写审核人，再记住";
+        return;
+      }
+      rememberReviewer(who);
+      message.textContent = "已记住审核人，下次自动填入";
+    };
+    if (rememberBtn) rememberBtn.addEventListener("click", remember);
+    reviewer.addEventListener("change", remember);
 
     const autoWrap = document.getElementById("review-auto-wrap");
     const autoNext = document.getElementById("review-auto-next");
@@ -777,7 +990,7 @@
         });
         const data = await response.json().catch(() => ({}));
         if (!response.ok) throw new Error(data.detail || "保存失败");
-        localStorage.setItem("adsentry.reviewer", who);
+        rememberReviewer(who);
         renderReview(data);
         renderSummary(state.risk);
         message.textContent = "已保存人工定级：" + (data.decision_short || decision.value);
@@ -1081,10 +1294,11 @@
     const check = el("input", "el-check");
     check.type = "checkbox";
     check.checked = state.selectedIds.has(item.id);
-    check.title = "勾选后可与其它元素合并";
+    check.title = "勾选后可合并，也可批量补搜";
     check.addEventListener("change", () => {
       if (check.checked) state.selectedIds.add(item.id);
       else state.selectedIds.delete(item.id);
+      renderManual();
     });
     const leftText = el("div");
     leftText.append(el("div", "el-kind", item.kind_label));
@@ -1180,11 +1394,12 @@
     }
 
     const actions = el("div", "el-actions");
-    const searchBtn = el("button", "btn", "重新检索");
+    const searchBtn = el("button", "btn", MANUAL_MODE ? "补搜" : "重新检索");
     searchBtn.type = "button";
-    searchBtn.addEventListener("click", () => runAction(
-      `/api/elements/${item.id}/search`, { method: "POST" }, "检索中…"
-    ));
+    searchBtn.addEventListener("click", () => {
+      if (!confirmPaidSearch(1)) return;
+      runAction(`/api/elements/${item.id}/search`, { method: "POST" }, "检索中…");
+    });
     const deleteBtn = el("button", "btn", "删除");
     deleteBtn.type = "button";
     arm(deleteBtn, "删除", "确认删除", () => runAction(
@@ -1363,9 +1578,51 @@
     state.elements = data.elements || [];
     state.risk = data.risk_summary || state.risk;
     state.review = data.review || null;
+    state.suggestions = data.suggestions || [];
+    state.recentSearches = data.recent_search_count || 0;
     renderBoxes();
     renderCards();
     renderReview(state.review, { fillForm: false });
+    renderManual();
+  }
+
+  function confirmPaidSearch(count) {
+    if (!MANUAL_MODE || !PAID_SEARCH || count <= 0) return true;
+    const total = count * PAID_CALLS_PER_ELEMENT;
+    const unit = PAID_CALLS_PER_ELEMENT > 1 ? `${PAID_CALLS_PER_ELEMENT} 次/元素` : "1 次/元素";
+    return window.confirm(
+      `将发起约 ${total} 次外部搜索（${count} 个元素，${unit}）。确认消耗额度？`
+    );
+  }
+
+  async function searchElements(ids, pendingText) {
+    const unique = [...new Set(ids)].filter(Boolean);
+    if (!unique.length) {
+      setStatus("没有可补搜的元素");
+      return;
+    }
+    if (!confirmPaidSearch(unique.length)) return;
+    await runAction(`/api/assets/${ASSET_ID}/elements/search`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ element_ids: unique }),
+    }, pendingText);
+  }
+
+  function renderManual() {
+    if (!MANUAL_MODE) return;
+    const suggestBtn = document.getElementById("search-suggest-btn");
+    const selectedBtn = document.getElementById("search-selected-btn");
+    if (suggestBtn) suggestBtn.textContent = `补搜建议 (${state.suggestions.length})`;
+    if (selectedBtn) selectedBtn.textContent = `补搜勾选 (${state.selectedIds.size})`;
+    const counts = document.getElementById("manual-counts");
+    if (counts) {
+      const pending = state.elements.filter(
+        (item) => item.search_status === "manual"
+      ).length;
+      counts.textContent = `待补搜 ${pending} 个，建议 ${state.suggestions.length} 个；`
+        + `最近一小时已发起 ${state.recentSearches} 次外部搜索（参考上限 ${HOURLY_LIMIT}）。`;
+    }
   }
 
   async function runAction(url, options, pendingText) {
@@ -1616,9 +1873,25 @@
   arm(rebuildBtn, "重新拆分", "确认重新拆分", () => {
     runAction(`/api/assets/${ASSET_ID}/elements/rebuild`, { method: "POST" }, "重新拆分中…");
   });
-  document.getElementById("search-all-btn").addEventListener("click", () => {
-    runAction(`/api/assets/${ASSET_ID}/elements/search`, { method: "POST" }, "逐元素检索中…");
-  });
+  const searchAllBtn = document.getElementById("search-all-btn");
+  if (searchAllBtn) {
+    searchAllBtn.addEventListener("click", () => {
+      runAction(`/api/assets/${ASSET_ID}/elements/search`, { method: "POST" }, "逐元素检索中…");
+    });
+  }
+  const suggestBtn = document.getElementById("search-suggest-btn");
+  if (suggestBtn) {
+    suggestBtn.addEventListener("click", () => {
+      searchElements(state.suggestions.map((item) => item.id), "补搜建议元素中…");
+    });
+  }
+  const selectedSearchBtn = document.getElementById("search-selected-btn");
+  if (selectedSearchBtn) {
+    selectedSearchBtn.addEventListener("click", () => {
+      searchElements([...state.selectedIds], "补搜勾选元素中…");
+    });
+  }
+  renderManual();
   const compactBtn = document.getElementById("compact-toggle");
   if (compactBtn) {
     compactBtn.addEventListener("click", () => {
@@ -1794,6 +2067,13 @@
     });
   })();
 
+  // 从批次队列进入（#review 或 ?next=）时直接展开人工复核
+  (function openReviewForQueue() {
+    const details = document.querySelector(".review-details");
+    if (!details) return;
+    if (location.hash === "#review" || NEXT_IDS.length) details.open = true;
+  })();
+
   // 快速模式：元素级来源在 job 完成后后台补齐，页面轮询到 pending 清零再刷新
   (function pollPendingElements() {
     if (!state.elements.some((item) => item.search_status === "pending")) return;
@@ -1803,7 +2083,7 @@
       attempts += 1;
       if (attempts > 40) {
         clearInterval(timer);
-        setStatus("后台处理超时，可点「重新检索」重试。");
+        setStatus(MANUAL_MODE ? "后台处理超时，可点「补搜」重试。" : "后台处理超时，可点「重新检索」重试。");
         return;
       }
       try {

@@ -1,0 +1,501 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://www.adquan.com/article/362902",
+      "title": "李宁亚运会：场上有一套，场下有一套| 广告门",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSA8RTwP0unPhz9DlwwHZH3bQK47sUHUPfxdQ&s",
+      "image": "https://oss.adquan.com/uploads_img/178755109039f0de366a9248b6.jpg",
+      "source": "广告门"
+    },
+    {
+      "url": "https://www.mdtoday.co.kr/news/articleView.html?idxno=609231",
+      "title": "리닝(2331 HK), 상반기 매출 2.8% 증가…매출총이익률 50.9 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRggC4iWdWhEjHvS1kt4PmvAoLlkSqzaRQAlQ&s",
+      "image": "https://cdn.mdtoday.co.kr/news/photo/202608/609231_310301_1787297521.png",
+      "source": "메디컬투데이"
+    },
+    {
+      "url": "https://www.threads.com/@wingwing729/post/DeBqbflHWvH/實在太開心全國cotti-外賣袋都係北滿李寧店有藍色亞運制度/",
+      "title": "實在太開心，全國Cotti 外賣袋都係北滿～～ 李寧店有藍色亞運 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjVgJKcpMyAkgAeT-kV8oMBfZEZHwAxrr8xg&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/threads/DeBqbflHWvH/4/image.jpg",
+      "source": "Threads"
+    },
+    {
+      "url": "https://www.facebook.com/mondmondyek/posts/10164272519224628/",
+      "title": "Desmond Yek",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0xmLi86NBPBpvPROqBe650zanBjrFXmIeBg&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=10165014123204628",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://timeline.sohu.com/news/tsVIPyt3AQ",
+      "title": "李宁中报：营收152.4亿，户外金标新兴赛道展现潜力- 搜狐时间线",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaN3rfExUtwsizurKOsTYIUZLGwUFSpFuo-w&s",
+      "image": "https://n1.itc.cn/img7/adapt/wb/sohulife/2026/08/24/178754099277794969_664_2000.PNG",
+      "source": "时间线- 搜狐"
+    },
+    {
+      "url": "https://cj.sina.cn/articles/view/1215209095/486e9e8700101lqxs",
+      "title": "从GQ群封到四城大屏，李宁如何做出亚运营销破圈标杆？_新浪财经",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGDixibkuyw447QvoG1j99uVyf7euc5-TxhA&s",
+      "image": "https://k.sinaimg.cn/n/sinakd20121/88/w1080h608/20260821/cdec-7aad8ede259bf2fcd50602227c719dff.png/w700d1q75cms.jpg",
+      "source": "新浪财经"
+    },
+    {
+      "url": "https://www.condenastsub.com.cn/gq/929702344466106654",
+      "title": "康泰纳仕订阅中心",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTD32-dqcWV5k_ORIBaDzeEnhnaYbxiTTHzPw&s",
+      "image": "https://oimg2.selfimg.com.cn/sub2025/raw/202608/20260817120256_1000-正式封面.jpg",
+      "source": "康泰纳仕订阅中心"
+    },
+    {
+      "url": "https://www.youtube.com/shorts/fkIhErW-mEA",
+      "title": "此刻最好的就在身边，帅气的哥和漂亮有气场的妹👍🥰 #cute ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTva9-8PGOn5BChtSPC-70qJngkAW8jpaalXw&s",
+      "image": "https://i.ytimg.com/vi/fkIhErW-mEA/oardefault.jpg?sqp=-oaymwEYCJUDENAFSFqQAgHyq4qpAwcIARUAAIhC&rs=AOn4CLChEQ92CgiDszHCx8kBKddEe4sJ8g",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://news.qq.com/rain/a/20260823A0A3U400",
+      "title": "古茗南京首店火爆开业，雀巢用AI开发营养产品；七鲜咖啡无人咖啡 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvnlVzNfMS_q_gbf6BodPKuLvm7bxaM2lGSg&s",
+      "image": "https://inews.gtimg.com/om_bt/OC8Tq_7ZTVhU4u-v1-NyBz5zslE42i_KjYMLkZvEW4RxIAA/641",
+      "source": "QQ News"
+    },
+    {
+      "url": "https://socialbeta.com/campaign/21719",
+      "title": "凯乐石为中国国家攀岩队打造软壳「战服」｜SocialBeta",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfawQCbp9BA-6AFHUHqtGR1nmgtpb6RUxZzQ&s",
+      "image": "https://socialbeta.oss-cn-hangzhou.aliyuncs.com/upload/216534-1721113723.png",
+      "source": "SocialBeta"
+    },
+    {
+      "url": "https://sports.ifeng.com/c/7fWIXStVfkF",
+      "title": "孙杨亚运领奖却冒两大插曲，意外引爆中国品牌的延禧宫斗？_凤凰网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTq8vpN_V0A_r8ulye9Ie92qh0DPcCKmaUrQg&s",
+      "image": "http://p0.ifengimg.com/pmop/2018/0820/4EDFD243AE3B2006BCDC45F7746BE7DF4CBB3611_size103_w1080_h639.jpeg",
+      "source": "体育- 凤凰网"
+    },
+    {
+      "url": "https://www.sina.cn/news/detail/5332644527085414.html",
+      "title": "李宁孙颖莎场下广告|孙颖莎|前7后8|li-ning|场下有一套_新浪新闻",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNTb3W6kFpfeNy6HYlr5CEnFJpRmumjEvcRg&s",
+      "image": "http://wx1.sinaimg.cn/middle/0081qkVqgy1ig5yut3cbxj30xw0petdo.jpg",
+      "source": "新浪"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DJolPUTT7kU/",
+      "title": "🏓王楚钦WCQ❤️孙颖莎SYS🏓（大头的小豆包） | 美禄饼干全新 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1vzlO6TK-0Lk0leyeZfmum7ZD42fJVmodCQ&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3965421193252920782",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.tomorrow-city.com/zh-CN/news-center?rkey=20260327ZH21008&filter=27204",
+      "title": "新闻中心",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkLKFNGzn8MHkSeM9nQjvz5q9DDwCRZBAQvQ&s",
+      "image": "https://mma.prnewswire.com/media/2944188/3.jpg",
+      "source": "Tomorrow City·Shanghai"
+    },
+    {
+      "url": "https://m.36kr.com/p/4024192467718021",
+      "title": "押宝郑钦文、火出圈的霸王茶姬，还没走出阵痛期-36氪",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWASunnpX_J7kJXe3MlS2oNmQLXJFirYaxpw&s",
+      "image": "https://img.36krcdn.com/hsossms/20261013/v2_e5633bf835644817ba3a1512fc37a884@000000_oswg822046oswg1080oswg607_img_000?x-oss-process=image/format,jpg/interlace,1",
+      "source": "36氪"
+    },
+    {
+      "url": "https://world.taobao.com/product/費加羅雜誌官方.htm",
+      "title": "費加羅雜誌官方- Top 100件費加羅雜誌官方- 2026年11月更新- 淘 ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROZMPwbGjaGZP-fU7zzIrLJJt4WcvnSLcG3g&s",
+      "image": "https://img.alicdn.com/imgextra/i2/2208741616031/O1CN01IOM4UmRKbBB1chua_!!4611686018427382175-2-item_pic.png",
+      "source": "淘寶- Taobao"
+    },
+    {
+      "url": "https://post.m.smzdm.com/p/avgxmdzp/",
+      "title": "6分钟两局横扫！亚运会王者荣耀中国开门红，韩国队急了_手机游戏 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTi3i1Dm13_reBMeyvh28gc6Gi7QJtAxS5BGg&s",
+      "image": "https://a.zdmimg.com/202609/27/6ab8f1824499a666.jpg_fo742.jpg",
+      "source": "什么值得买"
+    },
+    {
+      "url": "http://popoffices.com/design/app/034/design-app4457.html",
+      "title": "时尚办公网|办公设计|北京李宁运动科学研究中心：冠军装备诞生地",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtJLkUANyZWQvjMfiSvJxeQ6mBI9lEGIvhOA&s",
+      "image": "http://popoffices.com/design/app/034/4457/Popoffices-Lining-SSRC-Beijing-COLORFULL-01.jpg",
+      "source": "时尚办公网"
+    },
+    {
+      "url": "https://www.pinterest.com/0wx2qzcy7irwsjj/生活高手/",
+      "title": "2026 的220 个生活高手点子| 运动, 摄影, 海报",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSptVPKqeQzrHu4eDTvRiIwCU1lk-CrRKwyxA&s",
+      "image": "https://i.pinimg.com/736x/bc/57/38/bc57385e23793c65d8df4848591a5129.jpg",
+      "source": "Pinterest"
+    },
+    {
+      "url": "http://www.news.cn/ent/20230224/566e36e50a9249319f16659f61833051/c.html",
+      "title": "中国乒乓》为何没能绝地反击-新华网",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPn7kpA1Dn7ejG2S7wr-ml4dwLOwjyJWRMuA&s",
+      "image": "http://www.news.cn/ent/20230224/566e36e50a9249319f16659f61833051/20230224566e36e50a9249319f16659f61833051_20230224fc579cc6564b47628f867e8f621ca013.jpeg",
+      "source": "新华网"
+    },
+    {
+      "url": "https://m.baike.com/wikiid/7418917053421453351",
+      "title": "今年二十二- 抖音百科",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfkQTEnbj15cTflsObKqJhyuolga_KyIMraA&s",
+      "image": "https://p3-sdbk2-media.byteimg.com/tos-cn-i-xv4ileqgde/5014d19117ad443c945e992e34c878ca~tplv-xv4ileqgde-resize-w:750.image",
+      "source": "抖音百科- 互动百科"
+    },
+    {
+      "url": "https://zh.wikipedia.org/zh-cn/荣耀乒乓",
+      "title": "荣耀乒乓- 维基百科，自由的百科全书",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6CB4e8kf-bD6e9yju_EgrT0fSgFR3pDjO0Q&s",
+      "image": "https://upload.wikimedia.org/wikipedia/zh/c/c4/榮耀乒乓海報.jpg?utm_source=zh.wikipedia.org&utm_campaign=index&utm_content=original",
+      "source": "维基百科- Wikipedia"
+    },
+    {
+      "url": "https://www.facebook.com/61573976987212/posts/ảnh-fullhd-của-lining-shatou-đứng-ở-vị-trí-trung-tâm-lining-đồng-hành-cùng-15-vậ/122190537386799232/",
+      "title": "Ảnh FullHD của Lining. Shatou đứng ở vị trí trung tâm ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfqdTZ7QqJoEqkmde8oU4yKljc1CWZEoCTvg&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=122190537158799232",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1TxxWeeEjg/",
+      "title": "13位奥运健儿合唱《同一个梦想》，潘展乐/孙佳俊/覃海洋/陈芋汐 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2cTP6GV9nytH2ONx3I1G0mXHLE1uS6X6DhA&s",
+      "image": "https://i1.hdslb.com/bfs/archive/cb0338579f4ea56b7eb20770d3c3907ad1c69e9d.jpg@375w_210h_1c",
+      "source": "Bilibili"
+    },
+    {
+      "url": "https://www.lejingtiyu88.com/m/view.php?aid=24603",
+      "title": "巴黎奥运中国体育代表团领奖服发布_乐竞体育-乐竞体育官网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiW6s-WX_E9pXGyw5kwLsRz8TyArWJ3-zaew&s",
+      "image": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/jBJjkC7tIJRxicnkCw7nePUYhzaVB3J0m2xgUaTouoR8YR8AjFib6gtdcVCpzvoCFdNrgMQ9SmXibIByt0hNUuXDQ/640?wx_fmt=jpeg&from=appmsg&wxfrom=13",
+      "source": "乐竞体育"
+    },
+    {
+      "url": "https://www.sohu.com/a/258023737_119025",
+      "title": "动燃新生！安踏助力中国体育新生代征战阿根廷青奥会_搜狐网",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeusgRbw0s1ZZRYVifmh5LIrh1dipwJ6Ae9g&s",
+      "image": "https://5b0988e595225.cdn.sohucs.com/q_70,c_zoom,w_640/images/20181007/f87909fba76340a7968effd458e8ae8b.jpeg",
+      "source": "搜狐"
+    },
+    {
+      "url": "http://www.oxiang.com/news/20210310/103920.html",
+      "title": "边一鸣《荣耀乒乓》开播演绎乒乓运动员的热血人生_新闻__中国 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGLNUwZB_QsyQdsRtLhh1HwEWxJ3pe4ZftXg&s",
+      "image": "http://p0.qhimg.com/t0136f99bf82f89731a.jpg?1500*843",
+      "source": "www.oxiang.com"
+    },
+    {
+      "url": "https://socialbeta.com/campaign/22128",
+      "title": "天猫邀你做「小球局内人」｜SocialBeta",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_eaghaoQ9--hdmqsR3YQ0mphleMR6UWgdmw&s",
+      "image": "https://socialbeta.oss-cn-hangzhou.aliyuncs.com/upload/219731-1723783061.jpg",
+      "source": "SocialBeta"
+    },
+    {
+      "url": "http://www.news.cn/food/20240814/7e0d20f168b2493aafd35ed35aa19539/c.html",
+      "title": "撬动合作伙伴奥运战役收官——赋能企业创新增长，撬动新势能-新华网",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSq7iZp0DSuL-kcNCy2ErzCKAG796dEvZGLGw&s",
+      "image": "http://www.news.cn/food/20240814/7e0d20f168b2493aafd35ed35aa19539/202408147e0d20f168b2493aafd35ed35aa19539_20240814404abd6aa5c64e37bb57611025ead27b.png",
+      "source": "新华网"
+    },
+    {
+      "url": "http://www.c-gbi.com/v3/9663.html",
+      "title": "中国体育品牌出征东京奥运会，安踏、李宁等展现科技硬实力！_ ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjHt0NzghjO9G1-Uoz-sAGtCRvUuy9YQLoZw&s",
+      "image": "http://www.c-gbi.com/uploads/allimg/210726/5-210H6113104U5.jpg",
+      "source": "国际品牌观察"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=86_TfYdZdUM",
+      "title": "一直努力就會成功！電影《熱烈》終極預告公開丨黃渤・王一博 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRCSWm7DKFU7EuwLhSU8xri3EJ28bBYA0uuQ&s",
+      "image": "https://i.ytimg.com/vi/86_TfYdZdUM/hqdefault.jpg?v=68ae84bd",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://ccue.singtao.ca/2026-11-05/何啟華「超妒忌」肥仔同黎明合唱-拍親熱戲會事前/1112534",
+      "title": "何啟華「超妒忌」肥仔同黎明合唱拍親熱戲會事前同對手溝通為 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQE92G7ssHHbVyJwUemCR6g3qydMZPih-t1A&s",
+      "image": "https://image.hkhl.hk/f/1024p0/0x0/ll/sthl/1df46d7aedc911c7b97fcbb15a78c368/2026-11/WhatsApp_Image_2026-11-05_at_17_43_31.jpeg",
+      "source": "CCUE.ca 事事如意購物美食旅遊網站加拿大多倫多溫哥華中文網站"
+    },
+    {
+      "url": "https://www.deezer.com/us/album/491675075",
+      "title": "Various Artists - 荣耀乒乓电视剧原声带| Deezer",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSshWY0qvSCkxQ7Y-R__QvgztKvzy56q-238A&s",
+      "image": "https://cdn-images.dzcdn.net/images/cover/6f5fe40735826852adeeaa77e52bfd59/0x1900-000000-80-0-0.jpg",
+      "source": "Deezer"
+    },
+    {
+      "url": "https://paper.people.com.cn/rmrb/html/2023-09/22/nw.D110000renmrb_20230922_1-16.htm",
+      "title": "勇立潮头爱运动中国有安踏",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRi9PJN8I5-cE098YoN8TmDWEue1E6xMwKoFA&s",
+      "image": "https://paper.people.com.cn/rmrb/images/2023-09/22/16/rmrb2023092216_b.jpg",
+      "source": "人民日报- 人民网"
+    },
+    {
+      "url": "https://baike.baidu.com/item/凯乐石/6489925",
+      "title": "凯乐石_百度百科",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJZzQNoTtIdW16e9wxcqC-O9hM32kV7-9ixA&s",
+      "image": "https://bkimg.cdn.bcebos.com/smart/cb8065380cd7912397dd9ad2bb6d4e82b2b7d0a22a46-bkimg-process,v_1,rw_1,rh_1,maxl_400?x-bce-process=image/format,f_auto",
+      "source": "百度百科"
+    },
+    {
+      "url": "https://m.36kr.com/p/2896006417931136",
+      "title": "争夺奥运，品牌有了新角度-36氪",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRraCVIws_7qmyU1o7hvdv0d1OssAwPBDJrIw&s",
+      "image": "https://img.36krcdn.com/hsossms/20240807/v2_93725eace57e457d8d50a9c7bab35e8d@000000_oswg128420oswg1080oswg878_img_000?x-oss-process=image/format,jpg/interlace,1/format,jpg/interlace,1",
+      "source": "36氪"
+    },
+    {
+      "url": "https://hea.china.com/articles/20260509/202605091864282.html",
+      "title": "闪耀伦敦世乒赛丨TATA木门以中国实力亮相世界舞台_中华网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_N8CjFYWsFyyIMXEcQI0tzzUg6UwCQjIbKQ&s",
+      "image": "https://newsr.cn/attached/image/20260509/20260509145507_76.png",
+      "source": "中华网"
+    },
+    {
+      "url": "https://user.guancha.cn/main/content?id=1753833",
+      "title": "腾讯在CCTV大电视刷屏，给行业争了口气？这次真的不一样",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbV3tPR634YIrYVhBG4aKJQ9xEZnliTWuO_Q&s",
+      "image": "https://i.guancha.cn/bbs/2026/10/16/20261016000605i806b373d.png",
+      "source": "user.guancha.cn"
+    },
+    {
+      "url": "https://www.chinadailyhk.com/hk/article/225926",
+      "title": "Team China dressed for success",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSA6KVK2taBKcz-Q23rlhyIKUbeE2BCkPoHvw&s",
+      "image": "https://campus-cdhk.oss-cn-hongkong.aliyuncs.com/store_manager/photo_pre/7/190/195/ff27b5d0-d1ba-44f5-9cdd-14922ab3e84a/high_wm.jpg",
+      "source": "China Daily HK"
+    },
+    {
+      "url": "https://sports.tom.com/202309/4568453820.html",
+      "title": "傅园慧、邓亚萍、苏炳添都来了！ 淘宝直播这样迎接体育盛会_TOM体育",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRA68uKR-JilVCoe6sbmKnuTjR9v7e-7C416A&s",
+      "image": "https://imgs.tom.com/whyz/202309//4568453820/CONTENT561b923efe86ec3c.jpg",
+      "source": "TOM体育"
+    },
+    {
+      "url": "https://www.instagram.com/p/DcIce96Dw-A/",
+      "title": "如何观察一群运动员？一种常见的方式，是把他们的世界一分为二 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeQkLjazWpt31-mOkzgMDm_zAbqJv2kG5k-w&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3965544664849526709",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://gp.qq.com/gicp/news/725/18331979.html",
+      "title": "亚洲精英，全力夺金！PEL和平精英_PEL赛程_PEL赛事_PEL直播官网 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvUBZAjl4OHGCyW5WyqokxfP-oiTl96iPaPQ&s",
+      "image": "https://img.tgl.qq.com/cover/20230927/b6ee6fba4ab3bf650e79e08795fc4bda_1695791031.jpg",
+      "source": "和平精英"
+    },
+    {
+      "url": "https://m.jiemian.com/article/15107928.html",
+      "title": "成都人丨梦想的城市，年轻的战队| 界面新闻",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQL6VHXUFzHHDVPwhgavpWUxZevgkz1YYeQ-g&s",
+      "image": "https://img.jiemian.com/jiemian/original/20260917/178963197567448200_a320xH.jpg",
+      "source": "界面新闻"
+    },
+    {
+      "url": "https://cn.linkedin.com/company/li-ning-china-sports-goods-co--ltd",
+      "title": "Li Ning Sports | 领英",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLanPVMaqBcQGODuyjNjiyaVOnDxUg3jWPvg&s",
+      "image": "https://media.licdn.com/dms/image/v2/D4E3DAQHZw7t97T94ww/image-scale_325_1920/B4EaDMUG_mJkAI-/0/1790134219086/li_ning_china_sports_goods_co__ltd_cover?e=2147483647&v=beta&t=oYKLwfm7pzf6gRQNW6gMSGjAKXy4rkBfnYpWYueMdOA",
+      "source": "领英"
+    },
+    {
+      "url": "https://user.guancha.cn/main/content?id=1709463",
+      "title": "高途回到熟悉的循环：收入越做越大，利润却越摊越薄",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzufe3y0E2ZaqhT0LMxuiWx-wmigWO99P5PQ&s",
+      "image": "https://i.guancha.cn/bbs/2026/08/07/20260807175850928.png?imageView2/2/w/500/format/png",
+      "source": "user.guancha.cn"
+    },
+    {
+      "url": "http://www.new-sports.cn/rong/202610/t20261003_260769.html",
+      "title": "亚运会丨中国高尔夫男团获本届赛事第166金- 新体育网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSc5tcrn8TFnLGwiOEk6h9JJEwZ_S81e0zEJg&s",
+      "image": "http://www.new-sports.cn/rong/202610/W020261003686967670814.jpeg",
+      "source": "新体育网"
+    },
+    {
+      "url": "http://m.zhibo8.com/news/web/game/2023-10-03/651b6903b6918native.htm",
+      "title": "亚运电竞海报仅英雄联盟项目选手为背影照😂-直播吧手机版",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmsPWx1NEaMzDtH6wpHZwsgLg1yM-1rUrbIA&s",
+      "image": "http://tu.duoduocdn.com/uploads/day_231003/202310030914147140.jpg",
+      "source": "直播吧"
+    },
+    {
+      "url": "https://cn.chinadaily.com.cn/a/202209/30/WS6336857ba310817f312f09a4.html",
+      "title": "炽道》优酷开播，导演伊峥：让观众感受运动的力与美- 中国日报网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxdavH_eURc_Ce1Ja88ydAQGUq2GRUovFIeg&s",
+      "image": "https://img3.chinadaily.com.cn/images/202209/30/6336857ba310817f5c1121e1.jpeg",
+      "source": "中国日报网"
+    },
+    {
+      "url": "https://www.facebook.com/lollipopshatou2/photos/20260812-捡一张莎莎合照/122120644755339380/",
+      "title": "Lollipopshatou - 20260812｜捡一张莎莎合照📸",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCaVTmx2rvdtuGmAOoL-BD7BVnlugyxoAaJA&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=122121448227339380",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://timeline.sohu.com/news/1KT0g1UV0j",
+      "title": "体育营销Top10|咪咕免费直播中国之队比赛王安宇代言FILA - 搜狐 ...",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNh8jGOfd4aVBffkMfvET-Bf-xm1WSGdNijA&s",
+      "image": "https://n1.itc.cn/img7/adapt/wb/sohulife/2026/09/05/178860781168473655_664_2000.JPEG",
+      "source": "时间线- 搜狐"
+    },
+    {
+      "url": "https://icosmee.fkip.uns.ac.id/details-download/?id=老司机论坛｜免費视频高清AV在線看&hl=zh",
+      "title": "老司机论坛｜免費视频高清AV在線看- icosmee",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBxPWlWxYL9p6UnxZs1Lf6_eKha9_08QmTFQ&s",
+      "image": "https://img9a89.cdn-free.org/file/老司机论坛｜免費视频高清AV在線看 screenshot 3/320x480",
+      "source": "icosmee.fkip.uns.ac.id"
+    },
+    {
+      "url": "https://www.mrstage.com/",
+      "title": "随幻科技",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRz48STLiFCtzhyHuIKerp8PligoI68w77dWQ&s",
+      "image": "https://mrstage-oss.oss-cn-shanghai.aliyuncs.com/nocode/20260629/tO2g5Dw2e6Hng1JPcqwvyoFLPU_gVsLvJRJGQ.jpg",
+      "source": "www.mrstage.com"
+    },
+    {
+      "url": "https://pittstategorillas.com/",
+      "title": "Pittsburg State University Athletics - Official Athletics ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8oyaeylZ_KAFsPXYFXyrA0QzF52UDobRr2Q&s",
+      "image": "https://pittstategorillas.com/images/2026/8/14/Ad_Legacy_1903.png",
+      "source": "pittstategorillas.com"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1Zq4y1W7Zg/",
+      "title": "中国队的运动装备中国造！安踏助力中国健儿征战东京奥运_哔哩哔 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTK5q2qdTxaL4-Z3K13ED_IpzCOPsBZE7Ki0g&s",
+      "image": "https://i1.hdslb.com/bfs/archive/8efec9bb00472d4a8cfcbe9af24a963f54da27c8.jpg@375w_210h_1c",
+      "source": "Bilibili"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "search_type": "all",
+    "recorded_at": "2026-12-02T15:20:58",
+    "query_sha256": "6294ea84d2b3a0969ed4030a11dd0b7e2db9a7d0131d4f7b352e8c50ba9b7eaa",
+    "source_path": "D:/ai game creat/ad-sentry/fixtures/eval_blind/holdout_public_ads/images/lining_kv_group.jpg",
+    "exact_matches": 0,
+    "visual_matches": 60,
+    "latency_s": 5.482
+  }
+}

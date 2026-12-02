@@ -1,0 +1,247 @@
+{% extends "base.html" %}
+{% block title %}30 张留出集回放 · 素材哨兵{% endblock %}
+{% block content %}
+{% set risk_labels = {"high": "高风险", "medium": "中风险", "review": "待确认", "low": "低风险", "unchecked": "未检查"} %}
+{% set kind_labels = {"product": "产品主体", "background": "背景", "person": "人物", "logo": "标识", "watermark": "水印", "text": "文字", "decoration": "装饰"} %}
+
+<header class="dossier-head">
+  <div class="row tight" style="justify-content: space-between">
+    <p class="eyebrow" style="margin: 0">30 张公开广告 · 离线回放</p>
+    <div class="row tight">
+      <a class="tiny-link" href="/demo/replay30">放入 30 张 · 真实检测 ↗</a>
+      <a class="tiny-link" href="/demo">← 返回演示列表</a>
+    </div>
+  </div>
+  <h1 class="dossier-title">一次看完 30 张素材的检测结果</h1>
+  <p class="dossier-sub">
+    留出集的系统汇总结论、逐元素风险与来源线索，一次铺开。图片只在本地读取，
+    不调用外部服务；每张卡片可展开依据，来源页可点开。
+  </p>
+  <div class="meta-line">
+    <span>{{ dataset.note }}</span>
+  </div>
+</header>
+
+<div class="stat-strip holdout-stats">
+  <div><span class="n">{{ dataset.total }}</span><span class="k">素材</span></div>
+  <div><span class="n">{{ dataset.elements_total }}</span><span class="k">元素</span></div>
+  <div><span class="n">{{ dataset.findings_total }}</span><span class="k">信号</span></div>
+  <div><span class="n">{{ dataset.level_counts.medium }}</span><span class="k">中风险</span></div>
+  <div><span class="n">{{ dataset.level_counts.review }}</span><span class="k">待确认</span></div>
+</div>
+
+<div class="holdout-toolbar">
+  <div class="holdout-filters" role="group" aria-label="按汇总结论筛选">
+    <button class="btn filter" type="button" data-level="all" aria-pressed="true">全部 <span>{{ dataset.total }}</span></button>
+    {% for key in ["high", "medium", "review", "low", "unchecked"] %}
+    <button class="btn filter" type="button" data-level="{{ key }}" aria-pressed="false">
+      {{ risk_labels[key] }} <span>{{ dataset.level_counts.get(key, 0) }}</span>
+    </button>
+    {% endfor %}
+  </div>
+  <div class="holdout-search-wrap">
+    <input id="holdout-search" type="search" placeholder="搜索品牌或文件名" aria-label="搜索品牌或文件名">
+    <span class="meta" id="holdout-count">{{ items|length }} 张</span>
+  </div>
+</div>
+
+<div class="holdout-grid" id="holdout-grid">
+  {% for item in items %}
+  <article class="panel holdout-card" data-level="{{ item.level }}"
+           data-name="{{ (item.brand ~ ' ' ~ item.filename ~ ' ' ~ item.title)|lower }}">
+    <a class="holdout-media" href="{{ item.source_page }}" target="_blank" rel="noopener"
+       title="打开来源页">
+      <img src="/demo/holdout/thumb/{{ loop.index0 }}" alt="{{ item.filename }}" loading="lazy"
+           onerror="this.closest('.holdout-media').classList.add('is-missing')">
+      <span class="risk-badge risk-{{ item.level }}">{{ risk_labels.get(item.level, item.label) }}</span>
+    </a>
+    <div class="holdout-body">
+      <div class="holdout-title-row">
+        <b>{{ item.filename }}</b>
+        {% if item.brand %}<span class="muted">{{ item.brand }}</span>{% endif %}
+      </div>
+      <p class="holdout-verdict">{{ item.verdict }}</p>
+      <div class="holdout-tags">
+        {% if item.width and item.height %}<span class="tag mono">{{ item.width }}×{{ item.height }}</span>{% endif %}
+        <span class="tag">元素 {{ item.element_total }}</span>
+        <span class="tag">信号 {{ item.findings|length }}</span>
+      </div>
+      <details class="holdout-more">
+        <summary>依据与元素</summary>
+        <div class="holdout-more-body">
+          {% if item.summary.reasons %}
+          <div class="holdout-block">
+            <span class="holdout-label">主要依据</span>
+            <ul class="holdout-reasons">
+              {% for reason in item.summary.reasons[:4] %}<li>{{ reason }}</li>{% endfor %}
+            </ul>
+          </div>
+          {% endif %}
+          {% if item.findings %}
+          <div class="holdout-block">
+            <span class="holdout-label">风险信号</span>
+            <ul class="holdout-findings">
+              {% for finding in item.findings %}
+              <li>
+                <span class="risk-badge risk-{{ 'high' if finding.level in ['P0','P1'] else 'medium' if finding.level == 'P2' else 'review' }}">{{ finding.level }}</span>
+                <span>{{ finding.category_label }}</span>
+                <span class="muted">{{ finding.suggestion }}</span>
+              </li>
+              {% endfor %}
+            </ul>
+          </div>
+          {% endif %}
+          {% if item.element_counts %}
+          <div class="holdout-block">
+            <span class="holdout-label">元素构成</span>
+            <div class="holdout-tags">
+              {% for kind, count in item.element_counts.items() %}
+              <span class="tag">{{ kind_labels.get(kind, kind) }} {{ count }}</span>
+              {% endfor %}
+            </div>
+          </div>
+          {% endif %}
+          {% if item.summary.sources %}
+          <div class="holdout-block">
+            <span class="holdout-label">来源线索</span>
+            <div class="holdout-sources">
+              {% for source in item.summary.sources[:4] %}
+              <a href="{{ source }}" target="_blank" rel="noopener">{{ source }}</a>
+              {% endfor %}
+            </div>
+          </div>
+          {% endif %}
+          {% if item.source_page %}
+          <a class="tiny-link" href="{{ item.source_page }}" target="_blank" rel="noopener">打开官方来源页 ↗</a>
+          {% endif %}
+        </div>
+      </details>
+    </div>
+  </article>
+  {% endfor %}
+</div>
+<p class="holdout-empty" id="holdout-empty" hidden>没有符合筛选的素材。</p>
+{% endblock %}
+
+{% block head %}
+<style>
+  .holdout-stats { margin-top: 22px; }
+  .holdout-toolbar {
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 16px; flex-wrap: wrap; margin: 22px 0 14px;
+  }
+  .holdout-filters { display: flex; flex-wrap: wrap; gap: 7px; }
+  .holdout-filters .filter {
+    height: 30px; padding: 0 11px; border-radius: 999px;
+    font-size: 12.5px; color: var(--muted); background: var(--surface);
+  }
+  .holdout-filters .filter:hover { color: var(--ink); border-color: var(--line-strong); }
+  .holdout-filters .filter[aria-pressed="true"] {
+    border-color: var(--accent); color: var(--accent); background: var(--accent-soft);
+  }
+  .holdout-filters .filter span { font-family: var(--mono); margin-left: 3px; }
+  .holdout-search-wrap { display: flex; align-items: center; gap: 10px; flex: 0 1 auto; }
+  .holdout-search-wrap input {
+    width: 220px; height: 34px; border-radius: var(--r-pill);
+    padding: 0 13px; font-size: 12.5px;
+  }
+  .holdout-search-wrap .meta { flex: none; white-space: nowrap; }
+  .holdout-grid {
+    display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px; align-items: start;
+  }
+  .holdout-card { overflow: hidden; display: flex; flex-direction: column; }
+  .holdout-card:hover { border-color: var(--line-strong); box-shadow: var(--shadow-md); }
+  .holdout-media {
+    position: relative; display: block; aspect-ratio: 16 / 9;
+    background: var(--surface-muted); overflow: hidden;
+  }
+  .holdout-media img {
+    width: 100%; height: 100%; object-fit: cover;
+    transition: transform 300ms var(--ease);
+  }
+  .holdout-media:hover img { transform: scale(1.025); }
+  .holdout-media .risk-badge {
+    position: absolute; top: 10px; left: 10px;
+    background: rgba(255, 255, 255, .94);
+    -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
+  }
+  .holdout-media.is-missing { display: grid; place-items: center; }
+  .holdout-media.is-missing img { display: none; }
+  .holdout-media.is-missing::after {
+    content: "本地图片缺失"; color: var(--muted); font-size: 12px;
+  }
+  .holdout-body { padding: 13px 15px 15px; display: flex; flex-direction: column; gap: 8px; }
+  .holdout-title-row { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; }
+  .holdout-title-row b {
+    font-size: 13.5px; font-weight: 620; overflow: hidden;
+    text-overflow: ellipsis; white-space: nowrap;
+  }
+  .holdout-title-row .muted { flex: none; font-size: 12px; }
+  .holdout-verdict {
+    font-size: 12.5px; line-height: 1.55; color: var(--ink-2);
+    display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+  }
+  .holdout-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+  .holdout-tags .tag { font-size: 11px; padding: 1px 7px; }
+  .holdout-more { margin-top: 2px; border-top: 1px solid var(--line); padding-top: 8px; }
+  .holdout-more summary { cursor: pointer; list-style: none; font-size: 12px; color: var(--muted); }
+  .holdout-more summary::-webkit-details-marker { display: none; }
+  .holdout-more summary:hover { color: var(--ink); }
+  .holdout-more-body { display: flex; flex-direction: column; gap: 10px; padding-top: 10px; }
+  .holdout-block { display: flex; flex-direction: column; gap: 5px; }
+  .holdout-label { font-size: 11px; color: var(--muted); }
+  .holdout-reasons { margin: 0; padding-left: 16px; font-size: 12px; line-height: 1.55; color: var(--ink-2); }
+  .holdout-findings { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+  .holdout-findings li { display: flex; flex-wrap: wrap; gap: 6px; align-items: baseline; font-size: 12px; color: var(--ink-2); }
+  .holdout-findings .muted { flex-basis: 100%; font-size: 11.5px; }
+  .holdout-sources { display: flex; flex-direction: column; gap: 3px; font-size: 11.5px; }
+  .holdout-sources a { color: var(--accent); overflow-wrap: anywhere; }
+  .holdout-empty { padding: 32px 0; color: var(--muted); font-size: 13px; }
+  @media (max-width: 1100px) {
+    .holdout-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (max-width: 700px) {
+    .holdout-grid { grid-template-columns: 1fr; }
+    .holdout-search-wrap { width: 100%; }
+    .holdout-search-wrap input { width: auto; flex: 1 1 auto; }
+  }
+</style>
+{% endblock %}
+
+{% block scripts %}
+<script>
+  const grid = document.getElementById("holdout-grid");
+  const cards = [...grid.querySelectorAll(".holdout-card")];
+  const buttons = [...document.querySelectorAll(".holdout-filters .filter")];
+  const search = document.getElementById("holdout-search");
+  const countEl = document.getElementById("holdout-count");
+  const emptyEl = document.getElementById("holdout-empty");
+  let level = "all";
+
+  function apply() {
+    const query = (search.value || "").trim().toLowerCase();
+    let shown = 0;
+    for (const card of cards) {
+      const levelOk = level === "all" || card.dataset.level === level;
+      const textOk = !query || (card.dataset.name || "").includes(query);
+      const visible = levelOk && textOk;
+      card.hidden = !visible;
+      if (visible) shown += 1;
+    }
+    countEl.textContent = shown + " 张";
+    emptyEl.hidden = shown > 0;
+  }
+
+  for (const button of buttons) {
+    button.addEventListener("click", () => {
+      level = button.dataset.level;
+      for (const item of buttons) {
+        item.setAttribute("aria-pressed", item === button ? "true" : "false");
+      }
+      apply();
+    });
+  }
+  search.addEventListener("input", apply);
+</script>
+{% endblock %}

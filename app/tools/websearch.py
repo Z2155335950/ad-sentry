@@ -245,6 +245,14 @@ def live_search(image_path: str | Path, *, scope: str = "element") -> dict:
     追加 exact_matches 第二遍，元素裁剪默认不追加（省额度）。
     """
     provider = base.image_search_provider()
+    if provider == "baidu_qianfan":
+        from app.tools import baidu_qianfan
+
+        return baidu_qianfan.search(Path(image_path))
+    if provider == "baidu_image_search":
+        from app.tools import baidu_image_search
+
+        return baidu_image_search.search(Path(image_path))
     if provider == "serpapi":
         from app.tools import serpapi
 
@@ -272,7 +280,9 @@ def live_search(image_path: str | Path, *, scope: str = "element") -> dict:
             except Exception:
                 logger.warning("ORB 复核失败，保留原图搜结果", exc_info=True)
         return data
-    return _live_search(Path(image_path))
+    if provider == "google":
+        return _live_search(Path(image_path))
+    raise base.ToolUnavailable(f"图搜 provider {provider} 未接入")
 
 
 def exact_pass_enabled(scope: str) -> bool:
@@ -294,25 +304,44 @@ def search_timeout() -> float:
     ``timeout_image_search + 2 = 10s`` 会在现场错杀约 20% 的请求。
     """
     provider = base.image_search_provider()
-    timeout_base = (
-        settings.serpapi_timeout
-        if provider == "serpapi"
-        else settings.timeout_image_search
-    )
+    if provider == "serpapi":
+        timeout_base = settings.serpapi_timeout
+    elif provider == "baidu_qianfan":
+        timeout_base = settings.qianfan_timeout
+    elif provider == "baidu_image_search":
+        timeout_base = settings.baidu_image_search_timeout
+    else:
+        timeout_base = settings.timeout_image_search
     return float(timeout_base) + 2.0
 
 
 def search_cost_usd(*, exact: bool = False) -> float:
-    if base.image_search_provider() == "serpapi":
+    provider = base.image_search_provider()
+    if provider == "serpapi":
         from app.tools import serpapi
 
         return serpapi.COST_PER_SEARCH_USD * (2 if exact else 1)
+    if provider in {"baidu_qianfan", "baidu_image_search"}:
+        # 百度的计费口径以后台为准；这里不把未知成本计入 BUDGET 拦截
+        return 0.0
     return COST_PER_IMAGE_USD
 
 
+def recent_search_count() -> int:
+    """最近一小时真正外发的 SerpAPI 搜索次数（缓存回放不计）。"""
+    if base.image_search_provider() != "serpapi":
+        return 0
+    from app.tools import serpapi
+
+    return serpapi.recent_search_count()
+
+
 def vision_auth() -> tuple[str, dict]:
-    if settings.google_vision_api_key:
-        return f"{VISION_URL}?key={settings.google_vision_api_key}", {}
+    from app import search_settings
+
+    key = search_settings.key("google_vision_api_key") or settings.google_vision_api_key
+    if key:
+        return f"{VISION_URL}?key={key}", {}
     if not settings.google_application_credentials:
         raise base.ToolUnavailable("未配置 GOOGLE_VISION_API_KEY / 服务账号")
     try:

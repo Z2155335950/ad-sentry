@@ -1,0 +1,487 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://www.amazon.com/stores/LI-NINGOfficial/page/A9706CBD-8242-44CB-9A45-D1401B842E3F",
+      "title": "Amazon.com: LI-NING Official: Yueying",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_3bxzJVOF7wt7jtHyFvfJi_wk5peigKKDZg&s",
+      "image": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/c043214f-5248-491b-a625-c1533e81f94c.jpg",
+      "source": "Amazon.com"
+    },
+    {
+      "url": "https://guangtao.taobao.com/product-8638c21b36a4a945a4b116c6c8a37179c86348447e52c01c2437ca602f575feb.html",
+      "title": "李宁越影6PRO跑步鞋-李宁越影6PRO跑步鞋促销价格、李宁越影6PRO ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT51rHpP42RIm9VYCn0puaEdbUcmataA5J-jw&s",
+      "image": "https://g-search1.alicdn.com/img/bao/uploaded/i4/i1/92688455/O1CN01TPlvnSGnIII1chua_!!92688455.jpg_360x360q90.jpg_.webp",
+      "source": "淘宝逛一逛"
+    },
+    {
+      "url": "https://www.shopnings.com/li-ning-yueying-6-pro-men-s-cushion-running-shoes/",
+      "title": "Li-Ning Yueying 6 PRO Men's Cushion Running Shoes",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNV4N-HUrf_uD_otZQtJWcUKNMMfzBCnbYUA&s",
+      "image": "https://www.shopnings.com/media/catalog/product/cache/6517c62f5899ad6aa0ba23ceb3eeff97/f/3/f3f957cabdbac87ab6cd782f8187b383d4ec4c3ad440162b5a86cae91b9bfc38b38624078f777ed3.jpg",
+      "source": "Shopnings"
+    },
+    {
+      "url": "https://www.jd.com/xinghao/1318098f63dbcf74df12.html",
+      "title": "李宁轻影跑鞋型号规格- 京东",
+      "match_type": "similar",
+      "domain_kind": "official",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTe9cgNaZ8tnjh_KE-9hP7RYE3VHeww7sjUlw&s",
+      "image": "https://img12.360buyimg.com/n1/jfs/t1/525221/38/6807/163905/6aace74fFe5ef6c1f/00833203201f7e7d.jpg",
+      "source": "www.jd.com",
+      "note": "品牌官网域名（京东）"
+    },
+    {
+      "url": "https://m.lining.com/market/product/search?key=绝影",
+      "title": "李宁官方网站",
+      "match_type": "similar",
+      "domain_kind": "official",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQexQNvhzCVamjlmHB6Q3Nnol9m3IsMQsmFPg&s",
+      "image": "https://bizmid-material-online-1302115263.file.myqcloud.com/persist/03ocs3128u86/03ocs3128u86-搜索资源位-新版.jpg?imageMogr2/format/webp/thumbnail/370x/strip/ignore-error/1",
+      "source": "李宁官方网站",
+      "note": "品牌官网域名（李宁）"
+    },
+    {
+      "url": "https://guangtao.taobao.com/product-672be9c81cfee215685b4139e3b84a548be035dc0a343be40eec220a766b7881.html",
+      "title": "李宁越影冬季男鞋-李宁越影冬季男鞋促销价格、李宁越影冬季男鞋 ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEXd-sTrdIvWoxmJnVrG2pOJfmEPMX9o97OQ&s",
+      "image": "https://g-search3.alicdn.com/img/bao/uploaded/i4/i1/92688455/O1CN01D5z1f4o6gJH1chua_!!4611686018427383879-0-item_pic.jpg",
+      "source": "淘宝逛一逛"
+    },
+    {
+      "url": "https://us.shein.com/Anta-Travel-3-Shock-Absorbing-Breathable-Sports-Shoes-Men-s-PG7-Cushioning-Lightweight-Comfortable-Running-Shoes-p-558266536.html",
+      "title": "Anta Travel 3 | Shock-Absorbing Breathable Sports Shoes ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQiL2uyyc3EhH2Kn0liw9--z0MVPktuLdVGQ&s",
+      "image": "https://img.ltwebstatic.com/v4/j/spmp/2026/08/17/67/1786936563302f614819608cd86416f159b25e58fe_thumbnail_750x999.jpg",
+      "source": "Shein"
+    },
+    {
+      "url": "https://www.kicksown.com/products/lining-wuyue-4v2-grey",
+      "title": "Li-Ning Wuyue 4V2 'Grey' | Free Shipping - Kicksown",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRdHa49JopqtpPGpRK_9G2XTe_e_1gacmCWQ&s",
+      "image": "https://www.kicksown.com/cdn/shop/files/4_8651afa4-bc38-45f4-8485-05379a582d19.png?v=1788086343",
+      "source": "kicksown"
+    },
+    {
+      "url": "https://guangtao.taobao.com/product-9d5a2eef93dbbe3682a7a153335d19743cb935031ba5ed2ce80bdd411405cb31.html",
+      "title": "李宁越影6Pro跑步鞋-李宁越影6Pro跑步鞋促销价格、李宁越影6Pro ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqP2cajpuoCzjDr8Zik6PrZue0KMuM2_rPnw&s",
+      "image": "https://g-search3.alicdn.com/img/bao/uploaded/i4/i4/325718097/O1CN017LglGKW1t0L1chua_!!325718097.jpg_360x360q90.jpg_.webp",
+      "source": "淘宝逛一逛"
+    },
+    {
+      "url": "https://nz.hoka.com/products/m-bondi-9-1162011-sstt-sstt",
+      "title": "Shop Mens Bondi 9 Stardust / Outer Orbit | HOKA",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR56tEi1sZOPYXpaUqf0fNTvm3Dq4kti9Sh1g&s",
+      "image": "https://media.nz.hoka.com/cdn-cgi/image/fit=scale-down,f=auto,w=1280/products/32b67e5c-7b31-4c97-8e4a-a51699b72378/081f6a00/1162011-sstt_sstt_03.jpg",
+      "source": "HOKA"
+    },
+    {
+      "url": "https://wiki.smzdm.com/p/d61331r/",
+      "title": "李宁LI-NING越影4丨反光轻质缓震保护跑鞋男子25柔软舒适鞋子 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTY-lCl9wehP7Da-rc3YvP-byovfbXltgGotg&s",
+      "image": "https://y.zdmimg.com/202504/24/6809ca55a3ae42075.jpg_a640.jpg",
+      "source": "百科- 什么值得买"
+    },
+    {
+      "url": "https://m.shein.com/Li-Ning-Flying-Electric-6-Challenger-Men-s-Professional-Carbon-Plate-Racing-Running-Shoes-Marathon-Competition-Training-Athletic-Shoes-ARMW003-p-569315255.html",
+      "title": "LI-NING FEIDIAN 6 CHALLENGER Men's Professional Carbon Plate ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBwTtAYi8PNvewAiBRv6cRReHacsZElnrjHQ&s",
+      "image": "https://img.ltwebstatic.com/v4/j/spmp/2026/09/19/93/1789810969d91a85d10e9dc7c0728fbf1eadd29876_square_thumbnail_750x999.webp",
+      "source": "Shein"
+    },
+    {
+      "url": "https://www.sohu.com/a/1091433607_122528565",
+      "title": "迎接全新跑步体验：李宁越影6 PRO轻量高回弹缓震跑鞋_搜狐网",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSegW4fhh6YdzmNag0e2Y9uLfO_VGiQ6-1C4g&s",
+      "image": "https://q9.itc.cn/q_70/images03/20261023/d3676543165143bb881c076850b168e4.jpeg",
+      "source": "搜狐"
+    },
+    {
+      "url": "https://www.holabirdsports.com/products/hoka-clifton-11-mens-galactic-grey-stardust",
+      "title": "HOKA Clifton 11 Men's Galactic Grey/Stardust – Holabird Sports",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8CQAzgm0guZrHGtU5bAXn2bxfW283Bj8KVw&s",
+      "image": "https://www.holabirdsports.com/cdn/shop/files/045363_1.jpg?v=1787778407&width=2048",
+      "source": "Holabird Sports"
+    },
+    {
+      "url": "https://wiki.smzdm.com/p/8owzdnq/",
+      "title": "李宁越影6 PRO 轻量高回弹荧光浅桔-23 42 跑鞋【报价价格评测 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJGd4S0BvjX7d4BW_tnTf7BqrmCcaNPvZqvA&s",
+      "image": "https://y.zdmimg.com/202609/10/6aa201547d6277195.jpg",
+      "source": "百科- 什么值得买"
+    },
+    {
+      "url": "https://www.lazada.sg/products/lining-yueying-6-pro-running-shoes-mens-lowtop-stone-gray-arhw01527-i13924382299.html",
+      "title": "Li-Ning Yueying 6 Pro Running Shoes Men's Low-top Stone Gray ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBAUX59rQEBu5_p7B94-EJizdEVs2Z3mypuQ&s",
+      "image": "https://laz-img-sg.alicdn.com/p/cfb27dbca9c8e394df9456bbc69e8955.jpg",
+      "source": "Lazada Singapore"
+    },
+    {
+      "url": "https://qiaodan.asia/products/lh600-2-0-frost-gray",
+      "title": "LH600 - Qiaodan Official Website｜Running & Basketball Shoes ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8zzGujz7I4gLBpQjN2CpfLucSzQYPLGDIqw&s",
+      "image": "https://qiaodan.asia/cdn/shop/files/002_a816a426-cfb5-4f12-8412-ee6f2542b500.jpg?v=1780493347&width=2048",
+      "source": "Qiaodan Sports"
+    },
+    {
+      "url": "https://www.amazon.com/clp/B0H2H6F69M",
+      "title": "Amazon.com: LI-NING YUEYING 6 Men's Running Shoes Supportive ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6vX8iwAuSgZx1L0qFfzR2PJH8dJR2fHiZ1g&s",
+      "image": "https://m.media-amazon.com/images/I/61E3V9N5OfL.jpg",
+      "source": "Amazon.com"
+    },
+    {
+      "url": "https://www.jd.com/jiage/13185fce13fb9d7e0348.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_default&page=2",
+      "title": "李宁新款训练鞋价格报价行情- 京东",
+      "match_type": "similar",
+      "domain_kind": "official",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMHpJ3Elt2rrDy1MpPYeJMviMfbwkdCb8yaQ&s",
+      "image": "https://img12.360buyimg.com/n1/jfs/t1/506596/12/12409/261229/6a9a7f32F5e75076a/008332032046e4d3.png",
+      "source": "www.jd.com",
+      "note": "品牌官网域名（京东）"
+    },
+    {
+      "url": "https://rununited.com/hoka-mens-clifton-10-ash-gray-neon-green-running-shoes",
+      "title": "HOKA Men's Clifton 10 Ash Gray/Neon Green Running Shoes ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFh46TuP4iJAy1bvoPPTWqzineplhpFqDPzw&s",
+      "image": "https://cdn11.bigcommerce.com/s-eeul26hjka/images/stencil/1280x1280/products/6581/170750/media__60370.1773398580.jpg?c=1&imbypass=on",
+      "source": "Run United"
+    },
+    {
+      "url": "https://www.shopnings.com/li-ning-super-shadow-pro-men-s-lightweight-cushioning-running-shoes/",
+      "title": "Li-Ning Super Shadow Pro Men's Lightweight Cushioning ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHBGEoF00RSkrp7Xp7uU0GDLf85o5yDCH_4w&s",
+      "image": "https://www.shopnings.com/media/catalog/product/cache/f7f5e7a735b23263dc4290696ba1b506/2/0/20930dbf8777ab13efbfab71ee0c72b8cf62d95ff79b39180fc77b985fa18d1bb38624078f777ed3.jpg",
+      "source": "Shopnings"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1mUne6FEHk/",
+      "title": "特步轻便减震跑步鞋_哔哩哔哩_bilibili",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSET0mjlw8UvI5DehhFQpS7WAhjj9LsA-e0g&s",
+      "image": "https://i0.hdslb.com/bfs/archive/fbeffbb75320fa1a0b5c3bf429b68f5fceaf220e.jpg@384w_216h_1c",
+      "source": "Bilibili"
+    },
+    {
+      "url": "https://www.goat.com/sneakers/bondi-9-stardust-1162011-sstt",
+      "title": "Buy HOKA Bondi 9 'Stardust' - 1162011 SSTT | GOAT",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSb2M3duTFKXET7vkyp-djuygW_A5IGaUJIqw&s",
+      "image": "https://image.goat.com/transform/v1/attachments/product_template_pictures/images/111/928/635/original/1162011_SSTT.png.png?action=crop&width=750",
+      "source": "GOAT"
+    },
+    {
+      "url": "https://www.ebay.com/itm/157848632390",
+      "title": "Hoka Bondi 9 Running Shoe Men's Grout Neon Yuzu 1162011/GYZ ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7pygHxep4VjQnQnsERsHPclCcC7h5Z7jvlw&s",
+      "image": "https://i.ebayimg.com/00/s/MTIwMFgxNjAw/z/7QUAAeSwZqJp5rQh/$_57.JPG?set_id=880000500F",
+      "source": "eBay"
+    },
+    {
+      "url": "https://www.aliexpress.com/item/1005009579744903.html",
+      "title": "Li-Ning Men's Trail Running Shoes ARNV009",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuTqf9gMzCL3sEA8Rfa-UHrzrtUNmxm165ig&s",
+      "image": "https://ae-pic-a1.aliexpress-media.com/kf/S2d0440570d28432596590017ca724b5cX.jpg",
+      "source": "AliExpress"
+    },
+    {
+      "url": "https://vjsneaker.com/en-en/products/li-ning-feidian-6-elite-chalk-grey-armw001-16-carbon-plate-running-shoe-unisex-chalk-grey",
+      "title": "Li-Ning Feidian 6 ELITE \"Chalk Grey\" ARMW001-16 Carbon Plate ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7LYqUAKAPUmQq69dOGsYmQbUHKqpjOSaeFg&s",
+      "image": "https://vjsneaker.com/cdn/shop/files/66367d9ee55b181d5824b935c74c6d5e.png?v=1784691111&width=1200",
+      "source": "VJsneaker"
+    },
+    {
+      "url": "https://www.sportsbasement.com/products/clifton-18",
+      "title": "Men's Clifton 10 – Sports Basement",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbph9ZDoZCYXRwUeXirueiqAUpCkIX4CLJGg&s",
+      "image": "http://www.sportsbasement.com/cdn/shop/files/100275666.AYNN.AshGry.NeonGrn.2_grande.png?v=1779984313",
+      "source": "Sports Basement"
+    },
+    {
+      "url": "https://shopee.tw/李寧-越影-6-YueYing-6-男子緩震保護跑鞋-ARHW017-合法官方商店-i.1440291595.53512859949",
+      "title": "李寧越影6 YueYing 6 男子緩震保護跑鞋ARHW017 合法官方商店 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIUEjhfC5pQUFP8PuWGn161X5PI86b7SvNVA&s",
+      "image": "https://down-tw.img.susercontent.com/file/cn-11134207-820l4-mpxh69otd5348e",
+      "source": "蝦皮購物"
+    },
+    {
+      "url": "https://www.outnorth.com/int/brands/hoka/hoka-men-s-clifton-11-galactic-grey-stardust-FS692423",
+      "title": "Hoka Men's Clifton 11 Galactic Grey / Stardust | Buy Hoka ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4IFJP3YznReByORoRnoq58Aq4efYOw1TVTQ&s",
+      "image": "https://www.fjellsport.no/assets/blobs/1176572-glct-8-f874b4a27a.png?preset=tiny&dpr=2",
+      "source": "Outnorth"
+    },
+    {
+      "url": "https://www.theultimatefootstore.com/mens-clifton-11.html",
+      "title": "Men's Clifton 11 - The Ultimate Foot Store",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBddsnazK50y5jLht0cwgw2iY0uxcRWRT0jQ&s",
+      "image": "https://cdn.shoplightspeed.com/shops/641796/files/77591151/image.jpg",
+      "source": "The Ultimate Foot Store"
+    },
+    {
+      "url": "https://vault-seven.com/products/mens-yueying-6-pro-running-shoes?variant=47094977953839&country=US&currency=USD",
+      "title": "Men's Yueying 6 Pro Running Shoes | Vault-Seven",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ58H_SJPCZdFMuaIm_xrLs2Dl4iix8CC9hdw&s",
+      "image": "https://vault-seven.com/cdn/shop/files/image_5b34d6a5-ff6a-4b5d-a5a0-0c45b00a76f3.png?v=1793355960&width=3840",
+      "source": "Vault-Seven"
+    },
+    {
+      "url": "https://www.brandsdemocracy.com/en/products/hoka-u-bondi-8-ts-caged-outer-orbit-neon-gr",
+      "title": "Hoka U Bondi 8 Ts Caged Outer Orbit/Neon Green – Brands ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoeK0v8_RPvg4Kh-ywLVsvRTha3GsMcsdgIg&s",
+      "image": "https://www.brandsdemocracy.com/cdn/shop/files/246_63b5d431-a52c-41a8-9498-7de1d981fc33.jpg?v=1779454388&width=1080",
+      "source": "Brands Democracy"
+    },
+    {
+      "url": "https://www.hoka.com/en/us/mens-everyday-running-shoes/gaviota-6/1171932.html",
+      "title": "HOKA ONE ONE® Gaviota 6 for Men | HOKA ONE ONE®",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJMaRMfWDWcBOL2y3RmV9WarHSU9ZEiFBGuQ&s",
+      "image": "https://dms.deckers.com/hoka/image/upload/t_pdp-slider-large-wp/v1787760522/1171932-SDSTB_3.png?_s=RAABAB0",
+      "source": "HOKA"
+    },
+    {
+      "url": "https://vjsneaker.com/en-en/products/li-ning-feidian-6-elite-base-station-silver-armw001-33-carbon-plate-running-shoe-unisex-base-station-silver",
+      "title": "Li-Ning Feidian 6 ELITE \"Base Station Silver\" ARMW001-33 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_jUhbPHRN00N01J27WLhXy4CemeMZzvaOwg&s",
+      "image": "https://vjsneaker.com/cdn/shop/files/2cd210fff524bc7d8f42e47c83162ade.png?v=1788415434&width=4096",
+      "source": "VJsneaker"
+    },
+    {
+      "url": "https://www.amazon.co.jp/-/en/LI-NING-Cushioning-Resilience-Stability-Lightweight/dp/B0H4PGL2Z7",
+      "title": "Amazon.co.jp: YUEYING 6 Pro Running Shoes, Men's, Reflective ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3noZn9Vn063cSesX9jbYDKIe0KWZ_zV-PPA&s",
+      "image": "https://m.media-amazon.com/images/I/61wQaRN5FpL._AC_UY900_.jpg",
+      "source": "www.amazon.co.jp"
+    },
+    {
+      "url": "https://www.lazada.com.ph/products/qiaodan-lh600-men-running-shoes-thick-sole-wide-last-cushioning-breathable-jogging-qxb023253213r-i5139677673.html",
+      "title": "Qiaodan LH600 Men Running Shoes Thick-sole Wide-last ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRemQYLwsqJgnUM1Fivs5Z2UtOogpGNG7kJLw&s",
+      "image": "https://my-test-11.slatic.net/p/888651077d990d1d68f389cb832baa17.jpg",
+      "source": "Lazada Philippines"
+    },
+    {
+      "url": "https://www.runweekly.com/hoka-clifton-11-review/",
+      "title": "Hoka Clifton 11 Review: Daily Trainer Verdict - Run Weekly",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRA059Indk6Vr0uGFoLrlpqQyH9LRJvIZTzcQ&s",
+      "image": "https://www.runweekly.com/wp-content/uploads/2026/09/featured-image-34.jpg",
+      "source": "Run Weekly"
+    },
+    {
+      "url": "https://www.yougou.com/c-lining/sku-arhv007-yg101636896.shtml",
+      "title": "李宁ARHV007灰色】LI-NING李宁2025男子越影4 PRO跑步ARHV007-12",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFDImVe0cMHSBEyyZg5pDMaIBwQVk-J32XXQ&s",
+      "image": "https://i1.ygimg.cn/pics/lining/2025/yg101636896/yg101636896_01_m.jpg?4",
+      "source": "买好鞋,上优购"
+    },
+    {
+      "url": "https://www.kicksown.com/products/lining-feidian-6-elite-base-station-silver-running-shoes",
+      "title": "Li-Ning Feidian 6 ELITE 'Base Station Silver' | Free ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXC-qP1i3xW13QQnO-VHq_vVqONVR5OYc0Jg&s",
+      "image": "https://www.kicksown.com/cdn/shop/files/9000ebfd6f3549ae9d4ea6d724b6dd29.jpg?v=1788768559&width=1500",
+      "source": "kicksown"
+    },
+    {
+      "url": "https://www.runningwarehouse.eu/Altra_FWD_VIA_2/descpage-ALFW2W1-EN.html",
+      "title": "Altra FWD VIA 2 Women's Shoe Gray - Running Warehouse Europe",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTSrvkiNe4NDgPA4108sxAT6LN9gTKgsbp3A&s",
+      "image": "https://img.runningwarehouse.eu/watermark/rs.php?path=ALFW2W1-1.jpg&nw=455",
+      "source": "Running Warehouse Europe"
+    },
+    {
+      "url": "https://www.stokelab.run/products/hoka-clifton-pro-wide-cosmic-grey-neon-yuzu-womens",
+      "title": "Hoka Clifton Pro Wide | Womens Road Running Shoes and Daily ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXuKk9FdMtVmLg_DZbgcILTfSpxHudDzkxqA&s",
+      "image": "https://www.stokelab.run/cdn/shop/files/0002_Hoka_FA26_W-Clifton-Pro_Three_Quarter_Vertical_0820.jpg?v=1783390807&width=1445",
+      "source": "stokelab"
+    },
+    {
+      "url": "https://us.shein.com/YUEYING-6-PRO-Men-s-Optimized-Cushioning-Running-Shoes-Wide-Toe-Box-ARHW015-p-498607262.html",
+      "title": "YUEYING 6 PRO Men's Optimized Cushioning Running ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_nC2MQMAKH9Hx1mGeCHGWOCo7MvOBjqtUNw&s",
+      "image": "https://img.ltwebstatic.com/v4/j/spmp/2026/08/17/73/17869353229b1ce3d9b8dcd2b6696d912fc893f0e6_thumbnail_405x552_thumbnail_720x.jpg",
+      "source": "Shein"
+    },
+    {
+      "url": "https://us.mbt.com/men-s-mbt-998-lace-up-dk-grey-703741-134y.html",
+      "title": "MBT USA Official Store | MBT Shoes: Men's MBT-998 Lace Up ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ85zWPBAVWFxK6VsCL9HMEccgFMp-Hmetp2Q&s",
+      "image": "https://us.mbt.com/media/catalog/product/cache/0561dc6e91894f22c4fb6bd9bdcabb4a/m/e/men-mbt-998_lace_up-dk_gr_-703741-134y-lateral_wuoxa8ewlbxixkov.jpg",
+      "source": "MBT Shoes"
+    },
+    {
+      "url": "https://www.18montrose.com/hoka-mens-bondi-breathable-everyday-neutral-road-running-shoes-210100",
+      "title": "HOKA Men's Bondi Breathable Everyday Neutral Road Running ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0libDc8ttQRdt32A-z_fesI6TUJJceSFA2Q&s",
+      "image": "https://www.18montrose.com/images/imgzoom/21/21010026_xxl_a4.jpg",
+      "source": "18montrose"
+    },
+    {
+      "url": "https://www.shopnings.com/li-ning-super-shadow-men-s-lightweight-cushioning-running-shoes/",
+      "title": "Li-Ning Super Shadow Men's Lightweight Cushioning Running Shoes",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXOkUfj56wIC2JNte2tbMedaLZdqIt-qsmLQ&s",
+      "image": "https://lining-goods-online-1302115263.file.myqcloud.com/data/lining/dp/ARBW007-20/49de93172b1e895579aad7a01be03a9a03c2d3d078bd920f09f51124b07d085cb38624078f777ed3.jpg?imageMogr2/quality/90/strip/format/webp",
+      "source": "Shopnings"
+    },
+    {
+      "url": "https://guangtao.taobao.com/product-7b34166b170ae12f5b9ca3fc3a52f8f827bae9c3ee7ffe4d227c9f2c0f5d0779.html",
+      "title": "李宁越影PRO跑鞋-李宁越影PRO跑鞋促销价格、李宁越影PRO跑鞋品牌 ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvmkyqqnGwqmT7sn9PHkSHLXTMmiw0evPaMQ&s",
+      "image": "https://g-search3.alicdn.com/img/bao/uploaded/i4/i1/92688455/O1CN01D5z1f4o6gJH1chua_!!4611686018427383879-0-item_pic.jpg_360x360q90.jpg_.webp",
+      "source": "淘宝逛一逛"
+    },
+    {
+      "url": "https://stpeterunningco.com/a-racing-shoe-to-rival-the-carbon-x-the-vapor-fly/",
+      "title": "A Racing Shoe To Rival The Carbon X And The Vaporfly - St ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOCjnVTnhE10_77HV_ShEYyaZvmdzNhniTRg&s",
+      "image": "https://stpeterunningco.com/wp-content/uploads/2020/09/2020-08-29_14-42-49_410.jpeg",
+      "source": "St Pete Running Company"
+    },
+    {
+      "url": "https://shopee.tw/【双10低价10km-宽煊新品休闲跑鞋】361度O2寬版透氣防滑輕便網面運動跑步鞋672632222-68263222-i.295117757.47110562928",
+      "title": "双10低价10km+宽煊新品休闲跑鞋】361度O2寬版透氣防滑輕便網面 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVqJDTRBjhlIW9vOjuwgWd4tG8gmwIdLkV4A&s",
+      "image": "https://down-tw.img.susercontent.com/file/cn-11134207-820l4-mo9ekwldwtu293",
+      "source": "蝦皮購物"
+    },
+    {
+      "url": "https://www.jd.com/xinghao/13183c07116d634cd2ee.html",
+      "title": "李宁新品女运动鞋型号规格- 京东",
+      "match_type": "similar",
+      "domain_kind": "official",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3YbvXEXL6Awlz3roLT8tJiY009DQcumkIqw&s",
+      "image": "https://img12.360buyimg.com/n1/jfs/t1/514019/6/10650/540643/6a9e7a67F0514a4f7/00835dc5dca71920.jpg",
+      "source": "www.jd.com",
+      "note": "品牌官网域名（京东）"
+    },
+    {
+      "url": "https://www.rei.com/product/234936/altra-experience-flow-road-running-shoes-mens",
+      "title": "Altra Experience Flow Road-Running Shoes - Men's | REI Co-op",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQL40CWLLFi8g8P6WM2IzBVN_NZQJMQW9dbug&s",
+      "image": "https://www.rei.com/media/07ceab5b-d0af-4b0b-9496-6e84800b4ea8.jpg",
+      "source": "REI"
+    },
+    {
+      "url": "https://vjsneaker.com/en-en/products/li-ning-feidian-6-elite-black-armw025-6-low-running-shoe-unisex-black",
+      "title": "Li-Ning Feidian 6 ELITE Support Cushioning \"Black\" ARMW025-6 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4A_Lh7cR1mbJtXGX2tPfB5tzFgJXMKQMexw&s",
+      "image": "https://vjsneaker.com/cdn/shop/files/ef0d15c814d4e24ab8b48c012111620b.png?v=1790912493&width=1200",
+      "source": "VJsneaker"
+    },
+    {
+      "url": "https://www.tiktok.com/@luxstreet101/video/7713135712824069398",
+      "title": "Galactic Grey 😮‍💨🌪️ #sneakers #sneakerheasd #luxstreet ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8mZ7TH-JDfQX-tirgETMH0_SF7btD78IJVg&s",
+      "image": "https://www.tiktok.com/api/img/?itemId=7713135712824069398&location=0&aid=1988",
+      "source": "TikTok"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "search_type": "all",
+    "recorded_at": "2026-12-02T15:21:11",
+    "query_sha256": "76145dea7fbd4c0369c2399b16ccda0b2e53fbebde4629af0d65e33f32bb8057",
+    "source_path": "D:/ai game creat/ad-sentry/fixtures/eval_blind/holdout_public_ads/images/lining_shoe_green.jpg",
+    "exact_matches": 0,
+    "visual_matches": 60,
+    "latency_s": 5.744
+  }
+}

@@ -2,24 +2,15 @@
 {% block title %}批量上传 · 素材哨兵{% endblock %}
 {% block footer_mark %}ADSENTRY / BATCH INTAKE{% endblock %}
 
-{% block topbar %}
-<div class="statusbar">
-  <div class="shell statusbar-inner" aria-label="批量上传状态">
-    <a class="brandmark" href="/" aria-label="检测台首页">
-      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-        <rect x="3.5" y="3.5" width="17" height="17" rx="4" stroke="currentColor" stroke-width="1.5"/>
-        <circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.5"/>
-        <path d="M12 6v2M12 16v2M6 12h2M16 12h2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-      </svg>
-    </a>
-    <span class="vsep" aria-hidden="true"></span>
-    <div class="sfield">
-      <span class="slabel">批量上传</span>
-      <span class="svalue" id="strip-status">待选择</span>
-    </div>
-    <a class="btn strip-btn" href="/">单张检测</a>
-  </div>
+{% block statusfields %}
+<div class="sfield">
+  <span class="slabel">批量上传</span>
+  <span class="svalue" id="strip-status">待选择</span>
 </div>
+{% endblock %}
+
+{% block statusactions %}
+<a class="btn" href="/">单张检测</a>
 {% endblock %}
 
 {% block content %}
@@ -29,8 +20,8 @@
     <p class="lede">一次选择多张图片或短视频，逐条排队检测，完成后可筛选高/中风险并导出批量 CSV。</p>
   </div>
 
-  <form class="panel" id="batch-form">
-    <div class="panel-body">
+  <div class="intake-grid">
+    <form class="panel upload-card" id="batch-form">
       <label class="dropzone" id="dropzone" for="files" tabindex="0">
         <input class="sr-only" id="files" type="file" accept="image/*,video/*" multiple>
         <span class="dz-icon" aria-hidden="true">
@@ -49,8 +40,19 @@
         <a class="btn" href="/batch">清空重选</a>
         <span class="run-state" id="status" role="status" aria-live="polite"></span>
       </div>
-    </div>
-  </form>
+    </form>
+
+    <aside aria-label="批量说明">
+      <section class="panel side-card">
+        <h2>队列怎么跑</h2>
+        <ul class="side-list">
+          <li><span><b>逐条排队</b> · 完成一张，批次页就出现一张</span></li>
+          <li><span><b>可先复核</b> · 不必等整批结束，队列支持连续审核</span></li>
+          <li><span><b>批量导出</b> · 汇总结论、依据、复核人写入 CSV</span></li>
+        </ul>
+      </section>
+    </aside>
+  </div>
 </div>
 {% endblock %}
 

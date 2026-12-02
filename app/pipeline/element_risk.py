@@ -592,11 +592,22 @@ def assess_element(
                 entry = _right_entry(
                     right, state="unchecked", detail="元素级来源检索中（后台补查）。"
                 )
-            elif element.search_status in {"error", "unavailable", "off", "not_searched"}:
+            elif element.search_status in {
+                "error",
+                "unavailable",
+                "off",
+                "not_searched",
+                "manual",
+            }:
+                detail = (
+                    "元素待人工补搜；结果待补。"
+                    if element.search_status == "manual"
+                    else f"元素未检索（{element.search_status}）；结果待补。"
+                )
                 entry = _right_entry(
                     right,
                     state="unchecked",
-                    detail=f"元素未检索（{element.search_status}）；结果待补。",
+                    detail=detail,
                 )
             else:
                 entry = _right_entry(

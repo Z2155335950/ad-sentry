@@ -1,0 +1,537 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://www.midea.com.cn/en/our-businesses",
+      "title": "Our Businesses",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzSr9Hp0WGEGvkrsLtRwMjudIVnjf15EuxRw&s",
+      "image": "https://cn-res.midea.com/content/dam/mideacn-aem/美的业务/智能家居1/智能家居324x200.jpg",
+      "source": "Midea Group"
+    },
+    {
+      "url": "https://www.oakgroveaptliving.com/",
+      "title": "Apartment San Jose - San Jose Apartment for Rent | Oak Grove",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQxuIhC6cMnFtdqjMBTnU8_kmCvRzYxN4oGQ&s",
+      "image": "https://cdn.prod.website-files.com/69bd4eb2dcecc7e70bf4cecf/69bd4eb2dcecc7e70bf4cffc_AdobeStock_392527265.jpeg",
+      "source": "www.oakgroveaptliving.com"
+    },
+    {
+      "url": "https://www.palmer-chiropractic.com/",
+      "title": "Chiropractor Falcon CO | Palmer Chiropractic",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrJ7Ptwmh1LAYLPfL2DBIlQEPipRGafAYdmQ&s",
+      "image": "https://doc.vortala.com/childsites/uploads/727/files/img-testimonials.jpg",
+      "source": "www.palmer-chiropractic.com"
+    },
+    {
+      "url": "https://insurance.greenstate.org/insurance-services/",
+      "title": "Insurance Services - GreenState Insurance",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRravAG0ogeP-XfrYi3L_54iV4cYujYhqExlw&s",
+      "image": "https://insurance.greenstate.org/wp-content/uploads/2025/05/Insurance-Solutions-Happy-Family-With-Mother-and-Father-and-Kids-Having-Fun-at-Home-on-Couch.jpg",
+      "source": "GreenState Insurance - GreenState Credit Union"
+    },
+    {
+      "url": "https://www.redecor.com/design-the-perfect-rustic-industrial-hotel/",
+      "title": "Design the Perfect Rustic Industrial Hotel » Redecor",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTexROGjSo6WwipMDyw0nNm2s-0TSPODjigCg&s",
+      "image": "https://www.redecor.com/wp-content/uploads/2024/05/1714052663965.jpg",
+      "source": "Redecor"
+    },
+    {
+      "url": "https://www.edparenting.com/faqs",
+      "title": "Parenting & Child Health FAQs | Everyday Parenting",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUAyXKOrtQVaILsoU0Hdf9blxDi2EpR3XF5A&s",
+      "image": "https://images.squarespace-cdn.com/content/v1/66fb24a3376adc7ede2f9dfe/2dd05861-020a-41b2-9b54-38f85a21e676/EDP-WebAsset-FAQs.webp",
+      "source": "Everyday Parenting"
+    },
+    {
+      "url": "https://www.shutterstock.com/image-photo/overjoyed-young-caucasian-family-sit-on-1877191267",
+      "title": "Overjoyed Young Caucasian Family Sit On Stock Photo ...",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJJVlF-oLuljtAl7HOe-sbp7gTTWTg68jcDQ&s",
+      "image": "https://www.shutterstock.com/image-photo/happy-family-mother-father-kids-260nw-1847073784.jpg",
+      "source": "Shutterstock"
+    },
+    {
+      "url": "https://chemdrymagic.com.au/upholstery-cleaning/",
+      "title": "Residential Upholstery Cleaning - Chem-Dry Magic ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxGQsyKl-5e5C5zo6x_g_CIy6wvRq2JS5VTA&s",
+      "image": "https://chemdrymagic.com.au/wp-content/uploads/chem-dry-upholstery-cleaning-the-natural-way.jpg",
+      "source": "Chem-Dry Magic"
+    },
+    {
+      "url": "https://blog.eva.ua/samopozhertva-viddacha-i-vygorannya-boremosya-iz-syndromom-zgorilogo-tostu/",
+      "title": "Що таке «синдром згорілого тосту» і чи можна з ним боротися ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4Ibt15w2hAHTU0tua7kmJMPKpWR-w40gdgA&s",
+      "image": "https://blog.eva.ua/wp-content/uploads/2024/11/0-boremosya-iz-syndromom-zgorilogo-tostu.jpg",
+      "source": "Eva Blog - EVA.UA"
+    },
+    {
+      "url": "https://titanwealthinternational.com/docs/guides/Titan-Benefits-of-a-401(k)-&-IRA-Rollover.pdf",
+      "title": "Benefits of a 401(k) / IRA Rollover",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-OXuUC7FFPijPv2U9hOVixGUxq0BNUjvkog&s",
+      "image": "x-raw-image:///db44d4c2f73024d64cf18bd936ae848fb78cc5c1ec39c17ad1a586b7a5d9a3a6",
+      "source": "Titan Wealth International"
+    },
+    {
+      "url": "https://www.istockphoto.com/photo/happy-family-mother-father-and-kids-having-fun-at-home-on-couch-gm1285161789-382083353",
+      "title": "Happy Family Mother Father And Kids Having Fun At Home On ...",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIrx57u1NDt6BFXU7zCWNxdFfYtUmP09UZyg&s",
+      "image": "https://media.istockphoto.com/id/1285161789/photo/happy-family-mother-father-and-kids-having-fun-at-home-on-couch.jpg?s=170667a&w=0&k=20&c=-qX3LHDw0HJt4zJBPqIPD7v7LucTsyInbvX6litL2SU=",
+      "source": "iStock"
+    },
+    {
+      "url": "https://mulhouse.cmcas.com/aides-sante-prevention/",
+      "title": "Mes Aides De CMCAS - CMCAS Mulhouse",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTs_A1an5YPkLtx2OWoinFIP08l3hm-NqpezQ&s",
+      "image": "https://mulhouse.cmcas.com/wp-content/uploads/sites/75/2026/09/cmcas_mulhouse_page_mes_aides_3.jpg",
+      "source": "CMCAS Mulhouse"
+    },
+    {
+      "url": "https://www.palmbeachhealthnetwork.com/services/pediatric-care/kids-club",
+      "title": "Kids Club Palm Beach County, FL | Palm Beach Health Network",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgFv9D1Isrg6xu6v1bGK-TfD7JhSj9m44DMg&s",
+      "image": "https://www.palmbeachhealthnetwork.com/images/default-source/text---image/pediatrics/lifestyle/textimage-card_404762962_710x485.jpg?sfvrsn=b1a4c366_4",
+      "source": "Palm Beach Health Network"
+    },
+    {
+      "url": "https://www.ecotempac.com/",
+      "title": "EcoTemp",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwDxDCmcQgd8k9v76drygTL6Djs5HS48OYpw&s",
+      "image": "https://www.ecotempac.com/wp-content/uploads/revslider/slider-home11-1/familyFloor12-1920x1280-1.jpg",
+      "source": "www.ecotempac.com"
+    },
+    {
+      "url": "https://hydrologybottle.com/our-businesses.html",
+      "title": "Z6尊龙旗舰厅业务- Z6尊龙旗舰厅官网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLc0L3BSpQB-tTsVG0eXZoP_EbbKcN9vPaHw&s",
+      "image": "https://hydrologybottle.com/res/dam/a61c5298949d.jpg",
+      "source": "hydrologybottle.com"
+    },
+    {
+      "url": "https://doctorelain.com/",
+      "title": "Health & Wellness Services in Irvine | Wellness by Dr. Elain",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSofPqW7kNrFtztCuc61WUXRCSDFG8cnVeDow&s",
+      "image": "https://doctorelain.com/wp-content/themes/ui-elaintong/img/family-medicine@2x.jpg",
+      "source": "doctorelain.com"
+    },
+    {
+      "url": "https://exchangeclubfamilycenter.com/our-services",
+      "title": "Our Services",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJg7ztipfZ4nOQlixE7Y0gCXmtrDih9x-Z1A&s",
+      "image": "https://img1.wsimg.com/isteam/getty/2271894154/:/cr=t:0.02%,l:0%,w:99.95%,h:99.95%",
+      "source": "Exchange Club Family Center"
+    },
+    {
+      "url": "https://smilingkidds.com/services/orthodontics/",
+      "title": "Orthodontics for Kids & Teens | Smiling Kidds Dentistry",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHbbRYjkwysEEditRw-Bv093e4m-8eGqPlDw&s",
+      "image": "https://smilingkidds.com/images/smiling-family.png",
+      "source": "Smiling Kidds Dentistry"
+    },
+    {
+      "url": "https://www.eleosbenefits.com/",
+      "title": "Eleos Benefits",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDEUkfP0ajwUFolmD6LfW33aPJ4LEXK0gUeg&s",
+      "image": "https://images.squarespace-cdn.com/content/v1/665f76fe3d92a90b2dbdbffe/6a2dc16f-bff1-4d06-afa3-0a84be9fc4a9/Eleos+Compassion+In+Action+Employee+Benefits+Home.jpeg",
+      "source": "www.eleosbenefits.com"
+    },
+    {
+      "url": "https://www.stadtwerke-heidenheim.de/privatkunden/rund-ums-haus/sanierungsfahrplan.html",
+      "title": "Sanierungsfahrplan – Stadtwerke Heidenheim AG ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVQeeZKxEdtqRtElfp7RXsIMSouqQkKkb49Q&s",
+      "image": "https://www.stadtwerke-heidenheim.de/images/headers/Sanierungsfahrplan_privat.jpg",
+      "source": "Stadtwerke Heidenheim AG"
+    },
+    {
+      "url": "https://www.shepherdheatingandair.com/",
+      "title": "DFW Heating & Air Conditioning | Shepherd Heating & Air",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSIoHrCZAVP_ZBUXspKEN_5pGoRio5jaU73Q&s",
+      "image": "https://www.shepherdheatingandair.com/__l5e/assets-v1/0370c9e1-2b96-4b5e-9c21-552fe140e116/shepherd-family-hero-1280.webp",
+      "source": "www.shepherdheatingandair.com"
+    },
+    {
+      "url": "https://caringdads.org/",
+      "title": "Caring Dads™",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-0zn5RlFmlxHpKjkI-RoLfX19JXhyI7MtZg&s",
+      "image": "https://images.squarespace-cdn.com/content/v1/5979881e03596e118c9cadcb/1506348435962-ZQF6IFENPRKK2DJO2QF6/iStock-523819738.jpg",
+      "source": "caringdads.org"
+    },
+    {
+      "url": "https://goicm.com/blog/michigan-auto-claims-alert-why-listing-everyone-in-your-household-matters-especially-with-geico/",
+      "title": "Michigan Auto Claims Alert: Why Listing Everyone in Your ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiT5muXQxFlPi5a5Ua9QHLddka71-mnzZ-gQ&s",
+      "image": "https://goicm.com/wp-content/uploads/2022/12/Personal-Insurance-Portrait-of-a-Cheerful-Family-with-a-Son-and-Daughter-Having-Fun-Spending-Time-Together-Playing-on-the-Sofa-at-Home.jpg",
+      "source": "Insurance Center of Monroe"
+    },
+    {
+      "url": "https://autismevaluationcenter.com/services/",
+      "title": "Autism Evaluation Centre",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpZROs0V_Sat-D2Aa4V7x1_J6kKHRzG1pbDg&s",
+      "image": "https://autismevaluationcenter.com/wp-content/uploads/2024/04/image-large-6col.png",
+      "source": "The Autism Evaluation Center"
+    },
+    {
+      "url": "https://allprodad.com/4-essentials-in-being-the-family-leader/",
+      "title": "4 Essentials in Being the Family Leader - All Pro Dad",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1TlBFkcGk9uzg17jy8F4R3CVOnfQ067AkcA&s",
+      "image": "https://allprodad.com/wp-content/uploads/2023/03/4-17-23-real-man-scaled.jpg",
+      "source": "All Pro Dad"
+    },
+    {
+      "url": "https://www.matthewkelly.com/post/from-the-desk-of-matthew-kelly-10-14-24",
+      "title": "A Simple but Powerful Prayer Tool – From the Desk of Matthew ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRjMpU0Fom2OPCnpy_1zak1gzU6mxn4lbbHw&s",
+      "image": "https://static.wixstatic.com/media/2d8b7d_70ec9a59129d4f96bfdf79ad4454144c~mv2.jpg/v1/fill/w_568,h_182,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/2d8b7d_70ec9a59129d4f96bfdf79ad4454144c~mv2.jpg",
+      "source": "Matthew Kelly"
+    },
+    {
+      "url": "https://ifstudies.org/blog/american-dads-are-more-involved-than-everespecially-college-educated-or-married-dads",
+      "title": "American Dads Are More Involved Than Ever—Especially ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkB5axKc46BDI1r42Ti9-uFoGLdtQMGfEHGg&s",
+      "image": "https://ifstudies.b-cdn.net/ifs-admin/resources/blog/dadm.jpg",
+      "source": "Institute for Family Studies"
+    },
+    {
+      "url": "https://stock.adobe.com/search?k=family+at+home",
+      "title": "Family At Home Images – Browse 7,604,037 Stock Photos ...",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2Gingxnr2XVSktQIFGRaKLBcsaJSX0ZvOcA&s",
+      "image": "https://t3.ftcdn.net/jpg/03/92/52/72/360_F_392527265_YVd33uXBgagVWQHGr2trTUQhM87Op7OD.jpg",
+      "source": "Adobe Stock"
+    },
+    {
+      "url": "https://integrishealth.org/resources/on-your-health/2026/march/what-are-some-safe-sleep-positions-during-pregnancy",
+      "title": "What Are Some Safe Sleep Positions During Pregnancy ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7JWMvfHAEok_ySf4__sdJFyRNqSo-Hmq7VA&s",
+      "image": "https://integrishealth.org/resources/on-your-health/-/media/stock-images/family.jpg?as=1&mw=720&revision=b00c90f2-8532-4988-b042-5a9ea423c929&hash=00B3B11D397FA49DCB9030581B48EFCA",
+      "source": "INTEGRIS Health"
+    },
+    {
+      "url": "https://www.rldfoundation.org/program-areas/strong-families/",
+      "title": "Strong Families | RLD Foundation",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRy7-kP-WaHMV-5oO4-2VSWOu-70kMcUsdHyw&s",
+      "image": "https://www.rldfoundation.org/wp-content/uploads/RLD-photos-28-1500x1000.webp",
+      "source": "The Richard L. Duchossois Foundation"
+    },
+    {
+      "url": "https://www.gettyimages.com/photos/white-family-at-home",
+      "title": "49,607 White Family At Home Stock Photos and High-Res Images ...",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQO4o1vjB1NCo0prQpFCyeiWnAbiWtBhLjimw&s",
+      "image": "https://media.gettyimages.com/id/2191463672/photo/mother-and-daughter-bonding-together-on-cozy-sofa-at-home.jpg?s=612x612&w=gi&k=20&c=A3C-7JBs3jlmC8zOpA5tvjSBsX5Y2hRVfmi-ZJXTZDc=",
+      "source": "Getty Images"
+    },
+    {
+      "url": "https://ptscoaching.com/2024/08/behavior-at-home-vs-school/",
+      "title": "Why Does My Child Behave Differently at Home vs School ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRO6a3VR-CRJBiFkLohnUcBArAvaVhlov6waA&s",
+      "image": "https://ptscoaching.com/wp-content/uploads/2024/08/Blog-Image-8.3.24.png",
+      "source": "PTS Coaching"
+    },
+    {
+      "url": "https://www.bankofoklahoma.com/",
+      "title": "Bank of Oklahoma: Personal and business financial services ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2JkSXPeZ_FPEAv4X4GUGiDeGNrxc7FBxhow&s",
+      "image": "https://www.bankofoklahoma.com/_next/image?url=https://edge.sitecorecloud.io/bokfna15473-bokf40a9-prode209-f913/media/Images/Info-Cards/Personal-Homepage/CN_17716_Fall-HELOC_info-box.jpg?h=424&iar=0&w=752&w=3840&q=75",
+      "source": "www.bankofoklahoma.com"
+    },
+    {
+      "url": "https://www.bladeoffices.com/health-care-surrogate",
+      "title": "Health Care Surrogate",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRY0t7C2UQWJK2jOSa922VUNYLHVymSdKr9jQ&s",
+      "image": "https://irp.cdn-website.com/a1a52de9/dms3rep/multi/opt/Image20260316194412-640w.png",
+      "source": "Florida Probate Attorney"
+    },
+    {
+      "url": "https://www.healthvermont.gov/family/wic/wic-breastfeeding",
+      "title": "WIC Breastfeeding | Vermont Department of Health",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2tm-IWxzwqlnlSll69dMcrMz-ESL3_Xw8TQ&s",
+      "image": "https://www.healthvermont.gov/sites/default/files/styles/max_650x650/public/images/2022/07/WIC-Works-Family-BF.jpg?itok=q5WyTamp",
+      "source": "Vermont Department of Health"
+    },
+    {
+      "url": "https://www.ikea.com/us/en/ikea-family/",
+      "title": "IKEA Family – Join our club for free - IKEA",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIKq5En3To4wVqeO8EAdz3gu1a5rY_XlAeAg&s",
+      "image": "https://www.ikea.com/images/family-playing-together-with-soft-toys-e064b9dd5e8d991b5fd21aa791409b78.png",
+      "source": "IKEA"
+    },
+    {
+      "url": "https://careers.magellanhealth.com/us/en/benefits",
+      "title": "Benefits & Perks | Magellan Health",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHu1XdjMYdA0RxIWikO657aFomvIK-ABzoxw&s",
+      "image": "https://cdn.phenompeople.com/CareerConnectResources/pp/MAGAUS/images/shutterstock_1727490595-1659478095522.png",
+      "source": "Magellan Health Job Opportunities"
+    },
+    {
+      "url": "https://www.mypointcu.com/",
+      "title": "MyPoint Credit Union | San Diego's Local Credit Union",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTq8r2tLVCiJaS52BSk3GNIKxBAyi2ir853kQ&s",
+      "image": "https://www.mypointcu.com/assets/files/Wo7uqvqI/Home Equity Home Banner.png",
+      "source": "www.mypointcu.com"
+    },
+    {
+      "url": "https://www.shpnc.gov/",
+      "title": "Home | NC State Health Plan",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQryOvO7Y3DjioioO7ayVxnoI7mvfk4TGvMlQ&s",
+      "image": "https://files.nc.gov/shp/styles/barrio_carousel_full/public/images/2025-12/AccessIDCard.jpg?VersionId=Vj8dq.Mps.5mQVESNg3ptxGHsgcwsSz_&itok=6u4QQVvk",
+      "source": "www.shpnc.gov"
+    },
+    {
+      "url": "https://www.discoverlehighvalley.com/",
+      "title": "Discover Lehigh Valley: Lehigh Valley Hotels, Events, Things ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSY0fTbixdlqkgxbx7dUqt__Hor0TqwZmHFKg&s",
+      "image": "https://www.discoverlehighvalley.com/imager/cmsimages/main-images/1361807/53910187106_2c255081ca_o_91852798b59be8b28fc00edfe4aec23a.jpg",
+      "source": "www.discoverlehighvalley.com"
+    },
+    {
+      "url": "https://nhvac.com/",
+      "title": "National Refrigeration of Rhode Island - HVAC & Plumbing",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0aLLwnAHv41Ze5xKy1vH74wzeX0fSYzT_5w&s",
+      "image": "https://nhvac.com/wp-content/uploads/2026/11/national-hvac-family-homepage.webp",
+      "source": "nhvac.com"
+    },
+    {
+      "url": "https://www.coveredca.com/coverage-basics/medi-cal",
+      "title": "Medi-Cal | Covered California",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwMUoypXIdAqLQA3lQHCoYqat9FDwsphFkuQ&s",
+      "image": "https://cdn.sanity.io/images/gklaeeuu/production/7d8da93e6591c00ee9faff30d9b4481c4a30d36e-1350x760.png?w=1080&fm=webp&q=90&fit=max",
+      "source": "Covered California"
+    },
+    {
+      "url": "https://www.ahn.org/mychart",
+      "title": "AHN Patient Portal | MyChart | Allegheny Health Network",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ51Y2zBK0-HMuVXuwZl5xhG8siqi2ePTNJCw&s",
+      "image": "https://www.ahn.org/content/dam/ahn/en/dmxahn/images/opengraph/mychart-phone-mother-child-opengraph.jpg/_jcr_content/renditions/cq5dam.web.1280.1280.jpeg",
+      "source": "Allegheny Health Network"
+    },
+    {
+      "url": "https://www.esl.org/",
+      "title": "ESL Federal Credit Union",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRa0CZFWovApPIYZEC0vW1thQ1O5AoctlnJlw&s",
+      "image": "https://www.esl.org/image library/home images/features/hpf_homeequity_fall2026.jpg",
+      "source": "www.esl.org"
+    },
+    {
+      "url": "https://www.ecommunity.com/mychart-guide",
+      "title": "MyChart Guide | Community Health Network",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFdxjLS1sA2NHda8-5sf20xtUzJAu0Xu7z5g&s",
+      "image": "https://www.ecommunity.com/sites/default/files/styles/hero_image_1600x500/public/2020-03/mychart-faq-hero-3.jpg?itok=9RCXUqIC",
+      "source": "Community Health Network"
+    },
+    {
+      "url": "https://www.forumcu.com/",
+      "title": "Indiana Credit Union | FORUM CU",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuzFr0iS459Svtn1AWkW6A3xRIeG1ADbAW-g&s",
+      "image": "https://www.forumcu.com/getContentAsset/2c83d12c-7d08-4993-9949-c050fd983ef5/dfc3d011-8f63-43f6-9ed8-4b444333a1d0/GettyImages-2259096604.webp?language=en-US",
+      "source": "www.forumcu.com"
+    },
+    {
+      "url": "https://healthcare.ascension.org/st-vincents",
+      "title": "Ascension St. Vincent's | Ascension",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRiQ3V-CRox7oDiRFb08Wn6ZMQyguLfHYgqEg&s",
+      "image": "https://healthcare.ascension.org/-/media/project/ascension/healthcare/hub-heros/grandma-hugging-granddaughter-mobile.jpg?h=355&iar=0&w=600&hash=58463D419AD23D759382827B63206C38",
+      "source": "Ascension"
+    },
+    {
+      "url": "https://www.healthvermont.gov/emergency/emergency-medical-services-children",
+      "title": "Emergency Medical Services for Children | Vermont Department ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGdbPwCda-dI2mYboHooGQl-TVJxsZqIIR1A&s",
+      "image": "https://www.healthvermont.gov/sites/default/files/styles/default/public/image/pre-ems-children-banner.jpg?itok=_r9rNEiG",
+      "source": "Vermont Department of Health"
+    },
+    {
+      "url": "https://www.pacificclinics.org/zh-CN/介入/寄养和收养/",
+      "title": "寄养和收养- Pacific Clinics",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzIfuCdho2uG7sofhd9tGqooNS9LVlzysNfQ&s",
+      "image": "https://www.pacificclinics.org/wp-content/uploads/2023/09/Happy-family.jpg",
+      "source": "Pacific Clinics"
+    },
+    {
+      "url": "https://www.wsba.org/",
+      "title": "The Washington State Bar Association",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqdXkUhhA1eTbOwfnb3wUjFN5-5hFkU-apWA&s",
+      "image": "https://www.wsba.org/images/default-source/heros/community-1349-gettyimages-1250317510.tmb-large.webp?Culture=en&sfvrsn=42ae19f1_1",
+      "source": "www.wsba.org"
+    },
+    {
+      "url": "https://www.trustage.com/about-us/careers-internships",
+      "title": "TruStage careers and internship opportunities",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRG1-2oA3_V8IWKMmtNDURHGgq0eT31nEgxmA&s",
+      "image": "https://www.trustage.com/-/media/business-solutions/thumbnail/wmn-2026-feature-panel.webp",
+      "source": "TruStage"
+    },
+    {
+      "url": "https://www.centralbank.net/",
+      "title": "Central Bank | Community Banking & Online Banking Near You",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQl6tqZxiMfsteG8IV41aVGSkKHJMF8RQpqsg&s",
+      "image": "https://www.centralbank.net/siteassets/featured-image/couple-holding-keys-and-box.png?v=1DCF845E30D3E00",
+      "source": "www.centralbank.net"
+    },
+    {
+      "url": "https://www.oecd.org/en/about/careers.html",
+      "title": "Careers | OECD",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0Umxtdk9-61TDz2QqDwqiHgi-6mJ_Qy0Ybg&s",
+      "image": "https://www.oecd.org/adobe/dynamicmedia/deliver/dm-aid--7e373451-ba34-4a03-b31c-7520a92f46c9/header-group1-.jpg?preferwebp=true&quality=80",
+      "source": "OECD"
+    },
+    {
+      "url": "https://paidleave.wa.gov/find-out-how-paid-leave-works/",
+      "title": "Find out how paid leave works – Washington State's Paid ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrD4QHj9pOGD8dk1b7mOTODkN7VY1XZ_K5CQ&s",
+      "image": "https://paidleave.wa.gov/app/uploads/2020/10/2-Find-out-how-paid-leave-works-mobile-copy-550x0-c-default.png",
+      "source": "Washington State's Paid Family and Medical Leave"
+    },
+    {
+      "url": "https://www.hologic.com/",
+      "title": "Hologic | Women's Health, Diagnostics & Medical Imaging",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWEqasPaDRRfWx6c8lBZqLHSjnkBDx9AqYYg&s",
+      "image": "https://www.hologic.com/sites/default/files/2026-11/RSNA-homepage-mobile.jpg",
+      "source": "www.hologic.com"
+    },
+    {
+      "url": "https://fmcc.edu/",
+      "title": "Home - Fulton-Montgomery Community College",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJifhV6mIvoiuBxz37aCZNgVh6zjAA-dz8dg&s",
+      "image": "https://fmcc.edu/images/pages/News-Events-Images/InstantAdmitDaysPic.png",
+      "source": "fmcc.edu"
+    },
+    {
+      "url": "https://www1.vhi.ie/",
+      "title": "Vhi | Affordable Insurance, Healthcare and Support",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUNwjNW2kDJ-rQn_0y1YCfZG83hjnL43Q1oQ&s",
+      "image": "https://www1.vhi.ie/content/dam/vhigroupservices/healthcare-services/images/Family - hospital at home heart sized image.jpg",
+      "source": "Vhi"
+    },
+    {
+      "url": "https://www.hkbea.com/",
+      "title": "The Bank of East Asia",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuEwktEuQpRIquRXmzbDLi2P3q35uCMMnM-g&s",
+      "image": "https://www.hkbea.com/images-solar/Images/20260320_Banner_Barber_1244x638_R1.jpg",
+      "source": "www.hkbea.com"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "search_type": "all",
+    "recorded_at": "2026-12-02T15:23:10",
+    "query_sha256": "8146e2fa994cd8be17aeebe95a770ef3bedaa7694fce19142c09fb39c597fc29",
+    "source_path": "D:/ai game creat/ad-sentry/fixtures/eval_blind/holdout_public_ads/images/midea_smart_home_family.png",
+    "exact_matches": 0,
+    "visual_matches": 60,
+    "latency_s": 6.224
+  }
+}

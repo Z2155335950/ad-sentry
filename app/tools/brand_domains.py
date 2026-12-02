@@ -232,10 +232,6 @@ def host_in_family(host: str, labels: frozenset[str] | set[str]) -> bool:
     return bool(host_labels(host) & {_norm(label) for label in labels if label})
 
 
-def is_official_url(url: str, brands: frozenset[str] | set[str]) -> bool:
-    return host_in_family(host_of(url), official_labels(brands))
-
-
 def brands_for_hosts(hosts: list[str] | set[str]) -> frozenset[str]:
     """从 URL/主机列表里认出已知品牌（官网根域匹配）。"""
     found: set[str] = set()

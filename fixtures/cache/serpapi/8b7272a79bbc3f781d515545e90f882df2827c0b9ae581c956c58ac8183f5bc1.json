@@ -1,0 +1,386 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "http://www.jiabo365.com/brand/4053",
+      "title": "芝华仕头等舱沙发-家具/软体-世纪家博会",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeRlSVbESjeZqtuYxdAbjh9WKmKGprG0v_aA&s",
+      "image": "http://www.jiabo365.com/uploadimage/20250818/d91bab7ac556336b75cfd6bffe588690.jpg",
+      "source": "www.jiabo365.com"
+    },
+    {
+      "url": "https://m.baike.com/wikiid/7311071142883753064",
+      "title": "芝华仕- 抖音百科",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3pzMSDGBC3hbl9ehx1R8wX8lGEAec1FzKHg&s",
+      "image": "https://p3-sdbk2-media.byteimg.com/tos-cn-i-xv4ileqgde/4514d1f8ad7a43f1bbd53f5ffbebcd36~tplv-xv4ileqgde-image.image",
+      "source": "抖音百科- 互动百科"
+    },
+    {
+      "url": "https://www.cheersofa.com/brand",
+      "title": "品牌介绍｜芝华仕头等舱沙发",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLpZcfoX_bVmg2dbela0Kwq1saQCChqYqg8g&s",
+      "image": "https://web-uploads.cheersofa.com/series_gentleman_345e07c3fe.webp",
+      "source": "芝华仕"
+    },
+    {
+      "url": "https://www.cheersofa.com/",
+      "title": "全球功能沙发领导品牌｜芝华仕头等舱沙发",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHBa6dvZwSzN3Cob7RMowzedjFfksiRL3bGA&s",
+      "image": "https://web-uploads.cheersofa.com/brand_logo_noble_f1871861f7.png",
+      "source": "www.cheersofa.com"
+    },
+    {
+      "url": "https://www.jbhmp.com/brand/jiajuruanzhuang/16.html",
+      "title": "芝华仕头等舱沙发(介绍/口碑/评价:好不好,怎么样) - 家具软装 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqffPyKubv6VHVQSHTgIqXSGCx50jEOVF16g&s",
+      "image": "https://www.jbhmp.com/uploads/images/20201128/0a5f26b0a1b50a27171046d375c7d966.jpg",
+      "source": "家博会门票网"
+    },
+    {
+      "url": "http://www.jiabo365.com/brand/4266",
+      "title": "芝华仕-家具/软体-世纪家博会",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1Iz6Fh33XK3kG7vgXWyFm0AMkCTToh36H2g&s",
+      "image": "http://www.jiabo365.com/uploadimage/20260615/f795d83960083c49243ad1577337e2f6.jpg",
+      "source": "www.jiabo365.com"
+    },
+    {
+      "url": "https://www.jd.com/jiage/152482c02c1e5c7d0b344.html",
+      "title": "芝华仕沙发头等舱价格价格报价行情-芝华仕沙发头等舱价格多少钱 ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRs11EBdbbSdNELRSIHVg5G-jmUG-qsXm19qA&s",
+      "image": "https://img12.360buyimg.com/n1/jfs/t1/531758/15/4628/92874/6ab49676F1a5ed98c/0083244244b97111.jpg",
+      "source": "www.jd.com"
+    },
+    {
+      "url": "http://www.hqhoma.com.cn/diban/2026082438.html",
+      "title": "冰杯配夏夜，坐享头等舱｜芝华仕京东全渠道超级品牌日启幕，以夏 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYDywFd8wYlF_hzylbGXQmodbH51I5m3BdMQ&s",
+      "image": "https://mjpicpri.oss-cn-hangzhou.aliyuncs.com/Uploadfiles/20260823/202608231051565329.014.png",
+      "source": "www.hqhoma.com.cn"
+    },
+    {
+      "url": "https://wiki.smzdm.com/p/81gegr4/",
+      "title": "CHEERS 芝华仕10518 多功能三人位沙发浅灰色【报价价格评测怎么 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUa4hrOaBZ18XlIIpdigj5ieHbGa4HF3VvAw&s",
+      "image": "https://a.zdmimg.com/202606/02/6a1e4f3d4d59e3920.jpg_a320.jpg",
+      "source": "百科- 什么值得买"
+    },
+    {
+      "url": "https://www.jd.com/chanpin/55304.html",
+      "title": "芝华士沙发】价格_芝华士沙发图片- 京东",
+      "match_type": "similar",
+      "domain_kind": "official",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDE1wRDn3yxgGsUyVzazmCP4M6LvNochivcA&s",
+      "image": "https://img14.360buyimg.com/n7/jfs/t1/591600/14/7646/166380/6b0a4ca3F7c56abf8/00833203206b4441.jpg",
+      "source": "www.jd.com",
+      "note": "品牌官网域名（京东）"
+    },
+    {
+      "url": "https://guangtao.taobao.com/product-352bbed8a30f541715fbd528f779a3bf8c83c9257877223f6ad9e1655ba6d286.html",
+      "title": "芝华仕电动床Z063-芝华仕电动床Z063促销价格、芝华仕电动床Z063 ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgG1NdF6GQjb9Id53P02ePSh9WuPHjD3QaBA&s",
+      "image": "https://img.alicdn.com/imgextra/i4/2216984594240/O1CN01DLLusL1hByLXZ6nTQ_!!2216984594240.jpg",
+      "source": "淘宝逛一逛"
+    },
+    {
+      "url": "https://www.taobao.com/list/item/VTVzWHo3SE1HaUdSWXBLQXdxTjZ6Zz09.htm",
+      "title": "CHEERS芝华仕简约现代风格电动单人沙发适老化助力升降头等舱功能 ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnuFwKyceTkBbXoyK03Ax-3GBkVjiMfmRXZQ&s",
+      "image": "https://img.alicdn.com/imgextra/i4/706084574/O1CN01X6xywe1jewcsSKxIw_!!4611686018427387614-2-item_pic.png_q50.jpg_.webp",
+      "source": "Taobao"
+    },
+    {
+      "url": "https://852-home.com/zh/collections/芝華仕梳化",
+      "title": "芝華仕梳化CHEERS",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9tfkn2218pOYq2hHyscL4FpIRelb3HqRBJQ&s",
+      "image": "https://852-home.com/cdn/shop/collections/cheers-3380494.jpg?v=1763108035",
+      "source": "852HOME 香港家居- 852HOME 香港家居"
+    },
+    {
+      "url": "https://www.jd.com/brand/984722545346c16cf136.html",
+      "title": "芝华仕懒人沙发品牌及商品-芝华仕懒人沙发品牌推荐- 京东",
+      "match_type": "similar",
+      "domain_kind": "official",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRrRrwQTVSY0uAVrCq9ZxDIf4oJKnOsgQDfw&s",
+      "image": "https://img12.360buyimg.com/n1/jfs/t1/94836/34/44111/23877/655c223bF96bf0aa5/adc12f5de5dd14a4.jpg",
+      "source": "www.jd.com",
+      "note": "品牌官网域名（京东）"
+    },
+    {
+      "url": "https://hareodymall.com/collections/cheers-sofa",
+      "title": "芝華仕CHEERS梳化| 真皮/彈鉸/電動鉸梳化– HareodyMall",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtUYlqNc3gS8RyaJdVpDXnZ48RjoL3ab-WDw&s",
+      "image": "https://hareodymall.com/cdn/shop/files/CHEERS2023-11162.jpg?v=1701769110&width=533",
+      "source": "HareodyMall"
+    },
+    {
+      "url": "https://www.taobao.com/list/item/eXNhdEVSbE94THNmSWNXYVBBbURCdz09.htm?spm=a21wu.24122187/default.recommend-goods.6",
+      "title": "电动车雨衣双人2人亲子全身防暴雨加大加厚电瓶车女成人专用雨披 ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2LKyVtsL4Ay-q7e8ay316-G_evvN4MdUDRw&s",
+      "image": "https://img.alicdn.com/imgextra/i2/2200689234396/O1CN01rBx6At1iLQFs9p7F4_!!2200689234396.jpg",
+      "source": "Taobao"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1gm4y1A7Lq/",
+      "title": "头等舱沙发舒适的秘密武器原来是一TA🙀‼️_哔哩哔哩_bilibili",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEnikjd4q2ouT0hvbfrcfJvf_NToEHW5C_vw&s",
+      "image": "https://i1.hdslb.com/bfs/face/c621b26bac136679b4f376b4110210c0c3fc2994.jpg",
+      "source": "Bilibili"
+    },
+    {
+      "url": "https://news.tom.com/202404/4843964970.html",
+      "title": "锁定京东全友家居小魔方新品日单椅、沙发等草莓熊合作款新品享 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZXI2Xmyi-oKGCgpp0CNcdcF9l2_8Y4A__Vg&s",
+      "image": "https://imgs.tom.com/whyz/202502/4085297747/THUMBNAILc8addd593d50ccbd.jpg",
+      "source": "TOM资讯"
+    },
+    {
+      "url": "https://www.momoshop.com.tw/categories/2177700000",
+      "title": "Cheers 芝華仕,品牌旗艦- momo購物網- 好評推薦- 2026年11月",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQH4HfCfkZtjvkjoy_DwNsq58v8molv13m_Pg&s",
+      "image": "https://img2.momoshop.com.tw/ecm/img/cmm/brand/logo/2177700000.png?t=2978976",
+      "source": "Momo 購物"
+    },
+    {
+      "url": "https://www.pricerite.com.hk/hk/zh-hk/products/furniture/sofa/cheers-973063",
+      "title": "CHEERS芝華仕URSULA 50737 三座位功能性電動三彈鉸真皮梳化(極靠 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRK8RnrGycnpkWVCRxfvYa7M7RQecENHYXw1A&s",
+      "image": "https://images.cdn.australia-southeast1.gcp.commercetools.com/dec46c83-28ab-44b8-9deb-086e1e319449/973119_hero_image_20-TvuD_ade.jpg",
+      "source": "Pricerite"
+    },
+    {
+      "url": "https://www.facebook.com/WindsorHouse/videos/芝華仕嘅多功能自動梳化椅高顏值之餘又舒適-日頭係梳化夜晚打開搖身一變成為梳化床係細單位客房必備之選-而家就嚟皇室堡店挑選啦-梳化床尺寸打開深度坐墊靠背零空隙設計/2056827135146523/",
+      "title": "芝華仕嘅多功能自動梳化椅，高顏值之餘又舒適! 日頭係梳化，夜晚 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcpAcyPnjtdtGLltHtE2gMTVnD6OG9jehIjA&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=2056827135146523&get_thumbnail=1",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://guangtao.taobao.com/product-3bfc2d0e2242755d0ac4dc5097046cf77ab7a41489433c1821788a239d88e47a.html",
+      "title": "芝华仕单人电动沙发-芝华仕单人电动沙发促销价格、芝华仕单人 ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRS5kVhpJKHhhlRV-klPq8XIFQXUBF4mleWIA&s",
+      "image": "https://img.alicdn.com/imgextra/i3/2220756889834/O1CN01bQzs0k2MW22OxKp8m_!!2220756889834.png",
+      "source": "淘宝逛一逛"
+    },
+    {
+      "url": "https://852-home.com/products/cheers芝華仕頭等艙-c61111-功能性電動彈鉸真皮梳化",
+      "title": "CHEERS芝華仕頭等艙C61111 功能性電動彈鉸真皮梳化",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkxmd5BIm-QJ8lVLOh8OBTQE6ZQ9Spv9Bqeg&s",
+      "image": "https://cdn.shopify.com/s/files/1/0554/8648/0592/files/21.png?v=1762927598",
+      "source": "852HOME 香港家居- 852HOME 香港家居"
+    },
+    {
+      "url": "https://gacmall.com.hk/collections/cheers-芝華仕頭等艙梳化",
+      "title": "GaCmall 一站式線上購物體驗。 產品多元化: 床褥、梳化、客廳 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfSA1TGz5HxcPYnGR1MQoxfqua15an2ZDuCg&s",
+      "image": "https://gacmall.com.hk/cdn/shop/files/086-SOF-50397-3P2E-2510205c_f3524c66-1fb7-4713-84b6-a6f0fe7a1f07.png?v=1779726209&width=533",
+      "source": "GaCmall 一站式線上購物體驗。 產品多元化: 床褥、梳化、客廳 ..."
+    },
+    {
+      "url": "https://mkt-jnu.zhongcy.com/mall-view/store/detail?skuid=1087642413&sid=11",
+      "title": "京东中采云-店铺商详页",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRA7HbRYpJ17gy4_NtBBLwHPSdI4CkFGmVdTg&s",
+      "image": "https://img30.360buyimg.com/sku/jfs/t1/304230/9/22622/74127/688b3f01Fbfeb2fe9/546b9f9cd1f0cc2b.jpg",
+      "source": "京东中采云-店铺商详页"
+    },
+    {
+      "url": "https://www.hoihome.tw/page/cheers",
+      "title": "CHEERS芝華仕電動沙發｜全球銷量第一，在家體驗頭等艙",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXtvKNryD0fcGo_m5lGTkMLLoPQvW1xIXafQ&s",
+      "image": "https://img.91app.com/webapi/imagesV3/Cropped/SalePage/9754457/0/639316975081200000?v=1",
+      "source": "Hoi好好生活"
+    },
+    {
+      "url": "https://baike.baidu.com/item/芝华仕/60372662",
+      "title": "芝华仕（敏华控股有限公司旗下软体家具品牌）_百度百科",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSz9VoHteAp7FVS1RJsE8OaWgU8UgEQkunerA&s",
+      "image": "https://bkimg.cdn.bcebos.com/pic/9345d688d43f8794a4c2d2eeda4f19f41bd5ac6e8ced?x-bce-process=image/format,f_auto/quality,Q_80/resize,m_lfit,limit_1,h_700",
+      "source": "百度百科"
+    },
+    {
+      "url": "https://www.facebook.com/MorewellHK/videos/芝華仕太空頭等艙重新定義功能梳化/873142888663376/",
+      "title": "💥【芝華仕太空頭等艙，重新定義功能梳化】💥 👉【零重力】結合 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTodmdAdPvh6YFvHu-9FEH_wdcH9PF26f8gww&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=873142888663376&get_thumbnail=1",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://soso.nipic.com/q_芝华仕lOGO_g_0.html",
+      "title": "芝华仕lOGO素材-芝华仕lOGO图片-芝华仕lOGO设计模板-昵图网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIgi3r83mhaiPGL8rNigrQpb1MXgpGm9f6cg&s",
+      "image": "https://pic.nximg.cn/pic/20240511/35273046_164957384103_4.jpg",
+      "source": "昵图网-图片搜索,素材模板下载"
+    },
+    {
+      "url": "https://goodideafurniture.com.hk/zh/collections/cheers-series",
+      "title": "Cheers Collection 芝華仕梳化– Good Idea Furniture and Design",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-A8MTafnXgxI919uNgZh95h1Pmx6V0gM_uQ&s",
+      "image": "https://goodideafurniture.com.hk/cdn/shop/files/009-11072-2_web.jpg?v=1703952788&width=1080",
+      "source": "Good Idea Furniture"
+    },
+    {
+      "url": "https://www.pricerite.com.hk/hk/zh-hk/products/furniture/sofa/cheers-973125",
+      "title": "CHEERS芝華仕URSULA 50737 單座位功能性電動單彈鉸真皮梳化(極靠 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGb2qzEGvoUMxJM_9Ch8E9BYtHpYKvDwX7Lg&s",
+      "image": "https://www.pricerite.com.hk/_next/image?url=https://images.cdn.australia-southeast1.gcp.commercetools.com/dec46c83-28ab-44b8-9deb-086e1e319449/973125_gallery_image-BK0QvKQ6.png&w=3840&q=75",
+      "source": "Pricerite"
+    },
+    {
+      "url": "https://www.rakuten.com.tw/shop/zxmp/product/zm2inz49a/",
+      "title": "台灣公司超低價】爆米花機商用擺攤用小型全自動家用蹦苞米機器 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSY9Ub51eFgwHhoxCGt4Tep62qwV076KESqZg&s",
+      "image": "https://tshop.r10s.com/627/69a/9997/067b/20df/05e0/cd3b/1196f085ec0242ac110002.jpg",
+      "source": "樂天市場"
+    },
+    {
+      "url": "https://www.cheersliving.com.hk/",
+      "title": "芝華仕功能梳化專家",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1HxOZpMEme04ZgFoNcGrwWAANMq0sGqEAZw&s",
+      "image": "https://www.cheersliving.com.hk/wp-content/uploads/2026/02/20260202網頁配圖-5.jpg",
+      "source": "www.cheersliving.com.hk"
+    },
+    {
+      "url": "https://www.huajiemarket.com/",
+      "title": "华姐零食铺- 北美华人线上零食超市",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlGNxFs9zdez74QfMvzE0CevSmUlop0UScXg&s",
+      "image": "https://www.huajiemarket.com/upload/image/20251212/693b730232b6e.png",
+      "source": "www.huajiemarket.com"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=CGAMi_fLjZA",
+      "title": "港人摯愛！2026最新款CHEERS芝華仕多功能電動梳化丨多風格多款式 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKnmDGU7r8KemoK63lmPm7DtKBUeTp1UhERQ&s",
+      "image": "https://i.ytimg.com/vi/DuqkxY3JWc0/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLAfYYO8twg-08JRr9igUnD_yS2I9A",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://m.baike.com/wikiid/7377190797845004323",
+      "title": "芝华仕头等舱- 抖音百科",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6XNUZY63moxNakkuZ6I0RZMSrtYAs8Gz3xA&s",
+      "image": "https://p3-sdbk2-media.byteimg.com/tos-cn-i-xv4ileqgde/41a106a2ec524b66b41c56e70a925bfc~tplv-xv4ileqgde-resize-w:750.image",
+      "source": "抖音百科- 互动百科"
+    },
+    {
+      "url": "https://www.rakuten.com.tw/shop/ddd66dd/product/5awdf8j6h/",
+      "title": "ES平野pro拉絲床墊自動充氣戶外露營家用便攜三人氣墊床加厚睡墊 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9IaIRLBRdDYuqTBbzAsEF73pblPAnUady7A&s",
+      "image": "https://shop.r10s.com/d99/afa/05e1/826e/95a0/e550/437d/4b4835a133d0bd0746e770.jpg",
+      "source": "樂天市場"
+    },
+    {
+      "url": "https://www.etmall.com.tw/i/100005814391",
+      "title": "神牛R200環形閃光燈頭200Ws便攜折疊適用于AD200AD200Pro外拍燈補 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDi7AW9dA4v5nlotShhphHXcZVPVC14S6XJQ&s",
+      "image": "https://img.alicdn.com/imgextra/i4/2711194415/O1CN01H0S0rz1iU7ddHGElc_!!2711194415.jpg",
+      "source": "東森購物"
+    },
+    {
+      "url": "https://goodideafurniture.com.hk/zh/products/cheers-kent-leather-electric-recliners-3-seater-sofa-minimal-distance",
+      "title": "芝華仕-KENT 三座位真皮電動梳化(極靠牆) | 極致省空間| 多色多 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6bX8YdUfDAgwCXgoGkf6m1K_vntC8cmHHSg&s",
+      "image": "https://goodideafurniture.com.hk/cdn/shop/files/009-12301__1065_df2048dc-00b9-4705-bee3-51d4ce1d7dff_1800x1800.jpg?v=1775640665",
+      "source": "Good Idea Furniture"
+    },
+    {
+      "url": "http://36.112.155.229:90/eshop/front/goods/detail/detail.do?sku=427245&shopCode=jingdong",
+      "title": "北排供应链电子商城-京呈CF530A硒鼓黑色适用惠普HP205A M154A/nw ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYGNe1-9CavYd9bcmvPoJm6rqknsr6r3cpoQ&s",
+      "image": "http://img30.360buyimg.com/popWareDetail/jfs/t1/105057/1/31213/82112/62df66c3E0d86d70f/dc1e546552e0ab5a.gif",
+      "source": "36.112.155.229"
+    },
+    {
+      "url": "https://www.lazada.co.th/products/yu-zhaolin-90x190-i16355167348.html",
+      "title": "Yu Zhaolin | ที่นอนโฟมเมมโมรี่ลาเท็กซ์ ขนาด 90x190 ซม ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwBknrVDLZ6txCkAK3Kr_RkspOSYuJd21L8Q&s",
+      "image": "https://img.lazcdn.com/g/ff/kf/S5f3981984b714a22a56ce6c388302995N.jpg_960x960q80.jpg_.webp",
+      "source": "Lazada"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "search_type": "all",
+    "recorded_at": "2026-12-01T21:53:12",
+    "query_sha256": "8b7272a79bbc3f781d515545e90f882df2827c0b9ae581c956c58ac8183f5bc1",
+    "source_path": "D:/ai game creat/ad-sentry/data/rehearsal_data/elements/949306be8e4faf2815ade66c0ce5fa7813b78e7388350ada758cee7fe2a3ced3/f00_logo_01_61b6bf.png",
+    "exact_matches": 0,
+    "visual_matches": 60,
+    "latency_s": 10.691
+  }
+}

@@ -1,0 +1,501 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://www.universalorlando.com/web/en/us/epic-universe/worlds/the-wizarding-world-of-harry-potter-ministry-of-magic",
+      "title": "The Wizarding World of Harry Potter™ - Ministry of Magic ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSJjHiM0qFPNaKJ8Us72JPwiVTV_fCPEBv4Q&s",
+      "image": "https://www.universalorlando.com/contentdata/uor/en/us/files/Images/gds/ueu-the-wizarding-world-of-harry-potter-ministry-of-magic-logo.png",
+      "source": "Universal Orlando"
+    },
+    {
+      "url": "https://www.hersheypark.com/",
+      "title": "The Largest Amusement Park in PA | Hersheypark",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTqrGr5DU7pqLFUB5Ns7Tfp4A6ZLr-aJxIjQ&s",
+      "image": "https://www.hersheypark.com/_next/image?url=https://img.uniform.global/p/4rqjlaIgTq-OB50VwU2dgA/UEwZBDUGTyeIrSTewdTJCg-IMG_3833.JPG&w=3840&q=75",
+      "source": "www.hersheypark.com"
+    },
+    {
+      "url": "https://www.facebook.com/clubcongresstucson/videos/the-legendary-acid-mothers-temple-official-come-to-club-congress-for-a-night-of-/2192968474973443/",
+      "title": "The legendary Acid Mothers Temple Official come to club ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRH8YVTGw0O7QLfUxfByxYt5Gv1D8CubXEdNQ&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=2192968474973443&get_thumbnail=1",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://www.bristolfarms.com/",
+      "title": "Bristol Farms - Bristol Farms | Gourmet & Natural Grocery Store",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRN-xVYsNldFcjTyyDq16vvQwtlc1H4T7lqrg&s",
+      "image": "https://res.cloudinary.com/gfh-prd/image/upload/f_auto/q_auto/v1794929184/meat_turkey_prep_2025_2_2.tiff",
+      "source": "www.bristolfarms.com"
+    },
+    {
+      "url": "https://www.tazikis.com/",
+      "title": "Taziki's Mediterranean Cafe",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2Ht-MLLlKPvehbhy7tcIeMnVBeJxwkoRgFA&s",
+      "image": "http://static1.squarespace.com/static/65f315c1ff62b273e9ba7a3e/t/65f454a85414ca65d372fb78/1782928730270/TAZ_Simplified_White.png?format=1500w",
+      "source": "www.tazikis.com"
+    },
+    {
+      "url": "https://www.tiktok.com/@coralthecyclops/video/7515112949556481322",
+      "title": "Eren Yeager: La Venganza en AOT | TikTok",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLXO2fMCNObMnTX7ftyERDnvyg-_CmC7t6Xg&s",
+      "image": "https://www.tiktok.com/api/img/?itemId=7515112949556481322&location=0&aid=1988",
+      "source": "TikTok"
+    },
+    {
+      "url": "https://www.reddit.com/r/ShingekiNoKyojin/comments/l47tto/oc_fanart_i_painted_eren_jaeger_inspired_by_his/",
+      "title": "[OC Fanart] I painted Eren Jaeger inspired by his Declaration ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGyvk_Li4gNpH6ocdyiPtY2NATMLfZyezftA&s",
+      "image": "https://preview.redd.it/cqth0644hcd61.jpg?width=1080&blur=40&format=pjpg&auto=webp&s=37ecfbdb82fa15a1cc94774810da2ec765db29ec",
+      "source": "Reddit"
+    },
+    {
+      "url": "https://nhm.org/",
+      "title": "Natural History Museum",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsTtjcyZs2snloG2rG6J0qslxLIv0Ku7aZRA&s",
+      "image": "https://nhm.org/sites/default/files/styles/2502px_w_1462px_h/public/2026-03/22-3982_DE_FHH-Carousel.jpg.webp?h=3abf37df",
+      "source": "nhm.org"
+    },
+    {
+      "url": "https://www.youtube.com/channel/UCPZ5PRtQMG6nBQhsQKCD-6A/videos",
+      "title": "Chris Salmon - YouTube",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReBiQclqEAwP9hUioPEG9A9cji5zz9Guwisw&s",
+      "image": "https://yt3.googleusercontent.com/ytc/AIdro_kSlUh1GKmtN7ULqjQxEPg27mbosW9S57QcFCG27NAIgw=s900-c-k-c0x00ffffff-no-rj",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://www.maccosmetics.com/products/m-a-cximal-silky-matte-lipstick",
+      "title": "M·A·Cximal Silky Matte Lipstick | MAC Cosmetics",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXM_pEozbYsFcCkRWeCF1d-wz8Zs90_czRjw&s",
+      "image": "https://www.maccosmetics.com/cdn/shop/files/Group_10935.jpg?format=webp&v=1795544411&width=944",
+      "source": "MAC Cosmetics"
+    },
+    {
+      "url": "https://kinocheck.com/person/w8g2q/sophia-hammons",
+      "title": "Sophia Hammons - Movies, shows & videos | KinoCheck",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRs6KnWp5KYmnuQtJ2kOhI_L7RJuBLlLLcH-g&s",
+      "image": "https://cdn.kinocheck.com/i/w=500,h=700,b/9s80fmzjbm.jpg",
+      "source": "KinoCheck"
+    },
+    {
+      "url": "https://www.amctheatres.com/movie-theatres/boston/amc-assembly-row-12",
+      "title": "AMC Assembly Row 12 in Somerville, MA | Showtimes & Movie ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSr7G7Jfn1SG7MHU-ggbHv1mwsPJ2eX0f-6JQ&s",
+      "image": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_3840/f_auto/q_auto/v1794417948/amc-cdn/content/general/vpsji8khjbxrwpzj5xb5.jpg",
+      "source": "AMC Theatres"
+    },
+    {
+      "url": "https://hmane.harvard.edu/",
+      "title": "Harvard Museum of the Ancient Near East | Harvard Museum of ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQDR3wFP1hvkKOeTxOpUSTbEJRwEmeP-DhJw&s",
+      "image": "https://hmane.harvard.edu/sites/g/files/omnuum3086/files/styles/hwp_16_9__480x270/public/2026-11/12-3 ArtsThursdays event.jpg?itok=jTqFKUFd",
+      "source": "Harvard University"
+    },
+    {
+      "url": "https://app.fta.art/zh/artwork/364b54737fe7da7cab4e5549d32d328bbd1c0d05",
+      "title": "忒提斯从Vulcanus 那里接受阿喀琉斯的武器- 彼得·保羅·魯本斯 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyHkzCTEsUN00aq_0xA-hGaKc-UFhvp1peKQ&s",
+      "image": "https://fta-post-process-output.s3.eu-west-1.amazonaws.com/images/539034ebfd9b2c5be13f32c9136bab80b267e5c3/blurred-bigthumb/539034ebfd9b2c5be13f32c9136bab80b267e5c3.jpg",
+      "source": "FeelTheArt"
+    },
+    {
+      "url": "https://m.vk.ru/wall834173990_624",
+      "title": "Fantasy audiobook Cresent City #3 by Sarah J. Maas House of ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlXhNiZIcgB3Hwc_hjkFX83ldgVPg2_GLhQw&s",
+      "image": "http://sun9-87.vkuserphoto.ru/s/v1/ig2/E6YfB-OFTzeeWGTz1T1AS88mhHdMI65Dm0DkbHS8nruiLO5QDkaJcXmZD3ywNzGK8jcBn2M6EPQ83WuUWmbP8p05.jpg?quality=95&blur=50,20&as=32x49,48x74,72x111,108x166,160x246,240x369,360x553,387x595&from=bu",
+      "source": "ВКонтакте"
+    },
+    {
+      "url": "https://vsthemes.org/en/wallpapers/games/56828-dark-soul-salary-king.html",
+      "title": "Live wallpaper Dark Soul (Salary King) download on VSThemes.org",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGuU6jyDom4lXPiBiin03AGlIJRItWIaMZgg&s",
+      "image": "https://play.vsthemes.org/nova/1024576-1/nsfwfc/26fcacb5b90e8f88a7decbd6ffd631be.webp?md5=ebFcXPmBw-SI88U5uyN2Kg&expires=1794421402",
+      "source": "VSThemes.org"
+    },
+    {
+      "url": "https://www.facebook.com/amy.yong.108/videos/随性而活随心而行-不必事事计较不必处处迎合-开心就笑累了就歇-喜欢的事就去做想见的人就去见-人生短短几十年-不为难自己不委屈自己-活得自在过得开心-就是最好的生/1680879187009449/",
+      "title": "随性而活，随心而行。 不必事事计较，不必处处迎合。 开心就笑 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrohaw8-u-ges8KBObENWSXE0eySQzIjAyAw&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1680879187009449&get_thumbnail=1",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://www.instagram.com/p/DXokcSugNft/",
+      "title": "Braided pineapple With Curls in Bridgetown, Barbados",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlSxosaZIDOXuryQOnt1veHrfgM9ERpd7xvg&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=4024722565951751258",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.deviantart.com/lavandalu/art/Video-by-PixVerse-Ai-18-1099658263",
+      "title": "Video by PixVerse Ai-18 by Lavandalu on DeviantArt",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRL-f-LEeNQ_7k21m313atuvWipz7flhN138g&s",
+      "image": "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/i/1801ffe6-589e-4316-88ff-74b76ad59d1e/di6phqv-af7afdf7-b021-46f3-840d-ed1f72532578.jpg/v1/fill/w_1024,h_576,q_75,strp,blur_44/_video_by_pixverse_ai_18_by_lavandalu_di6phqv-fullview.jpg",
+      "source": "DeviantArt"
+    },
+    {
+      "url": "https://www.trendhunter.com/slideshow/botanical-fashion-finds",
+      "title": "80 Botanical Fashion Finds: From Foliage Catalogs to Floral ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxM8DTMQL7S6JiC_gMV7JWnhxebREc688Wwg&s",
+      "image": "https://cdn.trendhunterstatic.com/phpthumbnails/151/151408/151408_1_600.jpeg?imwidth=600",
+      "source": "Trend Hunter"
+    },
+    {
+      "url": "https://www.warhol.org/",
+      "title": "The Andy Warhol Museum",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcZmRpYSHAKhSnQc_hP8tTps0ex5GEWmKe6w&s",
+      "image": "https://www.warhol.org/wp-content/uploads/2026/03/Trinket_Tray_Cow_AW_152364.jpg",
+      "source": "www.warhol.org"
+    },
+    {
+      "url": "https://www.reddit.com/r/worldoframayana/comments/1x4wp2v/the_real_poster/",
+      "title": "THE REAL POSTER : r/worldoframayana",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJ1QkrsAmEBBl9oJ1RYyaPM8TUt6DjAExh7w&s",
+      "image": "https://preview.redd.it/b38oe5ifl8vh1.png?blur=40&format=pjpg&auto=webp&s=1b54ddad96862fcdc0a52a6ddaca662bf3e84b2d",
+      "source": "Reddit"
+    },
+    {
+      "url": "https://www.iq.com/album/百年女尸复活之谜-2014-19rrg5kt6o?lang=en_us",
+      "title": "百年女尸复活之谜(2014) Full online with English subtitle for ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_NuwjoU5qgYgiBQFbQC5k0KSw2Y6Ylwh_bg&s",
+      "image": "http://pic6.iqiyipic.com/image/20140916/19/0d/v_50492483_m_601_720_405.jpg",
+      "source": "www.iq.com"
+    },
+    {
+      "url": "https://app.fta.art/zh/artwork/ea758ab22e0e66aa6aab6040864a5e57f5909895",
+      "title": "叛逆天使的堕落- 多梅尼科·迪·佩斯·贝卡弗米| FeelTheArt",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCRJVV5HWqSHowTFJ9uH5MxzVp6Xf2kLwaZQ&s",
+      "image": "https://fta-post-process-output.s3.eu-west-1.amazonaws.com/images/35b24918d294976ca90bb06a37c93c92c464767c/blurred-bigthumb/35b24918d294976ca90bb06a37c93c92c464767c.jpg",
+      "source": "FeelTheArt"
+    },
+    {
+      "url": "https://horizondiscovery.com/en/dharmacon-reagents",
+      "title": "CRISPR and RNAi for Genetic Perturbation | Dharmacon ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4JWrgFUbjMiS7Hv-GYpEKBCStUAYJJUp2uA&s",
+      "image": "https://horizondiscovery.com/-/media/Images/Horizon/dharmacon/img-dharmacon-yellow-mobius-1074x561.jpg?h=600&iar=0&mw=800&w=800&hash=DE5083A59F47E33D15765309C84DBE89",
+      "source": "Horizon Discovery"
+    },
+    {
+      "url": "https://www.amctheatres.com/movie-theatres/detroit/amc-livonia-20",
+      "title": "AMC Livonia 20 in Livonia, MI | Showtimes & Movie Tickets",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQusGHTwTUza6pUDXYn9O0qhzxLxRCZEaYUGg&s",
+      "image": "https://amc-theatres-res.cloudinary.com/image/upload/c_crop,w_800,h_400,e_blur:2000/c_limit,w_3840/f_auto/q_auto/v1791816124/amc-cdn/content/general/tdm8nbk8jzdo3e75vblm.jpg",
+      "source": "AMC Theatres"
+    },
+    {
+      "url": "https://www.vmfa.museum/",
+      "title": "Virginia Museum of Fine Arts",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8odEPdpRMg6UouXLjGHM-ji0HOUPbSQHv3w&s",
+      "image": "https://www.vmfa.museum/img/8095108f-d4c5-46ba-b025-083bef404a3a/3000x2020_monet.jpg?fm=jpg&q=80&fit=max&crop=2021,2021,316,0&w=1000",
+      "source": "www.vmfa.museum"
+    },
+    {
+      "url": "https://www.justapinch.com/recipes/dessert/dessert-pie/szarlotka-polish-apple-pasty.html",
+      "title": "Szarlotka - Polish Apple pasty | Just A Pinch Recipes",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQFZ6CCei6zfrzo_YmluaMEKhKQkIZFWIN0A&s",
+      "image": "https://lh3.googleusercontent.com/_c-Jpm_RwcrfvwsmQxvL6rtfUXFZHCLAJDUrUCmvLNYb0BgEpcQ8G03I72IM4S0h4xHGA8p1tdzQtnXX0Pm3EuL9UfRsOevhWyU-3x8P=w366-h245-p",
+      "source": "Just A Pinch Recipes"
+    },
+    {
+      "url": "https://www.tiktok.com/@meenhat5/video/7619377023655431445",
+      "title": "macarenaremix | TikTok",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWlcwNYvO4D4WoaGDwDsW4XKhbItT0acPLnw&s",
+      "image": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oYfqn5RxESDOF23EZeFlCQgyBWp2QgB63GBUkA~tplv-tiktokx-origin.image?dr=9636&x-expires=1793858400&x-signature=o/lsw+5NiP7o9BVZrl6Kna1gdwQ=&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=55bbe6a9&idc=useast8",
+      "source": "TikTok"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=TdTOsV9TbZY",
+      "title": "Bobby Sherman-Nobody's Sweetheart - YouTube",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTe5-hBpjK22okR55PIbwMSzZSlDH4CW8YEXA&s",
+      "image": "https://i.ytimg.com/vi/TdTOsV9TbZY/mqdefault.jpg",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://whitney.org/",
+      "title": "Whitney Museum of American Art",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZQnl40kaz3RJQEQa8fW6nmbRWl8VLbrpm8Q&s",
+      "image": "https://whitneymedia.org/assets/image/833830/large_26_Artport_Collage_0713.jpg",
+      "source": "whitney.org"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DWbWZY0E289/?hl=zh-cn",
+      "title": "new #trending #instagram #newpost😍",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSO6KiOefKMJ5RNmfGiYIe8vM6NGa6lD9RkLQ&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=4021976597623576220",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.dw.com/zh/美国总统选举投票日全纪录/a-36311483",
+      "title": "美国总统选举投票日全纪录",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTIVANv-ni-nU3u_3tgWHnbXGBZA7jw2YajQ&s",
+      "image": "https://static.dw.com/image/36330899_802.webp",
+      "source": "DW.com"
+    },
+    {
+      "url": "https://www.regmovies.com/4dx",
+      "title": "4DX Movie Theatres — Interactive Movie Experience | Regal",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDlxius2C35874-P1okPwSD_q8eF9NH8W8Sg&s",
+      "image": "https://www.regmovies.com/_next/image?url=/crown-blur-2.jpg&w=3840&q=75",
+      "source": "Regal"
+    },
+    {
+      "url": "https://www.plaitoon.com/zh-TW/characters/ac13926f-c4b5-4a7d-b21f-e1b3bfbed401",
+      "title": "每死一次就開啟一個結局/ Plaitoon",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDqSduG12k7H8-85BQttqiqiUd4CECtys4Gw&s",
+      "image": "https://gneknzdtdswudilwgcjq.supabase.co/storage/v1/object/public/image-bucket/character_profile/anonymous/blurred_1794713972515-ul1xalnoc.jpg",
+      "source": "www.plaitoon.com"
+    },
+    {
+      "url": "https://baike.baidu.com/item/腊八粥/54260703",
+      "title": "腊八粥（手游《食物语》中的食魂）_百度百科",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQy7LOJHhIDpgLal6LxzbVYgvm4Eh312NAtcg&s",
+      "image": "https://bkimg.cdn.bcebos.com/smart/d50735fae6cd7b899e5157007c6e55a7d933c895a054-bkimg-process,v_1,rw_1,rh_1,maxl_324?x-bce-process=image/format,f_auto",
+      "source": "百度百科"
+    },
+    {
+      "url": "https://wlos.com/news/local/gallery/law-enforcement-reminds-nc-residents-to-call-911-to-help-save-animals-in-hot-vehicles",
+      "title": "Law enforcement reminds NC residents to call 911 to help ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzc5ivgH2r28VwqooJk8HANqOxovC11KpQsQ&s",
+      "image": "https://wlos.com/resources/media/5e679ffe-6823-4c9e-a9ed-898737789db1-largeBlur_DogsInCars_0016_frame_777.jpg?1493863422145",
+      "source": "WLOS"
+    },
+    {
+      "url": "https://www.threads.com/@shiny_flower2020/post/DJTfkHIzsK-/彰化溪湖四季百貨正對面有一家超美味的烤炸店那天選了幾樣烤物配上那刷醬真的很滿足耶溪湖的美食也好多值得大家去挖掘同時也是-ioiouu30-的甜點取貨地可事先線上",
+      "title": "彰化溪湖四季百貨正對面有一家超美味的烤、炸店！那天選了幾樣烤 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXPbZPxu9FTehTGp3W15u2WEWD4yR7L-TpVw&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/threads/DfUQ6lTnwT3/0/image.jpg",
+      "source": "Threads"
+    },
+    {
+      "url": "https://www.phillips.com/artist/11022/cy-twombly/zh",
+      "title": "Cy Twombly: 拍賣品，即將舉行的拍賣及過去拍賣成績",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSf5ZK-hY_TPrnNQ-nwnlf752V1FNJEdwuqfA&s",
+      "image": "https://dist.phillips.com/auction-assets/NY010325/224315_001.jpg?bg-color=ffffff&pad=0&fit=bounds&height=550&optimize=medium&width=605",
+      "source": "Phillips Auction"
+    },
+    {
+      "url": "https://www.bluffage.com/posts/park-within-127139159?l=zh-HK",
+      "title": "A Park within the Forest | 在Patreon上的Hiking with Shawn",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLOZKD4uJtDEZLzcQvEI8oLD1f4uT1pwl4fg&s",
+      "image": "https://c10.patreonusercontent.com/4/patreon-media/p/post/127139159/4d194e62e53448ba9f2d9a40fe3716e2/eyJiIjoxNCwiaCI6MzQ5LCJ3Ijo2MjB9/1.jpg?token-hash=fSTU9hkgA1uFhArlsdb6wD2vvpyOQSoEHs4X8ES4M2E=",
+      "source": "www.bluffage.com"
+    },
+    {
+      "url": "https://www.deviantart.com/tag/animes?page=43",
+      "title": "Explore the Best Animes Art | DeviantArt",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0jkXyV1bOy5KgkA0w-1ZNkYG_fqgCm6XrIg&s",
+      "image": "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/2c2f19c2-706a-445c-a941-5e03e2fed804/diz0343-436c5690-4744-4c2e-9ad9-91a19f4f99d2.png/v1/fit/w_414,h_414,blur_30/future_trunks_rage_by_erdog95_diz0343-414w.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTkyMCIsInBhdGgiOiIvZi8yYzJmMTljMi03MDZhLTQ0NWMtYTk0MS01ZTAzZTJmZWQ4MDQvZGl6MDM0My00MzZjNTY5MC00NzQ0LTRjMmUtOWFkOS05MWExOWY0Zjk5ZDIucG5nIiwid2lkdGgiOiI8PTE5MjAiLCJibHVyIjoiPj0zMCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.DpgAnzCsKlYmB73eI57Yln1UTaO9ZCQ9YTmiPH2oSow",
+      "source": "DeviantArt"
+    },
+    {
+      "url": "https://www.mopop.org/",
+      "title": "Museum of Pop Culture (MOPOP)",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8bSdE7jty0nUj8JRgbbBoTvZfcVeBUlv3tQ&s",
+      "image": "https://cdn.prod.website-files.com/660b0c9bcd7ca28941eef70b/66c3afa64a10c5a9997c3228_MoPOP_WebVideo_01_16x9 New-poster-00001.jpg",
+      "source": "www.mopop.org"
+    },
+    {
+      "url": "https://www.universal-music.de/phillip-boa-and-the-voodoo-club/videos/twisted-star-hd-414693",
+      "title": "Phillip Boa And The Voodooclub | Video | Twisted Star HD",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRiGMY5FameUmzWdFq-t7DmovnY5faAe2CCQ&s",
+      "image": "https://images.universal-music.de/img/assets/414/414693/4_bl/550/twisted-star-hd.jpg",
+      "source": "Universal Music"
+    },
+    {
+      "url": "https://soundcloud.com/vincent-claus/polbo",
+      "title": "Stream Polbo by Vincent Claus | Listen online for free on ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyJl7ZsVSLBbiejsVaZa1QK7Gh6T1dcNyoBw&s",
+      "image": "https://i1.sndcdn.com/artworks-zynJmfwR1Mwzxlfa-TLKrsQ-t240x240.jpg",
+      "source": "SoundCloud"
+    },
+    {
+      "url": "https://www.nsf.gov/mps",
+      "title": "Directorate for Mathematical and Physical Sciences (MPS ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbPfi34Fee6z72J-huZP49iX4xCJVVMphqAw&s",
+      "image": "https://nsf-gov-resources.nsf.gov/styles/cta_image/s3/media_hub/NSF-DOE-Rubin-Trifid-and-Lagoon-Nebulas-web.jpg?itok=tjjNMSeF",
+      "source": "NSF"
+    },
+    {
+      "url": "https://jobs.longhornsteakhouse.com/",
+      "title": "Home | LongHorn Steakhouse",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWy1mfSIb-pcuxsTVC6MLG6u55GrC_5spO7w&s",
+      "image": "https://activatecdn.azureedge.net/activatedata/35Content/LongHornSteakhouse/Images/_home/LH_Header_3-poster.webp",
+      "source": "LongHorn Steakhouse"
+    },
+    {
+      "url": "https://www.evonik.com/en.html",
+      "title": "Evonik - Leading Beyond Chemistry",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgcBi-ZVqB8ITGq1gpCoyCBTJA5ipbyo8nCQ&s",
+      "image": "https://s7g10.scene7.com/is/image/evonik/Header+Lipide?layer=0&src=is{evonik/Header Lipide:16-9-Large}&layer=0&originN=0.5,0.5",
+      "source": "www.evonik.com"
+    },
+    {
+      "url": "https://www.iqair.com/air-quality-map",
+      "title": "Live Air Quality Map | IQAir USA",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRItMiTGWEZMsiaOYMHJssddnuU8wWctEh37g&s",
+      "image": "https://osm.airvisual.net/cog/pm25/2026120112/tiles/3/4/2.webp",
+      "source": "IQAir"
+    },
+    {
+      "url": "https://app.fta.art/zh/artwork/3354f430109eaa89eb38348a0f16324e1070c99f",
+      "title": "两个萨蒂尔- 彼得·保羅·魯本斯| FeelTheArt",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbn0CVFo6_N9bIy5zko-C3VP36ete_dVAmeg&s",
+      "image": "https://fta-post-process-output.s3.eu-west-1.amazonaws.com/images/ab3ff8fedc3fda1ec3842431e5cd5d6713636473/blurred-bigthumb/ab3ff8fedc3fda1ec3842431e5cd5d6713636473.jpg",
+      "source": "FeelTheArt"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1oTLSzREEA/",
+      "title": "可不要小看这种插头表面镀了一层厚厚的黄金#镀金废料提炼黄金#含 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQl0DTSs6ymDhUDmyDvuT0pfDD3I4B-CcwAnw&s",
+      "image": "https://i1.hdslb.com/bfs/archive/645de56931686fad69929272e34e057b6cb4be84.jpg@1200w_630h",
+      "source": "Bilibili"
+    },
+    {
+      "url": "https://www.audubon.org/vermont",
+      "title": "Audubon Vermont | Audubon",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRemX5i24zcbttYF9QYTXcm6nHHdq3OPRibow&s",
+      "image": "https://media.audubon.org/2025-05/Green_Mountain_Audubon_Meghan_Hall.jpg?width=658&height=423&auto=webp&quality=10&fit=crop&enable=upscale&blur=100",
+      "source": "National Audubon Society"
+    },
+    {
+      "url": "https://www.themoviedb.org/tv/84645-kimi-no-te-ga-sasayaite-iru",
+      "title": "Your Hands are Whispering (TV Series 1997) — The Movie ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQV_cPxWXN-T5ZCdeA39SQVDBkpg2XhV_Fz3g&s",
+      "image": "https://media.themoviedb.org/t/p/w220_and_h330_multi_faces_filter(blur)/pdmMMuWiPIb0Xgr7Ta336HEYnid.jpg",
+      "source": "The Movie Database"
+    },
+    {
+      "url": "https://sjmusart.org/",
+      "title": "Home page | San José Museum of Art",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4TJeUzaR7Yqz6QrFoWT362UyTK-LGwrDoTg&s",
+      "image": "https://sjmusart.org/sites/default/files/styles/home_promotion/public/2023-11/homepage promo yellow shade.png?h=d456d677&itok=eLolfYY-",
+      "source": "sjmusart.org"
+    },
+    {
+      "url": "https://www.clevelandbrowns.com/",
+      "title": "Browns Home | Cleveland Browns - clevelandbrowns.com",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTO7rsfbthPXKSalprfl8Jk3OTm6OU75tzAPw&s",
+      "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_8_desktop_mobile/t_lazy/f_auto/browns/r4z2k7sqqptbxvoujaru.jpg",
+      "source": "www.clevelandbrowns.com"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "search_type": "all",
+    "recorded_at": "2026-12-01T22:05:33",
+    "query_sha256": "e6013bc9782fca653ad3b929aaf075da6de8f1607eb3c311f10db9762a56aaf5",
+    "source_path": "D:/ai game creat/ad-sentry/data/rehearsal_data/elements/91563bef8bdb09fcf0d5321139cf0b38f7ce9db4e81437257deaf297aaf72b7d/f00_person_00_61c038.png",
+    "exact_matches": 0,
+    "visual_matches": 60,
+    "latency_s": 9.91
+  }
+}

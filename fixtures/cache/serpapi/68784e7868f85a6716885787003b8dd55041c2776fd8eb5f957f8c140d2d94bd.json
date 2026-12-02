@@ -1,0 +1,546 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://www.bilibili.com/video/BV1NT411x7gW/",
+      "title": "吴彦祖代言张艺谋导演2003年一汽丰田广告《威驰新风》_哔哩哔哩_ ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTybspplmz5wKx4OWTakvuxZK-GK3XzHeZGA&s",
+      "image": "https://i1.hdslb.com/bfs/archive/02d02832cd6aa1f74fe6188217d1c5e2d83b4497.jpg@384w_216h_1c",
+      "source": "Bilibili"
+    },
+    {
+      "url": "https://www.instagram.com/p/DfuBnUNILDo/",
+      "title": "百年伍中府城延陵堂Yan Ling Tang | 【延陵故事】有些想念，從 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpNHG-kEQ4LjfYi69MqT_NIv1iGIffFNBq4w&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=4030165798963175192",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.facebook.com/p/立鼎茶坊-61565556155573/",
+      "title": "立鼎茶坊| Douliu",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8Fk99V1STtwXijkCyYHj1uxgyeJ27rwMYcw&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=61565556155573",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://www.facebook.com/mooboohin/posts/你有没有睡到半夜突然就醒了想着自己的事情怎么也睡不着然后眼角湿润心里问着自己怎么就把自己活成了这个样子-情感共鸣-心酸-禅茶一味-clavenmoo/1244121167778216/",
+      "title": "你有没有睡到半夜，突然就醒了，想着自己的事情怎么也睡不着 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJoWbM73X84hWmzs8KmYlmCBPCwGwc_9CjPQ&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1404132507791531&get_thumbnail=1",
+      "source": "Facebook"
+    },
+    {
+      "url": "http://m.wenlvnews.com/p/749581.html",
+      "title": "温润玉溪旅居福地丨江川：叮当茶铺子的铜韵茶香",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmPCHM5eBamQzaxk4c_t68eejo3ogX2XGb9Q&s",
+      "image": "http://img.wenlvnews.com/a/thumb/10001/202601/8353d6c1e2fa1c6aa40ada3c0029ba15.jpg@w1920_h1080.jpg",
+      "source": "文旅头条"
+    },
+    {
+      "url": "https://www.sohu.com/a/739971362_204288",
+      "title": "一些适合发朋友圈的喝茶文字_搜狐网",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROSvKxgd8C8lD8U5IgzvHU8ZjkSzkPx0fP0g&s",
+      "image": "https://p5.itc.cn/q_70/images01/20231129/3cb782668aa343a4b61f6c94f5aef58f.jpeg",
+      "source": "搜狐"
+    },
+    {
+      "url": "https://www.threads.com/@ipspace.tw/post/DXgjOWilN2E/咖啡-2026-嘉義咖啡節來啦chiayi-coffee-festivalchiayicoffeefestival-活動檔期20265153活動時間100018",
+      "title": "咖啡迷不要錯過！ 2026 嘉義咖啡節來啦💥 Chiayi Coffee ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzDwxUWgehKFAZ1Fa9R8Uh1BeXL3jXoYEeTA&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/threads/DXgjOWilN2E/3/image.jpg",
+      "source": "Threads"
+    },
+    {
+      "url": "https://travel.ettoday.net/article/3257365.htm",
+      "title": "星野集團OMO5金澤片町開箱！隱藏景點導覽漫步至武士宅邸遺跡 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPPmgNXkeufdqbXbYiWd7ei-ZBwe3hZRfowQ&s",
+      "image": "https://cdn2.ettoday.net/images/8974/d8974716.webp",
+      "source": "旅遊雲- ETtoday"
+    },
+    {
+      "url": "https://www.facebook.com/61591565648783/posts/其实人活着活着你渐渐的就会明白跟任何人较劲都是在消耗自己记住人间清醒的四不原则不被拿捏不信承诺不吃大饼不听故事或许最稳定的关系就是彼此保持独立没有关系品茶品人生/122113097211385521/",
+      "title": "其实人活着，活着，你渐渐的就会明白，跟任何人较劲都是在消耗 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3Kdb7WmZ6rzr4bzs8iYmqRwJii-YrPlV0kQ&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1374241717984703&get_thumbnail=1",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://us.trip.com/restaurant/china/xuzhou/detail/restaurant-57380668/",
+      "title": "2026 瓦库(回龙窝店) (Pengcheng Square/Hubu Mountain, Xuzhou ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQg1QK2UwKmTlVpsZdG4sVCpzTuw7flu93yTw&s",
+      "image": "https://ak-d.tripcdn.com/images/1tx7412000smzei5k9895_D_750_520_Q90.webp?proc=autoorient",
+      "source": "Trip.com"
+    },
+    {
+      "url": "https://180andup.com/ja/products/brushed-silver-side-handle-kettle",
+      "title": "Brushed Silver Side-Handle Kettle – 180andup",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSx4piFaa6pgx3K1H9471Sw4BE5ZQVhYeQ10g&s",
+      "image": "https://180andup.com/cdn/shop/files/L1008089_960x.jpg?v=1740703709",
+      "source": "180andup"
+    },
+    {
+      "url": "https://www.pinterest.com/500huan/蒸汽光影/",
+      "title": "7 个蒸汽光影点子| 摄影, 老照片, 照片",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXo2yzbKKJR5UzJDpRnmDNpI4SWNzjXR4ydw&s",
+      "image": "https://i.pinimg.com/736x/a8/b8/cd/a8b8cdbc3149a865f6f651249da57d26.jpg",
+      "source": "Pinterest"
+    },
+    {
+      "url": "https://www.everydayobject.us/le-cafe/",
+      "title": "雲林老字號的中藥行改建cafe - 百年古厝下的「保生堂漢方咖啡館 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXr6NmCv7CIwQCwDbFQVZdKDIHRfGBhL0wyQ&s",
+      "image": "https://assets.everydayobject.us/wp-content/uploads/2018/03/27858201_1850666925008319_5393394768990788242_n.jpg",
+      "source": "EVERYDAY OBJECT"
+    },
+    {
+      "url": "https://www.carousell.sg/toys-collectibles/vintage-collectibles/qing-coin/q-240/",
+      "title": "Qing coin For Sale | Vintage Collectibles | Carousell Singapore",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-kDiq-ImzvdWNrIpENUVCZTB9NblXhhhPYw&s",
+      "image": "https://media.karousell.com/media/photos/products/2026/7/27/qing_dynasty_ancient_coins____1785165740_63a693af_thumbnail.jpg",
+      "source": "Carousell Singapore"
+    },
+    {
+      "url": "https://180andup.com/products/petite-pear-shaped-brushed-silver-gold-teapot",
+      "title": "Petite Pear Shaped Brushed Silver & Gold Teapot – 180andup",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3fzXw_X4xwTvtYtqUc82Plgq2318hpuDeOw&s",
+      "image": "https://180andup.com/cdn/shop/files/L1007615_960x.jpg?v=1747780055",
+      "source": "180andup"
+    },
+    {
+      "url": "https://www.sohu.com/a/401443508_467442",
+      "title": "世间无常皆是“一期一会”，不必珍惜，只需感恩_搜狐网",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFJU1XxoIKFBPq9lzpPFgqAhjNcjUWhZN8Kw&s",
+      "image": "http://p9.itc.cn/q_70/images03/20200612/3142e9ed13904e5598af7722fdf2d3c3.jpeg",
+      "source": "搜狐"
+    },
+    {
+      "url": "https://www.pinterest.com/guminchao8196/古装道具/",
+      "title": "2026 的520 个古装道具点子| 家居装潢, 文物, 建筑",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgSQDzp9LGIHRczrbvyBtxTE75W3hkR0N30w&s",
+      "image": "https://i.pinimg.com/736x/c7/7c/e5/c77ce5688d7492286633f1dd59cd2216.jpg",
+      "source": "Pinterest"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DRKQEc9D-WU/",
+      "title": "嘉義70年酒矸仔瓶裝紅茶】超懷舊的古早味🤫～ - 來嘉義想感受最 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzDFYwOXV3tG0L91Y9EyuBCjLx2Z7U2SKWJQ&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3956950534140521583",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://sa.trip.com/moments/detail/chengdu-104-144661301?locale=en-SA",
+      "title": "Chengdu Tea Culture | A bowl of covered tea, steeped in a ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAt4jVpYUCKyI8mT9Jq8ld9wFwlW7Ji9kdyg&s",
+      "image": "https://ak-d.tripcdn.com/images/1mi4112000s8c8arj170F.jpg?proc=resize/m_z,w_375,h_0;format/f_webp,9C2E",
+      "source": "Trip.com"
+    },
+    {
+      "url": "https://www.instagram.com/p/DBx1UslzsLa/",
+      "title": "以无制有，器用者空。",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHaYCvodRZASbkozYMu85MF3GdAg0kNjOF5w&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3669215317446308573",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.pinterest.com/pin/the-old-teahouse-in-pengzhen-town-chengdu--488218415868130514/",
+      "title": "The Old Teahouse in Pengzhen Town, Chengdu | Jasmine dragon ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS99VBScM-i9EN_noMfQ_lUDomwmuc0yw4_5Q&s",
+      "image": "https://i.pinimg.com/736x/48/75/11/4875119d25910d9219f2b542a7d40726.jpg",
+      "source": "Pinterest"
+    },
+    {
+      "url": "https://www.akimitacoffeeroaster.com/cn/news/908011534926528606.html",
+      "title": "新鲜烘焙咖啡与Skywalker咖啡烘焙机生态系统",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOUiKRXpRg3uI4ZmavEicXVEXQbmgU-FaEEA&s",
+      "image": "https://waimao.office.163.com/site/api/pub/resource/download?key=c1afdcf3d0c68d5c9ebaf832e0d4edfd/common/img/9a806d885ff94de589fa436b928d3f94",
+      "source": "Akimita Coffee Roaster"
+    },
+    {
+      "url": "https://500times.udn.com/wtimes/story/12671/5410692",
+      "title": "又潮又古！走進雲林北港「保生堂漢方咖啡館」，感受對時間的敬意 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIKfC7ILCRkxZRthSrEtc1HLxneZXkvdftKA&s",
+      "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/2021/04/24/1/12181459.jpg&x=0&y=0&sw=0&sh=0&exp=3600",
+      "source": "500輯- 聯合新聞網"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DfRrEumAExL/",
+      "title": "☕ 早餐店奶茶那股焦香，可能不只是茶葉的功勞？ 決明子含有「蒽 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdu213CSLJk-z-JMPFYFNUDhB--xqh6JjELg&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=4022185383126125643",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.sohu.com/a/547603487_120161493",
+      "title": "古城美| 为什么喜欢古城的生活？这就是我的【答案】_搜狐网",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjpzXCcHrgdU785K6V2VY-7DnscrwCTTT6ZQ&s",
+      "image": "https://p1.itc.cn/images01/20220516/3900c0159ef0483892d5d59fb2191442.jpeg",
+      "source": "搜狐"
+    },
+    {
+      "url": "https://www.hktvmall.com/hktv/en/main/Zheng-Lianying-Tea--Store/s/C0583001/Supermarket/Supermarket/Beverages/Tea-Bags-Leaves/Chinese-Tea/福鼎白茶官方旗舰店正品2022雪后特级白牡丹散茶茶叶礼盒装/p/C0583001_S_5856652595062_H",
+      "title": "ZHENG LIAN YING | 福鼎白茶官方旗舰店正品2022雪后特级白牡丹散 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUqSHsPOBDDu502c-m6DOhTM_9gc0QIU9aPA&s",
+      "image": "https://cdn-media.hktvmall.com/hktv-mms/HKTV/mms/uploadProductImage/ab9a/7b7e/fd13/hsGSHyZCnN20260106162237_1200.webp",
+      "source": "HKTVmall"
+    },
+    {
+      "url": "http://www.ceramist.com.tw/wumingyi/fresh/2021/2021-01-01/index.htm",
+      "title": "茶．咖啡陶展-臺灣工藝之家-文生窯」2021/1/1-2/28方圓美術館",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkBUB08xKizHIB1LqxlOGpwjUTV_XcryCfqA&s",
+      "image": "http://www.ceramist.com.tw/wumingyi/fresh/2021/2021-01-01/work (5).jpg",
+      "source": "陶藝源地"
+    },
+    {
+      "url": "https://www.tatlerasia.com/dining/mixology-salon-tokyo",
+      "title": "Mixology Salon | Tatler Asia",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3yV4Ni2Mzr673aTJ0v1ztB5lvRS7jXpq8rA&s",
+      "image": "https://cdn.tatlerasia.com/tatlerasia/i/2026/10/17110411-snapinstato-661666707-18165138802423642-7794184208877719946-n_cover_1080x1080.jpg",
+      "source": "Tatler Asia"
+    },
+    {
+      "url": "https://www.becoming-carmen.com/destinations/hong-kong/traditional-herbal-teas",
+      "title": "A Complete Guide to Herbal Teas in Hong Kong — Becoming Carmen",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdIcv_rLAXP20I1_xlKQkCLfs_1ECCA9XQtw&s",
+      "image": "https://images.squarespace-cdn.com/content/v1/5fa57aacf5b0a90a76b0d7cc/1760431015804-J6GRISSOQTFJDDL9G51Y/becoming-carmen-travel-hong-kong-traditional-herbal-tea-shops",
+      "source": "Becoming Carmen"
+    },
+    {
+      "url": "https://orientalpotcraft.shop/products/tin-tea-tray-handmade-forging-engraved-chinese-caligraphy-chaozhou-antique-style-classic-tea-boat-的副本-2",
+      "title": "Tin Tea Tray Handmade Forging Engraved Chinese Caligraphy ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSePTNpVERuN3I2dPBaBMry_UfiAZyhXpiilQ&s",
+      "image": "https://orientalpotcraft.shop/cdn/shop/files/il_570xN.4428106549_ne99.webp?v=1724036195&width=1946",
+      "source": "Oriental PotCraft"
+    },
+    {
+      "url": "https://sichuan.scol.com.cn/amsc/202310/58995621.html",
+      "title": "C视频·报花探店| 在成都，新式茶馆让年轻人爱上喝茶_四川在线",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNWO0yGsO4m05AEN2K_f5wRdvX6GiG4zaUlA&s",
+      "image": "https://imgcdn.scol.com.cn/NEWS_2E11C2990D9B909CF39D64695168E17E.JPG",
+      "source": "四川新闻- 四川在线"
+    },
+    {
+      "url": "https://www.tw.coupang.com/products/東辰-雙層玻璃泡茶壺，420ml-耐熱玻璃茶具-743137634697229",
+      "title": "東辰雙層玻璃泡茶壺，420ml 耐熱玻璃茶具, 雙層防燙來福泡茶壺4 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlUJSO7qqKMmgO39GI_5s4Tx3dVdz2SMRs6A&s",
+      "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/53e4/1f06bb12b52bcb6e1d63ba44f8d9b48b23614aad024f6be79414c9c4f536.png",
+      "source": "酷澎"
+    },
+    {
+      "url": "https://www.instagram.com/p/Crxr7qKvaXv/",
+      "title": "First established in 2018 in Bali, Second Floor Coffee ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwqrBNz9_R27awbdPpTNfjzc4v0sFuYZmy-g&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=4029849719110873618",
+      "source": "Instagram"
+    },
+    {
+      "url": "http://m.dianping.com/shop/1107188884?msource=applemaps",
+      "title": "Ho喫茶珈琲馆】电话_地址_价格_营业时间_东平/桥东咖啡团购 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWH_pgk55lNRnzTOR8znjCCJ_0rocxvVafdQ&s",
+      "image": "https://p0.meituan.net/biztone/32789447803caf2a1a4ad4ff80ad7032334153.jpg@750w_1e_1l|watermark=0.webp",
+      "source": "大众点评"
+    },
+    {
+      "url": "https://www.wowlavie.com/article/ae2002111",
+      "title": "陽明山咖啡廳「CAMA豆留森林」推全新桌邊手沖服務| La Vie",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqj-ndbZLok4YPVCB0MzQRZYU5xK9c4uHbyA&s",
+      "image": "https://wowlavie-aws.hmgcdn.com/files/article/a1/19073/atl_200019073_580.jpg",
+      "source": "La Vie"
+    },
+    {
+      "url": "https://pngtree.com/free-backgrounds-photos/sonic+transparent?pattern=horizontal",
+      "title": "Sonic Transparent Background Images, HD Pictures and ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwmF31Se_x7ZtCnZD56X3onKhb10xKO95TFA&s",
+      "image": "https://png.pngtree.com/thumb_back/fh260/background/20230907/pngtree-taiwanese-sonic-instruments-image_13351491.jpg",
+      "source": "Pngtree"
+    },
+    {
+      "url": "https://www.travelerluxe.com/article/desc/240010702",
+      "title": "越南超人氣咖啡登台！全新Cộng Cà Phê 台北店正式開幕，洗版IG ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeIrpwoLPDHMIZ2U0SbwV3m5O2LX9kRkn-_w&s",
+      "image": "https://tluxe-aws.hmgcdn.com/tfiles/article/2017/atl_20240809175919_758.jpg",
+      "source": "TRAVELER Luxe旅人誌"
+    },
+    {
+      "url": "https://www.instagram.com/p/DU5Z5qbE3Pt/",
+      "title": "Taiwan is home to over 10,000 temples across its main and ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnCScZjuvWjzkii8z4LogIoMP16GHPol-B4Q&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3834896843709578342",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.threads.com/@taing17/post/DETdrijzM4a",
+      "title": "在成都雙流區彭鎮中，隱藏著一間有百年歷史的老茶館──觀音閣老 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoGiqC9Q7DsxgRFRJ6qSakTDHFBu3WO3GG1w&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/threads/DETdrijzM4a/4/image.jpg",
+      "source": "Threads"
+    },
+    {
+      "url": "https://www.facebook.com/DAO.GONG.SHUI.TSAU.coffee/posts/刀弓水艸-薩爾瓦多精品咖啡包薩爾瓦多主要以農業為主的國家主要盛產咖啡與棉花薩爾瓦多的咖啡依照海拔分為三個等級你們知道嗎刀弓水艸-薩爾瓦多精品咖啡包就是來自高海拔/125816090111883/",
+      "title": "刀弓水艸-薩爾瓦多精品咖啡包薩爾瓦多主要以農業為主的國家 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIa9vF2llFrddcmO7YNvkY3QbiustqQG2vmg&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=125816066778552",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://www.shazam.com/hi-in/artist/daikun/1806020348",
+      "title": "Daikun - Shazam",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTK81ur5MufxUmcwqcoikd9Fc0W7k5bv0d6Lw&s",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/09/e0/f4/09e0f420-b565-879d-f97e-6c147aa5a69e/8_001_Daikun-Himalayan_Sunset.jpg/400x400ac.jpg",
+      "source": "Shazam"
+    },
+    {
+      "url": "https://us.trip.com/things-to-do/detail/99402038/",
+      "title": "Chengdu century-old teahouse and traditional cuisine | Trip.com",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQilzvbKlgUSEwa4PFLSOs5M_lspDUNUdV-Q&s",
+      "image": "https://ak-d.tripcdn.com/images/0355j12000oft7v3c62A5_C_1000_1000_Q50.jpg_.webp?_fr=wc",
+      "source": "Trip.com"
+    },
+    {
+      "url": "https://teaki.app/teahouse",
+      "title": "Find a Teahouse | TEAKI",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmEQDEQDj_rs2ozmlzetErN8PnRGDJZ32E7w&s",
+      "image": "https://teaki.app/teahouses/chengpion.jpg",
+      "source": "TEAKI"
+    },
+    {
+      "url": "https://www.pinterest.com/dianasklarova/",
+      "title": "Diana Sklarova (dianasklarova) - Profile | Pinterest",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8NXv1vYvmz-9S_uIBs1LOUO2rxmyo5rbqbg&s",
+      "image": "https://i.pinimg.com/736x/90/4a/e5/904ae54b3a7aece64c111ec36040055d.jpg",
+      "source": "Pinterest"
+    },
+    {
+      "url": "https://m.aihanfu.com/wen/5713/",
+      "title": "茶道】一茶亦江湖•细说唐代煮茶- 文化- 爱汉服",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbkYsRw-o02IJZVc7DPpQlbBpPoSC1GnIx1w&s",
+      "image": "https://static.aihanfu.net/uploadfile/2017/1224/thumb_625_0_20171224125123386.jpg",
+      "source": "爱汉服"
+    },
+    {
+      "url": "https://www.threads.com/@foodie___mumu/post/DTu0kOZD6zr/來朝聖隱藏在中興大學內排隊奶茶店買完還可以在校園內走走很愜意珍珠q彈有嚼勁-奶味明顯大於茶味走的時候忍不住多買一罐牛奶回家自己買紅茶再加一點牛奶就超香濃不愧是自",
+      "title": "來朝聖隱藏在中興大學內排隊奶茶店買完還可以在校園內走走很愜意 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXxo2Kie69r-PtQul25hZKQoAl96_C4icKYA&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/threads/DfMqgYQmO1S/1/image.jpg",
+      "source": "Threads"
+    },
+    {
+      "url": "https://bct-cap.com/title/8005/",
+      "title": "茶楼旧客详情- 河马短剧",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkYwDcVyCKITPowi18Yxq6b9O3W4W76cNVyg&s",
+      "image": "https://bct-cap.com/assets/img/e5cda3de6dd5af26e852f7d13694ba7f.webp",
+      "source": "bct-cap.com"
+    },
+    {
+      "url": "https://www.dlalshop.com/blog/posts/blog20250918-glitch-coffee-ginza",
+      "title": "東京銀座GLITCH COFFEE GINZA｜亞洲50家最棒咖啡廳GLITCH神保町 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_PYIzapTkDlhD0tC3Y1aOpHO34oUot-aXVg&s",
+      "image": "https://img.shoplineapp.com/media/image_clips/68cbd0d90824a9000cf669e8/original.jpg?1758187736=&owner_id=6007e2477c614a00198d7b0f",
+      "source": "DLAL根本在旅行"
+    },
+    {
+      "url": "http://lzike.com/life/1774.html",
+      "title": "易武微产区之香椿林",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmLEKtC2ow4dstsMsphGBLjPN8owsb55ASBQ&s",
+      "image": "http://lzike.com/uploads/allimg/140524/60.jpg",
+      "source": "盛易祥普洱茶"
+    },
+    {
+      "url": "https://www.facebook.com/oneday.magazine/posts/有些咖啡店是為了喝咖啡有些是為了坐下來在嘉義的巷子裡賰金商行的門總是半掩著走進去之後沒有人會催你點餐也沒有人提醒你時間有人看書有人發呆也有人把一杯咖啡慢慢喝完法/1218876973759654/",
+      "title": "有些咖啡店，是為了喝咖啡；有些，是為了坐下來。 在嘉義的巷子 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPsKh9e77tjBqgyxhRUxZEqBxrN3ThOS3org&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1218876897092995",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://www.dsedt.gov.mo/lcp/zh_MO/store_detail.jsp?id=30",
+      "title": "特色店- 好好喝茶",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6aevSN0afMjJduYx_llKTY8mOZbb3SKgTCg&s",
+      "image": "https://www.dsedt.gov.mo/lcp/images/store_photo/30/09.jpg",
+      "source": "DSEDT"
+    },
+    {
+      "url": "https://www.sohu.com/a/662246585_121124805",
+      "title": "中7条以上，说明你身体很年轻_搜狐网",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZ0S8MMSXZyAyb1lb02UoQ_CrCRGNCbWPGBA&s",
+      "image": "https://p0.itc.cn/q_70/images03/20230403/4e72002c84fc42f1aa102b7954106a70.jpeg",
+      "source": "搜狐"
+    },
+    {
+      "url": "https://www.tiktok.com/@vanminhvietsu/video/7645542855598984466",
+      "title": "QUANG TRUNG THÔNG BẢO - DẤU TÍCH OAI HÙNG CỦA THỜI CUỘC ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTo9-2oVeJBVh7MlF1U1o2oFbZlOBZ0GmYHgg&s",
+      "image": "https://www.tiktok.com/api/img/?itemId=7645542855598984466&location=0&aid=1988",
+      "source": "TikTok"
+    },
+    {
+      "url": "https://www.instagram.com/p/C5pNVPWs6ER/",
+      "title": "The Clan Hotel's tea ceremony mirrors the diversity and ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGJgOE63OiTIxNI_aiUSm5GEK9sxqU38GuIg&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3344262832499958033",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.eazydiner.com/mumbai/kamats-legacy-nariman-point-south-mumbai-692016",
+      "title": "Kamats Legacy in Nariman Point, South Mumbai | Get Upto 50% Off",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmPmp4hA8nRjRlo_Fww37C1kQcmMV4C0gbww&s",
+      "image": "https://dt4l9bx31tioh.cloudfront.net/eazymedia/restaurant/692016/restaurant36af6ff2c4fe33.jpg",
+      "source": "EazyDiner"
+    },
+    {
+      "url": "https://90sheji.com/bj/qiguo.html",
+      "title": "齐国背景素材_高清齐国背景图片免费下载-90设计网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPJGYFhJtk8459iaSam51XY0Rs1akx8n_8gg&s",
+      "image": "https://image.90sheji.com/tupian/2025/12/11/d5c4099b42e1606476a49a2dce125f3f.webp?v=20250825&imageMogr2/thumbnail/697x/crop/!x465-0a0/auto-orient/interlace/1/sharpen/1",
+      "source": "90设计"
+    },
+    {
+      "url": "https://www.gcores.com/talks/1283683",
+      "title": "琢咖啡。 杭州遇到了一家很喜欢的咖啡店，主要是喜欢里面的器具 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStN2bfnx-gND4I4qZ7cTQD3a1lWpWxFbrPTg&s",
+      "image": "https://image.gcores.com/bff43daa55186f3f85516a35636ef1f2-1280-1115.jpg?x-oss-process=image/resize,limit_1,m_mfit,w_2625/quality,q_90/format,webp/bright,-8",
+      "source": "机核"
+    },
+    {
+      "url": "https://listentolu.com/2019/05/yonshin-tea/",
+      "title": "高雄美食｜【永心鳳茶】同盟店。茶&餐。用心奉茶的摩登美拍好食 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHue24VFvT0W1tbc8rfL8no2Y21Gma9GYcvg&s",
+      "image": "https://i0.wp.com/listentolu.com/wp-content/uploads/永心鳳茶7.jpg?resize=800,533&ssl=1",
+      "source": "Listen to LU 旅食光"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DQHgZkcDzOl/",
+      "title": "📍ONIBUS COFFEE 中目黑台灣北中部都有的日本品牌ONIBUS 好喝 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpVU1xdWeSSdRgRlbbgPbzfFapbSWcseQ8xw&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3749107709409964965",
+      "source": "Instagram"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "search_type": "all",
+    "recorded_at": "2026-12-01T21:50:24",
+    "query_sha256": "68784e7868f85a6716885787003b8dd55041c2776fd8eb5f957f8c140d2d94bd",
+    "source_path": "D:/ai game creat/ad-sentry/fixtures/eval_blind/digitaling_public_ads/images/digitaling_08.png",
+    "exact_matches": 0,
+    "visual_matches": 60,
+    "latency_s": 11.883
+  }
+}

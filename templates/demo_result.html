@@ -2,6 +2,7 @@
 {% block title %}演示 · {{ scenario.title }}{% endblock %}
 {% block content %}
 {% set kind_labels = {"reference": "参照物", "clause": "条款", "bbox": "位置", "timestamp": "时间戳", "metadata": "元数据", "license": "授权记录"} %}
+{% set level_labels = {"P0": "高风险", "P1": "高风险", "P2": "中风险", "P3": "待确认"} %}
 {% set status_class = {"effective": "ok", "expiring_soon": "warn", "expired": "bad", "out_of_territory": "bad", "out_of_media": "bad", "out_of_scope": "bad", "needs_review": "warn"} %}
 
 <header class="dossier-head">
@@ -39,12 +40,19 @@
       </div>
     </div>
     <div class="tally">
-      {% for level in ["P0", "P1", "P2", "P3"] %}
-      <div class="{{ '' if counts[level] else 'zero' }}">
-        <span class="n">{{ counts[level] }}</span>
-        <span class="k">{{ level }}</span>
+      {% set high = counts.P0 + counts.P1 %}
+      <div class="{{ '' if high else 'zero' }}">
+        <span class="n">{{ high }}</span>
+        <span class="k">高风险</span>
       </div>
-      {% endfor %}
+      <div class="{{ '' if counts.P2 else 'zero' }}">
+        <span class="n">{{ counts.P2 }}</span>
+        <span class="k">中风险</span>
+      </div>
+      <div class="{{ '' if counts.P3 else 'zero' }}">
+        <span class="n">{{ counts.P3 }}</span>
+        <span class="k">待确认</span>
+      </div>
     </div>
   </div>
 
@@ -52,7 +60,7 @@
   <article class="panel finding-card {{ f.level }}">
     <div class="finding-top">
       <div class="row tight">
-        <span class="level {{ f.level }}">{{ f.level }}</span>
+        <span class="level {{ f.level }}" title="{{ f.level }}">{{ level_labels.get(f.level, f.level) }}</span>
         <span class="finding-cat">{{ f.category_label }}</span>
       </div>
       {% if f.confidence is not none %}

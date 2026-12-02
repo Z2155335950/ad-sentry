@@ -10,7 +10,6 @@ class Settings(BaseSettings):
     model_config = SettingsConfigDict(env_file=".env", env_file_encoding="utf-8", extra="ignore")
 
     # LLM
-    llm_model: str = "claude-opus-5-5"
     anthropic_api_key: str = ""
 
     # 飞书
@@ -66,9 +65,9 @@ class Settings(BaseSettings):
     cleanup_interval_seconds: float = 3600.0
     # 单进程开发时 app 内自带 worker；docker-compose 拆进程时 app 关闭它
     worker_in_app: bool = True
-    # app 内并行 worker 数。OCR 引擎有全局锁（paddle 非线程安全），OCR 阶段仍串行，
-    # 但拆分 / 检索 / 写库可以并行；50 张批量按 2 并发设计（离线压测 2 进程 155s）。
-    worker_concurrency: int = 2
+    # app 内并行 worker 数。OCR 按 OCR_CONCURRENCY 起引擎池（每槽独立实例），
+    # 拆分 / 检索 / 写库也并行；4 路 worker 才能喂满 4 个 OCR 槽。
+    worker_concurrency: int = 4
     # 单次批量上传的文件数上限
     batch_max_files: int = 100
 
@@ -76,7 +75,6 @@ class Settings(BaseSettings):
     timeout_image_search: float = 8.0
     timeout_music: float = 10.0
     timeout_celebrity: float = 8.0
-    timeout_llm: float = 30.0
 
     # 抽取层（Phase 1）。extract_enabled=false 时流水线跳过抽帧/OCR/ASR，
     # 用于 Phase 0 验收与不需要抽取的测试。
@@ -85,6 +83,10 @@ class Settings(BaseSettings):
     ffprobe_bin: str = ""
     ocr_engine: str = "auto"  # auto | paddle | rapidocr | none
     ocr_lang: str = "ch"
+    # OCR 引擎池：池大小决定同时识别几张图，每实例线程数控制单张占用。
+    # 10 核机器实测 4 槽 × 2 线程吞吐约为串行 2 倍；槽位之间不共享引擎实例。
+    ocr_concurrency: int = 4
+    ocr_intra_threads: int = 2
     asr_enabled: bool = True
     asr_model_size: str = "small"
     asr_compute_type: str = "int8"
@@ -94,7 +96,6 @@ class Settings(BaseSettings):
     scene_threshold: float = 27.0
     scene_min_len: int = 15
     max_frames: int = 12
-    frame_workers: int = 4
 
     # 工具层（Phase 2）。mock 读 fixtures/cache/<tool>.json；live 走真实 API；
     # auto 在凭证齐全时走 live，否则回本地/mock（PROMPT §18：先 mock 再接真）。
@@ -105,7 +106,10 @@ class Settings(BaseSettings):
     # 本地平替：不依赖外部凭证/网络；auto/live 时优先走本地实现
     celebrity_provider: str = "local"  # local | aws | off
     # 默认离线 local_library；联网时显式改 auto（有 key 走 SerpAPI）或 serpapi
-    image_search_provider: str = "local_library"  # auto | local_library | google | serpapi | off
+    # auto|local_library|google|serpapi|baidu_qianfan|baidu_image_search|off
+    image_search_provider: str = "local_library"
+    # 网页端图搜设置（provider + 各 provider 的 key）；默认放在 data/ 下，不入库
+    image_search_settings_file: Path = Path("./data/image_search_settings.json")
     local_library_index: Path = Path("./fixtures/library/index.json")
     local_library_max_distance: int = 8
     # SerpAPI Google Lens：上传本地图 → image_id → 搜索。
@@ -121,9 +125,19 @@ class Settings(BaseSettings):
     serpapi_hl: str = "zh-cn"
     # Google Lens 实测单图上传+搜索 6–9s；8s 的通用超时会误杀（盲测 15 张失败 5 张）
     serpapi_timeout: float = 20.0
+    # 仅用于元素页提示「最近一小时已发起 N 次」，不做硬限流
+    serpapi_hourly_limit: int = 50
     # Google Lens exact_matches 第二遍：off|whole|all；每次多耗 1 次搜索额度。
     # whole=只对整图检索开启；all=整图与元素检索都开启。
     serpapi_exact_pass: str = "off"
+    # 百度千帆智能识图（全网反查）；key 形如 bce-v3/ALTAK-…
+    qianfan_api_key: str = ""
+    qianfan_secret_key: str = ""
+    qianfan_timeout: float = 20.0
+    # 百度智能云「图像搜索」AK/SK（自建图库检索，不是全网反查）
+    baidu_image_search_ak: str = ""
+    baidu_image_search_sk: str = ""
+    baidu_image_search_timeout: float = 20.0
     # ORB 局部特征复核（默认 off）：抓 Top-N 命中缩略图做同图验证，只升级不下调。
     # 缩略图缓存在 ORB_CACHE_DIR，重复演示不再联网。
     orb_verify: bool = False
@@ -192,11 +206,13 @@ class Settings(BaseSettings):
     element_search_concurrency: int = 4
     # 快速模式（附录 C）：整图反查 1 次 → 本地 ORB 把来源归属到元素 → 只对
     # 没归属上的产品/人物/logo 补搜最多 N 个。element=每个元素独立外部检索。
-    element_search_strategy: str = "fast"  # fast | element
+    # manual（默认）：整图反查和本地 ORB 归属仍自动，外部元素补搜全部人工确认。
+    element_search_strategy: str = "manual"  # manual | fast | element
     element_fast_candidates: int = 8
     element_fast_attribute_top: int = 3
     element_fast_targeted: int = 2
     element_fast_target_kinds: str = "product,person,logo"
+    element_suggest_max: int = 8  # 人工补搜建议最多列几个
     element_fast_fetch_timeout: float = 4.0
     # 候选图 URL 不可达（gstatic 等）时，从来源页抽 og:image/<img> 兜底；
     # 只对前 N 条候选做，避免把快速模式拖成官网文本通道。
@@ -292,8 +308,6 @@ class Settings(BaseSettings):
     # 消融与评测（Phase 6，PROMPT §10）
     ablation_verifier: bool = True
     ablation_planner: bool = True
-    # 纯 VLM 基线只由评测脚本读取，生产流水线不消费这个开关
-    baseline_vlm_only: bool = False
     verifier_max_calls: int = 3
 
 

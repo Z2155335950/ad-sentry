@@ -51,7 +51,16 @@ from app.models import (
     MediaType,
     utcnow,
 )
-from app.pipeline import element_risk, extract, fastsam, ffmpeg, logo_clip, logo_text, matting
+from app.pipeline import (
+    element_risk,
+    extract,
+    fastsam,
+    ffmpeg,
+    logo_clip,
+    logo_text,
+    matting,
+    planner,
+)
 from app.tools import (
     brand_domains,
     celebrity,
@@ -2318,6 +2327,15 @@ def element_search_mode() -> str:
     provider = image_search_provider()
     if provider == "local_library":
         return "local"
+    if provider == "baidu_qianfan":
+        from app.tools import baidu_qianfan
+
+        return "live" if baidu_qianfan.api_key() else "unavailable"
+    if provider == "baidu_image_search":
+        from app.tools import baidu_image_search
+
+        ak, sk = baidu_image_search.credentials()
+        return "live" if ak and sk else "unavailable"
     if provider == "serpapi":
         # cache_only 时没有 key 也能回放样例；未录制的裁剪图会在调用时返回 unavailable
         configured = bool(settings.serpapi_api_key or settings.serpapi_cache_only)
@@ -2335,10 +2353,15 @@ def search_mode_hint() -> str:
     if mode == "local":
         return "本地 pHash 图库（不联网）"
     if mode == "live":
-        if image_search_provider() == "serpapi":
+        provider = image_search_provider()
+        if provider == "serpapi":
             if settings.serpapi_cache_only:
                 return "SerpAPI Google Lens（样例回放，不消耗额度）"
             return "SerpAPI Google Lens 实时反查"
+        if provider == "baidu_qianfan":
+            return "百度千帆智能识图（全网，按次计费）"
+        if provider == "baidu_image_search":
+            return "百度图像搜索（自建图库）"
         return "Google Vision 元素级反查"
     if mode == "off":
         return "元素检索已关闭"
@@ -2586,32 +2609,104 @@ def _fast_mode() -> bool:
     return strategy == "fast" and element_search_mode() == "live"
 
 
-def _fast_targets(elements: list[Element]) -> list[Element]:
-    """快速模式补搜对象：未归属的关键元素，按类型优先级取前 N 个。"""
+def manual_mode() -> bool:
+    """省额度模式：只对 live 付费 provider 生效，本地/回放仍自动检索。"""
+    strategy = (settings.element_search_strategy or "").lower()
+    return strategy == "manual" and element_search_mode() == "live"
+
+
+def search_strategy() -> str:
+    return (settings.element_search_strategy or "manual").lower()
+
+
+def _search_candidate_rule(element: Element) -> bool:
+    """补搜候选的通用规则：关键类型、未接近整图。"""
     allowed = {
         kind.strip()
         for kind in (settings.element_fast_target_kinds or "").split(",")
         if kind.strip()
     }
-    pool: list[Element] = []
-    for element in elements:
-        if allowed and element.kind not in allowed:
-            continue
-        area = _bbox_area_ratio(element.bbox)
-        if (
-            element.kind == ElementKind.person.value
-            and area > settings.element_person_max_search_area
-        ):
-            continue
-        if (
-            element.kind == ElementKind.product.value
-            and area > settings.element_product_max_search_area
-        ):
-            continue
-        pool.append(element)
+    if allowed and element.kind not in allowed:
+        return False
+    area = _bbox_area_ratio(element.bbox)
+    if (
+        element.kind == ElementKind.person.value
+        and area > settings.element_person_max_search_area
+    ):
+        return False
+    if (
+        element.kind == ElementKind.product.value
+        and area > settings.element_product_max_search_area
+    ):
+        return False
+    return True
+
+
+def search_candidates(elements: list[Element]) -> list[Element]:
+    """补搜候选：产品/人物/logo，且面积没有接近整图。"""
+    return [element for element in elements if _search_candidate_rule(element)]
+
+
+def _fast_targets(
+    elements: list[Element], limit: int | None = None
+) -> list[Element]:
+    """快速模式补搜对象：未归属的关键元素，按类型优先级取前 N 个。
+
+    ``limit`` 由 planner 给出（额度余额可能比配置上限更小）；为 ``None`` 时
+    沿用 ``ELEMENT_FAST_TARGETED``。
+    """
+    pool = search_candidates(elements)
     priority = {"product": 0, "person": 1, "logo": 2}
     pool.sort(key=lambda item: (priority.get(item.kind, 9), -_bbox_area_ratio(item.bbox)))
-    return pool[: max(0, int(settings.element_fast_targeted or 0))]
+    cap = settings.element_fast_targeted if limit is None else limit
+    return pool[: max(0, int(cap or 0))]
+
+
+_SUGGEST_STATUSES = {"manual", "not_searched", "unavailable", "error"}
+
+
+def search_suggestions(
+    elements: list[Element], limit: int | None = None
+) -> list[Element]:
+    """人工补搜建议：没归属上、还没检索过的关键元素，按既定优先级排序。"""
+    pool = [
+        element
+        for element in elements
+        if element.search_status in _SUGGEST_STATUSES
+        and _search_candidate_rule(element)
+    ]
+    priority = {"product": 0, "person": 1, "logo": 2}
+    pool.sort(key=lambda item: (priority.get(item.kind, 9), -_bbox_area_ratio(item.bbox)))
+    cap = settings.element_suggest_max if limit is None else limit
+    return pool[: max(0, int(cap or 0))]
+
+
+def suggestion_payload(element: Element) -> dict:
+    reason = {
+        "manual": "整图候选未归属",
+        "not_searched": "未单独检索",
+        "unavailable": "上次检索不可用",
+        "error": "上次检索失败",
+    }.get(element.search_status, "待补搜")
+    return {
+        "id": element.id,
+        "kind": element.kind,
+        "label": element.label,
+        "bbox": element.bbox,
+        "reason": reason,
+        "search_status": element.search_status,
+    }
+
+
+def search_selected(
+    session: Session,
+    elements: list[Element],
+    runtime: ToolRuntime | None = None,
+    *,
+    on_stage=None,
+) -> None:
+    """人工勾选/建议元素后的补搜入口：直接按元素检索，不再经过自动策略。"""
+    _search_elements_full(session, elements, runtime, on_stage=on_stage)
 
 
 def run_fast_element_search(
@@ -2635,6 +2730,7 @@ def run_fast_element_search(
         None,
     )
     runtime = runtime or ToolRuntime(session, job_id)
+    plan = planner.load(session, asset.id) or {}
 
     whole: dict = {}
     try:
@@ -2685,7 +2781,14 @@ def run_fast_element_search(
     needs: list[Element] = [
         element for element in elements if not attributed.get(element.id)
     ]
-    targets = _fast_targets(needs)
+    skip_paid = bool(plan.get("skip_paid_elements"))
+    target_limit = plan.get("max_element_searches")
+    if manual_mode() or skip_paid:
+        targets = []
+    elif target_limit is not None:
+        targets = _fast_targets(needs, limit=int(target_limit))
+    else:
+        targets = _fast_targets(needs)
     target_ids = {element.id for element in targets}
     for element in elements:
         hits = attributed.get(element.id) or []
@@ -2711,6 +2814,19 @@ def run_fast_element_search(
             if element.id in target_ids:
                 element.search_status = "pending"
                 element.search_note = "快速模式：整图候选未归属，后台补搜中"
+            elif skip_paid:
+                element.search_status = "not_searched"
+                element.search_note = "整图已命中图库同图，自动补搜已跳过（补搜预计不改变结论）"
+            elif manual_mode():
+                if _search_candidate_rule(element):
+                    element.search_status = "manual"
+                    element.search_note = "待人工补搜：整图候选未归属（自动补搜已关闭）"
+                else:
+                    element.search_status = "not_searched"
+                    element.search_note = "未单独检索（非关键元素，自动补搜已关闭）"
+            elif target_limit == 0 and _search_candidate_rule(element):
+                element.search_status = "not_searched"
+                element.search_note = "本小时额度不足，自动补搜已跳过"
             else:
                 # 不把“没查”伪装成“查过没命中”：装饰/文字等非关键元素如实标未检查。
                 element.search_status = "not_searched"
@@ -2724,7 +2840,7 @@ def run_fast_element_search(
 
 
 def _mark_elements_pending(session: Session, elements: list[Element]) -> None:
-    """快速模式的同步链路：清旧来源、把元素标成 pending，交给后台任务。"""
+    """同步链路：清旧来源、把元素标成 pending，交给后台归属/补搜。"""
     if not elements:
         return
     element_ids = [element.id for element in elements if element.id is not None]
@@ -2736,9 +2852,40 @@ def _mark_elements_pending(session: Session, elements: list[Element]) -> None:
             )
         )
         session.commit()
+    note = (
+        "整图归属后待人工补搜（自动补搜已关闭）"
+        if manual_mode()
+        else "元素级来源后台处理中（整图反查已完成）"
+    )
     for element in elements:
         element.search_status = "pending"
-        element.search_note = "元素级来源后台处理中（整图反查已完成）"
+        element.search_note = note
+        element.updated_at = utcnow()
+        session.add(element)
+    session.commit()
+
+
+def _planned_elements(
+    elements: list[Element], limit: int | None
+) -> tuple[list[Element], list[Element]]:
+    """按计划上限切分元素：关键候选优先，其余按原顺序；返回 (检索, 跳过)。"""
+    if limit is None or limit >= len(elements):
+        return elements, []
+    ranked = search_candidates(elements)
+    seen = {element.id for element in ranked}
+    ranked.extend(element for element in elements if element.id not in seen)
+    return ranked[: max(0, limit)], ranked[max(0, limit) :]
+
+
+def _mark_elements_skipped(
+    session: Session, elements: list[Element], note: str
+) -> None:
+    """按计划跳过的元素：如实标未检索，不伪装成已查或待补。"""
+    for element in elements:
+        if element.id is None:
+            continue
+        element.search_status = "not_searched"
+        element.search_note = note
         element.updated_at = utcnow()
         session.add(element)
     session.commit()
@@ -2751,11 +2898,45 @@ def _search_elements(
     *,
     on_stage=None,
     asset: Asset | None = None,
+    plan: dict | None = None,
 ) -> None:
-    """元素检索入口：live 且 strategy=fast 时只标 pending，来源由后台补。"""
+    """元素检索入口：live 且 strategy=fast/manual 时只标 pending，来源由后台补。"""
     if not elements:
         return
-    if asset is not None and _fast_mode():
+    if plan is not None:
+        if plan.get("strategy") == "off":
+            if on_stage:
+                on_stage("search")
+            _mark_elements_skipped(
+                session,
+                elements,
+                "图搜 provider 未启用或未配置，未发起元素检索",
+            )
+            return
+        if plan.get("live") and plan.get("strategy") in {"manual", "fast"}:
+            # 即使整图已判高也交给后台做 ORB 归属（本地），补搜目标会按计划归零。
+            if on_stage:
+                on_stage("search")
+            _mark_elements_pending(session, elements)
+            return
+        if plan.get("skip_paid_elements"):
+            if on_stage:
+                on_stage("search")
+            _mark_elements_skipped(
+                session,
+                elements,
+                "整图已命中图库同图，自动补搜已跳过（补搜预计不改变结论）",
+            )
+            return
+        targets, skipped = _planned_elements(
+            elements, plan.get("max_element_searches")
+        )
+        if skipped:
+            _mark_elements_skipped(session, skipped, "本小时额度不足，未检索")
+        if targets:
+            _search_elements_full(session, targets, runtime, on_stage=on_stage)
+        return
+    if asset is not None and (_fast_mode() or manual_mode()):
         if on_stage:
             on_stage("search")
         _mark_elements_pending(session, elements)
@@ -2865,8 +3046,17 @@ def _build(
         )
     session.commit()
     elements = cleanup_auto_elements(session, asset, elements)
+    plan = None
+    if settings.element_search_enabled:
+        try:
+            plan = planner.build(session, asset, job_id, signals, elements)
+            planner.save(session, asset, job_id, plan)
+        except Exception:  # noqa: BLE001 - 计划失败不能拖垮拆分，回退默认策略
+            logger.warning("job %s 调度计划生成失败，按默认策略检索", job_id, exc_info=True)
     if search and settings.element_search_enabled:
-        _search_elements(session, elements, runtime, on_stage=on_stage, asset=asset)
+        _search_elements(
+            session, elements, runtime, on_stage=on_stage, asset=asset, plan=plan
+        )
     return elements
 
 

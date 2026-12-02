@@ -1,0 +1,504 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://www.tcl.com/cn/zh/refrigerators/r470p12-dq",
+      "title": "TCL法式四门冰箱-470L嵌入式冰箱- R470P12-DQ | TCL官网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrdCoW5QQEFta0IBUReC4ME1jusMQFi6w4aA&s",
+      "image": "https://aws-obg-image-lb-4.tcl.com/content/dam/brandsite/region/china/refrigerators/r470p12-dq/product-image/1.jpg?t=1701675303112&w=800&webp=true&dpr=2.625&rendition=1068",
+      "source": "TCL"
+    },
+    {
+      "url": "https://www.mi.com/shop/buy/detail?product_id=23575",
+      "title": "米家冰箱Pro 560L法式冰晶白立即购买-小米商城",
+      "match_type": "similar",
+      "domain_kind": "official",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ909lcfjlSxIwOEttUpSeRoClgMi_V7x6M1g&s",
+      "image": "https://cdn.cnbj0.fds.api.mi-img.com/b2c-shopapi-pms/pms_1776244683.09343201.png",
+      "source": "Xiaomi",
+      "note": "品牌官网域名（小米）"
+    },
+    {
+      "url": "https://wiki.smzdm.com/p/7dxd1do/",
+      "title": "Haier 海尔云溪MAX系列BCD-630WGHFD1BRWU1 风冷法式门冰箱630L ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSTv8a8IjFT2FkJjZyqLJ2Pprmqw45y13vqQ&s",
+      "image": "https://y.zdmimg.com/202605/11/6a01a9e7f987d8896.png_a640.jpg",
+      "source": "百科- 什么值得买"
+    },
+    {
+      "url": "https://wiki.smzdm.com/p/rjnzoy0/",
+      "title": "美菱BCD-516WQ7FCG1 水分子激活恒温鲜冻516L 法式多门冰箱【报价 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhT1TCvcTrcg6Ex6MtesbMxkHAklHNb25kwg&s",
+      "image": "https://y.zdmimg.com/202610/07/6ac61dcfdcd759669.png",
+      "source": "百科- 什么值得买"
+    },
+    {
+      "url": "https://consumer.panasonic.cn/product/ref/french/nr-ed52ap.html",
+      "title": "璀璨白月光3.0 臻全嵌冰箱-松下家电",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYrPdQhGq_2O9H4eIUfLkm1wrm0slvBVynXw&s",
+      "image": "https://consumer.panasonic.cn/static/upload/image/20260525/1779676639943794.png",
+      "source": "松下家电- 松下中国"
+    },
+    {
+      "url": "https://www.taobao.com/list/item/cGtZTGRSVXVueGovQjNCdGFoQUVwZz09.htm?spm=a21wu.24122187/default.recommend-goods.6",
+      "title": "莎莎同款】海尔云溪MAX双系统630L法式多门零嵌全空间保鲜冰箱 ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTN_HCgMr7GRapkeCv9exxuL3iKaMSLcpwr8w&s",
+      "image": "https://img.alicdn.com/imgextra/O1CN01BpGHJ41YdboCqhzAG_!!6000000003082-2-yinhe.png",
+      "source": "Taobao"
+    },
+    {
+      "url": "https://www.dealmoon.com/en/6098-haier-mailang-ultra2-0-french-door-refrigerator-560l-full-space-fresh-keeping-built-in/6202439.html",
+      "title": "Haier MaiLang Ultra2.0 French Door Refrigerator 560L Full ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxTsT05VDjuOKiBPQZYqAbHR5IsRQ6HZWf7A&s",
+      "image": "https://imgcache.dealmoon.com/thumbimg.dealmoon.com/us2610/dealmoon/c29/1f6/029/ea305005d433580426cbcb5x1500x1500x41.jpeg_480_0_3_c239.jpeg",
+      "source": "Dealmoon"
+    },
+    {
+      "url": "https://www.fengkouapp.com/news.html?id=1313570726124720128&type=news",
+      "title": "海尔冰箱Q3：线上线下双第一，增量也第一- 风口财经",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoj_kHvwRcHW3sTFsC62any2XZCgQYePdugg&s",
+      "image": "https://resource.bandaoapp.com/picture/2026/10/30/6ce04f44-152425.jpg?x-oss-process=style/thumb_650",
+      "source": "风口财经"
+    },
+    {
+      "url": "https://www.dealmoon.com/cn/5847-haier-yunxi-bcd-630wghfd1brwu1-french-door-refrigerator-630l-ultra-thin-zero-embed/6260351.html",
+      "title": "直播同款：海尔云溪法式多门冰箱630L 超薄零嵌¥5847.15",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsqpEwRHOkRqVAoZdffnIFs5oWh-k7UPAZSQ&s",
+      "image": "https://imgcache.dealmoon.com/thumbimg.dealmoon.com/us2611/dealmoon/b56/994/77b/8466322a4b646cc178fe112x1500x1500x76.jpeg_320_320_2_56ff.jpeg",
+      "source": "Dealmoon"
+    },
+    {
+      "url": "https://www.toshiba-lifestyle.com/my/refrigerators/multi-door/toshiba-760l-japandi-series-artisan-multi-door-refrigerator-gr-rm919wi-pgx-b3",
+      "title": "Toshiba 760L Japandi Series Artisan Multi Door Refrigerator ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmxaQsEt2RTJkWxyf6wxvRdlnTugDDfjOqFw&s",
+      "image": "https://www.toshiba-lifestyle.com/content/dam/toshiba-aem/my/my-new/pdp/new/gr-rf680wi-pgy(d4)/GR-RF680WI-PGY(D4)_01.png/jcr:content/renditions/GR-RF680WI-PGY(D4)_01.webp",
+      "source": "www.toshiba-lifestyle.com"
+    },
+    {
+      "url": "https://product.suning.com/0000000000/12452679221.html",
+      "title": "卡萨帝(Casarte)630升多门冰箱原创平嵌MSA氮氧智控BCD ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_crgQyzI0ZN5kWNza2FPPpkZicADbc5mw5Q&s",
+      "image": "https://imgservice.suning.cn/uimg1/b2c/image/FrAv7cfS4Mmq6p5W5tix7g.png_800w_800h_4e_80Q_is",
+      "source": "苏宁易购"
+    },
+    {
+      "url": "https://consumer.panasonic.cn/product/ref/french/nr-jw57tmb-w.html",
+      "title": "万食维鲜巨量满嵌-松下家电",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzsS5CW0EJPUhdlJ_pfRkFx1m8Clf7tDiERA&s",
+      "image": "https://consumer.panasonic.cn/static/upload/image/20240822/1724309621840196.png",
+      "source": "松下家电- 松下中国"
+    },
+    {
+      "url": "https://www.sohu.com/a/814205283_121985004",
+      "title": "海尔山茶花系列冰箱值得选吗？全空间保鲜+超薄零嵌，售价新低！_ ...",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ36EcyBvUFYE4fmuvoCMjP6XTy8bmysDmEXQ&s",
+      "image": "https://q6.itc.cn/images01/20241006/2e6e61c21a494f0f87c7577e4a0fc0df.jpeg",
+      "source": "搜狐"
+    },
+    {
+      "url": "https://www.alibaba.com/product-detail/Mijia-Refrigerator-Pro-Micro-Ice-Fresh_1601580912896.html",
+      "title": "Mijia Refrigerator Pro 560L: French-Style, App-Controlled ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSF3W8JKJVE17_qOTPW_bVyARJN5caI2vtJRQ&s",
+      "image": "https://s.alicdn.com/@sc04/kf/Hbf7c6958e03b4bae9d9682f7e876d7f3X.png",
+      "source": "Alibaba"
+    },
+    {
+      "url": "https://www.taobao.com/list/item/eHZlVndmblZJQnlJeXhVNlZURGFGUT09.htm",
+      "title": "东芝大白梨638零嵌入大容量法式门自动制冰家用大冰箱国家补贴 ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBSF8b-8YE4EfMRSBFHlxb8LCUdesejzkyJQ&s",
+      "image": "https://img.alicdn.com/imgextra/O1CN015K30Lr1D3mqMkXqzO_!!6000000000161-2-yinhe.png_q50.jpg_.webp",
+      "source": "Taobao"
+    },
+    {
+      "url": "https://www.jd.com/hprm/7374100c547c01086c3.html",
+      "title": "海尔485 - 京东",
+      "match_type": "similar",
+      "domain_kind": "official",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_smgOYj0ncJSjWUWtaSdr2lA92pF5Kxj6TA&s",
+      "image": "https://img12.360buyimg.com/n1/jfs/t1/483879/9/4398/145016/6a5de92dF10a54799/0083320320d64ca7.jpg",
+      "source": "www.jd.com",
+      "note": "品牌官网域名（京东）"
+    },
+    {
+      "url": "https://hea.china.com/articles/20260522/202605221875490.html",
+      "title": "盛夏储鲜，净享臻藏｜恩博力「臻净」系列冰箱焕新夏日厨房_中华网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTohfjQ_NvMpRuiEZfL556Mu_Xr6lT2COrRMQ&s",
+      "image": "http://objectnsg.oss-cn-beijing.aliyuncs.com/yhdoc/202605/22/20260522112545670612572.png",
+      "source": "家电- 中华网"
+    },
+    {
+      "url": "https://www.hitachi-homeappliances.com.cn/products/refrigerators/french_bottom_freezer/hrfn8520esgwcn.html",
+      "title": "HRFN8520ESGWCN：阿奇立克日立家用电器（上海）有限公司",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSw74X7y6ksQf_txeAEwKevfgHnZPiZ9G43JQ&s",
+      "image": "https://www.hitachi-homeappliances.com.cn/products/refrigerators/image/HRFN8520ESGWCN/hrfn8520esgwcn_slide_01.jpg",
+      "source": "阿奇立克日立家用电器（上海）有限公司"
+    },
+    {
+      "url": "https://xiaomidanangstore.vn/products/tu-lanh-508l-pro-kieu-phap-2026-lam-da-tu-dong",
+      "title": "Tủ Lạnh 508L Pro Kiểu pháp 2026 Làm Đá Tự Động– Xiaomi Đà ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmrvIeQa4xeDuDbDeYekGyOuCBUlZCBdLdmQ&s",
+      "image": "https://cdn.hstatic.net/products/200000594885/xiaomi-8-510x510_bacf4bb9c19d4725a4a60d40c1761b94.jpg",
+      "source": "Xiaomi Đà Nẵng"
+    },
+    {
+      "url": "https://wiki.smzdm.com/p/njn83od/",
+      "title": "海尔BCD-518WGHFD2BGCU1 全空间保鲜零嵌入式法式多门冰箱518L ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTziBXderpjcBvmalnr22cHuQQGK1lM2bVcQ&s",
+      "image": "https://qna.smzdm.com/202410/10/67077d87855e53098.png_e600.jpg",
+      "source": "百科- 什么值得买"
+    },
+    {
+      "url": "https://www.toshiba-lifestyle.com/my/refrigerators/multi-door",
+      "title": "Multi Door | Toshiba Lifestyle Malaysia",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT63rYYjqbPqYJauSfFDghs_usaZhFhmWX2jA&s",
+      "image": "https://www.toshiba-lifestyle.com/content/dam/toshiba-aem/my/my-new/pdp/refrigerators/multi-door/gr-rm919wi-pgx(b3)/GR-RM919WI-PGX-B3-06.png/jcr:content/renditions/GR-RM919WI-PGX-B3-06.webp",
+      "source": "www.toshiba-lifestyle.com"
+    },
+    {
+      "url": "https://consumer.panasonic.cn/product/ref/french/nr-60gtg-g611g.html",
+      "title": "松下NORUVI SEA系列-松下家电",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOuYHDLvwtuEiz5SaeW4tDKgihDYszqAu8zg&s",
+      "image": "https://consumer.panasonic.cn/static/upload/image/20260423/1776907691570138.png",
+      "source": "松下家电- 松下中国"
+    },
+    {
+      "url": "https://eu.36kr.com/zh/p/3739187723796741",
+      "title": "把北极“装进”冰箱！TCL双磁鲜冰箱实力究竟多牛？",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTT3tpO9_wrkxAhTCvnsujEslz-FkZF1T5aiw&s",
+      "image": "https://img.36krcdn.com/hsossms/20260326/v2_ab152e1555cb4c7a8196412b77f91216@5731126_oswg787588oswg1700oswg1862_img_jpg?x-oss-process=image/quality,q_90/format,jpg/interlace,1",
+      "source": "36氪"
+    },
+    {
+      "url": "https://i.ifeng.com/c/8aDvXzsbnDQ",
+      "title": "为什么594mm 的冰箱更匹配600mm 深的橱柜？_凤凰网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXXLuji3vnj_vHVFyxdfkpSr21-XLZXhcfLg&s",
+      "image": "https://x0.ifengimg.com/res/2024/A1AA5490E1394C9F812D7981D89A20767495943F_size110_w1200_h1087.jpg",
+      "source": "凤凰网"
+    },
+    {
+      "url": "https://hkele.com.hk/R-HV490YH-XW",
+      "title": "HITACHI 日立R-HV490YH-XW(晶鑽閃白) 480公升多門雪櫃",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYQAfcnRtD1ZhJ4aRreKWW8Idz7UCKH2q8Xg&s",
+      "image": "https://hkele.com.hk/image/cache/product/r-hv490RHXW-800x800.jpg",
+      "source": "BBE 電器"
+    },
+    {
+      "url": "https://www.taobao.com/list/item/d1Z3UFY2d0xTcHdSV1hXZzYyaWxZQT09.htm",
+      "title": "小米米家冰箱508Pro至尊版家用508升大容量法式多门十字门双系统 ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYgjnJ3b-ERnWN6zMd9fMjmye5qhc5ZcWlvQ&s",
+      "image": "https://img.alicdn.com/imgextra/i1/198850102/O1CN01ymCNZvNoOjE2deMC_!!198850102.jpg",
+      "source": "Taobao.com"
+    },
+    {
+      "url": "https://www.mitsubishielectric.com.tw/home/meko/blog-2110.html",
+      "title": "家電情報誌│台灣三菱電機",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBnd2a0FdVGQsY_aytwvl5A0gtrk7wRF_P8g&s",
+      "image": "https://www.mitsubishielectric.com.tw/home/home/images/pd_refrigerator.jpg?t=1788939953",
+      "source": "家電情報誌│台灣三菱電機"
+    },
+    {
+      "url": "https://xinwen.bjd.com.cn/content/s6904d68ee4b02424b0c25c72.html",
+      "title": "博西家电“焕新生活原力”：以科技硬核，解锁高效生活",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKtMkQkGYhL6IXML5Hso75EganfH9Pgi5AAQ&s",
+      "image": "https://static.bjd.com.cn/dams-res/editing/image/202510/31/76j3nniefwl3fvyigjazd7x2_m.jpg",
+      "source": "北京日报"
+    },
+    {
+      "url": "https://www.samsung.com/sec/kimchi-refrigerators/kimchi-stand-rk80f42c2w-d2c/RK80F42C2W/",
+      "title": "Bespoke AI 김치플러스 4도어 키친핏 Max 418L (맞춤숙성실 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQadDqtCrCJ-HI1oaN0wcGy-VaEriyvooDbUQ&s",
+      "image": "https://images.samsung.com/kdp/goods/2025/07/30/2ccefd45-d762-4fd6-8d54-bc2e66608832.png?$Q90_1920_1280_F_JPG$",
+      "source": "Samsung"
+    },
+    {
+      "url": "http://www.dd768.com/index.php?m=Item&a=content&id=3506",
+      "title": "商品详情",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuHuCwQTu2GBtR6NLLZmdHtXh2Lnch0mWIbg&s",
+      "image": "http://dd768.com/data/upload/item/2608/10/6a796ec70e100_b.jpg",
+      "source": "商品详情"
+    },
+    {
+      "url": "https://www.toshiba-lifestyle.com/sg/refrigerators/multi-door/toshiba-japandi-artisan-684l-multi-door-refrigerator-gr-rm919wi-pgx-b3",
+      "title": "Toshiba JAPANDi Artisan 684L Multi Door Refrigerator GR ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTObhCFER8Opwf_Jm19yYhHKy34zmlle17PZg&s",
+      "image": "https://web-res.midea.com/content/dam/toshiba-aem/sg/sg-new/pdp/refrigerators/multi-door-refrigerator/gr-rm919wi-pgx(b3)/pdp-gr-rm919wi-pgx(b3)-3-3000x3000.png/jcr:content/renditions/pdp-gr-rm919wi-pgx(b3)-3-3000x3000.webp",
+      "source": "www.toshiba-lifestyle.com"
+    },
+    {
+      "url": "https://product.suning.com/0000000000/12452253194.html",
+      "title": "东芝冰箱大白梨法式多门502L零嵌大容量双系统家用制冰雾化保鲜 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIznGv2hWFLkAo3Baa909gMig5dnmRUO44cA&s",
+      "image": "https://imgservice.suning.cn/uimg1/b2c/image/CbThBSAJxDHwEwtBgIfvVw.jpg_800w_800h_4e_80Q_is",
+      "source": "苏宁易购"
+    },
+    {
+      "url": "https://www.hitachi-homeappliances.com.cn/",
+      "title": "阿奇立克日立家用电器（上海）有限公司",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuaZJT2f0z_5d0Q2lLR7wgktCfl4WJe6blPg&s",
+      "image": "https://www.hitachi-homeappliances.com.cn/image/new_slider/New-HRFN8520ESGWCN.jpg",
+      "source": "www.hitachi-homeappliances.com.cn"
+    },
+    {
+      "url": "https://www.haier.com/markets/2026haier1111/",
+      "title": "海尔商城双十一开门红-海尔官网",
+      "match_type": "similar",
+      "domain_kind": "official",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsDH-svQRT8jXXFMNbfLvNjZPX18kZGtWaXA&s",
+      "image": "https://www.haier.com/markets/2026haier1111/images/xs/ssy_prod1-1.png",
+      "source": "Haier",
+      "note": "品牌官网域名（海尔）"
+    },
+    {
+      "url": "https://original.ifeng.com/c/8xQy5zESsv5",
+      "title": "2026年制冰冰箱推荐：5款主流冰箱横评，移动式洁净制冰+零嵌美学 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTR3D9y3eA18rzyhDWv9FMIYQwgU-kmAHKXkg&s",
+      "image": "https://x0.ifengimg.com/ucms/2026_43/8BAA180DFB4CAEE6487498FACC0C1D4DB08C2600_size1072_w2128_h3336.jpg",
+      "source": "原创- 凤凰网"
+    },
+    {
+      "url": "https://www.sohu.com/a/824194270_121213129",
+      "title": "海尔冰箱如何选择？「山茶花系列」485升全空间保鲜冰箱很亮眼_搜狐网",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOj6hv6DOYUL2nqooDPqPXFyVXRWZ7wek8eQ&s",
+      "image": "https://q4.itc.cn/q_70/images03/20241106/5dac07549fb04b4a83c7655f590ef588.jpeg",
+      "source": "搜狐"
+    },
+    {
+      "url": "https://wiki.smzdm.com/p/oevey4r/",
+      "title": "TOSHIBA 东芝大白梨系列GR-RF528WI-PM1 风冷法式多门冰箱502L 贝 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQT3ooXeYPUdGb-AoOr5D7Xr9celG5hEv2CDg&s",
+      "image": "https://y.zdmimg.com/202609/01/6a9686815f8229616.png_a640.jpg",
+      "source": "百科- 什么值得买"
+    },
+    {
+      "url": "https://www.zhihu.com/question/471752058/answer/3624365406",
+      "title": "冰箱底部散热好还是两侧散热好？ - 知乎用户的回答- 知乎",
+      "match_type": "similar",
+      "domain_kind": "blog",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmvsHSKMJzzWGjkbeeTgmBUTJFeQSmKnOegA&s",
+      "image": "https://picx.zhimg.com/50/v2-a879dac4a3a8721e72e235f21849b7c0_720w.jpg?source=2c26e567",
+      "source": "知乎"
+    },
+    {
+      "url": "https://www.lg.com/cn/refrigerators/lg-f515gdmbam",
+      "title": "LG 嵌入美学设计515L 大容量法式多门冰箱玉石白| LG中国官网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSROkt4JMngLa3ah3eTCpZxfXrUnDWjoNSooA&s",
+      "image": "https://www.lg.com/cn/images/refrigerators/md07610861/gallery/medium05.jpg",
+      "source": "LG"
+    },
+    {
+      "url": "https://consumer.panasonic.cn/product/ref/multi/nr-60ft-f611.html",
+      "title": "松下NORUVI SEA系列-松下家电",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlaxAXQSxPN-2-pxi4TFMzOE2Md8H4ejM3dQ&s",
+      "image": "https://consumer.panasonic.cn/static/upload/image/20260416/1776316644563245.png",
+      "source": "松下家电- 松下中国"
+    },
+    {
+      "url": "https://hsadmin.fotile.com/h5happylife/zhuangxiu/picture.html?id=26313",
+      "title": "装修案例",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7243TYqawecOzANUui0ateKUIVKLL5qpk2Q&s",
+      "image": "https://hsimage.fotile.com/202211221529069511392.png",
+      "source": "方太"
+    },
+    {
+      "url": "https://www.stancash.com.au/products/mitsubishi-electric-564l-multi-drawer-fridge-freezer-white-833093",
+      "title": "Mitsubishi Electric 564L Multi Drawer Fridge Freezer - White ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6_TAY6xZOXSADQTnnl0bSuRP0RGWaxXAKBw&s",
+      "image": "https://www.stancash.com.au/cdn/shop/files/MITSUBISHI-MR-LX564ER-GWH-A-833093-141221_A.jpg?format=webp&quality=80&v=1748941853&width=1200",
+      "source": "Stan Cash"
+    },
+    {
+      "url": "https://www.mitsubishielectric.com.au/product/french-door-564l-glacier-white/",
+      "title": "564L French Door Fridge Glacier White | Mitsubishi Electric",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXF3Rb2M0f1-Z8t4HjeWLg0Q9Tl9uww2CQjg&s",
+      "image": "https://www.mitsubishielectric.com.au/wp-content/uploads/2022/03/MR-LX564ER-GWH_front-1920x1440-1-300x225.png",
+      "source": "Mitsubishi Electric"
+    },
+    {
+      "url": "https://www.courts.com.sg/toshiba-multi-door-fridge-684l-gr-rm919wi-pgxb3-IP214043.html",
+      "title": "Shop TOSHIBA Multi Door Fridge (684l) GR-RM919WI-PGX(B3) in ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOvDuvqdTYPgtIx3ry4VoJeBJ4becUS7qflQ&s",
+      "image": "https://www.courts.com.sg/dw/image/v2/blwc_prd/on/demandware.static/-/Sites-courts-m-catalog-sg/default/dw64b58a4c/images/hires/media/catalog/product/i/p/ip214043_00.jpg?sw=800&sh=800",
+      "source": "COURTS Singapore"
+    },
+    {
+      "url": "https://www.facebook.com/Haier.Philippines/videos/fits-in-stands-out-designed-to-blend-seamlessly-into-your-kitchen-the-haier-spac/1434396158609725/",
+      "title": "Haier Space Fit Refrigerator with 0cm Flush-Fit Kitchen ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRAFHPJK8DVtMg2PQgBscWMx3icuc5g4QYVQ&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1434396158609725&get_thumbnail=1",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://guangtao.taobao.com/product-c43f9759b46b2c6ac54e7ceddcbaebeb71d8f204ed9ea3466e61fd2d8c7e6c73.html",
+      "title": "海尔云溪MAX法式冰箱-海尔云溪MAX法式冰箱促销价格、海尔云溪MAX ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSp8fbEkXQGNyFXWRNtCoClK6hGQt-nDKwhFA&s",
+      "image": "https://g-search3.alicdn.com/img/bao/uploaded/i4/i1/4002518261/O1CN01Cnftsq2Atb2zAB2aN_!!4002518261.jpg",
+      "source": "淘宝逛一逛"
+    },
+    {
+      "url": "https://www.dealmoon.cn/product/royalstar-double-door-refrigerator-38l-energy-efficient-fridge-freezer/8667440",
+      "title": "Double-Door Refrigerator 38L Energy-Efficient Fridge Freezer ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5BQmgY02JKhDHOTFM_4Glik5MP3-8XrLfxA&s",
+      "image": "https://imgcache.dealmoon.com/thumbimg.dealmoon.com/us2611/dealmoon/27d/53f/32a/46fbae026585f56b9242d57x800x800x46.png_480_480_2_b5ae.png",
+      "source": "Dealmoon"
+    },
+    {
+      "url": "https://www.elifemall.com.tw/product/2142627",
+      "title": "ACER Predator Neo 13代i5 RTX4060電競筆電PHN16-71-56ZU｜全國 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSU-lNUYU1d_qlJfHvKO-lpzPXNB5tYsisnrg&s",
+      "image": "https://ecimg.elifemall.com.tw/App_Images/753/ECSort/2026/1005/027cfbeb-bc34-40e9-9c1d-65815394f745.jpg.webp",
+      "source": "全國電子"
+    },
+    {
+      "url": "https://spartanappliances.com.au/brands/hitachi",
+      "title": "Hitachi Appliances | Spartan",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5tFiJrCMendUkV3VINp3dyyKgk3q933he2w&s",
+      "image": "https://cdn11.bigcommerce.com/s-npke0f4fvr/images/stencil/500x659/products/8027/41353/R-GW670T_AU_02__82240.1760938952.jpg?c=2",
+      "source": "Spartan Appliances"
+    },
+    {
+      "url": "https://www.leesharing.com/toshiba-japandi-kumo-0226/",
+      "title": "让厨房颜值升级的秘密——Toshiba JAPANDi 系列KUMO 冰箱– LEESHARING",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSc5WXhSEbF07qdG2Cbrpf9_BRpKzD6xNUm0A&s",
+      "image": "https://www.leesharing.com/wp-content/uploads/2026/02/Toshiba-x-JAPANDi-KUMO-4-800x800.jpg",
+      "source": "LEESHARING"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1TSJE6nEQW/",
+      "title": "小米法式400L超薄零嵌冰箱BCD-400WFSMPI开箱评测：小户型也能 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-9m4X_dk5xkHKi8q-pQj-3m54JmWiLVAJCA&s",
+      "image": "https://i1.hdslb.com/bfs/archive/421ee71828a61f352ead189d7475cf615872f46f.jpg@1200w_630h",
+      "source": "Bilibili"
+    },
+    {
+      "url": "https://www.senheng.com.my/product/580l-multi-door-japandi-series-kumo/",
+      "title": "580L JAPANDi Kumo Multi-Door Fridge | Senheng",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIaLX2iEu8AE-S2ssyJHhhdgnk4l89PvR4rA&s",
+      "image": "https://www.senheng.com.my/wp-content/uploads/2026/03/580L-3.jpg",
+      "source": "Senheng"
+    },
+    {
+      "url": "https://www.builtinpro.hk/r-hsf48nh-sw",
+      "title": "Hitachi 日立R-HSF48NH-SW 372公升多門雪櫃(絲霧白) (包拆箱埋位 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhIGNAjQSkXXsTHixLpCwJhuIxz5PuqoZgXA&s",
+      "image": "https://www.builtinpro.hk/image/cachewebp/data/product/2021-11/2021-11-04-100502_R-HSF48NH-SW-450x450.webp",
+      "source": "BUILT-IN PRO"
+    },
+    {
+      "url": "https://www.mieleusa.com/",
+      "title": "Welcome to Miele – Immer Besser | Miele",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvhDV_0S8qHMjEfAP_m-5D7QG7rz32tAY5sA&s",
+      "image": "https://media.miele.com/dam/add3950e-628d-4243-92a9-b4ef00b750ed/20000463191_16x9.png",
+      "source": "www.mieleusa.com"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "search_type": "all",
+    "recorded_at": "2026-12-02T15:22:51",
+    "query_sha256": "00099b90358db9ca222d40bdcaae3ee6fa96e510cc87e70f749e6bc588444102",
+    "source_path": "D:/ai game creat/ad-sentry/fixtures/eval_blind/holdout_public_ads/images/haier_kitchen_scene.jpg",
+    "exact_matches": 0,
+    "visual_matches": 60,
+    "latency_s": 9.751
+  }
+}

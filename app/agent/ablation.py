@@ -17,13 +17,3 @@ def planner_enabled() -> bool:
     return bool(settings.ablation_planner)
 
 
-def vlm_baseline_requested() -> bool:
-    return bool(settings.baseline_vlm_only)
-
-
-def snapshot() -> dict:
-    return {
-        "verifier": verifier_enabled(),
-        "planner": planner_enabled(),
-        "baseline_vlm_only": vlm_baseline_requested(),
-    }

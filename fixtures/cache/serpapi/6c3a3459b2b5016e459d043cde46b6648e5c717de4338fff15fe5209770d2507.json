@@ -1,0 +1,505 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://www.taobao.com/list/item/Q3psTHg5WVU5ZXNpWG9jamZmaXRMQT09.htm",
+      "title": "蒙牛一米八八儿童奶粉188奶粉学生含钙赖氨酸营养旗舰店-淘宝 ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQf-4G98BQvxDjJSaRF3BsPveQfHbqK6AjBJQ&s",
+      "image": "https://img.alicdn.com/imgextra/i2/2218348775938/O1CN01TZBf661tjetqMKK8P_!!4611686018427382274-2-item_pic.png",
+      "source": "Taobao"
+    },
+    {
+      "url": "https://www.taobao.com/list/item/QytJcVREeGlockszbVFzaWxYZnZxUT09.htm?spm=a21wu.24122187/default.recommend-goods.6",
+      "title": "买十袋送十袋此链接不计入积分】一米八八官方正品儿童奶粉-淘宝 ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUs7FRdsk_VWgAtS7jU_44549XoO5zhlfRog&s",
+      "image": "https://img.alicdn.com/imgextra/i2/2218348775938/O1CN013aJLoI1tjetq2yUgN_!!4611686018427382274-2-item_pic.png_q50.jpg_.webp",
+      "source": "Taobao"
+    },
+    {
+      "url": "https://guangtao.taobao.com/product-2a84b0d4098a71e1f466e545e54a7b54403277119e1b7033d17a1ccc162df0f2.html",
+      "title": "蒙牛1米88牛奶-蒙牛1米88牛奶促销价格、蒙牛1米88牛奶品牌- 淘宝",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVJrz4mlFBjvyjIUbZCf2Xaa5tTKpaXMNu4w&s",
+      "image": "https://g-search3.alicdn.com/img/bao/uploaded/i4/i3/2208924983114/O1CN01M4d91J1YsGSElZXzz_!!2208924983114.jpg",
+      "source": "淘宝逛一逛"
+    },
+    {
+      "url": "https://m.sohu.com/a/1056029826_122950388",
+      "title": "蒙牛一米八八vs 贝因美红爱：两款儿童奶粉实测对比，宝妈选奶避 ...",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxCGaFOaiuGZXv55zZFouPd-vdjbxQLTOZwg&s",
+      "image": "https://q9.itc.cn/q_70/images03/20260729/c1d7605792974ee492e31133dd53fe60.png",
+      "source": "搜狐"
+    },
+    {
+      "url": "https://www.sohu.com/a/1083292775_122950388",
+      "title": "蒙牛一米八八儿童成长奶粉实测：看懂儿童奶粉与牛奶的底层差异_ ...",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3i72Ti8G50aMeg1Cw9MugzrtpPvq-93v18Q&s",
+      "image": "https://q3.itc.cn/q_70/images03/20261002/731550180689448b87f9b9a48fcc8cc2.png",
+      "source": "搜狐"
+    },
+    {
+      "url": "https://wiki.smzdm.com/p/zvemxrr/",
+      "title": "蒙牛一米八八4段儿童配方奶粉CBP益生菌罐装助力成长增加免疫力 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9H8ZN41YVJGvHhACGCGaTr2LKoupfZ0kMqA&s",
+      "image": "https://y.zdmimg.com/202601/30/697bf0ef07f8b3285.jpg_a640.jpg",
+      "source": "百科- 什么值得买"
+    },
+    {
+      "url": "http://m.xsyanjiu.com/nd.jsp?id=2501",
+      "title": "蒙牛儿童奶粉广告“身高差距约30%”被指数据引用不当，客服回应称 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQj_IqBGW1VopWKbvYMGuKM3IW8uPZIcUSHyg&s",
+      "image": "http://32329882.s21i.faiusr.com/4/ABUIABAEGAAgy93WyAYok4_bgAYwtwY4rgM.png",
+      "source": "新识研究所"
+    },
+    {
+      "url": "https://biz.ifeng.com/c/8pu81UBm0Ue",
+      "title": "在篮球场上长高长壮长胆量！蒙牛一米八八青少年篮球赛重庆站释放 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQx7L3Jl1BwjSCjpH3_Gvigur9ijGVjO9w74w&s",
+      "image": "https://x0.ifengimg.com/res/2026/F23079EAAB386824A71D1830A5DE185F15598787_size1095_w1629_h912.png",
+      "source": "商业- 凤凰网"
+    },
+    {
+      "url": "https://wiki.smzdm.com/p/eew5x31/",
+      "title": "蒙牛一米八八4段儿童配方奶粉CBP益生菌罐装助力成长增加免疫力 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQr_j52EJ7ymZQYxZVoeVJnJC_odmw_wV2ehg&s",
+      "image": "https://y.zdmimg.com/202601/21/6970571b3b7bb491.jpg",
+      "source": "百科- 什么值得买"
+    },
+    {
+      "url": "https://best.pconline.com.cn/youhui/16179309.html?ad=9036&ldjc4ta=best_0",
+      "title": "蒙牛儿童奶粉蒙牛一米八八儿童成长奶粉3-15岁儿童补钙学生青少年 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbncJafsNDCWgkIegMyTZwUvGmKZRSbQPzHA&s",
+      "image": "https://img14.360buyimg.com/pop/s500x500_jfs/t1/307412/29/16027/125182/686f38a0F89f93b8a/47a0885f5a715e28.png",
+      "source": "聚超值"
+    },
+    {
+      "url": "https://goods.taobao.com/t/xueshengnaifen_384/6355aa72a2099d7788dd0322d74780e4.html",
+      "title": "蒙牛一米八八儿童成长配方牛奶粉学生高青少年赖氨酸3-15岁旗舰店 ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGAj0rloWPMYrJ7yRy5_0b4UQe37I0DqRwhQ&s",
+      "image": "https://img.alicdn.com/imgextra/i2/2639374191/O1CN01EjEN5ITc9AH2vH2e_!!2639374191.jpg",
+      "source": "淘宝好物网- Taobao"
+    },
+    {
+      "url": "https://cj.sina.cn/articles/view/7199910176/1ad25e92000101gui8",
+      "title": "一米八八”暗示儿童长高？蒙牛们盯上“身高生意”_新浪财经",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTye9jDQvurcm-mAt0tyKGtom9em4jf08eTYg&s",
+      "image": "https://k.sinaimg.cn/n/sinakd20111/225/w1183h642/20260318/aaec-b538e26a59444760294019e5aacca458.png/w700d1q75cms.jpg",
+      "source": "新浪财经"
+    },
+    {
+      "url": "https://zhuanlan.zhihu.com/p/621857606",
+      "title": "蒙牛一米八八是儿童奶粉天花板？还是营销噱头？实测揭晓答案- 知乎",
+      "match_type": "similar",
+      "domain_kind": "blog",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpBwQNjRGXpl2w1siHbAX_nTgXJrMEY7migw&s",
+      "image": "https://picx.zhimg.com/v2-52344579892a06a80a4ab90d4eb7b467_1440w.jpg",
+      "source": "知乎专栏"
+    },
+    {
+      "url": "https://baike.baidu.com/item/蒙牛一米八八/58685411",
+      "title": "蒙牛一米八八_百度百科",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjGHIZV5k46LV15gcTJjKidHOgRvlDJ3DhjQ&s",
+      "image": "https://bkimg.cdn.bcebos.com/pic/738b4710b912c8fcc3ce2707305f8545d688d53f8bfe?x-bce-process=image/resize,m_lfit,w_536,limit_1/quality,Q_70",
+      "source": "百度百科"
+    },
+    {
+      "url": "https://nb.ifeng.com/c/8wPgrihK1LW",
+      "title": "3到7岁儿童奶粉品牌排行榜TOP10：全面营养易吸收，助力宝宝健康 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgzXADpo-YrhkRZ12EyIMYQEe5xNRa8Z0VJQ&s",
+      "image": "https://x0.ifengimg.com/ucms/2026_38/246AFF9E21A963B93FF8AF86A320BABC1AA97672_size2203_w650_h866.png",
+      "source": "凤凰网宁波"
+    },
+    {
+      "url": "https://www.mengniu.com.cn/news/Powdered/detail/24764.html",
+      "title": "蒙牛奶粉：各年龄段全线发力蒙牛奶粉重回增长_蒙牛官网",
+      "match_type": "similar",
+      "domain_kind": "official",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS49M-MH0LJKpNHkCZR87I3Jq1L9R4ZxKL8UA&s",
+      "image": "https://img.mengniu.com.cn/Uploads/Mnnew/Picture/2025/08/28/u68b019871c070.png",
+      "source": "蒙牛官网",
+      "note": "品牌官网域名（蒙牛）"
+    },
+    {
+      "url": "https://m.baidu.com/bh/m/detail/ar_5301730166858254410?frsrcid=rec",
+      "title": "2岁宝宝奶粉推荐：高性价比选择指南",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6B22FZg2DWWnRVrM4RB4N02YV-84itG_gpg&s",
+      "image": "https://selfpage-gips.cdn.bcebos.com/b57d0f7952ea481984b8a2ef197faa84?x-bce-process=image/auto-orient,o_1/resize,w_1242,limit_1/quality,Q_86/format,f_auto",
+      "source": "m.baidu.com"
+    },
+    {
+      "url": "https://www.taobao.com/list/item/aklDdE9jV2FjeUpLODMyL1VkMVdIdz09.htm",
+      "title": "蒙牛一米八八儿童奶粉3-15岁学生奶粉赖氨酸乳铁蛋白牛奶粉-淘宝 ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJJg4Ve3ojikLA8cEv4x-pRmcoScJtyeFi6w&s",
+      "image": "https://img.alicdn.com/imgextra/O1CN01b6Jyf225tWqbVXGyX_!!6000000007584-2-yinhe.png",
+      "source": "Taobao"
+    },
+    {
+      "url": "https://www.donews.com/news/detail/1/6262978.html",
+      "title": "蒙牛一米八八儿童奶粉被指篡改研究数据用于广告宣传- DoNews",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHeCqSKsfzExuAHjqZ6nbZtebj3LfnLK_foA&s",
+      "image": "https://img6.donews.com/img/2025/11/20/img_pic_331763631209.webp?x-oss-process=image/format,jpg",
+      "source": "DoNews"
+    },
+    {
+      "url": "https://post.smzdm.com/talk/p/a8wewq67/",
+      "title": "儿童成长奶粉喝哪款合适呢？_什么值得买",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5sg7AdAwzrkMNMFmqy2cYfjEU1Rzrv6CWJw&s",
+      "image": "https://a.zdmimg.com/202509/25/68d4b84214cf5579.jpg_e1080.jpg",
+      "source": "什么值得买"
+    },
+    {
+      "url": "https://www.lazada.com.my/tag/mengniu-milk/",
+      "title": "Buy Mengniu Milk Online at a Better Price | Lazada Malaysia",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKsF38bnGe2NgyQQfMUaDEGBxx5dAVSbtzCQ&s",
+      "image": "https://filebroker-cdn.lazada.com.my/kf/S31e638b5b3194fccba9abfe00a197f7fs.jpg",
+      "source": "Lazada Malaysia"
+    },
+    {
+      "url": "https://www.jd.com/phb/1319f7a8fab5136085f3.html",
+      "title": "12岁儿童奶粉品牌排行榜- 十大品牌- 京东",
+      "match_type": "similar",
+      "domain_kind": "official",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSC00ax4BxJrqt9jkC-5qQez3_nCUtgmBj_nA&s",
+      "image": "https://img10.360buyimg.com/n4/s330x330_jfs/t1/587759/14/4482/159379/6afa7fedF54f62c43/0083320320cb8beb.jpg",
+      "source": "www.jd.com",
+      "note": "品牌官网域名（京东）"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1hugJ6NEca/",
+      "title": "蒙牛一米八八儿童奶粉3-15岁学生含钙青少年乳铁蛋白赖氨酸配方牛 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpPHmlE-R14oOsUSYtTyOidsJjalpC_3dCQQ&s",
+      "image": "https://i0.hdslb.com/bfs/archive/5cf656a550b81570a048c124bea706f9849f9a3f.jpg@1280w_720h",
+      "source": "Bilibili"
+    },
+    {
+      "url": "https://xueqiu.com/1780873109/361215741",
+      "title": "蒙牛乳业(02319)$差异化对国人，对国外（含香港）搞特供，大陆人 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlXd9bMUv9MNe8c3M2n-k1h7Fi_VhkyI3orA&s",
+      "image": "https://xqimg.imedao.com/19a77ee3afc16b6a3faa2f8c.jpeg!800.jpg",
+      "source": "雪球"
+    },
+    {
+      "url": "https://www.mengniu.com.cn/newproducts.html",
+      "title": "新品_蒙牛官网",
+      "match_type": "similar",
+      "domain_kind": "official",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSb_uN_BXrM3iyC7vHshb9mxaPcaoucZRzjWg&s",
+      "image": "https://img.mengniu.com.cn/Uploads/Mnnew/Picture/2025/11/03/s69087d2f10ec3.png",
+      "source": "蒙牛官网",
+      "note": "品牌官网域名（蒙牛）"
+    },
+    {
+      "url": "https://www.lazada.com.ph/tag/calcium-powder-milk-for-kids/",
+      "title": "Shop Calcium Powder Milk For Kids Cheap – Fast & Easy ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjULxNwY9yxT7KvhQ_g_Qb5VXZKj-qngemSA&s",
+      "image": "https://filebroker-cdn.lazada.com.ph/kf/Sbf112875d675423eb42090d47c76e677w.jpg",
+      "source": "Lazada Philippines"
+    },
+    {
+      "url": "https://wiki.smzdm.com/p/4qnzxv6/",
+      "title": "蒙牛一米八八儿童奶粉CBP高钙800g*2罐【报价价格评测怎么样 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJsBlnp123TycsS6QOtK0U0AB88Ajd_NDG9g&s",
+      "image": "https://y.zdmimg.com/202511/26/6926ab4ce7b851462.png_d800.jpg",
+      "source": "百科- 什么值得买"
+    },
+    {
+      "url": "https://m.bjnews.com.cn/detail/1773546706168845.html",
+      "title": "直播间里的儿童奶粉：“一米八八”暗示长高，利用话术制造焦虑",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxOaQRRehejq7s8I0GlFxexUBwIMDaw74FMw&s",
+      "image": "https://media.bjnews.com.cn/fz/html/AttachPubDev/2026/3/wangrf20263151151432943892.jpg",
+      "source": "新京报"
+    },
+    {
+      "url": "https://www.foodtalks.cn/news/54056",
+      "title": "什么是安琪酵母β-葡聚糖？新食品原料中的“超级灵芝”-FoodTalks ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtovMZ2ZV8ZRC4jK69BetzxPT_kk3vGFfsRQ&s",
+      "image": "https://static.foodtalks.cn/image/news/99cd1507f90d9e333397c7227adefdd9df11.jpg",
+      "source": "FoodTalks"
+    },
+    {
+      "url": "https://www.joyea.cn/h-col-157.html",
+      "title": "仅一公司JOYEA | 助建理想工厂",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcXNWxgX7_BdK7BZbxWmyU2D7ykXbRHRvJYA&s",
+      "image": "https://33673682.s21i.faiusr.com/2/1/ABUIABACGAAgpLLKxgYo0s2M4QIw-AI4yAE.jpg.webp",
+      "source": "仅一公司JOYEA | 助建理想工厂"
+    },
+    {
+      "url": "http://www.myguancha.com/post/27794.html",
+      "title": "从NBA中国赛到少年篮球场，蒙牛MN Hi188持续拓展“运动+营养”新场景",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3V4L324Cnhn-XO5KSf_HxZcTJ1uTT2JH4aQ&s",
+      "image": "http://images.myguancha.com/default/20261012/d5f6a93fea96a7094c296895861658a0.jpg!watermark",
+      "source": "www.myguancha.com"
+    },
+    {
+      "url": "https://health.baidu.com/m/detail/ar_5513145229095365384",
+      "title": "16岁青少年奶粉推荐：选对奶粉助成长",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEE2PPwOwMLAdVyM-desvP64X0npeZ1_H4OQ&s",
+      "image": "https://selfpage-gips.cdn.bcebos.com/410fba496d93f02e1656930548f169b3?x-bce-process=image/auto-orient,o_1/resize,w_1242,limit_1/quality,Q_86/format,f_auto",
+      "source": "Baidu Health"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1pPnD6NEbH/",
+      "title": "蒙牛一米八八儿童奶粉，富含多种微量元素_哔哩哔哩_bilibili",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRfeD1HsEVv4sd4htG4kCore4YF2vB2BAeUQ&s",
+      "image": "https://i2.hdslb.com/bfs/archive/71255d9d8a35c8117bdf3295aa5ce9b4dcb5724c.jpg@1200w_630h",
+      "source": "Bilibili"
+    },
+    {
+      "url": "https://www.sohu.com/a/540498418_121123813",
+      "title": "抓住长高的“黄金期”，孩子可以多长10cm，聪明父母都这样做。_搜狐网",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRiZbaxzKb3Zg-z8DiEPHDvzWQbHvz8sg16Ag&s",
+      "image": "https://p0.itc.cn/q_70/images03/20220423/72d05d7ccf7e4f93b74f77e18f9d0316.jpeg",
+      "source": "搜狐"
+    },
+    {
+      "url": "https://www.mengniu.com.cn/news/Powdered/detail/20528.html",
+      "title": "蒙牛奶粉模式重塑扭亏为盈贝拉米跨境有机婴幼儿奶粉第一_蒙牛官网",
+      "match_type": "similar",
+      "domain_kind": "official",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2aUeyCDVP53ma-ur_ZfTfOkmXT1_689UQiw&s",
+      "image": "https://img.mengniu.com.cn/Uploads/Mnnew/Picture/2024/09/04/u66d813ffb3b99.png",
+      "source": "蒙牛官网",
+      "note": "品牌官网域名（蒙牛）"
+    },
+    {
+      "url": "https://www.dorabira.com/series-dobei/",
+      "title": "朵倍系列| 朵拉倍拉旗下营养配方产品线",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSelprRUPqTwyNKbjnnBoIqsRahh_bJvoMR7g&s",
+      "image": "https://9754841.s21i.faiusr.com/4/ABUIABAEGAAghOqi1QYoh-OZtQcwyBg4tR0.png",
+      "source": "专注肠胃健康的西安功能性奶粉企业"
+    },
+    {
+      "url": "https://wiki.smzdm.com/p/jmn1xev/",
+      "title": "蒙牛188蒙牛奶粉蒙牛一米八八儿童牛奶粉助增成长高钙中小学3罐 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgqarfDPC2hm7eFPj-OsfVegYR-Ysx5lJV0g&s",
+      "image": "https://qny.smzdm.com/202401/25/65b241c7d7d412557.jpg_a640.jpg",
+      "source": "百科- 什么值得买"
+    },
+    {
+      "url": "https://cnnect.net/brand_detail/mengniu",
+      "title": "蒙牛（Mengniu）の商品を淘宝（タオバオ）・天猫・アリババから ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCIPWLRbbRnylPfHxcoVr5yMw5xmNzq3ENmQ&s",
+      "image": "https://img.alicdn.com/imgextra/i3/2221837596116/O1CN01JyMYV71v3BSjaofxN_!!2221837596116.jpg",
+      "source": "CNNECT"
+    },
+    {
+      "url": "https://wap.eastmoney.com/a/202603193677766845.html",
+      "title": "蒙牛一米八八奶粉深陷虚假宣传争议，炒作“长高”概念收割家长焦虑",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAlbJyr4Al_MsEeLhXZzYShRVOsEmeffcOSQ&s",
+      "image": "https://np-newspic.dfcfw.com/download/D24884352844678603759_w865h1130.jpg",
+      "source": "东方财富网"
+    },
+    {
+      "url": "https://www.sina.cn/news/detail/5276833027197582.html",
+      "title": "蒙牛普通奶粉暗示能长一米八八# 315曝光儿童奶粉增高乱象，太敢 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8qe7Cvw7_sHsJS_-h3JYQHj2H9QtbNPqWtQ&s",
+      "image": "http://wx2.sinaimg.cn/middle/7e706cafgy1ib7x0hwfa2j20mi140jxg.jpg",
+      "source": "新浪"
+    },
+    {
+      "url": "https://goods.taobao.com/t/ertongnaifenfei4duan_7432/6c8003a42716fc5c326d4054eefa724b.html",
+      "title": "9罐装黄金奶粉，让宝贝长高高的秘诀身高成长秘籍✨【9罐黄金提升 ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlWTWnTmiwp_PHrofZ9RrR11iknl_td5PLfg&s",
+      "image": "https://img.alicdn.com/imgextra/i3/2218348775938/O1CN01iJkzC81tjetUM7bZp_!!4611686018427382274-0-item_pic.jpg",
+      "source": "淘宝好物网- Taobao"
+    },
+    {
+      "url": "http://www.bilibili.com/video/BV1A1gE6DEw8",
+      "title": "蒙牛儿童奶，孩子爱喝89_哔哩哔哩_bilibili",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrTt0hU_0ZDG14sPUjnGmpbWuIgjzVB0uwpQ&s",
+      "image": "https://i0.hdslb.com/bfs/archive/82a04fe7e8616de161ba5dc4bb84997a6a8c0764.jpg@1280w_720h",
+      "source": "Bilibili"
+    },
+    {
+      "url": "https://m.baidu.com/bh/m/detail/ar_10112212465123214673?frsrcid=rec",
+      "title": "儿童奶粉排名前十名品牌，这10款营养全面，宝宝喝得更健康",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNUThQYNr7Z7cj0MJBaNErUwnBlxrRerUcfw&s",
+      "image": "https://pic.rmb.bdstatic.com/bjh/250915/dump/3ea86833e1179ff61058a5cd4ba0c31c.png?x-bce-process=image/auto-orient,o_1/resize,w_1242,limit_1/quality,Q_86/format,f_auto",
+      "source": "m.baidu.com"
+    },
+    {
+      "url": "https://view.inews.qq.com/a/20251117A001KB00",
+      "title": "蒙牛“一米八八”儿童奶粉涉嫌虚假宣传？",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjROa1oqtKt3M6PwvX4N5AeCkKIyXdRKtH2Q&s",
+      "image": "https://inews.gtimg.com/om_bt/O8-iEDanGirvoT8F4YAPH6uICUBCAI4GXvu9hYyZTHMNcAA/641",
+      "source": "QQ.com"
+    },
+    {
+      "url": "http://www.010cj.com/news/2026-08-27/768.html",
+      "title": "超30%逆势增长！蒙牛奶粉以长期价值驱动高质量增长_环球财经网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxUgDBDOz6wubDld6WAOZGV6vzq8suQCsv3g&s",
+      "image": "https://mjpicpri.oss-cn-hangzhou.aliyuncs.com/Uploadfiles/20260827/6392343936963858936933401.jpg",
+      "source": "环球财经网"
+    },
+    {
+      "url": "https://wiki.smzdm.com/p/8mm556q/",
+      "title": "蒙牛188奶粉一米八八儿童奶粉青少年成长补充锌配方牛奶粉袋 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTD2T5AE_xcDkzolYt0JYLADat7zcwniXAmWg&s",
+      "image": "https://y.zdmimg.com/202403/10/65ed6d299f21c9395.png_d800.jpg",
+      "source": "百科- 什么值得买"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=Ln0HvWirOFw",
+      "title": "China Men's Basketball loses to Lebanon; fans demand the ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDmSR81Yws_xafxf_xlC2cHL6L4fLLBNa76Q&s",
+      "image": "https://i.ytimg.com/vi/BzEXUbIdj7k/hq720.jpg?sqp=-oaymwE7CK4FEIIDSFryq4qpAy0IARUAAAAAGAElAADIQj0AgKJD8AEB-AHCB4AC0AWKAgwIABABGH8gEygcMA8=&rs=AOn4CLACbSYHX5DEEAxe0ui8vRDM0iDq0A",
+      "source": "YouTube"
+    },
+    {
+      "url": "http://www.ce.cn/cysc/sp/wy/202409/02/t20240902_39125024.shtml",
+      "title": "蒙牛奶粉模式重塑扭亏为盈贝拉米跨境有机婴幼儿奶粉第一_中国 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTh6emyiD8yFf6FnySHgE83AKalPl8DILMSw&s",
+      "image": "http://www.ce.cn/cysc/sp/wy/202409/02/W020250415706974144097.jpg",
+      "source": "中国经济网"
+    },
+    {
+      "url": "https://www.taizile.net/product_lg.htm",
+      "title": "哈尔滨太子乐乳业集团有限公司官网-每滴欢乐尽在太子乐",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrRK7X4j4tzeDdxexSbFFafwcJkY3zkPsWLg&s",
+      "image": "https://www.taizile.net/resources/front/taizileweb/images/legao2025/bwzz@03bt-01.png",
+      "source": "太子乐"
+    },
+    {
+      "url": "https://drinkarizona.com/",
+      "title": "AriZona Beverages – DrinkAriZona",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdf2nhDBmsmTD-V5ZiirJdtXt1uHSkdxBCIQ&s",
+      "image": "https://drinkarizona.com/cdn/shop/files/SLIDER_Hero-Img_BYO12pk_Mobile.png?v=1773072793&width=1280",
+      "source": "drinkarizona.com"
+    },
+    {
+      "url": "https://m.1288.tv/product/589818.html",
+      "title": "高臣名典全骨营养儿童成长奶粉-火爆孕婴童招商网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdiE8pNbYbiK_Yo-ptTvxaSq8UytdddWyGYQ&s",
+      "image": "https://www.1288.tv/Img/Imgbrand/2026/07-10/2026071016141674120.jpg",
+      "source": "火爆孕婴童招商网"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1mRnK6HENN/",
+      "title": "3-15岁儿童奶粉怎么选？1620元拿下的蒙牛乳铁蛋白奶粉，到底值不 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGzyxD5LYh2-UVbP70yAa4w-fQQQ9jSciyDw&s",
+      "image": "https://i0.hdslb.com/bfs/archive/cf23e3b06117cf906f6f9392f78e6733e82708c1.png@375w_210h_1c",
+      "source": "Bilibili"
+    },
+    {
+      "url": "https://www.bluebell.com/",
+      "title": "Blue Bell Creameries | The Best Ice Cream in the Country",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXmI_co0ZtzWuvjJnFnrtIvXE6LLtvzVaH5w&s",
+      "image": "https://www.bluebell.com/wp-content/uploads/2026/09/White_Chocolate_Mocha_Desktop.jpg",
+      "source": "www.bluebell.com"
+    },
+    {
+      "url": "https://baike.baidu.com/item/2025年蒙牛奶粉被指篡数据事件/66988672",
+      "title": "2025年蒙牛奶粉被指篡数据事件_百度百科",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTo1YLpQz5NBdPEg7w9Ggok4Y-PtlhqRiHqPA&s",
+      "image": "https://bkimg.cdn.bcebos.com/pic/83025aafa40f4bfbfbed499ef4146ff0f736aec3b2ff?x-bce-process=image/format,f_auto/quality,Q_80/resize,m_lfit,limit_1,h_700",
+      "source": "百度百科"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "search_type": "all",
+    "recorded_at": "2026-12-02T15:22:26",
+    "query_sha256": "6c3a3459b2b5016e459d043cde46b6648e5c717de4338fff15fe5209770d2507",
+    "source_path": "D:/ai game creat/ad-sentry/fixtures/eval_blind/holdout_public_ads/images/mengniu_formula_orange.png",
+    "exact_matches": 0,
+    "visual_matches": 60,
+    "latency_s": 6.345
+  }
+}

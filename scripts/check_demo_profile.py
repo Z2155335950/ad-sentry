@@ -18,7 +18,7 @@ REQUIRED = {
     "TOOLS_MODE": "live",
     "IMAGE_SEARCH_PROVIDER": "serpapi",
     "SERPAPI_CACHE_ONLY": "false",
-    "ELEMENT_SEARCH_STRATEGY": "fast",
+    "ELEMENT_SEARCH_STRATEGY": "manual",
 }
 # .env.demo 里写密钥会以空值覆盖 .env 的真实 key，必须禁止
 FORBIDDEN_KEYS = {"SERPAPI_API_KEY"}

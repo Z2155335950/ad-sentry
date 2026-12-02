@@ -1,0 +1,528 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://www.instagram.com/p/DXO3hpfE_sI/",
+      "title": "South Indian filter coffee this is the first copy in India....",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBc1E94yZ97zWuKVP-tYzwCB10Mkfsz8g8Yw&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3877280072449908193",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.shutterstock.com/image-photo/south-indian-traditional-steaming-filter-coffee-2333758365",
+      "title": "South Indian Traditional Steaming Filter Coffee Stock Photo ...",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGLhknR60_Kz_etHRKItNxNolnSI6JQ8kMHw&s",
+      "image": "https://www.shutterstock.com/shutterstock/photos/2333758365/display_1500/stock-photo-south-indian-traditional-steaming-filter-coffee-in-a-traditional-brass-dabra-coffee-cup-on-a-2333758365.jpg",
+      "source": "Shutterstock"
+    },
+    {
+      "url": "https://www.dealmoon.com/post/2505265",
+      "title": "湾区美食｜Buon Me Cafe｜榴莲椰子好好喝！ | 社区美食精选",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThC3PBPvZzFvT-9kYH4IlLluIU-pezj0XApg&s",
+      "image": "https://imgcache.dealmoon.com/fsvrugccache.dealmoon.com/us2503/ugc/15d/e1d/de8/7ffecc42918b2a68e9bb3fex1440x1920x806.jpg_1280_1280_3_e960.jpg",
+      "source": "Dealmoon"
+    },
+    {
+      "url": "https://www.tastingtable.com/1734063/what-is-south-indian-filter-coffee/",
+      "title": "What Is South Indian Filter Coffee And How It's Different ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcjAa7iYfDWR4KFhuAJD93avC7f2HrthrXVw&s",
+      "image": "https://www.tastingtable.com/img/gallery/the-brewing-method-that-makes-south-indian-filter-coffee-unique/filter-coffee-is-slowly-gravity-dripped-and-manually-aerated-for-world-class-craft-1733847564.jpg",
+      "source": "Tasting Table"
+    },
+    {
+      "url": "https://www.amazon.com/Dispenser-Storage-Stainless-included-Meditation/dp/B0BDYTYV72",
+      "title": "Amazon.com | American Ayurveda 100% Pure Copper Water ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFFerq7qNqqHDoESgqmXdRuNt_PJdtIgyT0Q&s",
+      "image": "https://m.media-amazon.com/images/I/71Nx8piaVsL._AC_UF350,350_QL80_.jpg",
+      "source": "Amazon.com"
+    },
+    {
+      "url": "https://www.alibaba.com/product-detail/Stainless-Steel-Vietnam-Coffee-Drip-Pot_1600371123496.html",
+      "title": "Traditional Vietnamese Coffee Maker - Hand-Brewed Perfection",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBFJnaYbUrk9IsSrdUJmUoyu21LA5yV04QLw&s",
+      "image": "https://sc04.alicdn.com/kf/H4e8d3dcf82e749858b1443fd2d073c5fx.jpg_350x350.jpg",
+      "source": "Alibaba.com"
+    },
+    {
+      "url": "https://www.slurrp.com/photo-stories/the-saga-of-south-indian-filter-coffee-1666879318742",
+      "title": "The Saga Of South Indian Filter Coffee",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIPQF1SFlWURfmOBmr9YjW6fl4CuPUtoajDA&s",
+      "image": "https://images.slurrp.com/prodrecipe_images/cms/uv4q1t8a7y.webp",
+      "source": "Slurrp"
+    },
+    {
+      "url": "https://www.amazon.com/Gallon-Copper-Moonshine-Pot-Still/dp/B013ESQS46",
+      "title": "Amazon.com: 20 Gallon Copper Moonshine Pot Still with ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3SA7tbi-kVIKzRCyo2qf38ySXHN3bBymOmw&s",
+      "image": "https://m.media-amazon.com/images/I/81eTE3MexhL.jpg",
+      "source": "Amazon.com"
+    },
+    {
+      "url": "https://aldezmezcal.com/tahona-copper-still-wooden-tank/",
+      "title": "The Tahona, the Copper Still and the Wooden Tank – Aldez Mezcal",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwMyE8jxv4vDB_xw2aa4eqwQBNhOWYJNVp4g&s",
+      "image": "https://aldezmezcal.com/wp-content/uploads/2026/11/aldez-mezcal-blog-26-tahona-copper-still-wooden-tank.jpg",
+      "source": "Aldez Mezcal"
+    },
+    {
+      "url": "https://www.instagram.com/p/DfbY_GrGXlv/",
+      "title": "자랑합니다] (주)태산금형의 정밀가공 및 금형 제작을 책임지고 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPdCWv8LKEL8ZTMZTE_0fxEUas5typ1zPYfg&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=4024914968114785973",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.tablecheck.com/en/mixology-salon-tokyo",
+      "title": "Mixology Salon Tokyo - Restaurant Guide - TableCheck",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpEot8d75yvRMcB6N4HcsIlqCAs6PtZMP6Mg&s",
+      "image": "https://1.image.cdn.tablecheck.com/unsafe/full-fit-in/smart/https://cdn0.tablecheck.com/images/6a9e79519b6aadd77581ddcd/images/original/4defa12a.jpg?1788770641",
+      "source": "TableCheck"
+    },
+    {
+      "url": "https://www.becoming-carmen.com/destinations/hong-kong/traditional-herbal-teas",
+      "title": "A Complete Guide to Herbal Teas in Hong Kong — Becoming Carmen",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdIcv_rLAXP20I1_xlKQkCLfs_1ECCA9XQtw&s",
+      "image": "https://images.squarespace-cdn.com/content/v1/5fa57aacf5b0a90a76b0d7cc/1760431015804-J6GRISSOQTFJDDL9G51Y/becoming-carmen-travel-hong-kong-traditional-herbal-tea-shops",
+      "source": "Becoming Carmen"
+    },
+    {
+      "url": "https://www.swiggy.com/restaurants/mumbai/vashi/kamats-legacy-927044/dineout",
+      "title": "Kamats Legacy In Vashi, Mumbai | Reserve Your Table Now",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuQCn34lgbZ9EPp05U2bqMGENFKAsqjiB-9A&s",
+      "image": "https://dineout-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_600,h_468/DINEOUT_ALL_RESTAURANTS/IMAGES/RESTAURANT_IMAGE_SERVICE/2024/7/26/31bca587-1bfc-496e-8826-160d1f04fcc0_FilterKappi682a7b4e63594a63a641edcaa826b12c.JPG",
+      "source": "Swiggy"
+    },
+    {
+      "url": "https://www.youtube.com/shorts/gCexGl04fgs",
+      "title": "How to write 中 (zhōng) - middle, in, among | Basic Chinese ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGoICGROok3mvzjBNHu1ZTUIeQgJLK9MCbaA&s",
+      "image": "https://i.ytimg.com/vi/gCexGl04fgs/oardefault.jpg?sqp=-oaymwEYCJUDENAFSFqQAgHyq4qpAwcIARUAAIhC&rs=AOn4CLDfsy-DI_I5QDUPuNiJe20BCW5KwA",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://pappyco.com/products/authentic-pappy-van-winkle-museum-bee-by-trace-mayer-brass-keys",
+      "title": "Pappy Barrel Brass Keys Museum Bee | Pappy & Company",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZROnSoREwUY4cPV81Ae8lkkIPIy0tQ5_WBQ&s",
+      "image": "https://pappyco.com/cdn/shop/files/HoldayShoot23_1080x1080-75.jpg?v=1743533387&width=1080",
+      "source": "Pappy & Company"
+    },
+    {
+      "url": "https://www.istockphoto.com/photo/making-thai-coffee-and-tea-using-coffee-bag-in-ancient-stainless-steel-pot-gm1217621956-355497129",
+      "title": "Making Thai Coffee And Tea Using Coffee Bag In Ancient ...",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBewZGZ4SM5-H3c0Sh8DcgpMy81OG7CE1ocg&s",
+      "image": "https://media.istockphoto.com/id/1217621956/photo/making-thai-coffee-and-tea-using-coffee-bag-in-ancient-stainless-steel-pot.jpg?s=612x612&w=is&k=20&c=uV30NE-WXEOv9Kgr-TQi-yDr4RgfLOE6tNhI_ODvUHY=",
+      "source": "iStock"
+    },
+    {
+      "url": "https://www.mazubuybuy.com.tw/products/4b0300084",
+      "title": "風水好好玩】一桶金聚寶盆",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKaDykOaQZ32fYcl_9GMQtzVY1Z7ElmhucfA&s",
+      "image": "https://img.shoplineapp.com/media/image_clips/687df6d4f37d3c00105018e6/original.jpg?1753085651",
+      "source": "鎮瀾宮"
+    },
+    {
+      "url": "https://www.instagram.com/p/DUTDMVCE_A9/",
+      "title": "Before espresso machines, there was Vợt coffee. A humble ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTL0bP4qnhXC8ekre5iV-iNqYgxsTdYz01pUA&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3824414549924376637",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://en.namu.wiki/w/中",
+      "title": "中 - NamuWiki",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNc1G__9vBijS2po5bMGAFycW96IpTsWtt1Q&s",
+      "image": "https://i.namu.wiki/i/uxXvrGq6JERsEAuuD22xPz_WEizpQvpMXJVV1RKhvUSmJsPjERtjqFQX2VPjJmASAgfpq5fH3BnHuR5tHh-G0g.gif",
+      "source": "NamuWiki"
+    },
+    {
+      "url": "https://us.trip.com/things-to-do/detail/102285974/",
+      "title": "Chengdu Tea Tasting Experience: A Sip of Tradition, A ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgUBDWcRAvmdixxxgEOwdOFpnOADYzHyhzng&s",
+      "image": "https://ak-d.tripcdn.com/images/0354y12000qlosanv071D.jpg",
+      "source": "Trip.com"
+    },
+    {
+      "url": "https://www.corner.inc/place/p25AWJpqH372",
+      "title": "Yorozu - 2-chōme-3-32 Akasaka, Chuo Ward, Fukuoka | Corner",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4rY5wyf-VjRLx8dXULMozlhzMSoZwykjAdw&s",
+      "image": "https://cdn.corner.inc/place-photo/google-gallery/704180/9d00b4b76650ed569c596395a28c7040-2048.jpeg",
+      "source": "Corner"
+    },
+    {
+      "url": "https://www.unseenchina.com/zh-hant/restaurant/tao-tao-ju-taikoo-li-chengdu",
+      "title": "陶陶居酒家(成都太古里店) - 米其林粵菜餐廳- UnseenChina",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2rHzlLRKf0n3jrmRYyg7XeLnW7C7fhr2pGQ&s",
+      "image": "https://www.unseenchina.com/_next/image?url=https://assets.unseenchina.com/images/restaurants/taotaoju-chengdu-taikooli/chinese-tea-set-at-taotaoju-chengdu.jpg&w=3840&q=75",
+      "source": "UnseenChina"
+    },
+    {
+      "url": "https://www.facebook.com/groups/xuexizhongwen/posts/3567704996582443/",
+      "title": "What is the meaning of the word \"中\" in Chinese?",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQL3ZzGcnzdp1kndaBcunzhQVxzpLTXOD6vuw&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=391604496570498",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://thompsontraders.com/product/the-big-van-shaker/",
+      "title": "The Big Van Shaker – Thompson",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQehICx123augXdeYy9IXX4Xv0Z1uNtlngI1g&s",
+      "image": "https://thompsontraders.com/wp-content/uploads/2023/09/PAT-SHAK_THE-BIG-VAN-SHAKER-1.webp",
+      "source": "Thompson Traders"
+    },
+    {
+      "url": "https://ca.trip.com/things-to-do/detail/92941167/",
+      "title": "Chengdu Charm Tour: Panda Waterfall, Face-Changing ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsCJuMDdpziniIZ_p6H60OSuJ2kmRFTeMVqw&s",
+      "image": "https://ak-d.tripcdn.com/images/0351g12000j4ta7vk1637_C_750_750_Q80.jpg_.webp?_fr=wc",
+      "source": "Trip.com"
+    },
+    {
+      "url": "https://food.ndtv.com/food-drinks/chef-pankaj-bhadouria-shares-an-easy-way-to-clean-brass-and-copper-vessels-before-diwali-12149920",
+      "title": "Chef Pankaj Bhadouria Shares An Easy Way To Clean Brass And ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcYxljAKzbY6GgSxzlYUMYEJQq1365zYwsMw&s",
+      "image": "https://c.ndtvimg.com/2026-10/6hrbd1js_food_625x300_07_October_26.png?im=FeatureCrop,algorithm=dnn,width=384,height=384",
+      "source": "NDTV Food"
+    },
+    {
+      "url": "https://kamakshi.stck.me/profile",
+      "title": "About Degree Kaapi",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1ZB--h6CGbShla4171FjnAdPleM2aN0NSyw&s",
+      "image": "https://sk0.blr1.cdn.digitaloceanspaces.com/sites/7077/w300/logo_1641619901.jpeg",
+      "source": "Degree Kaapi"
+    },
+    {
+      "url": "https://www.airbnb.com/experiences/746730",
+      "title": "Distill a bottle of rum on mini copper stills · ☆5.0",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKd3b5wXxE4C_LS1G-ETSH4VVXn4dDF8_uLw&s",
+      "image": "https://a0.muscache.com/im/pictures/lombard/MtTemplate-746730-active_media/original/e4bc1a4e-fa45-4a0a-8604-d11c4c11a81c.jpg?im_w=1440&im_q=highq",
+      "source": "Airbnb"
+    },
+    {
+      "url": "https://wabunka-lux.jp/experiences/en_tsuiki-oohashi/",
+      "title": "Copper Hammering with an Artisan in Tsubame-Sanjo | Wabunka",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJD909Pf9npTtwb0GVD3jTOVYP7mAeVc-9Bg&s",
+      "image": "https://wabunka-lux.jp/cdn-cgi/image/format=auto,width=1080,onerror=redirect/https://images.microcms-assets.io/assets/a061b71b7a084ccfa781f19d8659cbbd/767165a5583d4e49a19433c91553cffa/en_tsuiki-oohashi_SPKV.jpg",
+      "source": "Wabunka"
+    },
+    {
+      "url": "https://www.instagram.com/p/DgPk4EGlBKt/",
+      "title": "Every kitchen has a story of how its favourite vessel found ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzZEB3uJO_9mSr-s0Hhe3X4yQMSku-aDE8GA&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=4039609559119301283",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.cntraveler.com/activities/north-adams/the-distillery-at-greylock-works",
+      "title": "The Distillery at Greylock WORKS – Distillery Review | Condé ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl01MIEG0sg2iQSnKJnuTMH8Cyu6g9SP19Hg&s",
+      "image": "https://media.cntraveler.com/photos/665748357f25c2eabda079f1/16:9/w_2560,c_limit/The Distillery at Greylock WORKS_GettyImages-1208808484.jpg",
+      "source": "Condé Nast Traveler"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=yKsr5VeFuMc",
+      "title": "Zhong 中[Meet the Chinese Characters] - YouTube",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLwnUPnOqlcSWEvMlGep3t9H3s6OzjcrxW-g&s",
+      "image": "https://i.ytimg.com/vi/4YhkcJg4bDg/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLAaU27mCbIG-eZvwbyjfK7EZ6k3cQ",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://unsplash.com/photos/a-man-in-a-red-apron-stirring-a-pot-of-food-9Ey9-6spN84",
+      "title": "A man in a red apron stirring a pot of food - Free Photo on ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTs3U7M9mg8xZY_QcEDrv0RYwhXn_ASZAHLcA&s",
+      "image": "https://images.unsplash.com/photo-1632999862007-d9d371e47afe?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA=",
+      "source": "Unsplash"
+    },
+    {
+      "url": "https://baike.baidu.com/item/中/977204",
+      "title": "中（汉语汉字）_百度百科",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxTBt70BMATlzdC8xTWWlDvd2fFa2ADOfHRA&s",
+      "image": "https://bkimg.cdn.bcebos.com/pic/d000baa1cd11728b47109e004ea4d4cec3fdfc0386c3?x-bce-process=image/format,f_auto/quality,Q_80/resize,m_lfit,limit_1,h_700",
+      "source": "百度百科"
+    },
+    {
+      "url": "http://cn.chinadaily.com.cn/a/202108/17/WS611b73a1a3101e7ce975f109.html",
+      "title": "贵州日报》聚焦习酒新型工业化道路- 中国日报网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfk3Q2US4jEYk7m60YDroTKikXV13W3N31AQ&s",
+      "image": "https://p3.toutiaoimg.com/img/pgc-image/ceb29ecd5d1644fcb85a38f503e904db~tplv-tt-shrink:640:0.image",
+      "source": "中国日报网"
+    },
+    {
+      "url": "https://americanayurveda.com/product/pure-copper-water-dispenser-5-gallon-countertop-ayurvedic-water-tank-with-stainless-steel-faucet-by-american-ayurveda/",
+      "title": "Pure Copper Water Dispenser 5 GallonCountertop with ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-2k7C9zr_rKEfjuVlrrwms0Dl2THkMR19MA&s",
+      "image": "https://americanayurveda.com/wp-content/uploads/2026/07/Pure-Copper-Water-Dispenser-5-Gallon-3.jpg",
+      "source": "American Ayurveda"
+    },
+    {
+      "url": "https://dictionary.hantrainerpro.com/chinese-english/translation-zhong_middle.htm",
+      "title": "English translation of 中 ( zhong / zhōng ) - middle in Chinese",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqweEtcBAvlk0S28nkI7_AmmLgIVs9uWy0Pw&s",
+      "image": "https://www.hantrainerpro.com/hanzi/zhong_middle-chinese-character.jpg",
+      "source": "Han Trainer English-Chinese and Chinese-English Dictionary"
+    },
+    {
+      "url": "https://www.hactl.com/en/stories/making-copperware-and-gin-old-crafts-adapt-to-a-changing-world/",
+      "title": "Making copperware and gin: old crafts adapt to a changing ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRiXg3hrxwnm3k6RYF6RQ5Hc4o79uj-7GxIIg&s",
+      "image": "https://www.hactl.com/media/ffqii1sz/hactlink-2022dec-bookb-v2.png?width=1152&height=660&rnd=133178063747230000",
+      "source": "Hactl"
+    },
+    {
+      "url": "https://www.amazon.com/American-Ayurveda-Counter-Dispenser-Meditation/dp/B07S64FJXY",
+      "title": "Amazon.com | American Ayurveda Countertop 100% Pure Copper ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCnpxMkt9zG1Fn7S2pYSqHIcoSLDAI78PTdQ&s",
+      "image": "https://m.media-amazon.com/images/I/81JftTgqx1L._AC_UF350,350_QL80_.jpg",
+      "source": "Amazon.com"
+    },
+    {
+      "url": "https://www.liquor.com/makgeolli-5082294",
+      "title": "What Is Makgeolli and How to Use It in Cocktails",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTSlVcQ34uBvIygHP3IXNEoTb0m7PTDIUgCA&s",
+      "image": "https://www.liquor.com/thmb/J6Bx3fR3eDS6GwafhWTreWvcbME=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/makegeolli_Nowon-Makku-chata_Credit-Caroline-Hatchett_main_720x720-4e6faef5ca5f4341b62799acd5b24530.jpg",
+      "source": "Liquor.com"
+    },
+    {
+      "url": "https://www.nytimes.com/2010/12/30/garden/30location.html",
+      "title": "In London, a Couple's Tribute to the Aesthetic Style - The New ...",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzJknUe6SmAQK45OU9O87wIu0_NiG13IvYPA&s",
+      "image": "https://static01.nyt.com/images/2010/12/30/garden/30location-span/Location-1-articleLarge.jpg",
+      "source": "The New York Times"
+    },
+    {
+      "url": "https://stillntheclear.com/shop/copper-stills/15-gallon-beginner-copper-still-combo/",
+      "title": "15 Gallon Beginner Copper Still Combo – Still'n The Clear",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTaF93nqTj88bJcnaJYK_THhEvU2PnlCEC0Q&s",
+      "image": "https://i0.wp.com/stillntheclear.com/wp-content/uploads/2023/10/15g-Paste-Cap-Plain-1.png?fit=1080,1080&ssl=1",
+      "source": "Still'n The Clear – Moonshine for Beginners"
+    },
+    {
+      "url": "https://zhongchinese.com/dictionary/",
+      "title": "Character & Stroke Order Dictionary — Zhong Chinese",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuM_Bdd6gXtnmEnFCTtMmh6YB1n4rRkoGkZA&s",
+      "image": "https://zhongchinese.com/_astro/logo.XLet6NkY_Z1rcjaH.webp",
+      "source": "Zhong Chinese"
+    },
+    {
+      "url": "https://www.facebook.com/DAO.GONG.SHUI.TSAU.coffee/posts/刀弓水艸-薩爾瓦多精品咖啡包薩爾瓦多主要以農業為主的國家主要盛產咖啡與棉花薩爾瓦多的咖啡依照海拔分為三個等級你們知道嗎刀弓水艸-薩爾瓦多精品咖啡包就是來自高海拔/125816090111883/",
+      "title": "刀弓水艸-薩爾瓦多精品咖啡包薩爾瓦多主要以農業為主的國家 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIa9vF2llFrddcmO7YNvkY3QbiustqQG2vmg&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=125816066778552",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://www.ebay.com/itm/302740218653",
+      "title": "5 Gallon Countertop Pure Copper Water Dispenser Pot SS ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQl1dzytuagryk0-i0xRn7U2TM8YPNW53jk8A&s",
+      "image": "https://i.ebayimg.com/images/g/dxMAAOSwY~piCeoB/s-l400.jpg",
+      "source": "eBay"
+    },
+    {
+      "url": "https://themalamarket.com/products/zhongba-handcrafted-light-soy-sauce-naturally-brewed-1-year",
+      "title": "Zhongba Handcrafted Soy Sauce | Crock-Aged Chinese Soy Sauce ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIJH7GZWqEq-mlM022bAJ8iWGsB00lCG29TQ&s",
+      "image": "https://themalamarket.com/cdn/shop/products/soy_sauce_factory_inside_5000x.jpg?v=1627421907",
+      "source": "The Mala Market"
+    },
+    {
+      "url": "https://www.xinxingmarine.cn/?499.html",
+      "title": "纯黄铜招财进宝民间中国传统宝物碗风水碗家居办公室装饰聚宝盆收藏品",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFZPFFeEVblRdCZ8ytmoWPCUgNv-sTVIIVcg&s",
+      "image": "https://www.xinxingmarine.cn/static/upload/image/20240620/1718874132200435.png",
+      "source": "船用五金配件"
+    },
+    {
+      "url": "https://vengeancestills.com/product/40-gallon-copper-still-standard-kit-copy/",
+      "title": "40 Gallon Copper Still Standard Kit (fruit port shown ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAADxYvF_O6zaC7sstnxaJtxZmbNlWDmcdEQ&s",
+      "image": "https://vengeancestills.com/wp-content/uploads/2023/11/IMG_9950-scaled.jpg",
+      "source": "Vengeance Stills"
+    },
+    {
+      "url": "https://guernseydonkey.com/guernsey-icons-the-guernsey-milk-can/",
+      "title": "Guernsey Icons - The Guernsey Milk-Can - guernseydonkey.com",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrnLTYq2cXHP7kKb8twU2LxzDzIyNIWdj75w&s",
+      "image": "https://guernseydonkey.com/wp-content/uploads/2014/03/GsyMilkCan_extratheme.jpg",
+      "source": "guernseydonkey.com"
+    },
+    {
+      "url": "https://www.instagram.com/p/C5V17TXSZPU/",
+      "title": "Copper tea boiler is a traditional vessel used for heating ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTemQfhi2abR5OnlMCLRepZC3qR3svIrWJhXA&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3338811870471099348",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.thedistillerynetwork.com/",
+      "title": "Craft Distillation Copper Moonshine Still for Making Liquor ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPC9zPylZnOvSWN5cDSQBbRTMCLTQrWtHiuQ&s",
+      "image": "https://www.thedistillerynetwork.com/cdn/shop/files/1.5GallonFrontSideview.jpg?v=1692333614&width=533",
+      "source": "www.thedistillerynetwork.com"
+    },
+    {
+      "url": "https://www.etsy.com/market/guernsey_copper_jug",
+      "title": "Guernsey Copper Jug - Etsy",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnUBvNCpTKbJBHJeF1HU-MZ6LDNh6U_4G9hw&s",
+      "image": "https://i.etsystatic.com/9424775/r/il/980799/7570167143/il_fullxfull.7570167143_2afb.jpg",
+      "source": "Etsy"
+    },
+    {
+      "url": "https://www.emilehenry.com/en/1816-vinegar-tap.html",
+      "title": "Vinegar tap",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmogplMqFzoUCTAzU3CZ5QGmyf_KepeoV1Tg&s",
+      "image": "https://www.emilehenry.com/8887-large_default/vinegar-tap.jpg",
+      "source": "Emile Henry"
+    },
+    {
+      "url": "https://www.linkedin.com/pulse/boiling-wort-rogerio-zonta",
+      "title": "Wort Boiling Explained",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxKM3K1k-e_d37y2PDl_-3AOoVJ_jIHjc9-A&s",
+      "image": "https://media.licdn.com/dms/image/v2/D4D12AQEBI9pAntVh1A/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1677442690503?e=2147483647&v=beta&t=daRUMViGM6qBipQkH_UaXcoqXxRaK0fekmu0MNUE654",
+      "source": "LinkedIn"
+    },
+    {
+      "url": "https://www.alamy.com/stock-photo-traditional-milky-white-tea-and-tea-pots-and-tin-can-heat-up-on-a-58172644.html",
+      "title": "Traditional milky white tea and tea pots and tin can heat up ...",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwzVON4OZkB1XWMPiWqmxl_wMbD1-M5I6pTA&s",
+      "image": "https://c8.alamy.com/comp/DAHYPC/traditional-milky-white-tea-and-tea-pots-and-tin-can-heat-up-on-a-DAHYPC.jpg",
+      "source": "Alamy"
+    },
+    {
+      "url": "https://www.thedistillerynetwork.com/products/high-end",
+      "title": "Top End Distillers - High End Distillation Equipment Made in ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZ5R_uznDCOpIiSA57QjgbDTkE7ExsIwVBLw&s",
+      "image": "https://www.thedistillerynetwork.com/cdn/shop/files/15gallonadvancedsideview.jpg?v=1737322328&width=1445",
+      "source": "Hobby Distillers Club"
+    },
+    {
+      "url": "https://www.scmp.com/lifestyle/health-wellness/article/3367808/guide-hong-kongs-bitter-herbal-teas-and-how-gen-z-reviving-health-tradition",
+      "title": "A guide to Hong Kong's bitter herbal teas and how Gen Z is ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9XQbtkkxUdqvfDzuDk7_lom5WYxq1NKCJRA&s",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/landscape_250_99/public/d8/images/canvas/2026/09/17/470c0d20-c21a-469b-8f0e-57be23b21f4f_fd73629e.jpg?itok=qoapEBK3",
+      "source": "South China Morning Post"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "search_type": "all",
+    "recorded_at": "2026-12-01T21:50:40",
+    "query_sha256": "ddf1564cd67a42d33ab55f97cb70c00151cf87f6ae26a1a84c514f3612cd7018",
+    "source_path": "D:/ai game creat/ad-sentry/data/rehearsal_data/elements/68784e7868f85a6716885787003b8dd55041c2776fd8eb5f957f8c140d2d94bd/f00_person_00_bd8c75.png",
+    "exact_matches": 0,
+    "visual_matches": 60,
+    "latency_s": 6.527
+  }
+}

@@ -63,6 +63,3 @@ os.environ["FEISHU_MODE"] = "mock"
 os.environ["FEISHU_VERIFICATION_TOKEN"] = "test-token"
 Path(TEST_DATA / "feishu_outbox.jsonl").unlink(missing_ok=True)
 
-
-def sample_image_bytes() -> bytes:
-    return (ROOT / "fixtures" / "media" / "sample_image.png").read_bytes()

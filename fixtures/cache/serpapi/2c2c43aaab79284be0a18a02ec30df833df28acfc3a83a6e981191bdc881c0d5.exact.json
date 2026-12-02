@@ -1,0 +1,94 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://www.alamy.com/stock-photo/racing-bicycle-woman.html?page=3",
+      "title": "Racing bicycle woman Stock Photos and Images - Alamy",
+      "match_type": "full",
+      "domain_kind": "stock",
+      "thumbnail": "https://serpapi.com/searches/6b0eb79f34d37eb4c52f720d/images/IGV9kCzbMp_eKL2-s8C_jVR1AEiGsXUmi5jH__x3I_g.jpg",
+      "image": "",
+      "source": "Alamy",
+      "note": "Google Lens 精确匹配（像素级重复）"
+    },
+    {
+      "url": "https://www.mauritius-images.com/en/asset/ME-PI-9418025_mauritius_images_image_number_09807970_side-view-of-female-engineer-riding-bicycle-on-street-by-building-in-city",
+      "title": "Side view of female engineer riding bicycle on street by building in city",
+      "match_type": "full",
+      "domain_kind": "unknown",
+      "thumbnail": "https://serpapi.com/searches/6b0eb79f34d37eb4c52f720d/images/iLC9mspE0hFRl7YC_mI3R5Q8TWThYisftxvZkAtJz8U.jpg",
+      "image": "",
+      "source": "mauritius images",
+      "note": "Google Lens 精确匹配（像素级重复）"
+    },
+    {
+      "url": "https://www.google.com/goto?url=CAESuQEBxCJF17JwBptCKSwo9R2dp-3oRXqCdLRKn4FbPOOF8iKBzxOPWgTMTcPBHEBaB-97xY3WZ53L5hwwWbZWjnbzP-zhvaclm-x2UUxn5wL5D21U8Nt1g72L-s4kte4RxohqjaRjJaAtq453t2NKmkShlVtct4RypxsGLffHe344_WbVYwx47l4scSXveQ-LGsuk3dGLZ-qn_im0AC1ZFHOIw4ZHFzYMOAu6k8Nw3fDLsqmJL0fFdwwuKA&gsessionid=xrNLG7O-q7iUhMBfKKLL9vaaR17nreoLCK-rBWThNzPAlH32DERpnw",
+      "title": "Bildagentur | mauritius images | Woman with bicycle in the town",
+      "match_type": "full",
+      "domain_kind": "unknown",
+      "thumbnail": "https://serpapi.com/searches/6b0eb79f34d37eb4c52f720d/images/upp3VB6d91z0G4-RnF9DL4vWZtvaswY-sQktaiwt5o4.jpg",
+      "image": "",
+      "source": "Mauritius images",
+      "note": "Google Lens 精确匹配（像素级重复）"
+    },
+    {
+      "url": "https://www.google.com/goto?url=CAES0QEBxCJF10hSf3EXZyu_zF3lnDB2GUZMXZ9yz4v_BrK9hp6LPvWPhUEmLP66O7IkQoVPVRTunbB5ckb1B7T_wGOYb8oAF3PRslBHQ6YY-6MtxRCZTQVXKFQOGBd-jVII-S0QXRhEDPkM3sHJFHbwUBYUQ6MwFGF7oRPyVl-wpekt8xqGXouHmFGYpalynQ31fdIvGdGukM1vFUs6FSHgyaYvIDEV_eACZGn2GYAoMTuJYNtflHT5Fx63qv1RxgUXo5O8uNB2UbbcOeUjAMVwuzaRRQ&gsessionid=xrNLG7O-q7iUhMBfKKLL9vaaR17nreoLCK-rBWThNzPAlH32DERpnw",
+      "title": "Young woman with bicycle on pavement holding gift box",
+      "match_type": "full",
+      "domain_kind": "unknown",
+      "thumbnail": "https://serpapi.com/searches/6b0eb79f34d37eb4c52f720d/images/AKu07iDuECcOo-Nb2L5XblN4MldaDPSvf4FBCMgPumg.jpg",
+      "image": "",
+      "source": "Mauritius images",
+      "note": "Google Lens 精确匹配（像素级重复）"
+    },
+    {
+      "url": "https://www.google.com/goto?url=CAES4QEBxCJF1_18seszL17uxnePsgMrDriNwlM0PGzsrGDs63-bkMZT_mglCKrmwfObSBsOpW1CzhM0AJIrDkzl_lJIyrFWPtyrRRjlzg28AATXjlVqAXsnVhhZO0kahMl0Hi9a-ExT6zbNQXH6s9dI5da80-FUNRc5CT4Z68nJovWbKvBfQw1ihyZJnhrWiMRSK015l_ignIx-3HdFUU4S44e5iVnXS5hF6_zQnwoerTAhr_i5YuCkDR5jJbt0wjiP1vyCLslQs3RSx2frsPNhBPtyIa8uA8pvvWnCYw2PICvOmk8&gsessionid=xrNLG7O-q7iUhMBfKKLL9vaaR17nreoLCK-rBWThNzPAlH32DERpnw",
+      "title": "Side view of businesswoman riding bicycle on city street against sky",
+      "match_type": "full",
+      "domain_kind": "unknown",
+      "thumbnail": "https://serpapi.com/searches/6b0eb79f34d37eb4c52f720d/images/jY1qKzNSSa8vmTOPMnNiC-aLqC7qvYQr8JqHzw9a-so.jpg",
+      "image": "",
+      "source": "Mauritius images",
+      "note": "Google Lens 精确匹配（像素级重复）"
+    },
+    {
+      "url": "https://www.google.com/goto?url=CAES8AEBxCJF15pB0a9fWriwzUg9LUKWPBTcVnVrUEUkpjYbQdqsG9WY69SjhIPDjw91mlyTqbcrhpvt-BgfJr4_Buh_YYNmZY8OxSvLf2JnomVOmGjF0nRFjSfnRbImvjpyZa4XxZeH6eLuNIZmqiiMoQfeFl0TvDAoTWZh5Ajcqzd-Y4Sdu_uE18J4vOkyINRgrrOdY5wnuZCtFBUhLynAeaWw0rOeotTOxcbYo3DzulXdeROzQ-hmW9myVHfKICsyBVVWj6CxouBU5OedfHz4O-1GOg7W0soCypISZW4Jw2n7L7BdArllIDbRIQJqmA9YRuQ&gsessionid=xrNLG7O-q7iUhMBfKKLL9vaaR17nreoLCK-rBWThNzPAlH32DERpnw",
+      "title": "Businessman on bicycle with businesswoman using mobile phone ...",
+      "match_type": "full",
+      "domain_kind": "unknown",
+      "thumbnail": "https://serpapi.com/searches/6b0eb79f34d37eb4c52f720d/images/ZBYFJrDmTrK9wukTkZiuJhoFqBna-gHbiWv29veSW6g.jpg",
+      "image": "",
+      "source": "Mauritius images",
+      "note": "Google Lens 精确匹配（像素级重复）"
+    },
+    {
+      "url": "https://www.google.com/goto?url=CAES7AEBxCJF158McD3w_M9FGHY3rGiAi1G2x-lzYZEQsCZCo-6AtR3QIYwDvLeynBhpL3xC7jKM8wt0RvY8k27yin5GTNRX7_Mn06dWEvBltOTKtoZT0xqMlEPpWkrkpu0wQlEDnjc6FULnSlsThHecBdoOYASXCNPNSFPr4b95r6FLtcLO2qMVojLzJAbG9OTWhu3lhhExFgPCeFxvByNazgY4IGGPKAC-gLkAip9k47Qvp0soHAs6u1pUJrZP1FA5oe2B1Ew4lQ3_qkE1STe8Yz2bCMfyqrPIxD-8NUtxZOTt3VYqUOpQH2-i6sUYoA&gsessionid=xrNLG7O-q7iUhMBfKKLL9vaaR17nreoLCK-rBWThNzPAlH32DERpnw",
+      "title": "Cheerful mid adult woman laughing while sitting on fixie bike ...",
+      "match_type": "full",
+      "domain_kind": "unknown",
+      "thumbnail": "https://serpapi.com/searches/6b0eb79f34d37eb4c52f720d/images/2UiI22S8GoS5FOJlu1MZvzjlRUXWGHqDe1PGQj2FpOs.jpg",
+      "image": "",
+      "source": "Mauritius images",
+      "note": "Google Lens 精确匹配（像素级重复）"
+    },
+    {
+      "url": "https://www.google.com/goto?url=CAESxQEBxCJF19wT1TGu4S-LVaPZuShGqLMgWpyWJsB9EoZdn4dIybjQLNOSIVrE84aE6C7pICJBAxCoff7tVAla1Ugkdg-SVCmoM6f3MP_kTirvlJiEaZpOAfXiRCexOvaWwalceP-RLZr28ocYYWMTN29h4G0gcuNGSSHVQYwq0-9BM1BFDS7DFxJOLVTD_D2Ve2bid-MYIvpDOiqL756IR3SPOnHs5pLzLVh4oxxcJ_E6DVPo5aKETbLNmuMHw6yJ-xSspWZJaA&gsessionid=xrNLG7O-q7iUhMBfKKLL9vaaR17nreoLCK-rBWThNzPAlH32DERpnw",
+      "title": "Young man biking in the city with helmet - Mauritius images",
+      "match_type": "full",
+      "domain_kind": "unknown",
+      "thumbnail": "https://serpapi.com/searches/6b0eb79f34d37eb4c52f720d/images/aJeLbx6rNnrNH8TlNnMup5IF4OCa-purKm-if98p0E8.jpg",
+      "image": "",
+      "source": "Mauritius images",
+      "note": "Google Lens 精确匹配（像素级重复）"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "search_type": "exact_matches",
+    "recorded_at": "2026-12-01T20:03:56",
+    "query_sha256": "2c2c43aaab79284be0a18a02ec30df833df28acfc3a83a6e981191bdc881c0d5",
+    "source_path": "data/positive_control/alamy_stock.jpg",
+    "exact_matches": 8,
+    "latency_s": 7.963
+  }
+}

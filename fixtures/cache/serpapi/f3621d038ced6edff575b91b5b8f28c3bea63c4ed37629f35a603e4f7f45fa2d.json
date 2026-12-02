@@ -1,0 +1,530 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://m.adquan.com/case2/detail-365060",
+      "title": "京东重阳节：家，会为爱改变2次| 广告门",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaG5v5-Z0n0gBkrRYPKtwvoBy5hUaWgFVUSw&s",
+      "image": "https://oss.adquan.com/uploads_img/1793086768393776.webp",
+      "source": "广告门"
+    },
+    {
+      "url": "https://guangtao.taobao.com/product-5c1daf1acef109b962ea60712f6729e3b19612eebc7c89415087d8d2cc0910be.html",
+      "title": "松下静音恒温花洒-松下静音恒温花洒促销价格、松下静音恒温花洒 ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIkdS8ThiXJpJIGI9ZiwzlA3GtHOAwiUHMZw&s",
+      "image": "https://g-search2.alicdn.com/img/bao/uploaded/i4/i2/715577065/O1CN01Ft99uC223pKmSxhMb_!!4611686018427385577-0-item_pic.jpg_360x360q90.jpg_.webp",
+      "source": "淘宝逛一逛"
+    },
+    {
+      "url": "https://www.smzdm.com/p/184585150/",
+      "title": "省60元】松下花洒_松下净雨系列全套轻奢淋浴花洒套装极简增压大 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKaH0Yg_7sjtYNW6_uoCza5kRHJR69MBnfGA&s",
+      "image": "https://y.zdmimg.com/202610/23/6adb25ae833661841.jpg_a200.jpg",
+      "source": "什么值得买"
+    },
+    {
+      "url": "https://www.jd.com/sptopic/9855510e31106960590a.html",
+      "title": "多出水恒温花洒价格图片精选- 京东",
+      "match_type": "similar",
+      "domain_kind": "official",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSz4Ss0sDz3NVxFh12JIxmzY4xOE_fOAAyOzQ&s",
+      "image": "https://img12.360buyimg.com/n1/jfs/t1/538641/30/599/82217/6ab9d5aaFf004460a/00833203207ebeec.jpg",
+      "source": "www.jd.com",
+      "note": "品牌官网域名（京东）"
+    },
+    {
+      "url": "https://guangtao.taobao.com/product-3d8cd432745bcc71960593f9494b4afd95d4dc4f16fbb299605cf162a8cc5273.html",
+      "title": "RESMO瑞摩哑光铜花洒-RESMO瑞摩哑光铜花洒促销价格、RESMO瑞摩哑 ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOke1nRjzttB-2O0R-IQSTP7dx0tuEbnvDGA&s",
+      "image": "https://g-search2.alicdn.com/img/bao/uploaded/i4/i2/2214697114205/O1CN01maTL9j1gvwaAHGbKK_!!4611686018427386461-0-item_pic.jpg_360x360q90.jpg_.webp",
+      "source": "淘宝逛一逛"
+    },
+    {
+      "url": "https://housestyle.com.tw/product/stx2592h-平台式恆溫淋浴龍頭升降桿組鉻白色/",
+      "title": "STX2592H 平台式恆溫淋浴龍頭升降桿組(鉻白色) – HOUSESTYLE 好 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7r8cynWyCWXc7gOSvq04oH5uOltxo_7vfMw&s",
+      "image": "https://housestyle.com.tw/wp-content/uploads/2026/06/image-114.png",
+      "source": "HOUSESTYLE 好時代衛浴"
+    },
+    {
+      "url": "https://24h.pchome.com.tw/prod/DEDW0G-A900KE1OR",
+      "title": "星何居】掛壁花灑淋浴花灑四功能手持花灑家用多功能花灑冷熱款 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTx-3_qnL5CzO9shbffXIIHcCXfiH3pEsQW6w&s",
+      "image": "https://img.pchome.com.tw/cs/items/DEDW0GA900KE1OR/l000004_1787972131.jpg?width=640",
+      "source": "PChome 24h購物- PChome Online"
+    },
+    {
+      "url": "https://www.jd.com/jiage/9855f7f6949dd45ce5d5.html",
+      "title": "松下淋浴器价格报价行情-松下淋浴器多少钱价格表- 京东",
+      "match_type": "similar",
+      "domain_kind": "official",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUQxQ2peLDbR7ogRexXmtILHfpxqm9S7C3tA&s",
+      "image": "https://img12.360buyimg.com/n1/jfs/t1/583256/19/12222/113522/6b03e4a0F93293b5e/008332032091b1c7.jpg",
+      "source": "www.jd.com",
+      "note": "品牌官网域名（京东）"
+    },
+    {
+      "url": "https://www.smzdm.com/p/139001690/",
+      "title": "松下花洒_松下Panasonic GQ1LWTR44S 多功能恒温花洒淋浴套装多少 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHy8DCIZV-bRnc_58VzJ6rmfI24RLyqjsUUQ&s",
+      "image": "https://y.zdmimg.com/202501/17/6789e654465ab8690.png_d480.jpg",
+      "source": "什么值得买"
+    },
+    {
+      "url": "https://www.csmartplus.com.tw/products/【shioku汐屋】-12",
+      "title": "SHIOKU汐屋】現代簡約淋浴花灑套裝四種出水方式家用酒店沐浴鋼琴 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsej4nbcJBHnVwJmBX5Ka2yDg7gyh4tpKfag&s",
+      "image": "https://shoplineimg.com/5cb5a8a6670f280001665baa/6a7d622741b30c5df5fc2c1e/1080x.jpg?",
+      "source": "CSmart+智選好品"
+    },
+    {
+      "url": "https://guangtao.taobao.com/product-7bdaae188b3fef726d6c6b7a337bbf7b19a7792d053228e21c233601209704e9.html",
+      "title": "松下恒温花洒套装-松下恒温花洒套装促销价格、松下恒温花洒套装 ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjRTUoqg6mLG8ye8P8JmzurevqvJkskqBRjg&s",
+      "image": "https://g-search3.alicdn.com/img/bao/uploaded/i4/i1/715577065/O1CN01HerLSbJvMhC2vH2e_!!4611686018427385577-0-item_pic.jpg_360x360q90.jpg_.webp",
+      "source": "淘宝逛一逛"
+    },
+    {
+      "url": "https://www.sina.cn/news/detail/5348116106838773.html",
+      "title": "RESMO瑞摩DIY花洒无顶喷皓月置物台多功能混水阀冷热淋浴花洒套装 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0JR3sF8IKbGxDr-pqatuusxZUp1MbWrG4BA&s",
+      "image": "http://wx4.sinaimg.cn/middle/006sAFo6ly1ihjbrcpsvkj30m80m8glp.jpg",
+      "source": "新浪"
+    },
+    {
+      "url": "https://tw.buy.yahoo.com/gdsale/小米-米家控溫淋浴花灑S1-浴室-灑水-蓮蓬頭-花灑-10654846.html",
+      "title": "米家控溫淋浴花灑S1 浴室灑水蓮蓬頭花灑| 蓮蓬頭| Yahoo購物中心",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdGGhulJahqRQWCZzW0FMrGQPTBooRw1k7Eg&s",
+      "image": "https://img.yec.tw/zp/MerchandiseImages/C6F2E4C33B-SP-14365562.jpg",
+      "source": "Yahoo購物中心"
+    },
+    {
+      "url": "https://mtz.china.com/touzi/2026/0713/248518.html",
+      "title": "人本科技赋能浴室升级！箭牌双智能花洒重塑智慧沐浴新范式_中华网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDH9ENI8OefNRlGhTflcMBR7DqF0zCbyYW9A&s",
+      "image": "https://techchina.nancai.net/2026/0713/1bd4a2b82506177.png",
+      "source": "中华网"
+    },
+    {
+      "url": "https://www.designwant.com/article/12455",
+      "title": "以設計昇華純淨：全新GROHE智慧淋浴系統將淨水之美引入居家生活 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxeC1sMu8hIl5XwO6CE2uHT_3cYDfIsUuobQ&s",
+      "image": "https://s3-ap-northeast-1.amazonaws.com/file.designwant.com/article/article_20260324121005_857.jpg",
+      "source": "設計王"
+    },
+    {
+      "url": "https://www.pincersshop.com/products/grohe-spa-rainshower-aqua-pure-system-1009610000",
+      "title": "GROHE SPA｜Rainshower Aqua Pure智慧淋浴系統1009610000",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ93hA9xsaLvGdw6IU_tK2hLnfll6kpVliaPg&s",
+      "image": "https://img.shoplineapp.com/media/image_clips/6a02f0fb6e6c78808fdd7d13/original.jpg?1778577658=&owner_id=609b760699630c00556c0b34",
+      "source": "品協衛浴"
+    },
+    {
+      "url": "https://www.momoshop.com.tw/product/15422164",
+      "title": "RTAKO】淋浴花灑套裝升降淋浴花灑增壓花灑冷熱淋浴龍頭浴室 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_fSMUVaRMliSV4_1IVF5pD6nojV8DmDLnPA&s",
+      "image": "https://i3.momoshop.com.tw/1782697161/goodsimg/0015/422/164/15422164_R1_m.webp",
+      "source": "Momo 購物"
+    },
+    {
+      "url": "https://www.rmback.com/product/936604.htm",
+      "title": "松下（Panasonic）智能恒温花洒套装E8 全铜四功能置物钢琴键淋浴 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPgx8WgygL5sqMBN0yBIyL34EzjFd5xvg67A&s",
+      "image": "https://img14.360buyimg.com/pop/jfs/t1/406275/31/14666/76682/69c0aa27Fa383c128/0083320320d94de8.jpg",
+      "source": "买饭粒"
+    },
+    {
+      "url": "https://best.pconline.com.cn/youhui/16190637.html",
+      "title": "松下（Panasonic）智能花洒套装松下（Panasonic）智能恒温花洒 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7Ht6MasWyIOijBXxWMGJZ-UPRAm2OzemG4Q&s",
+      "image": "https://img14.360buyimg.com/pop/s500x500_jfs/t1/328759/33/27440/36457/68e928b8F3e36090a/7b59d56f177f3657.jpg",
+      "source": "聚超值"
+    },
+    {
+      "url": "https://pro.panasonic.cn/panasonicLight/hproduct/templeType/1766",
+      "title": "松下电器（中国）有限公司",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvDuxBbnJN90YNhI0qi5FCPr_mux3A68SnXg&s",
+      "image": "https://pro.panasonic.cn/panasonicLight/upload/userfiles/images/20250613020856.jpg",
+      "source": "松下电器（中国）有限公司"
+    },
+    {
+      "url": "https://www.cbk.tw/ec99/rwd1033/product.asp?prodid=k-ex34538t-9-cp",
+      "title": "☆ 廚衛升級優惠☆ KOHLER Urbanity+ 定溫三路淋浴柱K-EX34538T ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSGejX-S0shgw_zL3oO0yZzCKEf5vV0e3N4g&s",
+      "image": "https://www.cbk.tw/rwd1033/Store/bImages/K-EX34538T-9-CP.jpg",
+      "source": "章記衛廚"
+    },
+    {
+      "url": "https://grohe-inaxtaiwan.com.tw/zh_TW/products-details/no/1660397605001",
+      "title": "德冠衛浴INAX - 商品介紹",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrc2wqFQZsrjG-5SmT5HxP3j71ldCG6Rbbyg&s",
+      "image": "https://grohe-inaxtaiwan.com.tw/web/upload/20251201193627rzfJK6P.jpg",
+      "source": "德冠衛浴INAX - 商品介紹"
+    },
+    {
+      "url": "https://bathnmore.co.kr/product/세비앙-up-bs-수납형-샤워욕조-사워기-선반겸용/10568/",
+      "title": "세비앙 UP-BS 수납형 샤워욕조 사워기 선반겸용 - BATH N MORE",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8w9lOIHSOy5DIO9yt_yk-h-SS28Z4eVWJoQ&s",
+      "image": "https://bathnmore.co.kr/web/product/extra/big/202501/a7b4d0862c5b39ab489db756963e7ee5.jpg",
+      "source": "bathnmore.co.kr"
+    },
+    {
+      "url": "https://24h.pchome.com.tw/prod/DEDW0M-A900K26JJ",
+      "title": "RESMO 香氛花灑過濾器｜沐浴香氛濾芯- PChome 24h購物",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQD0qy1Zf_LuXiCa6yXxKALFU46782UmIKaIg&s",
+      "image": "https://cs-a.ecimg.tw/items/DEDW0GA900K13EY/000002_1794374328.jpg",
+      "source": "PChome 24h購物- PChome Online"
+    },
+    {
+      "url": "https://www.sohu.com/a/1087453449_122950385",
+      "title": "NOEO全铜增压花洒实测：小户型卫浴改造的“隐形管家”_搜狐网",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRL94i60DOqsJxcuZojGISkIUAazvc3lKyM4A&s",
+      "image": "https://q2.itc.cn/q_70/images03/20261014/8ff51f357cc9433ebf96935315275002.jpeg",
+      "source": "搜狐"
+    },
+    {
+      "url": "https://www.grohe.com/en-AE/product/rainshower-aqua-cascade-ceiling-shower-cover-including-spray-former-stainless-steel-26734MS0",
+      "title": "Ceiling shower cover including spray former",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxN1SDPH-P_T06s7SmAH36lpgqxKomKrkd7A&s",
+      "image": "https://cdn.cloud.grohe.com/prod/10/10/1009620000/480/1009620000.jpg",
+      "source": "GROHE"
+    },
+    {
+      "url": "https://zhuanlan.zhihu.com/p/2100879380511724671",
+      "title": "3年改了3个淋浴柱，我终于摸透了淋浴花洒不翻车的核心秘籍！2026 ...",
+      "match_type": "similar",
+      "domain_kind": "blog",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmy5yggUh67I9UZI7r5bJTDfjlQ1BjJOISQQ&s",
+      "image": "https://pic1.zhimg.com/v2-d8de2aa8a6a552e1c98f161e069280d4_1440w.gif",
+      "source": "知乎专栏"
+    },
+    {
+      "url": "https://www.momoshop.com.tw/TP/TP0007866/goodsDetail/TP00078660000827",
+      "title": "KOHLER】✦築昂✦美國KOHLER Parallel恆溫淋浴花灑(雲緞沙)K ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkOPA9Gw2Euu0nbCN5R9d5D4nmEzv42NZY6g&s",
+      "image": "https://i8.momoshop.com.tw/1784722165/goodsimg/TP000/7866/0000/827/TP00078660000827_O_m.jpg",
+      "source": "Momo 購物"
+    },
+    {
+      "url": "https://www.hansgrohe.com.cn/bath/products/product-line/ecostat",
+      "title": "汉斯格雅Ecostat易斯达：舒适的花洒恒温龙头",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSo6JMUQEOglVtkrR95imlbiXH126siAyqMfQ&s",
+      "image": "https://assets.hansgrohe.com/celum/web/croma-e_showepipe_child-holding-ecostat-e_ambience_4x3.jpg?format=HBW37",
+      "source": "汉斯格雅"
+    },
+    {
+      "url": "https://www.kimcompany.com/products/roca-piano-n-3-way-exposed-shower-column-with-shelf-a5a9c10c0n",
+      "title": "Roca Piano-N 3 Way Exposed Shower Column With Shelf – Kim ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIN-ytVxuHgR9z-gVCzhczmyH5khqirAM6hA&s",
+      "image": "https://www.kimcompany.com/cdn/shop/files/A5A9A10C0N_5_9e23e9d1-77e3-4014-9664-2e53ad5aac3e.jpg?v=1778071632&width=1445",
+      "source": "Kim Company Sdn Bhd"
+    },
+    {
+      "url": "https://deyiweiyu.myshopify.com/products/hansgrohe-rainfinity-28742",
+      "title": "hansgrohe 漢斯格雅Rainfinity 多色恆溫頂灑淋浴組花灑28742 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCvv3uY3PxvumFR6kiko2puQ9ztaGMC4mSow&s",
+      "image": "http://deyiweiyu.myshopify.com/cdn/shop/files/000_b88f8b08-037b-47be-885b-e0db09ce9960.jpg?v=1760593730",
+      "source": "德意衛浴"
+    },
+    {
+      "url": "https://www.twtoto.com.tw/product-single.aspx?cid=11&mid=4&type=1&id=136",
+      "title": "淋浴用控溫龍頭– 龍頭及淋浴| 商品分類| TOTO 台灣",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoq-pSooYA7EscKi_4zM4PJaqVvs6oQD6Oqg&s",
+      "image": "https://www.twtoto.com.tw/upload/TO_ProductData/PD_Pic1/2981s.png",
+      "source": "TOTO"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1kr4h6fEXF/",
+      "title": "小户型淋浴花洒怎么选？1087.9元拿下的恒洁恒温款，到底值不值 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRv9JR4AvqxRAZ_ibxd-A4GwSRew-YX4TeKEA&s",
+      "image": "https://i0.hdslb.com/bfs/archive/966a81c525cbf8e71613061e0f26227d7dc2e048.png@1280w_720h",
+      "source": "Bilibili"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DUUhY08kZmr/",
+      "title": "在浴室弹钢琴是一种什么体验？🎹 钢琴键沐浴系统绝对是整个浴室 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjMCX5ZWXDN86Mpnswg2T7tpWBC8RP7iGUWQ&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3824828825197451691",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.lazada.sg/products/hegii-separate-small-bathroom-copper-alloy-shower-set-i13843322746-s125124366937.html",
+      "title": "HEGII | Separate Small Bathroom Copper Alloy Shower Set ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1A9rowqVRgcybsCG2X8OEqYJR-TrW-6NuQg&s",
+      "image": "https://img.lazcdn.com/g/ff/kf/Sd1d02f30472341649b2fcce7aa6c6109l.jpg_960x960q80.jpg_.webp",
+      "source": "Lazada Singapore"
+    },
+    {
+      "url": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=p0991263221983",
+      "title": "麗室衛浴】德國頂級HANSGROHE 定溫淋浴花灑組27361 | 花灑/淋浴 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKjYECsuP7XcVW1ycN5QQmyKNaFB-l-Gay7g&s",
+      "image": "https://img.yec.tw/cl/api/res/1.2/uhhhKapSppR5JR_OAyiRqw--/YXBwaWQ9eXR3bWFsbDtoPTYwMDtxPTEwMDt3PTYwMA--/https://img.yec.tw/fy/fae6/item/p0991263221983-item-aef9xf4x0495x0808-m.jpg",
+      "source": "Yahoo購物中心"
+    },
+    {
+      "url": "https://feebee.com.tw/s/米家控溫淋浴花灑s1/",
+      "title": "米家控溫淋浴花灑s1的價格推薦- 2026年11月|飛比價格",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkx18I4ePZsRrD39gfYSTo0wb41ujdvbY_yA&s",
+      "image": "https://img.feebee.tw/i/b7BbAwTp-1eEnTkH47j1a9CvvhGk_P-Q0vFiMpfqPHA/1200/aHR0cHM6Ly9hLnJpbWcuY29tLnR3L2MxLzBmMy9kNzkvbW1idWt1LzYvOWIvMjI2MjY5ODc4MTQ1NTVfMjM3LmpwZw.webp",
+      "source": "飛比價格"
+    },
+    {
+      "url": "https://www.grohe.com/zh-CN/product/spa-100962DC00",
+      "title": "恒温淋浴系统",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFFOrGFzkqfwMF2r2xyomK-IBwDDSIzqZskg&s",
+      "image": "https://www.grohe.com/_next/image?url=https://cdn.cloud.grohe.com/prod/10/10/100962DC00/1500/100962DC00.jpg&w=3840&q=75",
+      "source": "GROHE"
+    },
+    {
+      "url": "https://kkaofeng.com/product/piano-n檯面式花灑/",
+      "title": "PIANO-N檯面式花灑- 高豐衛浴",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkaCOObf-kW7lb9pgvBoE6oTAZmMInSPLR-Q&s",
+      "image": "https://kkaofeng.com/wp-content/uploads/2026/04/N-02-2-scaled.jpg",
+      "source": "高豐衛浴"
+    },
+    {
+      "url": "https://deyiweiyu.myshopify.com/products/hansgrohe-showertablet-select-13171",
+      "title": "hansgrohe 漢斯格雅ShowerTablet Select 雙色恆溫淋浴龍頭13171 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJ1f5Bm8yGIUUVo25K7ik6f1N6pRlm7FG5Bg&s",
+      "image": "https://deyiweiyu.myshopify.com/cdn/shop/files/153__hap93020.jpg?v=1755156719&width=1445",
+      "source": "德意衛浴"
+    },
+    {
+      "url": "https://www.hansgrohe-asia.com/zh/articledetail-rainfinity-showerpipe-360-1jet-with-showertablet-350-26853000",
+      "title": "hansgrohe Rainfinity Showerpipe 360 1jet with ShowerTablet ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQICB1MOtvJqijH0M3oGEcbSXPM6NdDY8FjBg&s",
+      "image": "https://assets.hansgrohe.com/mam/celum/celum_assets/154__hpr05545_tif.png?format=HBW2",
+      "source": "hansgrohe ASIA"
+    },
+    {
+      "url": "https://pro.panasonic.cn/panasonicLight/hproduct/templeType/1535",
+      "title": "松下电器（中国）有限公司",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-xYDQKTNlazORhvS8zxJq7bK0znQIbiV7Zg&s",
+      "image": "https://pro.panasonic.cn/panasonicLight/upload/userfiles/images/20241014063528.jpg",
+      "source": "松下电器（中国）有限公司"
+    },
+    {
+      "url": "https://shopee.tw/⭐實體門市-Hansgrohe-漢斯格雅-PulsifyS-蓮蓬頭-淋浴花灑-淋浴龍頭-浴缸龍頭-24220-24230-i.32511196.22335673677",
+      "title": "⭐實體門市Hansgrohe 漢斯格雅PulsifyS 蓮蓬頭淋浴花灑淋浴龍頭 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlEwOR2EoY8e_HHoUHzLZgecHQgWm138xZMA&s",
+      "image": "https://down-tw.img.susercontent.com/file/tw-11134207-7qul3-lhseydtek3wu2f",
+      "source": "蝦皮購物"
+    },
+    {
+      "url": "https://www.suning.com/item/0000000000/12208565632.html",
+      "title": "优勤淋浴花洒三档增压止水花洒象牙白95072报价_参数_图片_视频_ ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTShrmuemqFlxE1z2yQhQVY46q9_GujCpWIKQ&s",
+      "image": "https://imgservice.suning.cn/uimg1/b2c/image/Tjt85-L63webgXM5-JPzTg.jpg",
+      "source": "苏宁易购"
+    },
+    {
+      "url": "https://guangtao.taobao.com/product-ddd9b732023326cffbe24162a38b9ba1349208f5ccb922bf6477506fbcd2549a.html",
+      "title": "松下无顶喷花洒套装-松下无顶喷花洒套装促销价格、松下无顶喷花 ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKqmhF444OvRucW_ryYvKIZpMOK2dEeImYsg&s",
+      "image": "https://g-search1.alicdn.com/img/bao/uploaded/i4/i1/715577065/O1CN015UHdSgDqqtB2vH2e_!!4611686018427385577-0-item_pic.jpg_360x360q90.jpg_.webp",
+      "source": "淘宝逛一逛"
+    },
+    {
+      "url": "https://www.hansgrohe.com/bath/products/product-line/rainmaker",
+      "title": "Rainmaker XXL Shower",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShowrhDrPolf9mfyOdITHobKaE7SzoGNWmUQ&s",
+      "image": "https://assets.hansgrohe.com/celum/web/rainmaker-select-460-showerpipe_lying-woman_ambience_4x3.jpg?format=HBW7",
+      "source": "Hansgrohe"
+    },
+    {
+      "url": "https://feebee.com.tw/s/淋浴升降桿水龍頭/",
+      "title": "淋浴升降桿水龍頭的價格推薦- 2026年10月|飛比價格",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRttrc63_SRkSeFzSLJQkDR1IOfZLEDz17WLA&s",
+      "image": "https://img.feebee.tw/i/Ui7wj6uEQY6_ll0RnaIvSySbHwhD0RVPuz7MmoR0dF0/1200/aHR0cHM6Ly9pMS5tb21vc2hvcC5jb20udHcvMTc4ODI1ODQ2My9nb29kc2ltZy8wMDE0Lzg2OC8zODgvMTQ4NjgzODhfUi5qcGc.webp",
+      "source": "飛比價格"
+    },
+    {
+      "url": "https://www.lazada.sg/products/pdp-i14030940946.html",
+      "title": "Top Spray Free Air Boosted Constant Temperature Copper ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTszV7uxSdRS52UaOjc5snHb8kILSFxHBFdbQ&s",
+      "image": "https://img.lazcdn.com/g/ff/kf/S3ee24c5727e142df8478056d4c1dccffH.jpg_960x960q80.jpg_.webp",
+      "source": "Lazada Singapore"
+    },
+    {
+      "url": "https://shopee.tw/【台灣現貨】小米-米家-增壓-手持-花灑-加壓-蓮蓬頭-增壓蓮蓬頭-沐浴器-增壓花灑-三種水花-i.241062107.19775384746",
+      "title": "台灣現貨】小米米家增壓手持花灑加壓蓮蓬頭增壓蓮蓬頭沐浴器增壓 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnirTDQEE73R9a863QUpnJEBQyMkKjIKulOw&s",
+      "image": "https://down-tw.img.susercontent.com/file/tw-11134207-820lf-mpg91m7aylmo0c",
+      "source": "蝦皮購物"
+    },
+    {
+      "url": "https://www.pincersshop.com/categories/定溫淋浴花灑",
+      "title": "定溫淋浴花灑",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvfX8vxEiQsUBSroKX6dM4vlQN6-2wRnAZ5Q&s",
+      "image": "https://img.shoplineapp.com/media/image_clips/6a02d99e426d5dacd42313a2/original.jpg?1778571678=&owner_id=609b760699630c00556c0b34",
+      "source": "品協衛浴"
+    },
+    {
+      "url": "https://www.smzdm.com/p/89951549/",
+      "title": "MIJIA 米家小米控温淋浴花洒S1钢琴键增压花洒套装独立无极调温 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1-QBc1KLgPXa19FvNWW585c6N02JveVwNXw&s",
+      "image": "https://y.zdmimg.com/202309/07/64f9e548a099d8634.jpg_d480.jpg",
+      "source": "什么值得买"
+    },
+    {
+      "url": "https://mall.hkdecoman.com/product/american-standard-自動恆溫沐浴系統-easyset/",
+      "title": "American Standard - 自動恆溫沐浴系統EasySET (花灑+雨淋龍頭 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyQaFve_7nAoHaV9m-SHhmYJxE86fbCXPDFw&s",
+      "image": "https://mall.hkdecoman.com/wp-content/uploads/2020/05/American-Standard-自動恆溫沐浴系統-EasySET5.png",
+      "source": "裝修MALL - 裝修佬"
+    },
+    {
+      "url": "https://resmo.com.cn/product.html",
+      "title": "家用产品_RESMO瑞摩-智能家居、净水、卫浴、康养、商用。",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQPVAGyDg7EHi4kl5TX3TyYsw26TWD8ZY6KQ&s",
+      "image": "https://resmo.com.cn/uploads/images/20251011/7f7f17245715ed3b45c86286825f8120.png",
+      "source": "RESMO瑞摩-智能家居、净水、卫浴"
+    },
+    {
+      "url": "https://24h.pchome.com.tw/prod/DEDW0M-A900KI3DN",
+      "title": "設彩】大流量全銅混水閥亮面銀浴缸專用水龍頭瀑布墻出冷熱增壓花 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwbAvVUAu5tsXPFv0KMTjlcgePhjGuabvgxA&s",
+      "image": "https://img.pchome.com.tw/cs/items/DEDW0MA900KI3DN/000001_1790562133.jpg?width=640",
+      "source": "PChome 24h購物- PChome Online"
+    },
+    {
+      "url": "https://www.instagram.com/p/Db-XdFzDRvv/",
+      "title": "KOHLER 新品上市🔥 Parallel恆溫三出水淋浴柱｜高端衛浴推薦 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCc4ofS80pWJOk2P8ZVojEYMHu5Zn0-FldZA&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3962707859355801220",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.okceramic.com/261/?idx=321",
+      "title": "큐브 선반형 샤워기 : 오케이세라믹",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDoy9pKx3f7nsDiR7pbRJy5xo-jFgAR_Vv4g&s",
+      "image": "https://cdn-optimized.imweb.me/upload/S2024041698760ab4894ca/0a33e200c8725.png?w=750",
+      "source": "오케이세라믹"
+    },
+    {
+      "url": "https://hainan.ifeng.com/c/8xuQHgiJMyo",
+      "title": "ARROW箭牌卫浴携手鸿蒙智选支持恒温调节，构建全代际智慧卫浴 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhL6eePTidK65odamOY_PKlAtNjnnVJEvbuA&s",
+      "image": "https://x0.ifengimg.com/ucms/2026_46/E3D63B25A490A545C514F39846B61335001AC5CD_size1058_w8000_h4500.jpg",
+      "source": "海南- 凤凰网"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "search_type": "all",
+    "recorded_at": "2026-12-01T21:51:52",
+    "query_sha256": "f3621d038ced6edff575b91b5b8f28c3bea63c4ed37629f35a603e4f7f45fa2d",
+    "source_path": "D:/ai game creat/ad-sentry/fixtures/eval_blind/digitaling_public_ads/images/digitaling_11.jpg",
+    "exact_matches": 0,
+    "visual_matches": 60,
+    "latency_s": 6.36
+  }
+}

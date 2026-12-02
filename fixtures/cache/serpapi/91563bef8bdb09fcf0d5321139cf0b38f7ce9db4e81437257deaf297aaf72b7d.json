@@ -1,0 +1,510 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://www.21jingji.com/article/20261016/herald/81621b57c13f70c953ec68e7722556af.html",
+      "title": "从广州到巴黎，从秀场到太空：这个广东IP亮相巴黎时装周为中国 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTH1jVbssIYUOMIvFJoF5qRg2AuhtmwsxBsfg&s",
+      "image": "https://ocmsmedia.sfccn.com/vod-4310da/image/default/A780E3A5E93B4B7B92612D883C54DF13-6-2.png",
+      "source": "21财经"
+    },
+    {
+      "url": "https://www.sohu.com/a/1088698256_122014422",
+      "title": "YOYO二度亮相巴黎时装周_搜狐网",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHGb6cDq8fjiv4Qe1wL9CB629XV8EWBaanRQ&s",
+      "image": "https://q7.itc.cn/q_70/images03/20261016/43d99ab99f484f3193583a45b6c06c51.jpeg",
+      "source": "搜狐"
+    },
+    {
+      "url": "https://m.tech.china.com/digi/articles/20261019/202610191966367.html",
+      "title": "YOYO跻身全球IP“10亿俱乐部”，二度亮相巴黎时装周_中华网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpxAAGpdLjTarAApyme3oQhfGvKAysjC3L9A&s",
+      "image": "http://i2023.danews.cc/upload/doc/20261016/6ad1d55895820/media/image3_sm.jpeg",
+      "source": "中华网"
+    },
+    {
+      "url": "https://www.facebook.com/miniso/posts/-yoyos-fashion-week-the-chinese-lookbook-dropdesigned-in-china-seen-by-the-world/1557818406385114/",
+      "title": "📕 YOYO's Fashion Week: The Chinese Lookbook Drop Designed ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTX-gZeM46lWodnZFkKj8UAFDJst33o05BzTQ&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1557818336385121",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://www.xkb.com.cn/articleDetail/531167",
+      "title": "联动中国设计力量，YOYO二度亮相巴黎时装周__新快网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6KqNhFQ8vhkKXQgbf_Psv6xH_ed580cZIbw&s",
+      "image": "https://cdn.xkb.com.cn/webpic/W0202610/W020261017/W020261017104427023144.jpeg",
+      "source": "新快报"
+    },
+    {
+      "url": "https://www.pingwest.com/a/318450",
+      "title": "YOYO二度亮相巴黎时装周：千年瓷艺与潮玩IP的审美碰撞-品玩",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTL88NCDhEez2RYPrn4ZjoYTrw6VsGyRFulig&s",
+      "image": "https://cdn.pingwest.com/portal/2026/10/19/portal/2026/10/19/3P3ibihfD0B8hBrk89X2h6T38y8XD9dm?x-oss-process=style/article-body",
+      "source": "品玩"
+    },
+    {
+      "url": "https://www.sina.cn/news/detail/5352518843370859.html",
+      "title": "当YOYO 穿上非遗蓝瓷裙，这只潮玩在巴黎时装周有了新身份_新浪新闻",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReUCtBP1BMQAE2wbA_sxofludGpzCwHMpRgg&s",
+      "image": "http://wx1.sinaimg.cn/middle/86afb21egy1ihx3hqr1dsj21jk0v9x5e.jpg",
+      "source": "新浪"
+    },
+    {
+      "url": "https://www.instagram.com/p/DeFnoP_AAIc/",
+      "title": "So happy to bring yoyo @miniso.official to Paris Fashion ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvizVyimHpChB1Xszm7RisUMc-7W7yAgQNhA&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=4000777503542091584",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://finance.sina.com.cn/jjxw/2026-10-16/doc-inivmprm8371237.shtml",
+      "title": "YOYO二度亮相巴黎时装周_新浪财经",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpckz2k1Rk_TpDbI0GPeM3U6unm7YYZppYlg&s",
+      "image": "http://n.sinaimg.cn/finance/transform/116/w550h366/20261016/0e72-b2017055b8fdb876013f846563e1fa82.jpg",
+      "source": "新浪财经"
+    },
+    {
+      "url": "https://eu.louisvuitton.com/eng-e1/products/vivienne-exotic-nvprod4510003v/GI0936",
+      "title": "Vivienne Exotic - Discontinued Product | LOUIS VUITTON",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSX9o3dZT_pNFzfk4YTwcuXeNsJpkNWrc798A&s",
+      "image": "https://eu.louisvuitton.com/images/is/image/lv/1/PP_VP_L/louis-vuitton-vivienne-exotic--GI0936_PM2_Front view.jpg",
+      "source": "Louis Vuitton"
+    },
+    {
+      "url": "http://www.iffashion.com.cn/news/20261010/15883.html",
+      "title": "YOYO再登巴黎时装周，名创优品为中国设计举牌应援_新闻__IFFASHION",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtkFia3U5TpTf1nrXqGnadWnZgqxxvTaPxIg&s",
+      "image": "http://nxobject.oss-cn-shanghai.aliyuncs.com/yhdoc/202610/10/202610101008371511674042.jpeg",
+      "source": "IFFASHION"
+    },
+    {
+      "url": "https://ravenel.com/cata/lotsIn/8e20ddde-5ba1-4725-9001-9a47562a9943",
+      "title": "羅芙奧| 中村萌《雲朵》 羅芙奧台北2022秋季拍賣會編號377",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTv3BjRRj9Cd3jf39oXtMOeUYGC6zkZCINv5Q&s",
+      "image": "https://ravenel.com/resource/o/images/51953d8d-0c9c-41d1-8eb0-174100564c57/M",
+      "source": "羅芙奧藝術集團"
+    },
+    {
+      "url": "https://www.vogue.com.tw/culture/content-49728",
+      "title": "快來抓寶！你不能不知道的第16屆台北國際玩具創作大展即將登場 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSalxYMmjwn17eIKfIFFElF9uOqHjQUQPadbg&s",
+      "image": "https://media.vogue.com.tw/photos/5db7df7f72b6090008e0140a/master/w_1600,c_limit/2019100566062837.jpg",
+      "source": "Vogue Taiwan"
+    },
+    {
+      "url": "https://hkfip.org/tc/news/dx設計館的快閃館港日跨界聯乘展覽-呈現本地時裝/",
+      "title": "Fashion Incubation Programme",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-YRMMM40EhfgP6RJ98aSXBZf1KPi48JZvxA&s",
+      "image": "https://hkfip.org/media/2024/12/16_WomenHumanYouth_1.jpg",
+      "source": "Fashion Incubation Programme"
+    },
+    {
+      "url": "https://pangjing.cn/6114952-2/",
+      "title": "YOYO 迈入10 亿元俱乐部，名创优品拿下“大结果” – 胖鲸",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdaEN1eTTUcMvnG6evPH7iEiDFOs2UL7-J7A&s",
+      "image": "https://cdn.pangjing.cn/files/2026/10/20261026104316927-scaled.jpeg",
+      "source": "胖鲸"
+    },
+    {
+      "url": "https://www.sina.cn/news/detail/5352857298799558.html",
+      "title": "YOYO让世界看见中国设计# @名创优品🇨🇳中国YOYO在巴黎，举起了 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1AeeVQOPh6ZAU6yJqdN17LxYvpbdWBV9clw&s",
+      "image": "http://wx3.sinaimg.cn/middle/008J5w5Nly1ihyga3vy7bj31jk0p57az.jpg",
+      "source": "新浪"
+    },
+    {
+      "url": "https://www.instagram.com/p/DNhtck9AEzM/",
+      "title": "𝗘𝘃𝗲𝗻𝘁] We're down to the final week of the 𝙈𝙀𝙂𝘼 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqpnZ4gQWUcImdRjnqgHCeTpxsO5-Y6KgZuA&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3702440226354890844",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.weartspace.com.tw/products",
+      "title": "We art space",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjtMJvjb0oI-k_wUqji72XZvjGLwUBJZ8WWw&s",
+      "image": "https://img.shoplineapp.com/media/image_clips/6b06a31939806db27b6ac836/original.png?1795597074=&owner_id=66fb72b2101bb6001de75741",
+      "source": "We art space"
+    },
+    {
+      "url": "https://en.ceramics.ntpc.gov.tw/xmdoc/cont?xsmsid=0L196597785607771580&sid=0O129411487163884959",
+      "title": "2021-SHIH Pei-Yu 施姵伃| New Taipei City Yingge Ceramics Museum",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjVuZbBzq-MHpVm4jIOVsG5_svHJtTdOKHug&s",
+      "image": "https://en.ceramics.ntpc.gov.tw/files/file_pool/1/0P198313725010094026/_DSC7731.jpg",
+      "source": "Yingge Ceramics Museum"
+    },
+    {
+      "url": "https://www.mistore.jp/shopping/feature/shops_f2/st_piecedemirai3_sp.html",
+      "title": "ファッションの未来を担う学生が、「ピース de ミライ」で ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGtNw3GNN9WjBOAVGcyUsLw2pPitZGL3tvVQ&s",
+      "image": "https://www.mistore.jp/on/demandware.static/-/Sites-seamless-Library/ja_JP/dw72216180/content/feature/shops_f2/st_piecedemirai3_sp/images/ph_16.jpg",
+      "source": "三越伊勢丹オンライン"
+    },
+    {
+      "url": "https://www.thaigov.go.th/news/166044",
+      "title": "รัฐบาลไทย | “ศุภจี” นำประชุมบอร์ดคุ้มครองและส่งเสริมวิถี ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_QjbwXAvlOpE3TVDrz8TNTn5JMXYwCgMzWQ&s",
+      "image": "https://www.thaigov.go.th/uploads/images/264/2026/07/jpg/20260706174343_5394.jpg",
+      "source": "รัฐบาลไทย"
+    },
+    {
+      "url": "https://www.economist.com/1843/2018/07/03/pauchi-sasaki-the-woman-with-a-musical-dress",
+      "title": "Pauchi Sasaki: the woman with a musical dress",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXtG1zR5NC8SdGdUpVldxK7nqGIIxO9iTUBw&s",
+      "image": "https://www.economist.com/media-assets/image/1843/styles/il_manual_crop_16_9/public/201808_CU_PAU_header.jpg",
+      "source": "The Economist"
+    },
+    {
+      "url": "https://fabrix.hk/collection-item/vr-haute-couture-down-dress/",
+      "title": "FabriX",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_r689bH3onAbTBJdQqQT5oQ_U5dOO5sW5NQ&s",
+      "image": "https://fabrix.hk/media/2024/03/4-metalook-chen-peng-vr-haute-couture-down-dress.png",
+      "source": "FabriX"
+    },
+    {
+      "url": "https://artemperor.tw/focus/3172",
+      "title": "從中村萌的上彩木雕《GROWTH》 看見神秘與自然的生生不息- 非池 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRD7WovMGV0jjH-GL4yZHNORpzIF25ykF7m-w&s",
+      "image": "https://d3d9mb8xdsbq52.cloudfront.net/s3/200310/094234zuw.jpg",
+      "source": "非池中藝術網"
+    },
+    {
+      "url": "https://www.instagram.com/p/CzDyXpTytFR/",
+      "title": "游走都市，挥扬本我姿态。 和@moncler x Christopher Raxxy ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXvKQyiwBsAGYfqIIoBicQCbua10P1bRfL8A&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3225643278779762544",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.northjersey.com/picture-gallery/be-social/2017/05/14/neiman-marcus-hosts-hosts-fit-future-of-fashion-graduates-in-paramus/101697976/",
+      "title": "Neiman Marcus hosts hosts FIT Future of Fashion graduates in ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTfa0HkVTnAUSiIky6naCTUq_4O1_WlAOrjA&s",
+      "image": "https://www.northjersey.com/gcdn/-mm-/0e000aa4aceab68834bad290ef6c7e1cf1515ec3/c=0-275-1594-2400/local/-/media/2017/05/14/Bergen/NorthJersey/636304005989391770-07FITFASHION-270513-2g-BDC2016.jpg?width=458&height=610&fit=crop&format=pjpg&auto=webp",
+      "source": "www.northjersey.com"
+    },
+    {
+      "url": "https://fairart.com/artists/johnson-tsang",
+      "title": "Johnson Tsang Art for Sale - Buy & Sell Sculptures, Prints ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7UbL4e2SdMMSULJeAmnKUI2mDnmyU3lLNMg&s",
+      "image": "https://cdn.fairart.io/large_Johnson_Tsang_1_1a82bc4fae.jpeg",
+      "source": "FairArt"
+    },
+    {
+      "url": "https://socialbeta.com/campaign/28693",
+      "title": "YOYO 去巴黎为中国设计「举高高」｜SocialBeta",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREtIxdSQA1y2kEiXL4mOHg-MMvdvEtecrG6A&s",
+      "image": "https://socialbeta.oss-cn-hangzhou.aliyuncs.com/upload/24325-1791605501.jpg",
+      "source": "SocialBeta"
+    },
+    {
+      "url": "https://unwire.hk/2014/12/16/verson-sung/people-interview/ppl_interview/",
+      "title": "攝影變形記── 專訪攝影師Veron Sung",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTbYiz_U_fpdEo49XIUU5XZX3mc1ZrFumWNA&s",
+      "image": "https://cdn.unwire.hk/wp-content/uploads/2014/12/unwire0119.jpg",
+      "source": "Unwire.hk"
+    },
+    {
+      "url": "https://designbyjude.com/products/aw25-shuri-ruche-tunic-dress-dove-plaid",
+      "title": "AW25 SHURI RUCHE TUNIC DRESS - DOVE PLAID – JUDE Modern ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiLT7Qvh3YSHi57-Qk2JPESpTdpvzmR_1apQ&s",
+      "image": "https://designbyjude.com/cdn/shop/files/F_SHURIDOVE1_300x300.jpg?v=1748959806",
+      "source": "JUDE Modern Artisan Fashion"
+    },
+    {
+      "url": "https://decanteddesign.com/2015/11/28/sculpted-textiles-structured-fashion-mongolian-born-sydney-based-emerging-designer-bolor-amgalan-see-blogroll-for-a-link-to-her-site/",
+      "title": "Sculpted textiles, structured fashion: Mongolian-born ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQi1DGgyu7C1sX2S8zTSzd7pQlxSDhrXyBLiw&s",
+      "image": "https://static.wixstatic.com/media/324f06_e1c1ea11d70c478c8949a8d94ce4f2ea.jpg/v1/fit/w_600,h_581,q_75,usm_0.50_1.20_0.00/324f06_e1c1ea11d70c478c8949a8d94ce4f2ea.jpg",
+      "source": "Decanted"
+    },
+    {
+      "url": "https://www.orangenews.hk/author/1123265/佬文青的世界--創意難-創意創業更難--從設計走向藝術的著名-Chocolate-Rain-麥雅端.shtml",
+      "title": "佬文青的世界】「創意難，創意創業更難」，從設計走向藝術的著名 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTASLraiECfnYcVV1UIlUhZspQzvESudUNilQ&s",
+      "image": "https://cdn.orangenews.hk/common//202109/03145834108k.jpg?imageMogr2/thumbnail/960x",
+      "source": "橙新聞"
+    },
+    {
+      "url": "https://style.udn.com/style/story/8066/6942654",
+      "title": "LOEWE x 吉卜力霍爾的《霍爾的移動城堡》2月2日起上市| 流行穿搭 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNpHqmLGTmdaQVLGmcYCScrsTjX2LiLbCRvA&s",
+      "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/2023/02/01/realtime/20101516.jpg&x=0&y=0&sw=0&sh=0&exp=3600",
+      "source": "udnSTYLE - 聯合新聞網"
+    },
+    {
+      "url": "https://www.facebook.com/FIDMMuseum/posts/guest-post-by-the-museums-asufidm-student-worker-faith-george-spanish-designer-p/896242735863190/",
+      "title": "Paco Rabanne's 1966 leather and metal dress for female ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGmQWOD6Zf6CB_5_bNStlOWkr5eq5RmeMYgQ&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=896242675863196",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://www.threads.com/@ericakeke12/post/DPd5zztk2yO/看到大家都買我也去買了全聯的團子也太好吃了吧懶得烤我只是拿去微波就超好吃",
+      "title": "看到大家都買我也去買了全聯的團子也太好吃了吧！ 懶得烤我只是 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREKjnXQFdNiDdDFoELn6dXAQeuKzK86SNtBQ&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/threads/DZsHFsfCcPl/0/image.jpg",
+      "source": "Threads"
+    },
+    {
+      "url": "https://dantri.com.vn/doi-song/co-gai-chi-6-trieu-dongthang-mua-tui-mu-so-huu-hon-700-mon-do-choi-20250113194153347.htm",
+      "title": "Cô gái chi 6 triệu đồng/tháng mua túi mù, sở hữu hơn 700 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsEexaDmOYEnNXKugKfiDhPbJvduZPCKhcpA&s",
+      "image": "https://cdnphoto.dantri.com.vn/8n_mjOn0kzVbhzw_R-Var0jN_6o=/zoom/1200_630/2025/02/06/blind-box-3-1738828385352.jpeg",
+      "source": "Dân trí"
+    },
+    {
+      "url": "https://en.people.cn/n3/2026/1010/c90000-20506957.html",
+      "title": "Custom-made clothing becomes a new calling card for Shanghai ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSK3zS5a-tFeoGOAH0Zk_7ftCvO_Mykt7Lq-A&s",
+      "image": "https://en.people.cn/NMediaFile/2026/1010/FOREIGN17916124091001G3JUFSTS4.jpg",
+      "source": "People's Daily"
+    },
+    {
+      "url": "https://www.sohu.com/a/901775498_121124406",
+      "title": "萌翻了！惠安非遗×Labubu梦幻联动啦~_搜狐网",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfR3TNi45cQIAK0rnWlUaEolytPrs_k_2cXA&s",
+      "image": "https://q9.itc.cn/q_70/images03/20250605/b5929f6687e646e6b5e6a5f6bfadcc71.png",
+      "source": "搜狐"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=jfo6RkNh5GI",
+      "title": "舊衫升級再造短袖Tee做袋長袖恤衫變外套- YouTube",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSS7jDSWYs_dxjYMvwOpRvhtCM3pFXlhJCwfg&s",
+      "image": "https://i.ytimg.com/vi/jfo6RkNh5GI/hqdefault.jpg",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://www.pap-magazine.com/zh/article/siyicie-deconstructivism-meets-futurism",
+      "title": "解构主义与未来主义相遇的Siyicie世界",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkjBtZaBWuDv4cAN-FPfdH7eP9P0PkeR8tbA&s",
+      "image": "https://igcazquhkwxtqsaqpznx.supabase.co/storage/v1/object/public/media/ig-articles/18053258938461188/1.jpg",
+      "source": "PAP Magazine"
+    },
+    {
+      "url": "https://www.sanyonews.jp/article/1768884",
+      "title": "のん、吹田の地下で「可愛くて、不気味」な新作披露…「国立民族 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkeZ1NTls3E03Ka96Hbxo5Jiw6558ZhpR2kA&s",
+      "image": "https://static.sanyonews.jp/image/article/size1/b/d/5/b/bd5b31be1c0268eabfc5cc696b4f57a5_1.jpg",
+      "source": "山陽新聞"
+    },
+    {
+      "url": "https://saywhomedia.com/people/erina-matsui/",
+      "title": "Erina Matsui - Say Who",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXbYTn1v38Nlcz9aMOM-PKLd4lkLqTk-NJVg&s",
+      "image": "https://saywho.twic.pics/https://saywhomedia.com/app/uploads/2025/10/FONDATION_CARTIER_SAYWHO_201025_JEAN_PICON_L2392165-1-1363x2048.jpg?twic=v1/cover=1363:2048/resize=370/max=1440",
+      "source": "Saywho"
+    },
+    {
+      "url": "https://paulterrie.tumblr.com/image/164487278297",
+      "title": "Paul Terrie: Photo",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7fb24jg3A0_UvDi09OOAiFV3ZzPJm7IKfNA&s",
+      "image": "https://64.media.tumblr.com/57a72b0d777a7f21f5333d4c77ea2843/tumblr_olr22r6LS01qicox1o1_1280.jpg",
+      "source": "Paul Terrie"
+    },
+    {
+      "url": "https://www.harpersbazaar.com/fashion/photography/a64542142/sustainable-fashion-photography-exhibition-marina-testino-interview/",
+      "title": "Fashion's Sustainability Problem as Seen Through a Hopeful ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzHSTR-aX-Zrg9gYYfxabEfES4nOQXz6lEow&s",
+      "image": "https://hips.hearstapps.com/hmg-prod/images/tara-babylon-010-114198-rt1-v1e-680683a6ba841.jpg?resize=980:*",
+      "source": "Harper's BAZAAR"
+    },
+    {
+      "url": "https://www.scmp.com/magazines/style/fashion/fashion-news/article/3307399/sustasia-fashion-prize-yehyehyehs-inaugural-sustainable-fashion-competition-held-during-shanghai",
+      "title": "Sustasia Fashion Prize: yehyehyeh's inaugural sustainable ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRa7Up4V9W1knhvQWyOQO32Wmm26o2T2E3FoQ&s",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/700x400/public/d8/images/canvas/2025/04/22/a7872e77-c338-4e84-b2ba-0cf40c9823a2_29145a99.jpg?itok=PnZ39UtQ&v=1745296887",
+      "source": "South China Morning Post"
+    },
+    {
+      "url": "https://www.instagram.com/liwen_liang_/",
+      "title": "Liwen Liang (@liwen_liang_) • Instagram photos and videos",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVs67gvgXGaPyLlw67V0Fn_iVaewAdYfHyjg&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3996264382140558337",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.sothebys.com/en/buy/auction/2023/handbags-accessories-4/set-of-3-wooden-dolls?locale=zh-Hans",
+      "title": "Louis Vuitton | Set of 3 Vivienne Bride, Vivienne Mermaid ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-5eddDcuuq0Rzt2gpbrWkNLs4ppJ_bhtcpg&s",
+      "image": "https://sothebys-md.brightspotcdn.com/dims4/default/70fad46/2147483647/strip/true/crop/2000x883+0+0/resize/1024x452!/quality/90/?url=http://sothebys-brightspot.s3.amazonaws.com/media-desk/c9/bf/70c1f8fe487299d6d6a18b636979/hk1327-cgz5t-t3-01-03-group.jpg",
+      "source": "Sotheby's"
+    },
+    {
+      "url": "https://www.pep.ph/lifestyle/lifestyle/183712/celebrities-who-has-started-collection-pop-mart-toys-a721-20241101-lfrm",
+      "title": "Celebrities and their Pop Mart toy collections | PEP.ph",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfyRD_LpdwMdr3eNRxTAwAiipHaGkcmgx8rw&s",
+      "image": "https://contents.pep.ph/images2/images2/2024/10/18/molly-marian-1729191387.jpg",
+      "source": "PEP.ph"
+    },
+    {
+      "url": "https://asiasociety.org/hong-kong/events/麥雅端-chocolate-rain插畫大師班──-手繪布袋：我的孩子一面",
+      "title": "麥雅端(Chocolate Rain)插畫大師班── 手繪布袋：我的孩子一面 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKAJc91LnfN-cT52_A3iA7cWj1QG2_MvPSkQ&s",
+      "image": "https://asiasociety.org/sites/default/files/styles/2_1_social/public/C/ChocolateRaina_0.jpg",
+      "source": "Asia Society"
+    },
+    {
+      "url": "https://www.tiktok.com/@paggy.xixi/video/7665674059090234638",
+      "title": "The East Palace: Why Everyone Wants to Adopt Ggeomeoksali ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHMJCH4ve30WvOV7T44o-qijTnV9wnFd2khg&s",
+      "image": "https://www.tiktok.com/api/img/?itemId=7665674059090234638&location=0&aid=1988",
+      "source": "TikTok"
+    },
+    {
+      "url": "https://www.contentplatform.info/articles/328923/apujan「龍宮寶盒」-公主的海底時光膠囊/",
+      "title": "APUJAN「龍宮寶盒」 公主的海底時光膠囊| 報新聞Mega News",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGev_ZGbgQ3Oe8fvg_POnLvvjLs6cWZBVRsw&s",
+      "image": "https://d16ad5czovw3en.cloudfront.net/wp-content/uploads/2025/03/13130031/484069377_29568053802793868_9184448991712221191_n.jpg",
+      "source": "報新聞"
+    },
+    {
+      "url": "https://www.mtr.com.hk/en/customer/community/art_arttube_201503.html",
+      "title": "MTR > arttube",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSffZOo50JO_U7h9SJ4DibZ4huK3-eVF8rSew&s",
+      "image": "https://www.mtr.com.hk/ch/customer/images/community/arttube_201503f.jpg",
+      "source": "MTR"
+    },
+    {
+      "url": "http://www.designstudies.vn/en/vn-blog/2025/06/11/sinh-vien-thiet-ke-ra-mat-loat-san-pham-doc-dao-lay-cam-hung-tu-van-hoa-hmong/",
+      "title": "Sinh viên thiết kế ra mắt loạt sản phẩm độc đáo lấy cảm hứng ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTf8vqwcI3elu2ZnmKjVIhqWjbhPe79-OCkpg&s",
+      "image": "http://www.designstudies.vn/media/images/DSCF6004.width-800.jpg",
+      "source": "London College for Design & Fashion"
+    },
+    {
+      "url": "https://graziamagazine.com/articles/moncler-genius-noir-kei-ninomiya-collaboration/",
+      "title": "Moncler Genius: The Essence Of Noir - Grazia",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXt6BL2arQC8-T-zgukqHtOdLZvjW_DXg1Cw&s",
+      "image": "https://graziamagazine.com/wp-content/uploads/2019/05/MONCLER_6_NOIR_04.jpg",
+      "source": "Grazia"
+    },
+    {
+      "url": "https://us.louisvuitton.com/eng-us/products/vivienne-giant-captain-s00-nvprod7840121v/GI1654",
+      "title": "Vivienne Giant Captain S00 - Trunks, Travel and Home - Sport ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwH-T_VZl06w4H8gnvJSG5GAdPz7f_v1F6qg&s",
+      "image": "https://us.louisvuitton.com/images/is/image/lv/1/PP_VP_M/louis-vuitton--GI1654_PM2_Front view.jpg?wid=750&hei=870",
+      "source": "Louis Vuitton"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "search_type": "all",
+    "recorded_at": "2026-12-01T22:05:10",
+    "query_sha256": "91563bef8bdb09fcf0d5321139cf0b38f7ce9db4e81437257deaf297aaf72b7d",
+    "source_path": "D:/ai game creat/ad-sentry/fixtures/eval_blind/digitaling_public_ads/images/digitaling_18.png",
+    "exact_matches": 0,
+    "visual_matches": 60,
+    "latency_s": 5.939
+  }
+}

@@ -76,15 +76,6 @@ class ReviewStatus(StrEnum):
     rejected = "rejected"
 
 
-class EvidenceKind(StrEnum):
-    reference = "reference"
-    clause = "clause"
-    bbox = "bbox"
-    timestamp = "timestamp"
-    metadata = "metadata"
-    license = "license"
-
-
 class ElementKind(StrEnum):
     product = "product"
     background = "background"
@@ -134,6 +125,17 @@ class Asset(SQLModel, table=True):
     c2pa: dict | None = Field(default=None, sa_column=Column(JSON))
     created_at: datetime = Field(default_factory=utcnow)
     expires_at: datetime | None = None
+
+
+class AssetPlan(SQLModel, table=True):
+    """每张素材的确定性调度决策（规则版 planner 输出，供页面解释与复现）。"""
+
+    id: int | None = Field(default=None, primary_key=True)
+    asset_id: int = Field(foreign_key="asset.id", index=True, unique=True)
+    job_id: int | None = Field(default=None, foreign_key="job.id", index=True)
+    payload: dict = Field(default_factory=dict, sa_column=Column(JSON))
+    created_at: datetime = Field(default_factory=utcnow)
+    updated_at: datetime = Field(default_factory=utcnow)
 
 
 class Job(SQLModel, table=True):
@@ -309,15 +311,6 @@ class Campaign(SQLModel, table=True):
     market: str = ""
     start: date | None = None
     end: date | None = None
-
-
-class PolicyClause(SQLModel, table=True):
-    id: int | None = Field(default=None, primary_key=True)
-    platform: str = Field(index=True)
-    section: str = ""
-    text: str = Field(default="", sa_column=Column(Text))
-    effective_date: date | None = None
-    url: str = ""
 
 
 class ReviewAction(SQLModel, table=True):

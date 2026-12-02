@@ -1,0 +1,555 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://www.alamy.com/stock-photo/woman-blocking-view.html",
+      "title": "Woman blocking view hi-res stock photography and images - Alamy",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRf6cbAZvCZ6jvMPysP7K9QdZpcqC71f6yV0g&s",
+      "image": "https://c8.alamy.com/comp/KB57GE/woman-with-bicycle-in-the-town-KB57GE.jpg",
+      "source": "Alamy"
+    },
+    {
+      "url": "https://www.mauritius-images.com/en/asset/ME-PI-9418025_mauritius_images_image_number_09807970_side-view-of-female-engineer-riding-bicycle-on-street-by-building-in-city",
+      "title": "Bildagentur | mauritius images | Side view of female ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRICF9XSdSfu5jYvhcwnyJ_7x_hH64H7cryVA&s",
+      "image": "https://img.mauritius-images.com/AADA/cprev/06604230.jpg/save_as_name/mauritius images - 06604230 - Woman with bicycle in the town.jpg",
+      "source": "mauritius images"
+    },
+    {
+      "url": "https://www.alamy.com/stock-photo/girl-moving-fast.html?pseudoid=4294280A-7D42-41B3-A965-8CB50F21DC15",
+      "title": "Girl moving fast hi-res stock photography and images - Alamy",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGhQfuIJE1Menz4grfYlYUYN7LYQOdZDe9Vw&s",
+      "image": "https://c8.alamy.com/comp/2D8YK4J/girl-cyclist-in-traffic-on-the-city-roadway-intentional-motion-blur-2D8YK4J.jpg",
+      "source": "Alamy"
+    },
+    {
+      "url": "https://www.gettyimages.com/photos/business-woman-cycling",
+      "title": "6,347 Business Woman Cycling Stock Photos and High-Res ...",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9WxdU3r0-iRe4GIC9zfLeEbUfgzD1ptry9g&s",
+      "image": "https://media.gettyimages.com/id/956773626/photo/businesswoman-riding-with-a-bike-in-the-city.jpg?s=612x612&w=gi&k=20&c=pEC9kL41SJVspnhXJgg8sByxe2eSLr3R6g4hLVtrmH0=",
+      "source": "Getty Images"
+    },
+    {
+      "url": "https://www.istockphoto.com/photo/woman-riding-a-bike-in-the-city-gm915042076-251838617",
+      "title": "Woman Riding A Bike In The City Stock Photo - Download Image ...",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS25LFcWIzdasEQmNFGUmnqkwfofwV6NIBgJw&s",
+      "image": "https://media.istockphoto.com/id/915042076/photo/woman-riding-a-bike-in-the-city.jpg?s=1024x1024&w=is&k=20&c=vqm9BbL2aKxE05PWJ7hk9RdsyZRFTeSrRdL5RQD9hmQ=",
+      "source": "iStock"
+    },
+    {
+      "url": "https://www.dreamstime.com/editorial-photography-girl-cyclist-flowers-street-musicians-buskers-near-ca-amsterdam-netherlands-july-typical-amsterdam-cafes-amsterdam-image47639367",
+      "title": "Girl Cyclist and Street Musicians in Amsterdam Editorial ...",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSI7cOpdDxg6RlqMEJdQ0fLCYXPWMIMDnnQtA&s",
+      "image": "https://thumbs.dreamstime.com/b/girl-cyclist-traffic-city-roadway-intentional-motion-blur-50619602.jpg",
+      "source": "Dreamstime"
+    },
+    {
+      "url": "https://www.gettyimages.com/photos/skirt-riding-up",
+      "title": "1,822 Skirt Riding Up Stock Photos and High-Res Images ...",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaGVH0uDeAnU6TzKMI9dIfP9qSxXgl-A2qWQ&s",
+      "image": "https://media.gettyimages.com/id/1469850228/photo/female-office-worker-speeding-on-a-bicycle.jpg?s=612x612&w=gi&k=20&c=oU6lnDC97o6wIZmWUGnijb5_Z3GtVBaIRNEt6PWLY9c=",
+      "source": "Getty Images"
+    },
+    {
+      "url": "https://www.alamy.com/stock-photo/biker-lady.html?pseudoid=0C4BFF66-AB09-4634-A94F-FEEBBC2B0554",
+      "title": "Biker lady hi-res stock photography and images - Alamy",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnTwvtfAPi2Q6qZFoWXYIJ3m0lNnC3Zcki7A&s",
+      "image": "https://c8.alamy.com/comp/2SRY139/amsterdam-netherlands-1112013-lady-on-a-commuter-bicycle-rushing-down-the-bicycle-lane-with-motion-blur-around-her-2SRY139.jpg",
+      "source": "Alamy"
+    },
+    {
+      "url": "https://www.istockphoto.com/photo/young-couple-with-bicycle-gm501789164-81537483",
+      "title": "Young Couple With Bicycle Stock Photo - Download Image Now ...",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJt_CcuLyVuSP34uGv5Js_GgfnYdm_GnCScg&s",
+      "image": "https://media.istockphoto.com/id/501789164/photo/young-couple-with-bicycle.jpg?s=1024x1024&w=is&k=20&c=SlAyXSG_axQIJFISMsrynDQLDkiD1-S4itwilY0VKRA=",
+      "source": "iStock"
+    },
+    {
+      "url": "https://www.dreamstime.com/royalty-free-stock-image-bike-fast-image2168176",
+      "title": "Bike fast stock photo. Image of city, bicycle, hurry, sport ...",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRndYifayQqsY9Ms2KMVlejCSnhUcmttKeRSQ&s",
+      "image": "https://thumbs.dreamstime.com/z/bike-fast-2168176.jpg",
+      "source": "Dreamstime"
+    },
+    {
+      "url": "https://www.gettyimages.in/detail/photo/smiling-young-woman-riding-bicycle-by-building-royalty-free-image/904595808?slot=18",
+      "title": "Smiling Young Woman Riding Bicycle By Building High-Res ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3pFAkQ5Mu3RZa_yH-FUG5mBGBPPc-jBh3hQ&s",
+      "image": "https://media.gettyimages.com/id/915042078/photo/woman-riding-a-bike-in-the-city.jpg?s=612x612&w=gi&k=20&c=K-O8QrbVPC5BJjI-aglZ_EgBnAW3C2DdIhDRifATKIo=",
+      "source": "Getty Images"
+    },
+    {
+      "url": "https://www.houmatoday.com/story/entertainment/2010/10/05/bicycle-chic-gains-speed-for-women/26940431007/",
+      "title": "Bicycle chic gains speed for women",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZ1ovSxCc8_VnUud2MFLOScssb-MZYjHSysw&s",
+      "image": "https://www.houmatoday.com/gcdn/authoring/2010/10/05/NCOU/ghows-DA-85462a75-fcb2-4143-9483-83427b4487c4-44768f76.jpeg?crop=3199,1807,x0,y296&width=3199&height=1807&format=pjpg&auto=webp",
+      "source": "Houma Today"
+    },
+    {
+      "url": "https://www.nytimes.com/2012/10/11/fashion/heels-on-wheels-books-of-style.html",
+      "title": "Heels on Wheels' — Books of Style - The New York Times",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGP9MNAym7WtOQaWfS2212hzwblDnKffpSWg&s",
+      "image": "https://static01.nyt.com/images/2012/10/11/fashion/11BOOK3_SPAN/11zBOOK3-articleLarge.jpg?quality=75&auto=avif&disable=upscale",
+      "source": "The New York Times"
+    },
+    {
+      "url": "https://focusedcollection.com/224433032/stock-photo-smiling-blonde-woman-riding-bicycle.html",
+      "title": "Smiling blonde woman riding bicycle on a street and smiling ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDRwXuA6fI9_W03v53UGney14eNsEUgH9ZhA&s",
+      "image": "https://st.focusedcollection.com/19002158/i/1800/focused_224433032-stock-photo-smiling-blonde-woman-riding-bicycle.jpg",
+      "source": "Focused Collection"
+    },
+    {
+      "url": "https://www.shutterstock.com/image-photo/young-female-riding-bicycle-girl-fixed-334985822",
+      "title": "Young Female Riding Bicycle Girl Fixed Stock Photo 334985822 ...",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQfes9rKSSzvuStDPvgVwd1nwzi-NAUo2axQ&s",
+      "image": "https://www.shutterstock.com/shutterstock/photos/334985822/display_1500/stock-photo-young-female-riding-a-bicycle-girl-with-fixed-gear-bike-334985822.jpg",
+      "source": "Shutterstock"
+    },
+    {
+      "url": "https://www.istockphoto.com/photo/urban-biking-girl-and-bike-in-city-gm451916545-29729190",
+      "title": "Urban Biking Girl And Bike In City Stock Photo - Download ...",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMko9aXJ3Ea5Q1agO8hwOpKZL8TR8SbAPHHA&s",
+      "image": "https://media.istockphoto.com/id/451916545/photo/urban-biking-girl-and-bike-in-city.jpg?s=612x612&w=is&k=20&c=Z60ryXyyC0AJLv93LdXgMJggELM8zp6TOSpSYKrC_aU=",
+      "source": "iStock"
+    },
+    {
+      "url": "https://www.alamy.com/stock-photo/lady-with-a-bike.html?pseudoid=4E532B91-683A-4908-B556-B201C3E99F58",
+      "title": "Lady with a bike hi-res stock photography and images - Alamy",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTpQzz5ogBqBvvObejh8U5QtRLwLw3i7VIPA&s",
+      "image": "https://c8.alamy.com/comp/2T57TT9/woman-wearing-a-rucksack-on-a-bicycle-at-speed-germany-2T57TT9.jpg",
+      "source": "Alamy"
+    },
+    {
+      "url": "https://www.fattiretours.com/paris/fat-tire-tours-guide-to-cycling-in-paris/",
+      "title": "Fat Tire Tours Guide to Cycling In Paris",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpAx58Y3dyF6AItXoGdq47PAIUAoMGPoBwHQ&s",
+      "image": "https://www.fattiretours.com/app/uploads/2023/11/movement-5415432_1280.jpg",
+      "source": "Fat Tire Tours"
+    },
+    {
+      "url": "https://veloflaneur.wordpress.com/2011/07/04/do-women-ride-in-paris-hell-ya/",
+      "title": "Do women ride in Paris? Hell ya. | vélo flâneur",
+      "match_type": "similar",
+      "domain_kind": "blog",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS92tIUIF_THP2IKcWM7Aoe2rku3gkati4VQw&s",
+      "image": "https://veloflaneur.wordpress.com/wp-content/uploads/2011/07/dsc_0091.jpg",
+      "source": "vélo flâneur - WordPress.com"
+    },
+    {
+      "url": "https://stopstreetharassment.org/2014/07/no-wonder/",
+      "title": "No wonder women don't want to ride bikes.\" | Stop Street ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSc5zc-I2R93sBZQE3vp-40iH1ldsvJWQUVXA&s",
+      "image": "https://stopstreetharassment.org/wp-content/uploads/2014/07/RachelKrause.jpg",
+      "source": "Stop Street Harassment"
+    },
+    {
+      "url": "https://www.dreamstime.com/stock-images-bicycle-motion-blur-image9086094",
+      "title": "Bicycle in motion blur stock photo. Image of acceleration ...",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEtREhUTMAkzTfoPXR0Enns-BONsH7izq9CQ&s",
+      "image": "https://thumbs.dreamstime.com/b/man-riding-bicycle-stockholm-28999006.jpg",
+      "source": "Dreamstime"
+    },
+    {
+      "url": "https://www.metronieuws.nl/in-het-nieuws/2018/11/zara-maakt-levend-haar-eigen-begrafenis-mee/",
+      "title": "Zara maakt levend haar eigen 'begrafenis' mee",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjyBUJDgLbDhrsX6ZBEQWgyxrOwJMU_X-zjA&s",
+      "image": "https://img.metronieuws.nl/images/RIKgMOHhDFzR7CTkTtXDVdGRJdg=/0x0/filters:quality(80):format(jpeg):background_color(fff)/https://www.metronieuws.nl/wp-content/uploads/2018/11/mt_ed85b9a061adc808f5d2c9cb96d9e2c4.jpg",
+      "source": "Metro Nieuws"
+    },
+    {
+      "url": "https://focusedcollection.com/171168634/stock-photo-girl-posing-near-bike.html",
+      "title": "Girl posing near bike — beauty, person - Stock Photo ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxhpQIrVx67CzWngLVGKD65qzlP4Bw96syCQ&s",
+      "image": "https://st.focusedcollection.com/9163412/i/1800/focused_171168634-stock-photo-girl-posing-near-bike.jpg",
+      "source": "Focused Collection"
+    },
+    {
+      "url": "https://www.flickr.com/photos/danielfoster/7314543258",
+      "title": "Girl Riding a Bike | A beautiful young woman riding her a bi ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrfx6NIcG6jDr5ocXkd6vGi2jAybOFq-Rw9w&s",
+      "image": "https://live.staticflickr.com/7233/7314543258_9a2570a55c_b.jpg",
+      "source": "Flickr"
+    },
+    {
+      "url": "https://www.vecteezy.com/photo/17716902-young-beautiful-woman-walking-in-european-city-amsterdam-holland",
+      "title": "Young beautiful woman walking in european city, Amsterdam ...",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCFDOZPqjQrdFFf6V3k-yTg3TEPdqGqkaOHw&s",
+      "image": "https://static.vecteezy.com/system/resources/previews/017/701/444/non_2x/young-happy-woman-on-bike-in-european-city-photo.jpg",
+      "source": "Vecteezy"
+    },
+    {
+      "url": "https://buycycle.com/blog/en/post/the-gender-cycling-gap/",
+      "title": "The Gender Cycling Gap | buycycle",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2jGqadjLLIjvqWuAxTbLs0sDpyaab1tEz0g&s",
+      "image": "https://storage.ghost.io/c/11/e7/11e7fdb4-8aa9-4455-82c6-a309785e8c74/content/images/2023/11/Screenshot-2023-05-03-at-13.33.40.webp",
+      "source": "buycycle"
+    },
+    {
+      "url": "https://www.theguardian.com/environment/bike-blog/2019/mar/08/how-to-get-more-women-cycling-in-cities",
+      "title": "How to get more women cycling in cities | Cycling | The ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRGta9mkEcOyfyy0N1oaqKP-vIX3TQ5tuGbw&s",
+      "image": "https://i.guim.co.uk/img/media/3a6a67a072ac9f98bd5b1b1be00e28d305d000d1/0_126_3778_2266/master/3778.jpg?width=1200&height=900&quality=85&auto=format&fit=crop&s=921c6b6107d94cfd02d396d66807fac6",
+      "source": "The Guardian"
+    },
+    {
+      "url": "https://www.camcycle.org.uk/magazine/newsletter82/article13/",
+      "title": "Copenhagenize Cambridge (Newsletter #82, 2009) – Cambridge ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4QtIYnNzGclPhSN_ujUEdwNwluuWmoT18pQ&s",
+      "image": "https://www.camcycle.org.uk/images/magazine/newsletter82/images/copenhagenize-cyclechic.jpg",
+      "source": "Cambridge Cycling Campaign"
+    },
+    {
+      "url": "https://www.westend61.de/en/photo/MASF33895/young-businesswoman-riding-cycle-on-bicycle-lane-while-commuting-to-work",
+      "title": "Young businesswoman riding cycle on bicycle lane while ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSc3nXKDorIcF2SvC9WMpgjzIz2IzjAqKltew&s",
+      "image": "https://us.images.westend61.de/0001775009pw/young-businesswoman-riding-cycle-on-bicycle-lane-while-commuting-to-work-MASF33895.jpg",
+      "source": "Westend61"
+    },
+    {
+      "url": "https://www.vecteezy.com/photo/13582006-riding-with-fun-close-up-of-beautiful-young-woman-riding-bicycle-along-the-street-and-smiling",
+      "title": "Riding with fun. Close-up of beautiful young woman riding ...",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuujjOsD1XGMG2-eDwxRTEE7hmN0apNQf_yQ&s",
+      "image": "https://static.vecteezy.com/system/resources/previews/013/582/006/non_2x/riding-with-fun-close-up-of-beautiful-young-woman-riding-bicycle-along-the-street-and-smiling-photo.jpg",
+      "source": "Vecteezy"
+    },
+    {
+      "url": "https://www.flickr.com/photos/mellbin/6304298078",
+      "title": "Copenhagen Bikehaven by Mellbin - Bike Cycle Bicycle - 201 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsHEW_d_T_DDhWhtlal2I-ZbgUESIrdgE_yg&s",
+      "image": "https://live.staticflickr.com/6104/6304298078_43a5e2ec6d_b.jpg",
+      "source": "Copenhagen Bikehaven by Mellbin - Bike Cycle Bicycle - 201 ..."
+    },
+    {
+      "url": "https://www.shutterstock.com/image-photo/beautiful-woman-riding-on-bike-copenhagen-495661834",
+      "title": "Beautiful Woman Riding On Bike Copenhagen Stock Photo ...",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxIxDUm2zNt4tXYlYJvK7RWvm8odxOtCUwLQ&s",
+      "image": "https://www.shutterstock.com/shutterstock/photos/495661834/display_1500/stock-photo-beautiful-woman-riding-on-bike-in-copenhagen-denmark-495661834.jpg",
+      "source": "Shutterstock"
+    },
+    {
+      "url": "https://www.westend61.de/en/photo/CAVF01747/rear-view-of-woman-riding-bicycle-on-road",
+      "title": "Rear view of woman riding bicycle on road stock photo",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFAEMo8Xecllqufi88Q-_Abpcjpntg08w8sQ&s",
+      "image": "https://us.images.westend61.de/0002221717j/a-woman-rides-a-bike-on-a-city-street-JSRF04545.jpg",
+      "source": "Westend61"
+    },
+    {
+      "url": "https://www.youworkforthem.com/photo/154529/businesswoman-standing-still-on-a-busy-street",
+      "title": "Businesswoman Standing Still On A Busy Street Photo ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbwiHqfxdJkmurh1lEb6TnHAGrbN0HgQr9Rw&s",
+      "image": "https://d39l2hkdp2esp1.cloudfront.net/img/photo/154529/154529_00_2x.jpg?20180925125301",
+      "source": "YouWorkForThem"
+    },
+    {
+      "url": "https://pixabay.com/photos/woman-cyclist-bike-ride-street-9053913/",
+      "title": "Woman cycling on a city street photo - Pixabay",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZqkaBmzWUcsdQJ0XCGXRNaYPQ9PXfJ5J5XQ&s",
+      "image": "https://cdn.pixabay.com/photo/2024/09/17/15/05/woman-9053913_1280.jpg",
+      "source": "Pixabay"
+    },
+    {
+      "url": "https://www.thestar.com/news/gta/cycling-strategies-need-to-focus-on-women-report-says/article_78e49f34-b494-55a1-9f9f-afbd7708b1fa.html",
+      "title": "Cycling strategies need to focus on women, report says",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHaGlPpgySQGdd2V4f6OD4vQEIZbBYZ9xarA&s",
+      "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/5/ef/5ef0a23b-00b4-5c3e-a381-ac92520ddbf9/63ea300288c31.image.jpg",
+      "source": "Toronto Star"
+    },
+    {
+      "url": "https://www.gettyimages.ie/photos/woman-office-bike",
+      "title": "3,511 Woman Office Bike Stock Photos and High-Res Images ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjR_pnMMCz_QHtDWp58vV6CkzZF1a74FhBOw&s",
+      "image": "https://media.gettyimages.com/id/1430253786/photo/young-female-entrepreneur-on-the-bicycle-with-smile.jpg?s=612x612&w=gi&k=20&c=EJZkuKWCQ5tPUa8UCt13EIjTA5yJxw3f21JGfGkANow=",
+      "source": "Getty Images"
+    },
+    {
+      "url": "https://www.istockphoto.com/photo/woman-cyclist-in-the-city-gm579221476-99590633",
+      "title": "Woman Cyclist In The City Stock Photo - Download Image Now ...",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoSbwGzxstQa5-9f6kjEFCtxzMDgZZ6vgyPA&s",
+      "image": "https://media.istockphoto.com/id/579221626/photo/woman-riding-a-bicycle-with-care.jpg?s=612x612&w=is&k=20&c=0UkjFZdrJjrasBgrvdbntTJ6OdXjd7PtoXxWJJm6fwo=",
+      "source": "iStock"
+    },
+    {
+      "url": "https://www.stocksy.com/photo/111543/young-woman-with-a-fixed-gear-bike-in-an-urban-environment",
+      "title": "Young Woman With A Fixed Gear Bike In An Urban Environment ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6btH1eyRXLP6xN7sJfZ0HY2NHXO-2v-B0jA&s",
+      "image": "https://c.stocksy.com/a/51T000/z9/111543.jpg",
+      "source": "Stocksy.com"
+    },
+    {
+      "url": "https://pngtree.com/free-backgrounds-photos/cycling-girl-pictures",
+      "title": "3,991+ Cycling Girl Pictures Photos, Pictures And Background ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8XRQP8DI8trPjWuev8dzvd104PRJdQE48jQ&s",
+      "image": "https://png.pngtree.com/thumb_back/fh260/background/20220310/pngtree-cycling-girl-navigating-through-city-traffic-on-a-busy-road-photo-image_35687938.jpg",
+      "source": "Pngtree"
+    },
+    {
+      "url": "https://depositphotos.com/editorial/dutch-girl-riding-bicycle-amsterdam-netherlands-july-2013-239706792.html",
+      "title": "Dutch Girl Riding Bicycle Amsterdam Netherlands July 2013 ...",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSj1nJG-GyildCgPRICTxSxR5UM5qiBFFG3Kw&s",
+      "image": "https://st4.depositphotos.com/2702639/23970/i/1600/depositphotos_239706792-stock-photo-dutch-girl-riding-bicycle-amsterdam.jpg",
+      "source": "DepositPhotos"
+    },
+    {
+      "url": "https://focusedcollection.com/458107964/stock-photo-side-view-black-woman-smart.html",
+      "title": "Side view of black woman in smart casual style walking along ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTc3xZOkMKRUOigwmhQH_jLTesGjOlQBmXxdQ&s",
+      "image": "https://st.focusedcollection.com/9163412/i/1800/focused_458107964-stock-photo-side-view-black-woman-smart.jpg",
+      "source": "Focused Collection"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/articles/2013-08-19/bike-share-is-key-to-closing-the-cycling-gender-gap",
+      "title": "Bike-Share Is Key to Closing the Cycling Gender Gap - Bloomberg",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAbtG6VDHK2onAKD_sTNdrcgXXo65eCJ1w0w&s",
+      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i4LBnf0D5brE/v0/-1x-1.webp",
+      "source": "Bloomberg.com"
+    },
+    {
+      "url": "https://www.alamy.com/stock-photo/woman-running-away-fear.html?pseudoid=B3642729-12FD-49EC-8DDB-B5ED307F5D0A",
+      "title": "Woman running away fear hi-res stock photography and images ...",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBoca4NK2nmRtSYtcy1bmtOa4UZa_GWdFPeQ&s",
+      "image": "https://c8.alamy.com/comp/2AH450R/woman-with-sunglasses-running-away-2AH450R.jpg",
+      "source": "Alamy"
+    },
+    {
+      "url": "https://stock.adobe.com/search?k=\"bicycle+woman\"",
+      "title": "Bicycle Woman\" Images – Browse 42 Stock Photos, Vectors, and ...",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMdCHXUNZXpsOeyrQu6vVrGiMiSyscGB4CKA&s",
+      "image": "https://as2.ftcdn.net/v2/jpg/05/93/56/39/1000_F_593563993_PZ0cp5vdDX228dHYcaR1A7yl4CCOZPju.jpg",
+      "source": "Adobe Stock"
+    },
+    {
+      "url": "https://es.dreamstime.com/ciclista-en-la-falta-de-definición-movimiento-image116106549",
+      "title": "Ciclista En La Falta De Definición De Movimiento Imagen de ...",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRysajZEvYlXwjMLyZi8Erf4o0uqs2NvRWTcg&s",
+      "image": "https://thumbs.dreamstime.com/b/ciclista-en-la-falta-de-definición-movimiento-116106549.jpg",
+      "source": "Dreamstime"
+    },
+    {
+      "url": "https://rosap.ntl.bts.gov/view/dot/86912/dot_86912_DS1.pdf",
+      "title": "Beyond Copenhagen: Walking and cycling success stories worldwide",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRil9dZ9cGea85pWPzA8teIwHjPqrgmHNp-A&s",
+      "image": "x-raw-image:///5dffe3ffe2dcef713005f049f3272660118b9444dab30299ae642119407e630c",
+      "source": "ROSA P"
+    },
+    {
+      "url": "https://newyorkrollmodels.com/page/2",
+      "title": "New York Roll Models",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZya42CQ3Rzwjr5XrYClBe-EVYaj5NDvrl3g&s",
+      "image": "https://64.media.tumblr.com/1c2b3c4dd9cdfc806711a4ed749f8a97/fdf0888e8735e4b2-88/s500x750/5c831256367ae19d3d2a5de8b4ba006f52f7186a.jpg",
+      "source": "New York Roll Models"
+    },
+    {
+      "url": "https://cyclinguphill.com/tips-commuting-bike/",
+      "title": "Tips for commuting by bike -",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnN1w3Wvw1OKDXtOZgYaFaOZqNi5A0PaZ5NA&s",
+      "image": "https://cyclinguphill.com/wp-content/uploads/2014/01/siganlling-right-girl.jpg",
+      "source": "Cycling uphill -"
+    },
+    {
+      "url": "https://tw.123rf.com/photo_32380915_mujer-en-el-movimiento-borroso-en-la-bicicleta-de-color-rosa-con-asiento-para-niños.html",
+      "title": "Woman In Blurred Motion On Pink Bicycle With Child Seat 免 ...",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuq9YD9EFaYr1wcT_n50avOhCvfriWsbqI6g&s",
+      "image": "https://us.123rf.com/450wm/madrabothair/madrabothair1701/madrabothair170100193/68525786-bicycle-rider-in-the-city-in-motion-blur.jpg?ver=6",
+      "source": "123RF"
+    },
+    {
+      "url": "https://pennmusa.github.io/MUSA_801.io/project_18/index.html",
+      "title": "Predicting Bikeshare Trips in New York City",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1jTVQJ2dvDZT_EBDd5CuytVvY1j9SCUCBWw&s",
+      "image": "x-raw-image:///bb0843cd900bb5b667d8beee17d31dbc4fb1510f42d49f0c387675785383392e",
+      "source": "pennmusa.github.io"
+    },
+    {
+      "url": "https://itdp.org/wp-content/uploads/2022/06/CN_推广骑行的经济方案.pdf",
+      "title": "推广骑行的经济方案",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYoZyJ0ISLNbL1-fxCLPTgL4duhq7NDJF7Hg&s",
+      "image": "x-raw-image:///e8903e7e47e8c5ff2840fce38afa5e608dd25171a177fd0905733073044562eb",
+      "source": "Institute for Transportation and Development Policy"
+    },
+    {
+      "url": "https://www.planetizen.com/features/137622-ten-extraordinary-women-making-cities-work-better-everyone",
+      "title": "Ten extraordinary women making cities work better for ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSA74MKl-8oTQ7FwzNY6bLhmiPCbnj7qcntKw&s",
+      "image": "https://www.planetizen.com/files/images/shutterstock_2644425971.jpg",
+      "source": "Planetizen"
+    },
+    {
+      "url": "https://www.brooklynbicycleco.com/blogs/journal/formula-femme-sponsorship",
+      "title": "Formula Femme Sponsorship",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5zl8nS1_tqoYOiph_ctwcNmgo0-4xmZ736g&s",
+      "image": "https://cdn.shopify.com/s/files/1/0773/9113/files/Photo_Mar_12_9_43_16_AM_2048x2048.jpg?v=1489430983",
+      "source": "Brooklyn Bicycle Co."
+    },
+    {
+      "url": "https://www.pexels.com/photo/urban-cycling-on-a-citi-bike-in-new-york-city-30758964/",
+      "title": "Urban Cycling on a Citi Bike in New York City · Free Stock Photo",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiHG1Bbls2cO4RlM93OtqgBgL7IGeDDyLMnQ&s",
+      "image": "https://images.pexels.com/photos/39838354/pexels-photo-39838354.jpeg?cs=srgb&dl=pexels-followingnyc-39838354.jpg&fm=jpg",
+      "source": "Pexels"
+    },
+    {
+      "url": "https://www.treehugger.com/fight-climate-change-we-need-get-more-women-bikes-4852688",
+      "title": "To Fight Climate Change, We Need to Get More Women on Bikes",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNPoCsudjfLi1VL5kUMJELhYCJewgGzdpbnQ&s",
+      "image": "https://www.treehugger.com/thmb/2TjZQe65E0fCfzL2_wxCF_z3M5o=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/__opt__aboutcom__coeus__resources__content_migration__treehugger__images__2019__03__women_biking-d971324425ef4498a6980e66846c2823.jpg",
+      "source": "Treehugger"
+    },
+    {
+      "url": "https://wheredidugetthat.com/2016/06/how-new-york-women-dress-for-bike-riding.html",
+      "title": "New York Bike Style — Where Did U Get That",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQu6UsjG_qQFJPG9Z3LuaHppqFmuFESEN25BQ&s",
+      "image": "https://wheredidugetthat.com/wp-content/uploads/DSC_1566.jpg",
+      "source": "Where Did U Get That"
+    },
+    {
+      "url": "https://www.shutterstock.com/image-photo/woman-on-bicycle-cycling-rides-great-1418636390",
+      "title": "Woman On Bicycle Cycling Rides Great Stock Photo 1418636390 ...",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUMlsI2pGvzuWCHnbHITsViPGdKMsz4Zz6ZA&s",
+      "image": "https://www.shutterstock.com/shutterstock/photos/1418636390/display_1500/stock-photo-woman-on-bicycle-and-cycling-rides-are-great-tools-for-improving-the-health-of-the-muscles-of-the-1418636390.jpg",
+      "source": "Shutterstock"
+    },
+    {
+      "url": "https://www.flickr.com/photos/16nine/2488630177",
+      "title": "Copenhagen Cycle Chic Goes To Paris | The Copenhagenizing of ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtORBbECTv7AJo6zDoNPhWD0xIlCFWHn80qg&s",
+      "image": "https://live.staticflickr.com/2085/2488630177_cbb597c1f9_b.jpg",
+      "source": "Flickr"
+    },
+    {
+      "url": "https://nextcity.org/urbanist-news/author/emilie-bahr",
+      "title": "Stories by Emilie Bahr",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHFswhMVAsbTcALFrVcwrgt7PG7nx4_aDBRg&s",
+      "image": "https://nextcity.org/images/made/denmark_womanbiking_600_350_80_s_c1.jpg",
+      "source": "Next City"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "search_type": "all",
+    "recorded_at": "2026-12-01T20:03:48",
+    "query_sha256": "2c2c43aaab79284be0a18a02ec30df833df28acfc3a83a6e981191bdc881c0d5",
+    "source_path": "data/positive_control/alamy_stock.jpg",
+    "exact_matches": 0,
+    "visual_matches": 60,
+    "latency_s": 5.604
+  }
+}

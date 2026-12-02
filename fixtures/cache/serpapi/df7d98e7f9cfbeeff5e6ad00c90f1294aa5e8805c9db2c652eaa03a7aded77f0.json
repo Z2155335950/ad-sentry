@@ -1,0 +1,447 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://www.ebay.com/b/Panasonic-Home-Central-Air-Conditioners/185108/bn_7897833",
+      "title": "Panasonic Home Central Air Conditioners for sale - eBay",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSS5fmhqHtuhL35UGBSZ67DtSq4RwF-UjFjYQ&s",
+      "image": "https://i.ebayimg.com/images/g/ZzcAAeSwG3Zq11Tf/s-l1200.webp",
+      "source": "eBay"
+    },
+    {
+      "url": "https://baike.baidu.com/en/item/Panasonic/1421111",
+      "title": "Panasonic（A publicly traded company primarily engaged in ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcaHfdlDBPHGcLpC6BInJz6LAS6XjiEMDg6Q&s",
+      "image": "https://gbaike-image.cdn.bcebos.com/d8f9d72a6059252dd42a940548cd143b5bb5c9ea1321/d8f9d72a6059252dd42a940548cd143b5bb5c9ea1321_16_9?x-bce-process=image/format,f_auto",
+      "source": "baike.baidu.com"
+    },
+    {
+      "url": "https://shop.panasonic.com/collections/all",
+      "title": "Products",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhbyqyEjFwTAadil6mEWk2aqj4u0fq3Rmhsw&s",
+      "image": "https://shop.panasonic.com/cdn/shop/files/24-0374_NN-SD47QS_NonTextCarousels_01_Main_2000x2000_df1cca77-d154-4fe4-b460-89be2d0da5de.jpg?v=1779310236&width=2000",
+      "source": "Shop Panasonic USA - Panasonic"
+    },
+    {
+      "url": "https://hvacdirect.com/brands/panasonic.html",
+      "title": "Panasonic | HVACDirect.com",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpQxGBiVzzUZjV-E3hfPrZZGWeS86BtzdS5g&s",
+      "image": "https://hvacdirect.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/s/i/silver-panasonic-bath-fans-fv-13vec1s-64_1000.jpg",
+      "source": "HVACDirect.com"
+    },
+    {
+      "url": "https://d-airconditioning.com/collections/18k-btu/products/panasonic-18000-btu-23-seer-ductless-mini-split-cs-e18skuaw",
+      "title": "Panasonic 18000 BTU 23 SEER Ductless Mini Split CS-E18SKUAW ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWrjU06Om50_gz6XUely72sFY8-F69tuG0hg&s",
+      "image": "http://d-airconditioning.com/cdn/shop/products/CS-E9-12RKUAW_Bundle_large_5488b35b-9293-46e4-9376-4e4720651825_grande.jpg?v=1527251014",
+      "source": "d-airconditioning"
+    },
+    {
+      "url": "https://www.amazon.com/Panasonic-MSCSD150-CONNECTOR/dp/B00HW7622O",
+      "title": "Amazon.com: Panasonic MSCSD150 Connector : Electronics",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMwXOTVgzn0jCJu1athDpsyZV_4EopmUqsfQ&s",
+      "image": "https://m.media-amazon.com/images/I/51ULrxucS0L.jpg",
+      "source": "Amazon.com"
+    },
+    {
+      "url": "https://www.tech-america.com/item/4-years-of-panasonic-smart-compliance-service-for-network-devices-subscription/svc-sclecmon4y",
+      "title": "4 YEARS OF PANASONIC SMART SVC-SCLECMON4Y | Tech-America",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzMNQfFMmLKkebk9ZMV27RkUW_ir9PWAeueA&s",
+      "image": "https://www.tech-america.com/dd2/img/item/B-500x500/-/Panasonic.jpg",
+      "source": "Tech-America.com"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=K4lxvjrwgZg",
+      "title": "Panasonic HZ Air Conditioners: Cleaner Air, Built In - YouTube",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3KHycX92V4l0z0ooMADKP7hTPYQlZyPNAUQ&s",
+      "image": "https://i.ytimg.com/vi/K4lxvjrwgZg/maxresdefault.jpg",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://zh.wikipedia.org/wiki/File:Panasonic_logo_(Blue).svg",
+      "title": "File:Panasonic logo (Blue).svg - 维基百科，自由的百科全书",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8HODgWJ1nsoShnDSy7cW0BNk-V85PTDBPsQ&s",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Panasonic_logo_(Blue).svg/960px-Panasonic_logo_(Blue).svg.png?utm_source=zh.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+      "source": "维基百科"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DaAc6tavqxm/",
+      "title": "We tested the Panasonic AC, and here's everything you need ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5WOntNSy0jAf6Q5rGcp831k8pSxhvl3dfDg&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3927266054866119782",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://xydsz-tech.com/productinfo/2373141.html",
+      "title": "松下（Panasonic）-深圳市鑫翊达科技有限公司",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcog0V3ceGbMzMAJR_BETBfhyjLMxxPP6_Qg&s",
+      "image": "https://img.wanwang.xin/contents/sitefiles2065/10327954/images/47095914.png",
+      "source": "深圳市鑫翊达科技有限公司"
+    },
+    {
+      "url": "https://www.walmart.com/ip/Panasonic-Hearing-Aid-Batteries-Size-13-120-Pack/819315707",
+      "title": "Panasonic Hearing Aid Batteries Size 13 (120 Pack) - Walmart.com",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ72CgbVDlJ6uXQi_eWwDJ0r7m6WInhoT1_hA&s",
+      "image": "https://i5.walmartimages.com/asr/e7f6aee7-5c2b-46bc-a4de-aa1b5bc8bffd.e7954dfa7d295120c54674114a91fa12.png",
+      "source": "Walmart"
+    },
+    {
+      "url": "https://www.biometricupdate.com/202006/panasonic-retail-kiosks-upgraded-with-popids-biometric-facial-recognition-payments",
+      "title": "Panasonic retail kiosks upgraded with PopID's facial ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQD_i-fFMYvFsgFtWmjVXpsJxUmIbE7doM5Sw&s",
+      "image": "https://d1sr9z1pdl3mb7.cloudfront.net/wp-content/uploads/2020/06/12142654/Panasonic.jpg",
+      "source": "Biometric Update"
+    },
+    {
+      "url": "https://manuals.plus/video/b1a5559de119f7a3c30bdf1e504ca4146fdcadb0574919cbbf7596837670dffc",
+      "title": "Panasonic DA60 Neck and Back Massage Pillow with Heat ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWHVIvtTVs2_m-FEm-cpTgsdvAfE4O7I5r3A&s",
+      "image": "https://manuals.plus/video/b1a5559de119f7a3c30bdf1e504ca4146fdcadb0574919cbbf7596837670dffc/thumb",
+      "source": "Manuals.plus"
+    },
+    {
+      "url": "https://baike.baidu.com/item/松下家电（中国）有限公司/51153048",
+      "title": "松下家电（中国）有限公司_百度百科",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSM1NgQPkyEpXy9mx5RIDOTPjWkrcWG2OFBvA&s",
+      "image": "https://bkimg.cdn.bcebos.com/pic/b21c8701a18b87d6277f1bc370553f381f30e82457e3?x-bce-process=image/resize,m_lfit,w_536,limit_1/quality,Q_70",
+      "source": "百度百科"
+    },
+    {
+      "url": "https://bab-technologie.com/knx-connect-pro-for-panasonic-tv/?lang=en",
+      "title": "KNX Connect Pro for Panasonic TV - BAB TECHNOLOGIE GmbH",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2RbdVKTOfCpuA1uBVXLn5DhDfblEq5vb45w&s",
+      "image": "https://bab-technologie.com/downloads/panasonic-news.jpg",
+      "source": "BAB Technologie"
+    },
+    {
+      "url": "https://klondikeac.com/collections/panasonic",
+      "title": "Panasonic — Klondike AC & Heating",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBJCS6MCpO0KVqcs-GJZ50scB5ZWaMTyba0A&s",
+      "image": "https://klondikeac.com/cdn/shop/files/ODU_Small_Side_1_512x512.webp?v=1749889450",
+      "source": "Klondike AC & Heating"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=Amq-lY1h_MI",
+      "title": "Welcome to the New Refrigeration Era with Panasonic - YouTube",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSn1Edzy7I1NDJkYCHA4gUrkU5qRiPlMzHe-g&s",
+      "image": "https://i.ytimg.com/vi/Amq-lY1h_MI/maxresdefault.jpg",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://iaq.na.panasonic.com/hvac/project-series/mini-split-high-wall",
+      "title": "Mini-Split (High Wall) | Panasonic North America - United States",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3DihKZIEJUy1AHbx0Ic8GsqSfTyBmWNg2zw&s",
+      "image": "https://iaq.na.panasonic.com/hs-fs/hubfs/PCI - Panasonic North America Canada/IAQ/HVAC - Product Page Images/Project Series/Mini-Split (High Wall)/Mini-Split_Right Angle-Open.png?width=1500&height=1500&name=Mini-Split_Right Angle-Open.png",
+      "source": "Panasonic"
+    },
+    {
+      "url": "https://amirelectronicvista.com/en/brands/panasonic/",
+      "title": "Introducing the Panasonic brand Panasonic - Amir Electronics ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeF8GmtQA0wGApteP1n0Z9haec6wQ-d-yW8w&s",
+      "image": "https://amirelectronicvista.com/wp-content/uploads/2023/05/Untitled-design-1-1.jpg",
+      "source": "amirelectronicvista.com"
+    },
+    {
+      "url": "https://www.sj51.net/94758.html",
+      "title": "松下电器logo矢量标志素材- 设计无忧网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTT_RKkNzZfVl2JEATn-BXQO1lzAxginRwWcQ&s",
+      "image": "https://www.sj51.net/wp-content/uploads/2023/08/2023082914054321.png",
+      "source": "设计无忧网"
+    },
+    {
+      "url": "https://sg.linkedin.com/company/panasonic-r-d-center-singapore",
+      "title": "Panasonic R&D Center Singapore | LinkedIn",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTy765jh8aJJBJ3lyxcJMoqOyaLeRLJE2xTvA&s",
+      "image": "https://media.licdn.com/dms/image/v2/D560BAQErdVFpEkQzJQ/company-logo_200_200/B56ZhVJQUVHUAI-/0/1753775146780?e=2147483647&v=beta&t=aikfe0RL93G7xsrZzk3OxvdWVmJJULlylg0IHfmskMs",
+      "source": "LinkedIn Singapore"
+    },
+    {
+      "url": "https://www.tsannbo.com/brand.php",
+      "title": "代理品牌- 璨柏國際銷售股份有限公司Panasonic 台灣代理",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZMUWobZJIwMDTQYwLdYWYySimeI16_Q73Bw&s",
+      "image": "https://www.tsannbo.com/data/publicize/1683563998TXY74_0.jpg",
+      "source": "璨柏國際Panasonic 台灣代理"
+    },
+    {
+      "url": "https://www.pymnts.com/news/retail/2016/panasonic-rolls-out-smart-shopping-basket/",
+      "title": "PYMNTS | Panasonic Rolls Out \"Smart\" Shopping Basket",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTy4O4WQ6HsMVcI5rdW34tvStWImIX9U_ETXA&s",
+      "image": "https://www.pymnts.com/wp-content/uploads/2016/12/panasonic-smart-basket.jpg",
+      "source": "PYMNTS.com"
+    },
+    {
+      "url": "https://www.aliexpress.com/item/1005012022825036.html",
+      "title": "1pcs Panasonic MT1620 NO FOOT MT 1620 Eco-Drive Kinetic ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWY_1vtlYjH0UWCWb4dbftjiLeBqfXx9tAuw&s",
+      "image": "https://ae-pic-a1.aliexpress-media.com/kf/S5b71e618280f4f0cb6ff6d66e8f030d5y.jpg_960x960.jpg",
+      "source": "AliExpress"
+    },
+    {
+      "url": "https://baiyon.com/en/works/panasonic-prime-smash/",
+      "title": "Panasonic Prime Smash | Baiyon.com",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaztoPMZ4T89sNyj_PUp4orjLIj0LTiAmy3Q&s",
+      "image": "https://baiyon.com/baiyon/wp-content/uploads/2018/09/946570d13748c0bc570dc09ec2d808fa.jpg",
+      "source": "Baiyon.com"
+    },
+    {
+      "url": "https://www.electricautomationnetwork.com/en/panasonic/aihm507-panasonic-touch-screen-7quot-tft-widescreen-64k-colours-800x480-wvga-sd-slot-dual-port-ethernet-with-in",
+      "title": "QUAE0001850 PANASONIC QUAE0001850 AIHM507 PANASONIC HM507...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQz-K0bEyAVgWDCM3hlM5e6f0ExlzFKkn9voA&s",
+      "image": "https://www.electricautomationnetwork.com/img/m/29-large_default.jpg",
+      "source": "Electric Automation Network"
+    },
+    {
+      "url": "https://www.lazada.com.ph/products/japan-direct-mail-panasonic-am1-band-radio-silver-r-2255-s-i5055876648.html",
+      "title": "Japan Direct Mail Panasonic AM1 Band Radio Silver R-2255-S ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTdQ5BneMSaDwNWdPgErujjP5kt-u8ICFWmw&s",
+      "image": "https://img.lazcdn.com/g/p/60181a206eb0e8bf3ce46900111f4146.jpg_960x960q80.jpg_.webp",
+      "source": "Lazada Philippines"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=BykFhvvu0HA",
+      "title": "Panasonic Air Conditioning - The Insider's Scoop! - YouTube",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScY8GewEV7m0gGTtLzNjyXMv7dZIVmymoD8A&s",
+      "image": "https://i.ytimg.com/vi/BykFhvvu0HA/maxresdefault.jpg",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://tw.bid.yahoo.com/item/100895369942",
+      "title": "Panasonic國際牌全彩系列WNF51512 螢光開關B 單切一開關單開關 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgaKFnoJFyJwYkbgKcADVBtcM2yIJ8ZehGGg&s",
+      "image": "https://img.yec.tw/cl/api/res/1.2/fc1eLrF4K.9gj.aKR4BZZg--/YXBwaWQ9eXR3YXVjdGlvbnNlcnZpY2U7aD00MDk7cT04NTtyb3RhdGU9YXV0bzt3PTcwMA--/https://img.yec.tw/ob/image/8bafda3d-639f-4358-8576-18fb3fe75cf2.jpg",
+      "source": "Yahoo拍賣"
+    },
+    {
+      "url": "https://www.qhbgsbpt.com/brand/show.php?itemid=71",
+      "title": "松下电器_推荐品牌_品牌招商_西宁庆华办公设备有限公司手机版",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZh7ZHptRa-bUfczt1Lssj1eC-vqyGjb8UJA&s",
+      "image": "https://www.qhbgsbpt.com/file/upload/202512/25/144617531.png",
+      "source": "西宁庆华办公设备有限公司"
+    },
+    {
+      "url": "https://www.rakuten.com.tw/shop/panasonic-0q50/",
+      "title": "Panasonic授權新北永和冠德電器| 樂天市場Rakuten",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxmvaGIkSq9Qg-gqfzKiIsHO-6Ik952ZqjDA&s",
+      "image": "https://tshop.r10s.com/608/815/1623/4e0b/40e3/a122/9e1c/1154eb9d670242ac110003.jpg?_ex=330x330",
+      "source": "樂天市場"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=usersmartphoneapp.droid&hl=en_GB",
+      "title": "Panasonic補聴器スマートリモコン – Apps on Google Play",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlAaBgvycxtcjHN7IbFMjiH-wbVzEGuMvyWg&s",
+      "image": "https://play-lh.googleusercontent.com/0ZBnReCmEfk3pPOiN5PnA58RI75KzEzINtNVfwX1i1vTVqXq746l9k3lQG2x9F43PO-saZMyaTNvvtIa8BPy=s0-br30",
+      "source": "Google Play"
+    },
+    {
+      "url": "https://www.facebook.com/panasonicHVACUSA/",
+      "title": "Panasonic HVAC USA (@panasonicHVACUSA) • Facebook",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGSWUmG5g2Eut79B6RbgH2wDf-8dKASumlPw&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=310434918404350",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://www.fullcompass.com/prod/609192-panasonic-tkgf0156-restock-item-lens-assy-ptdw730us-ptdx800us",
+      "title": "Panasonic TKGF0156-RST-01 LENS ASSY PTDW730US PTDX800US",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTn4doM-8A2ZxjafvYvhqQJ6bjlrNTuNzVHnQ&s",
+      "image": "https://www.fullcompass.com/common/products/original/495683.jpg?og-canvas",
+      "source": "Full Compass"
+    },
+    {
+      "url": "https://alabamart.com/products/panasonic-wd3320tg-top-load-water-dispenser-with-fridge",
+      "title": "Panasonic Top Load Water Dispenser With Fridge Online ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSm7Mv-t-TE25hJquMeHKG6aaolnFI3isNGwA&s",
+      "image": "https://cdn.shopify.com/s/files/1/0685/8883/1000/files/Screenshot_2024-04-25_121352.png?v=1714043682",
+      "source": "Alabamart"
+    },
+    {
+      "url": "https://www.innotec.com.sg/mainmobile/cctv-panasonic.html",
+      "title": "CCTV Surveillance Systems | Innotec Solutions | Security ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3aCebytyHP-Pi8ha6jCv76_9HJsoHCPGVaQ&s",
+      "image": "https://www.innotec.com.sg/mainmobile/images/products/panasonic/cctv_security_surveillance_camera_system_security_solutions_supplier_brand_panasonic_singapore.jpg",
+      "source": "Innotec Solutions"
+    },
+    {
+      "url": "https://www.homelectrical.com/30k-btu-16-seer-wall-mounted-powered-air-conditioner.pan-ks30nkua.1.html",
+      "title": "Panasonic HVAC KS30NKUA Single-Zone Mini-Split System ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTua1Oncs9CNYh4rDJxhwsYv5LcuDXmXlqXw&s",
+      "image": "https://www.homelectrical.com/sites/default/files/styles/image_500x500/public/images/product/unsorted2/PAN-KS30NKUA.jpg?t=1511217881",
+      "source": "HomElectrical"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=com.panasonic.epartners&hl=en_NZ",
+      "title": "Panasonic e-Partners – Apps on Google Play",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQu9lX-WRhocuddbTi_wz5iEzd7WWoPyzR-Mg&s",
+      "image": "https://play-lh.googleusercontent.com/fTyDPb8TTQNRbgASGd3nLu7CA2MCw8UgA5rBEjStQYl1-st0qaCzhD3Hk-ilB10swo-EjfpUgEeqXwHc5fN1zg=s0-br30",
+      "source": "Google Play"
+    },
+    {
+      "url": "https://iaq.na.panasonic.com/hvac",
+      "title": "Heating & Air Conditioning | Panasonic North America ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsviLWcl3fe87dm8zd6VN33DeMcCF6Xgrq6A&s",
+      "image": "https://iaq.na.panasonic.com/hs-fs/hubfs/PCI IAQ - North America US/HVAC/iaq26229web-hvac-home-page-hero-1920x920.jpg.jpg?width=1920&height=920&name=iaq26229web-hvac-home-page-hero-1920x920.jpg.jpg",
+      "source": "Panasonic"
+    },
+    {
+      "url": "https://genuinebattery.com/products/panasonic-aa-gold-plus-battery-um-3ng-pack-of-10",
+      "title": "Panasonic AA_ Gold Plus 10 Battery | Long-Lasting Alkaline Power",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBEVxqS2ZhG9M-NkrgzWfHPfMCfTDydwLknQ&s",
+      "image": "http://genuinebattery.com/cdn/shop/products/114-Panasonic1_75928c6b-e257-4c64-b441-f58ab64c22e5_1200x1200.jpg?v=1613075034",
+      "source": "genuinebattery.com"
+    },
+    {
+      "url": "https://www.wscuc.org/",
+      "title": "Home - WSCUC",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcXhoX39hTmQh6ZnFJHjjFhSWbWhAuJKaA9Q&s",
+      "image": "https://www.wscuc.org/wp-content/themes/knowhow/assets/img/brand/logo-print.png",
+      "source": "www.wscuc.org"
+    },
+    {
+      "url": "https://www.instagram.com/p/DF7vTbLPdEf/",
+      "title": "Panasonic 家電消失？】 上周日本パナソニック發表重大改革方案 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqKpLedT5DVB7qWZeTug-e6tOzYSCZ0q8Bng&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3565611292678709144",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.ebay.com/itm/306342960409",
+      "title": "Panasonic Epilator Hair Remover Smooth Epi Power & Cool ES-WG0B-H Gray",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-JhgGGPFBSEr1qx9JFLLza-x_5ZeOTFD0Tg&s",
+      "image": "https://i.ebayimg.com/images/g/Y5IAAOSwsZxoRiyX/s-l1200.jpg",
+      "source": "eBay"
+    },
+    {
+      "url": "https://www.lowes.com/pd/Panasonic-FVFL1316VE1-BalancedHome-ERV-MERV-13-Washable-Filter/8911609",
+      "title": "Panasonic FVFL1316VE1 BalancedHome ERV MERV 13 Washable ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwY7nvL0sOrAdvZuAEpSbfdO5d2USRDF3bSA&s",
+      "image": "https://mobileimages.lowes.com/productimages/909dff6d-6e26-4754-89f1-98248deff764/81426375.jpeg?size=pdhism",
+      "source": "Lowe's"
+    },
+    {
+      "url": "https://www.youtube.com/user/panasonicsmartphone",
+      "title": "Panasonic Smartphones - YouTube",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQje41Egz2bvtZ5qC_6AmSGnFEC4CPEfH0FoA&s",
+      "image": "https://yt3.googleusercontent.com/ytc/AIdro_nnHIM0NnQoD36FELOsCjJoUCB1acGzlQ5E2OROkY4ykA=s900-c-k-c0x00ffffff-no-rj",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://www.lazada.com.ph/products/panasonic-car-key-remote-control-cr1632-button-lithium-battery-3v-119-units-i15719604839-s134019030600.html",
+      "title": "Panasonic | Car Key Remote Control CR1632 Button Lithium ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQz4h7YhT1sSff0YT5VRjsVQAIBoFePnv_knw&s",
+      "image": "https://img.lazcdn.com/g/ff/kf/S17612e76f9a343b1b7bcd51083ab3351n.jpg_960x960q80.jpg_.webp",
+      "source": "Lazada Philippines"
+    },
+    {
+      "url": "https://city.milwaukee.gov/water",
+      "title": "Milwaukee Water Works",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTb22aWqwnt6kaCpPydp5iNeEQkcpMX6RBukg&s",
+      "image": "https://city.milwaukee.gov/ImageLibrary/Groups/WaterWorks/files/Images/Homepage/Customer-Service1.png",
+      "source": "City of Milwaukee - Milwaukee.gov"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "search_type": "all",
+    "recorded_at": "2026-12-01T21:52:14",
+    "query_sha256": "df7d98e7f9cfbeeff5e6ad00c90f1294aa5e8805c9db2c652eaa03a7aded77f0",
+    "source_path": "D:/ai game creat/ad-sentry/data/rehearsal_data/elements/f3621d038ced6edff575b91b5b8f28c3bea63c4ed37629f35a603e4f7f45fa2d/f00_logo_02_b91b19.png",
+    "exact_matches": 0,
+    "visual_matches": 60,
+    "latency_s": 9.937
+  }
+}

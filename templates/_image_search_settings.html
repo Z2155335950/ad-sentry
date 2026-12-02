@@ -1,0 +1,216 @@
+<dialog id="image-search-dialog" aria-labelledby="image-search-title">
+  <form method="dialog" class="is-form">
+    <header class="is-head">
+      <h2 id="image-search-title">图搜设置</h2>
+      <button class="is-close" value="cancel" aria-label="关闭">×</button>
+    </header>
+    <p class="is-lede">选一个图搜 provider，填入你自己的 key；key 会记住，下次自动沿用。</p>
+    <label class="is-field">
+      <span>图搜 provider</span>
+      <select id="is-provider"></select>
+    </label>
+    <div class="is-fields" id="is-fields"></div>
+    <p class="is-note" id="is-effective"></p>
+    <p class="is-note">Key 保存在本机 <span class="mono">data/image_search_settings.json</span>，不进仓库；页面只显示末四位。</p>
+    <footer class="is-actions">
+      <button class="btn" value="cancel">取消</button>
+      <button class="btn primary" id="is-save" type="button">保存并切换</button>
+      <span class="is-status" id="is-status" role="status"></span>
+    </footer>
+  </form>
+</dialog>
+<style>
+  #image-search-dialog {
+    width: min(560px, calc(100vw - 32px)); border: 1px solid var(--line);
+    border-radius: 16px; padding: 0; background: var(--surface); color: var(--ink);
+    box-shadow: 0 32px 90px rgba(15, 18, 24, .28);
+  }
+  #image-search-dialog::backdrop { background: rgba(20, 22, 26, .38); }
+  .is-form { padding: 18px 20px 16px; display: flex; flex-direction: column; gap: 12px; }
+  .is-head { display: flex; align-items: center; justify-content: space-between; }
+  .is-head h2 { margin: 0; font-size: 16px; }
+  .is-close { border: 0; background: none; font-size: 22px; line-height: 1; cursor: pointer; color: var(--ink-2); }
+  .is-lede, .is-note { margin: 0; font-size: 12px; line-height: 1.6; color: var(--ink-2); }
+  .is-field { display: flex; flex-direction: column; gap: 5px; font-size: 12px; }
+  .is-field > span { color: var(--ink-2); }
+  .is-field input, .is-field select {
+    height: 34px; padding: 0 9px; border: 1px solid var(--line);
+    border-radius: 6px; background: var(--surface); color: var(--ink); font-size: 13px;
+  }
+  .is-fields { display: flex; flex-direction: column; gap: 10px; }
+  .is-saved { font-size: 11px; color: var(--p2); }
+  .is-clear { display: inline-flex; align-items: center; gap: 5px; font-size: 11px; color: var(--ink-2); }
+  .is-actions { display: flex; gap: 8px; align-items: center; }
+  .is-status { font-size: 12px; color: var(--ink-2); }
+  .is-nav-btn { cursor: pointer; }
+</style>
+<script>
+(() => {
+  const state = { data: null, trigger: null };
+  const dialog = document.getElementById("image-search-dialog");
+  const providerSelect = document.getElementById("is-provider");
+  const fieldsBox = document.getElementById("is-fields");
+  const effectiveEl = document.getElementById("is-effective");
+  const statusEl = document.getElementById("is-status");
+
+  function labelText() {
+    const data = state.data;
+    return data ? data.label : "图搜";
+  }
+
+  function setTriggerText() {
+    if (!state.trigger) return;
+    const label = document.createElement("span");
+    label.className = "is-trigger-label";
+    label.textContent = "：" + labelText();
+    state.trigger.replaceChildren(document.createTextNode("图搜"), label);
+  }
+
+  function mountTrigger() {
+    const nav = document.querySelector(".nav");
+    if (nav) {
+      const a = document.createElement("a");
+      a.href = "#";
+      a.id = "image-search-open";
+      a.className = "is-nav-btn";
+      a.addEventListener("click", (event) => {
+        event.preventDefault();
+        open();
+      });
+      nav.appendChild(a);
+      state.trigger = a;
+      setTriggerText();
+      return;
+    }
+    const bar = document.querySelector(".statusactions")
+      || document.querySelector(".statusbar-inner");
+    if (bar) {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.className = "btn is-nav-btn";
+      button.id = "image-search-open";
+      button.addEventListener("click", open);
+      bar.appendChild(button);
+      state.trigger = button;
+      setTriggerText();
+    }
+  }
+
+  function fieldRow(field, saved, envConfigured) {
+    const row = document.createElement("label");
+    row.className = "is-field";
+    const title = document.createElement("span");
+    title.textContent = field.label;
+    row.appendChild(title);
+    const input = document.createElement("input");
+    input.type = "password";
+    input.autocomplete = "off";
+    input.dataset.field = field.name;
+    input.placeholder = saved
+      ? "已保存，留空保持不变"
+      : (envConfigured ? "使用 .env 中已配置的 key；留空保持不变" : field.placeholder);
+    row.appendChild(input);
+    if (saved) {
+      const note = document.createElement("span");
+      note.className = "is-saved";
+      note.textContent = saved;
+      row.appendChild(note);
+      const clear = document.createElement("label");
+      clear.className = "is-clear";
+      const box = document.createElement("input");
+      box.type = "checkbox";
+      box.dataset.clear = field.name;
+      clear.append(box, document.createTextNode("清除已保存的 key"));
+      row.appendChild(clear);
+    }
+    return row;
+  }
+
+  function renderFields() {
+    const data = state.data;
+    if (!data) return;
+    const provider = providerSelect.value;
+    const option = (data.options || []).find((item) => item.id === provider);
+    fieldsBox.innerHTML = "";
+    for (const field of (option && option.fields) || []) {
+      fieldsBox.appendChild(
+        fieldRow(field, (data.masks || {})[field.name] || "", (data.env_configured || {})[field.name])
+      );
+    }
+    const effective = data.effective_provider || data.provider;
+    effectiveEl.textContent = "当前生效：" + (data.label || provider)
+      + (effective && effective !== provider ? "（实际：" + effective + "）" : "");
+  }
+
+  function renderProviders() {
+    const data = state.data;
+    providerSelect.innerHTML = "";
+    for (const option of data.options || []) {
+      const node = document.createElement("option");
+      node.value = option.id;
+      node.textContent = option.label;
+      node.disabled = !!option.disabled;
+      providerSelect.appendChild(node);
+    }
+    providerSelect.value = data.provider || "auto";
+    renderFields();
+  }
+
+  async function load() {
+    try {
+      const response = await fetch("/api/settings/image-search");
+      if (!response.ok) return;
+      state.data = await response.json();
+      renderProviders();
+      setTriggerText();
+      if (!state.trigger) mountTrigger();
+    } catch (error) {
+      // 设置接口不可用时不影响主流程
+    }
+  }
+
+  function open() {
+    statusEl.textContent = "";
+    dialog.showModal();
+    load().then(renderFields);
+  }
+
+  async function save() {
+    if (!state.data) return;
+    const keys = {};
+    for (const input of fieldsBox.querySelectorAll("input[data-field]")) {
+      const value = input.value.trim();
+      if (value) keys[input.dataset.field] = value;
+    }
+    const clear = [...fieldsBox.querySelectorAll("input[data-clear]:checked")]
+      .map((box) => box.dataset.clear);
+    statusEl.textContent = "保存中…";
+    try {
+      const response = await fetch("/api/settings/image-search", {
+        method: "PUT",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ provider: providerSelect.value, keys, clear }),
+      });
+      const data = await response.json().catch(() => ({}));
+      if (!response.ok) throw new Error(data.detail || "保存失败");
+      state.data = data;
+      renderProviders();
+      setTriggerText();
+      statusEl.textContent = "已保存，新任务使用该图搜";
+    } catch (error) {
+      statusEl.textContent = error.message || "保存失败";
+    }
+  }
+
+  providerSelect.addEventListener("change", renderFields);
+  document.getElementById("is-save").addEventListener("click", save);
+  dialog.addEventListener("click", (event) => {
+    if (event.target === dialog) dialog.close();
+  });
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", load);
+  } else {
+    load();
+  }
+})();
+</script>

@@ -1,0 +1,511 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://sports.sina.cn/2026-07-20/detail-iniimkkq4959968.d.html?vt=4",
+      "title": "15+品牌、55+联名！复盘2026世界杯营销大战，谁在裸泳谁在赢",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKPinWxWYZKApqIGo1Jc8jfVf6FRMsiToxPQ&s",
+      "image": "https://n.sinaimg.cn/sinakd20111/59/w1080h579/20260720/d6df-9f1fa8a664df5d09c1db6e2e2d0e3df0.png",
+      "source": "体育- 新浪"
+    },
+    {
+      "url": "https://www.adquan.com/article/361222",
+      "title": "有一种青春叫梅罗：伊利与球迷进行的一场真诚对话| 广告门",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFdGRqZ34RFsBm1OAjj2TXRqqh6zqYAIjgkw&s",
+      "image": "https://oss.adquan.com/uploads_img/20260612b8bec4df2174520e.webp",
+      "source": "广告门"
+    },
+    {
+      "url": "https://cj.sina.cn/articles/view/6231345267/1736ac87300101jibo",
+      "title": "数亿投入打水漂？蒙牛伊利世界杯对垒，藏着乳业体育营销的三个真 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR47tJXL3lVlYXsKSbQnNHFb32H9soQ5cBTxg&s",
+      "image": "https://k.sinaimg.cn/n/sinakd20117/243/w1200h643/20260624/815f-c06caa2f633c3da155e6385beb1b0db2.png/w700d1q75cms.jpg",
+      "source": "新浪财经"
+    },
+    {
+      "url": "https://www.xiashusj.com/investors/supervisory",
+      "title": "Z6尊龙凯时官网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMuuod8KR5Bu1DtI4vypW3cc4NHhCWgq9muA&s",
+      "image": "https://www.xiashusj.com/uploads/2026-06-08/aca749e3-3b2f-4f97-95f8-db56eb28e43f1780890164069.jpg",
+      "source": "Z6尊龙凯时官网"
+    },
+    {
+      "url": "http://m.eeo.com.cn/2026/0711/952679.shtml",
+      "title": "有一种青春叫梅罗！伊利\"7·10\"威海之夜唤醒一代人记忆-经济观察网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXjWBHCOkk3Fe8c05X4h9SDHBoLrnKrWy8Og&s",
+      "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpeg/3B2E2DEFF60614457650FA9B8A02BE91.jpeg",
+      "source": "经济观察网"
+    },
+    {
+      "url": "https://www.moomoo.com/hans/news/post/72022351",
+      "title": "世界杯营销复盘：蒙牛伊利打法迥异，但三个问题值得全行业冷静思考",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQU1sHDtyvjAkDqQRBIAKCpzWbcxDVm9rVOSw&s",
+      "image": "https://usnewsfile.moomoo.com/public/MM-PersistNewsContentImage/7781/20260625/0-f237f6de812c9a54dddcc1643a677367-3-6d750705df6e6bd4ae16cb3937f26c75.png/big",
+      "source": "Moomoo"
+    },
+    {
+      "url": "https://user.guancha.cn/main/content?id=1696474",
+      "title": "提前包揽冠军，但伊利赢下的不止是一场决赛",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6ACHC_sGL29ynICSKWihUF5VssijeY1bMzg&s",
+      "image": "https://i.guancha.cn/bbs/2026/07/21/20260721191322185.jpg",
+      "source": "user.guancha.cn"
+    },
+    {
+      "url": "https://www.huxiu.com/article/4876455.html",
+      "title": "高端赛事营销，伊利无需重金入场-虎嗅网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQY-W9uZkQrSFmJMU97pjuUfFjSlH-dqTYF4g&s",
+      "image": "https://img.huxiucdn.com/article/cover/202607/19/173423023103.jpg",
+      "source": "虎嗅网"
+    },
+    {
+      "url": "https://daoinsights.com/works/2026-fifa-world-cup/",
+      "title": "Football Fever: Brands and the 2026 FIFA World Cup",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReyOrDQLp0kQlR5Ov4_Nl0dRnrUS4TEegt0Q&s",
+      "image": "https://daoinsights.com/wp-content/uploads/2026/06/五城双骄站｜发现青春里的梅罗足迹_1_伊利_来自小红书网页版-1-819x1024.jpg",
+      "source": "Dao Insights"
+    },
+    {
+      "url": "https://post.m.smzdm.com/p/anvddr92/",
+      "title": "世界杯赞助缩水六成，中国品牌却用“埋伏”赢了决赛门票_足球用具_ ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdC6YRGHRAytD_WZTDd8tlduiKjOCucVU2Sw&s",
+      "image": "http://a.zdmimg.com/202607/20/6a5dbafcba2915092.jpg_e600.jpg",
+      "source": "什么值得买"
+    },
+    {
+      "url": "https://m.jiemian.com/article/14658032.html",
+      "title": "梅西和C罗的广告多到分不清“金主”是谁了| 界面新闻",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3UWSjurmGZ2TAHj8dQKo3bKncfVSVfMGnbA&s",
+      "image": "https://img.jiemian.com/word/20260627/86d8501038bb1eadde7d5d48e4e8551f.jpg",
+      "source": "界面新闻"
+    },
+    {
+      "url": "https://www.foodtalks.cn/news/39590",
+      "title": "伊利注册“伊大利”商标，释放了哪些信号？-FoodTalks全球食品资讯",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOH3PeDtq4DZMn7pVyK5ALN3WxJFoKwZSJTw&s",
+      "image": "https://static.foodtalks.cn/image/post/a92ef30272006fabe2a4fd0bd88314117b43.png",
+      "source": "FoodTalks"
+    },
+    {
+      "url": "https://www.sohu.com/a/618686706_138481",
+      "title": "世界杯营销成绩单，谁是最亮的星？_搜狐网",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlYIzUzWJtqRnGVJe_Wsh6K2P5s0Ptlu7n2g&s",
+      "image": "https://p3.itc.cn/q_70/images03/20221218/fae25c5545664f23be95e9af7fb7463a.png",
+      "source": "搜狐"
+    },
+    {
+      "url": "https://socialbeta.com/campaign/14024",
+      "title": "伊利世界杯开幕式「为热爱上场」｜SocialBeta",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfSyNJ3VnaxUZa-uGg45hIC7nqn8Xsnfh02w&s",
+      "image": "https://socialbeta.oss-cn-hangzhou.aliyuncs.com/upload/209641-1669296228.jpg",
+      "source": "SocialBeta"
+    },
+    {
+      "url": "https://m.21jingji.com/article/20221219/herald/3fafef4b153440c5b2e795aa82d61008_zaker.html",
+      "title": "因热爱加冕！伊利携手阿根廷队拼出世界冠军- 21世纪经济报道",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBgJptD8mi5XMG4URG_QsftWL_4fIFwIRwcg&s",
+      "image": "https://img.21jingji.com/uploadfile/cover/20221219/1671419543612791.jpg",
+      "source": "21财经"
+    },
+    {
+      "url": "https://www.foodtalks.cn/news/43945",
+      "title": "凯度×伊利| 解码年轻消费群体，撬动新兴潜力圈层-FoodTalks",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBhNDs2dYEUWPmLVDZiFRD72obb8Iz53iakw&s",
+      "image": "https://static.foodtalks.cn/image/post/6d028d64077ad90ac935a6be5f491075.png",
+      "source": "FoodTalks"
+    },
+    {
+      "url": "https://www.goodideamedia.com/work/yili-messi-ronaldo/",
+      "title": "伊利“有一种青春叫梅罗”｜有一种青春叫梅罗｜赞意Goodidea",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfoeWOasAuxwYiN0XW6bJGMV6oefaDuzbmjg&s",
+      "image": "https://www.goodideamedia.com/cases/yili-messi-ronaldo/30.webp",
+      "source": "赞意"
+    },
+    {
+      "url": "https://marketing.hd.weibo.com/article/view/10347",
+      "title": "2026中国国际广告节商业广告作品征集展示活动结果揭晓，微博喜获 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzeADizkvHu57h8s2exDls_M318rR10HbeIg&s",
+      "image": "http://n.sinaimg.cn/sinakd20261024s/729/w985h544/20261024/d8dc-db75defce1a8c346cd8adf9da822b553.jpg",
+      "source": "微博营销"
+    },
+    {
+      "url": "https://www.4anet.com/p/01ktn2704a7f7ww5qsny0s873h",
+      "title": "梅西C罗集体谢幕，伊利地铁广告惹哭无数球迷- 4A广告网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNiRzP_0blu6AdHFMebZX1FLiCgcTGBUi2hQ&s",
+      "image": "https://media.4anet.com/media/73295/conversions/e428df5b02d82276fcdfe672d304619e-800.jpg",
+      "source": "4A广告网"
+    },
+    {
+      "url": "https://www.adquan.com/article/362145",
+      "title": "Double Kill ! 情绪和冠军双杀, 伊利这届大赛赢麻了| 广告门",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSkW3o-4zFEGYQQDriGmRHoRQbdU33G7jLyQ&s",
+      "image": "https://oss.adquan.com/uploads_img/17848770897ffc05015e928502.jpg",
+      "source": "广告门"
+    },
+    {
+      "url": "https://news.qq.com/rain/a/20260720A09IQR00",
+      "title": "不依靠顶级赞助，却声量生意双赢，伊利做对了什么？",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0TKrdxCilLCaR1_ING6TL8OlHduqi4wOL3A&s",
+      "image": "https://inews.gtimg.com/om_bt/OuOt2kpolR8W1mjKomBq14NDjooJ6njqOUcJJUihE5qQcAA/641",
+      "source": "腾讯网"
+    },
+    {
+      "url": "https://cj.sina.cn/articles/view/1662673073/631a60b10010184n2",
+      "title": "哨声之外：当品牌不再“借”世界杯，而是“成为”世界杯_新浪财经",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPmb4QKnx_CM7fZeR5kT5DGVfBNpHshxGQ1A&s",
+      "image": "https://k.sinaimg.cn/n/sinakd20113/88/w1080h608/20260703/1de9-b5ec197066648d01f9d0926c01f6c331.jpg/w700d1q75cms.jpg",
+      "source": "新浪财经"
+    },
+    {
+      "url": "https://api.socialbeta.com/article/111164",
+      "title": "把足球广告拍成功夫大片，伊利有点「功夫」！ · SocialBeta",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJ5PHHpV9OB-Ihu-2gzr79xhqY-i-Tw3IlwQ&s",
+      "image": "https://socialbeta.oss-cn-hangzhou.aliyuncs.com/upload/44754-1781252979.png",
+      "source": "SocialBeta"
+    },
+    {
+      "url": "https://foodbevdaily.com/news/detail/id/4297.html",
+      "title": "食品饮料行业微刊— FoodbevDaily—聚焦食品饮料产业前沿动态",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR86FAmk30Gvw5DZ6kVFy3Kay06ebJfpnxnWg&s",
+      "image": "https://foodbevdaily.com/Uploads/kindles/image/20240716/20240716165703_71755.png",
+      "source": "食品饮料行业微刊"
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/going-for-glory-with-yilis-iconic-football-dream-team-301687058.html",
+      "title": "Going for Glory with Yili's Iconic Football Dream Team",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQa_mua17GBVjADak_uUZiKULt8GTlLV4allw&s",
+      "image": "https://mma.prnewswire.com/media/1955305/1_Dream_team.jpg?p=facebook",
+      "source": "PR Newswire"
+    },
+    {
+      "url": "https://xueqiu.com/1015390053/221215119",
+      "title": "有一种热爱叫蓝白——伊利与阿根廷国家足球队达成合作有一种热爱叫 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTfuDqp_pXAUv125uCzL2IEFrUJuDvQRrDGw&s",
+      "image": "https://xqimg.imedao.com/18109ab9afefaf53fb1e666b.jpg",
+      "source": "雪球"
+    },
+    {
+      "url": "https://fe.suning.com/bigimages/12452633807.html",
+      "title": "足球营销包装][6月生产]伊利纯牛奶250ml*21盒/箱全脂牛奶优质乳 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3YLA_-ebkny6hJZzRj5dPSQvMYmjLTsEvnA&s",
+      "image": "https://imgservice.suning.cn/uimg1/b2c/image/omMpUQELOlP93dDASr6c6Q.jpg",
+      "source": "苏宁易购"
+    },
+    {
+      "url": "http://www.news.cn/food/20220916/5e4e4604d8374f42b741239b725b4c3b/c.html",
+      "title": "热爱以7为名，C罗、贝克汉姆、武磊成伊利品牌代言人-新华网",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTziPoQzSWKYEu-xK-bl1y-twww3eoSyCfrdQ&s",
+      "image": "http://www.news.cn/food/20220916/5e4e4604d8374f42b741239b725b4c3b/202209165e4e4604d8374f42b741239b725b4c3b_2022091685e38c7593db4f80962d06157f87b808.png",
+      "source": "新华网"
+    },
+    {
+      "url": "https://xueqiu.com/6729493339/253366215",
+      "title": "阿根廷中国行友谊赛伊利又赢了，体育营销这张牌就这么打！ 6 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTO9w5d3hLljQf80gHmREsMNqMk-g6BsRbUAw&s",
+      "image": "https://xqimg.imedao.com/188c23afcc2c35c3feb924c5.jpg",
+      "source": "雪球"
+    },
+    {
+      "url": "https://user.guancha.cn/main/content?id=1694871&s=fwtjgzwz",
+      "title": "不管谁是冠军，赢家都是伊利",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkGDZBH38ejkaIx6qivWqIx63Lw-UKM_Yegg&s",
+      "image": "https://i.guancha.cn/bbs/2026/07/19/20260719201245585.jpg",
+      "source": "user.guancha.cn"
+    },
+    {
+      "url": "https://m.cls.cn/detail/1144683",
+      "title": "携手德国国家足球队，伊利热爱阵容再添新",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-vM4qmEeVSRJQhqQM9rx-lK8o0-JpZ66k5w&s",
+      "image": "https://img.cls.cn/images/20220929/Mr6juLC86b.png",
+      "source": "财联社电报"
+    },
+    {
+      "url": "https://www.21jingji.com/article/20260617/herald/f2f7e5d34ffbd9d74c00cb960b3b3aa0.html",
+      "title": "世界杯营销战：几十家品牌哄抢大牌球星梅西、C罗快不够用了- 21 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-UzU7sUjGJPnYCSN8sHM8U2-P9BdLjNjpaA&s",
+      "image": "https://ocmsmedia.sfccn.com/vod-4310da/image/default/FE91C7060A29456DA58838D5F2872885-6-2.png",
+      "source": "21财经"
+    },
+    {
+      "url": "http://fj.people.com.cn/n2/2022/1222/c181466-40240619.html",
+      "title": "中国制造C位出场世界杯营销同样精彩——盼盼食品首秀世界杯",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKhen90eAyvtoQLeSNt-NjwIZBuo13-67TSQ&s",
+      "image": "http://fj.people.com.cn/NMediaFile/2022/1222/LOCAL1671699946170PWCJDFT876.jpg",
+      "source": "人民网-福建频道"
+    },
+    {
+      "url": "https://api.socialbeta.com/article/111236",
+      "title": "热点、燃点、泪点，伊利献上了最有诚意的足球营销｜SocialBeta",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPtHMZn7GHCzjn1bBNmu_4n5Uyagq0831bdw&s",
+      "image": "https://socialbeta.oss-cn-hangzhou.aliyuncs.com/upload/45905-1784534257.png",
+      "source": "SocialBeta"
+    },
+    {
+      "url": "https://feng.ifeng.com/c/8wtFUQJaGTT",
+      "title": "2026江苏省城市足球联赛决赛招商正式启动| 诚邀与您并肩共赴荣耀 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvz5dcoX2yYX8Wo41skQGOBmEIAd4-AP7g1g&s",
+      "image": "https://x0.ifengimg.com/res/2026/F83952F0416EADA5468D866BF9B6E52935DECEA4_size1112_w1080_h608.png",
+      "source": "凤凰网"
+    },
+    {
+      "url": "https://www.foodtalks.cn/news/29647",
+      "title": "伊利、蒙牛上演“梅西争夺战”？但真的是仅仅为了商战么 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyP_Rh6jfniqrsMd8pWpsbVJHl0EQY1xvCCg&s",
+      "image": "https://static.foodtalks.cn/image/post/119e39247416fdf8e8f91f97f67e2fd7.jpg",
+      "source": "FoodTalks"
+    },
+    {
+      "url": "https://m.36kr.com/p/2006365539722371",
+      "title": "梅、罗谢幕，食品品牌的世界杯营销战却才刚刚开始...-36氪",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_GQv5hK_qYAy93IIMDPdw23y9eTVixKtlUg&s",
+      "image": "https://img.36krcdn.com/20221118/v2_7806d79660df414c9a7a0b87877d49e6_img_000?x-oss-process=image/format,jpg/interlace,1",
+      "source": "36氪"
+    },
+    {
+      "url": "http://m.cnr.cn/chanjing/health/20250104/t20250104_527030918.html",
+      "title": "伊利与京东达成战略合作：共同打造春节“百搭伊利”_央广网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEScsrhocJx5guk3jkrl41yJs4Ik8kQzwPqA&s",
+      "image": "https://mediabluk.cnr.cn/img/cnr/CNRCDP/2025/0104/b7411d3c3a87c173597143703037444210.png?auth=ecf85cc0ef776fcb7db12b631906fffb",
+      "source": "央广网"
+    },
+    {
+      "url": "https://www.retailwatch.net/28988",
+      "title": "西班牙世界杯夺冠，背后赞助商赢麻了！| 全球深一度– 知消Retail ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRr7yneA_eIKbhnk4SeHdoKRiuLXTqCjFtZDg&s",
+      "image": "https://www.retailwatch.net/wp-content/uploads/2026/07/微信图片_20260720123247.png",
+      "source": "知消Retail Watch-美通国际"
+    },
+    {
+      "url": "https://zhuanlan.zhihu.com/p/2060665115653955607",
+      "title": "不玩梗不追热，伊利竟然敢用7 分10 秒赌全网球迷的眼泪？ - 知乎",
+      "match_type": "similar",
+      "domain_kind": "blog",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEx1x4wIFvd_ed2eboLGAlMQkHH0jRd_HF-w&s",
+      "image": "https://picx.zhimg.com/v2-872805d54a90be24693e9057fba66731_1440w.jpg",
+      "source": "知乎专栏"
+    },
+    {
+      "url": "https://www.sohu.com/a/595441601_120064382",
+      "title": "CAA中国助力伊利签约品牌代言人本泽马，共同谱写足球传奇篇章_搜狐网",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdqPzXFI-JvEozhPOG0aL4dtErUcOj0aSjow&s",
+      "image": "https://p3.itc.cn/q_70/images03/20221026/fd166817a9174152ad17de0647dd1c63.png",
+      "source": "搜狐"
+    },
+    {
+      "url": "https://cn.chinadaily.com.cn/a/202607/20/WS6a5de960a310d709c2fbe9a2.html",
+      "title": "大力神杯“撞开”奶酪天花板：妙可蓝多用一场世界杯重塑中国人的 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmOZgFS9IvXlY6MgZQhEHHEDBuEggbbqAyew&s",
+      "image": "https://cds.chinadaily.com.cn/dams/capital/image/202607/20/6a5ddcc56b8eadfd6e9df4b7_m.png",
+      "source": "中国日报网"
+    },
+    {
+      "url": "https://m.tech.china.com/hea/article/20221221/122022_1199381.html",
+      "title": "球迷一脸懵：伊利究竟是不是世界杯赞助商？_中华网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSphPirLjzQJtLmaKxw6cq0HLpwoOHPqXnWxw&s",
+      "image": "http://shenggu-oss.oss-cn-beijing.aliyuncs.com/1671598062750572.png",
+      "source": "中华网"
+    },
+    {
+      "url": "http://www.xinhuanet.com/food/20240808/ee2363f68c30464da93144225cb6a2d5/c.html",
+      "title": "与梦想同行 伊利以实际行动推动奥运精神在中国落地生花-新华网",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9H6fzlC8mUm-6PCQPTEpcqBpYsS-ITUTnMQ&s",
+      "image": "http://www.xinhuanet.com/food/20240808/ee2363f68c30464da93144225cb6a2d5/20240808ee2363f68c30464da93144225cb6a2d5_202408084ddb4a5374234db080243fcd00c5faa6.jpg",
+      "source": "新华网"
+    },
+    {
+      "url": "https://www.wlcbw.com/89422.html",
+      "title": "伊利世界杯营销太会玩了- 传播蛙",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB1Biyx-JY4r6rmFuUv8GsFT31QgcrxEah-A&s",
+      "image": "https://www.wlcbw.com/wp-content/uploads/2022/12/2022120802283679.jpg",
+      "source": "传播蛙"
+    },
+    {
+      "url": "https://yiliportal.yili.com/wx.htm",
+      "title": "万象-伊利",
+      "match_type": "similar",
+      "domain_kind": "official",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRcwt0YIZmrk1zCMFYnuvqqcWOWgT-or8cHw&s",
+      "image": "https://yiliportal.yili.com/__local/7/60/BB/B37180363666E85D143D7A1FA2F_E476A3F2_10BE4C.png",
+      "source": "伊利",
+      "note": "品牌官网域名（伊利）"
+    },
+    {
+      "url": "https://zh.wikipedia.org/zh-cn/維蒂尼亞_(2000年)",
+      "title": "维蒂尼亚(2000年) - 维基百科，自由的百科全书",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTD9hsLIYNbc27RgdbB0Aj4a32C2GT3EShrEw&s",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Vitinha_USMNT_v_Portugal_Mar_31_2026-50_(cropped).jpg/960px-Vitinha_USMNT_v_Portugal_Mar_31_2026-50_(cropped).jpg?utm_source=zh.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+      "source": "维基百科- Wikipedia"
+    },
+    {
+      "url": "https://zh.wikipedia.org/zh-tw/劳塔罗·马丁内斯?oldformat=true",
+      "title": "勞塔羅·馬丁內斯- 維基百科，自由的百科全書",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxnTa8V0SmrsgN2CpyF2Y-uB9a-sVcYST6Yw&s",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Lautaro_Martinez_Argentina_v_Egypt_7_July_2026-261_(cropped).jpg/250px-Lautaro_Martinez_Argentina_v_Egypt_7_July_2026-261_(cropped).jpg?utm_source=zh.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "source": "Wikipedia"
+    },
+    {
+      "url": "https://www.foodtalks.cn/news/39075",
+      "title": "推出业内第一款横版包装的牛奶，伊利有啥新想法？-FoodTalks全球 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1AFIU_bTJ_-AvA1oVhOPE8bgBsY99gp9Sig&s",
+      "image": "https://static.foodtalks.cn/image/post/5ee7348e51d9c26d5d3f293f299d61a9.jpg",
+      "source": "FoodTalks"
+    },
+    {
+      "url": "https://www.5iidea.com/contents/40017",
+      "title": "值得收藏！本届世界杯的品牌产品视觉的法与术",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoSTtwRE5QjUJjC9JX4Oig373Ib5NwGPTDmA&s",
+      "image": "https://cdn.5iidea.com/undefined/662404b1da9edd17cd3b15ace254314c.png",
+      "source": "创意星球网"
+    },
+    {
+      "url": "https://www.adquan.com/article/335735",
+      "title": "伊利体育赛事营销| 广告门",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQY4TGPBEOVdDHh9jnADDeI66Ld_7zjKbiagQ&s",
+      "image": "https://oss.adquan.com/ccma_image/20230515/1684127821142739.jpg",
+      "source": "广告门"
+    },
+    {
+      "url": "http://www.ytsports.cn/news-30295.html",
+      "title": "早报｜四大中国品牌签约阿根廷国家足球队；NHL球队本赛季赞助 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTluTpUEoktY_dtGXqErNv2uKld66dTd4jtJg&s",
+      "image": "http://yutang-prd-public.oss-cn-beijing.aliyuncs.com/newsimage/20260616/1781556799722343.jpeg",
+      "source": "禹唐体育"
+    },
+    {
+      "url": "https://www.thepaper.cn/newsDetail_forward_33543094",
+      "title": "世界杯商战！中国品牌告别砸钱“内卷”，花式营销收割流量_澎湃号 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPhHPgP7jt55tM_aAVlY2NCNkKX-ShYH-a6w&s",
+      "image": "https://imgpai.thepaper.cn/pph/newpai/image/20260708/7b2daa7d-29aa-4358-b0d5-f112d80347d3.jpg?pph_editor=1783509935709",
+      "source": "澎湃新闻"
+    },
+    {
+      "url": "https://zhuanlan.zhihu.com/p/2063305306969479065",
+      "title": "伊利×小红书，一个“搭子”撬动的足球营销样板- 知乎",
+      "match_type": "similar",
+      "domain_kind": "blog",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbOYVXiNRYq3I1LPWiVrkrrQCfEPWhsqMZfQ&s",
+      "image": "https://pic1.zhimg.com/v2-436358f6ae15a357ade49f7274c0cbe8_1440w.jpg",
+      "source": "知乎专栏"
+    },
+    {
+      "url": "https://www.pingwest.com/a/314449",
+      "title": "FBTI球场人格”测试出圈，天猫激活泛球迷互动-品玩",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTH1l6hZpc8Dv6zFnj4yxoxKfkNS4HZcFpW3Q&s",
+      "image": "https://cdn.pingwest.com/portal/2026/06/08/portal/2026/06/08/7T85h0ea67Wh386NMXy9i8n96mCeWa0W?x-oss-process=style/article-body",
+      "source": "品玩"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "search_type": "all",
+    "recorded_at": "2026-12-02T15:21:51",
+    "query_sha256": "c44e06d08ebc7382580afedab216b6d0c403e92af2f5a113e4b49c4dc25c2ce3",
+    "source_path": "D:/ai game creat/ad-sentry/fixtures/eval_blind/holdout_public_ads/images/yili_football_team.jpg",
+    "exact_matches": 0,
+    "visual_matches": 60,
+    "latency_s": 7.72
+  }
+}

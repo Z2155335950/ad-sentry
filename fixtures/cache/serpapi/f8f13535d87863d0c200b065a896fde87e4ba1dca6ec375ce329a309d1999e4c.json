@@ -1,0 +1,510 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://www.ebay.com/itm/305284241127",
+      "title": "Vintage Jeanette Carnival Glass Marigold Iridscent Deer Fawn ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8OOuPotyYsTNUXpR12hbsvSNJ11o0QFeyTw&s",
+      "image": "https://i.ebayimg.com/images/g/918AAOSwU0ZlS7hH/s-l400.jpg",
+      "source": "eBay"
+    },
+    {
+      "url": "https://www.etsy.com/listing/944200588/documented-early-loetz-bohemian-glass",
+      "title": "Documented Early Loetz Bohemian Glass Vase / Bowl C: 1885 - Etsy",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJjTUVlUXTPwbbxIjZiSox1Efbzr7QxzhVMQ&s",
+      "image": "https://i.etsystatic.com/17067326/r/il/dd92cc/2853592914/il_fullxfull.2853592914_hw44.jpg",
+      "source": "Etsy"
+    },
+    {
+      "url": "https://www.audubon.org/southwest",
+      "title": "Audubon Southwest | Audubon",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRK9gOQ19QCnuA2bf6t9j9FodOZLRkc1mZJWg&s",
+      "image": "https://media.audubon.org/2025-05/Aud_Greater-Roadrunner_200929-13_NAPE_Photo-Mick-Thompson_0.jpg?width=3840&height=1540&auto=webp&quality=90&precrop=4756,1907,x0,y408,safe&fit=crop&enable=upscale",
+      "source": "National Audubon Society"
+    },
+    {
+      "url": "https://shop.lululemon.com/p/lululemon-dna-down-jacket/hrf5exclh5",
+      "title": "lululemon DNA Down Jacket | Women's Coats & Jackets | lululemon",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdZta3I06T9D2V1bI7_Tk8HlMRHTqjGUwXNQ&s",
+      "image": "https://images.lululemon.com/is/image/lululemon/LW4CRIS_076953_1?wid=1280&op_usm=0.5,2,10,0&fmt=jpeg&qlt=75,1&fit=constrain,0&op_sharpen=0&resMode=sharp2&iccEmbed=0&printRes=72",
+      "source": "Lululemon"
+    },
+    {
+      "url": "https://www.maccosmetics.com/products/studio-radiance-skin-tint-stick",
+      "title": "Studio Radiance Skin Tint Stick | MAC Cosmetics",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnHInG4Kz0HInoE3XZnwKp_qsJxWG-SAQTBw&s",
+      "image": "https://www.maccosmetics.com/cdn/shop/files/mc_sku_SASZ15_3000x3000_0S.png?format=webp&v=1796059242&width=2000",
+      "source": "MAC Cosmetics"
+    },
+    {
+      "url": "https://www.audubon.org/new-york",
+      "title": "Audubon New York | Audubon",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGnAfuk4UHKOCg4KeSqL2npGZWC9cQ6KVMCw&s",
+      "image": "https://media.audubon.org/2025-04/Aud_APA-2022_Prairie-Warbler_A1_22096-4_Photo-Kyle-Matera-Web size.jpg?width=1920&height=770&auto=webp&quality=90&precrop=2390,958,x10,y498,safe&fit=crop&enable=upscale",
+      "source": "National Audubon Society"
+    },
+    {
+      "url": "https://www.instagram.com/p/DUKQcklDvyO/",
+      "title": "GILDED WEST BRIDAL ✨ Where timeless elegance meets the ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSL32UowaLeFYeuzfqR_PdaT1rQp7CMRDfr2g&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3821936627967464206",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.hotelmonteleone.com/dine-drink/carousel-bar/",
+      "title": "The Carousel Bar & Lounge | Hotel Monteleone",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxNhDqtVwyBqugw9aDeD4u9QTGZMEUnqYK7Q&s",
+      "image": "https://www.hotelmonteleone.com/content/uploads/2026/02/Copy-of-Carousel_MG_6527-scaled.jpg",
+      "source": "Hotel Monteleone"
+    },
+    {
+      "url": "https://www.louisxiii-cognac-cn.com/louis-xiii-time-collection-2.html",
+      "title": "时光典藏》之【光之城-1900】| 路易十三官方网站-官方线上精品店",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzsmIiBgMYPzqWzdDSmDiIN0CYhlezURX93A&s",
+      "image": "https://cdn.louisxiii-cognac-cn.com/media/.renditions/wysiwyg/2026newpic/LOUISXIII_CRAFTSMANSHIP_DECANTER_MAKING_CLASSIC_VISUALS_3_1066x1601.jpg",
+      "source": "路易十三官网"
+    },
+    {
+      "url": "https://brasslightgallery.com/product/al-2019-aw/",
+      "title": "19 Inch Alabaster Multi Chain Pendant | Brass Light Gallery",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSA_7Ks8bF3EStFf3EAeKT37glBBDU_FvcZPw&s",
+      "image": "https://brasslightgallery.com/wp-content/uploads/2025/03/AL-2019-AW-Hardware-1-scaled.jpg",
+      "source": "Brass Light Gallery"
+    },
+    {
+      "url": "https://lettresdubrassus.blancpain.com/zh-hans/issue-24/zuzhuangdeyishu",
+      "title": "组装的艺术： 宝珀经典V系列万年历腕表| Lettres du Brassus",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5eGo9IXv_biwSWCVkkSui8uhuN4BZU73FkQ&s",
+      "image": "https://lettresdubrassus.blancpain.com/sites/default/files/styles/issue_cover_publication/public/2024-11/12-pdf_thumb.png?itok=p8MWBHJV",
+      "source": "Lettres du Brassus - Blancpain"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DUQUhLMDEir/",
+      "title": "Here, you don't need protein pills and people don't care the ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJDPgYX3Vka5oTUgAM5cTaL_luTpGHSqemRA&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3823646324323797163",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.rubylane.com/item/681498-CC356/Lacloche-Freres-Art-Nouveau-Diamond-Sapphire",
+      "title": "Lacloche Freres Art Nouveau Diamond Sapphire and 18K Gold ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR58ZJJQxbJ-PkHWxhyQ7lxHw5u400gBnRTIw&s",
+      "image": "https://cdn0.rubylane.com/_podl/item/681498/CC356/Lacloche-Freres-Art-Nouveau-Diamond-Sapphire-full-3o-720:15.15-3e642643.webp",
+      "source": "Ruby Lane"
+    },
+    {
+      "url": "https://magmajewelry.shop/collections/appetizers",
+      "title": "APPETIZERS – Magma Jewelry",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0RXr03ez7jA8EuoOa0WWaIJy62RuSQP-CZQ&s",
+      "image": "https://magmajewelry.shop/cdn/shop/files/Screenshot_2026-07-10_at_3.15.29_PM.png?v=1783721743&width=3840",
+      "source": "Magma Jewelry"
+    },
+    {
+      "url": "https://www.bentleymotors.com/us/en.html",
+      "title": "Bentley Motors America | The Art of Handcrafted Luxury and ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeRQ0lXxiGQmc_kE73klT26IFd4zp80jIOew&s",
+      "image": "https://www.bentleymotors.com/content/dam/bm/websites/bmcom/bentleymotors-com/homepage/october-24/Configure your perfect car Main.jpg/_jcr_content/renditions/original.image_file.1440.617.file/Configure your perfect car Main.jpg",
+      "source": "Bentley Motors"
+    },
+    {
+      "url": "https://www.ahkah.com/en-tw/pages/about-ahkah",
+      "title": "品牌理念 – AHKAH",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWxV7zTTIpAiTEB8gK7EtDp4Q2QivbuU-ZIg&s",
+      "image": "https://cdn.shopify.com/s/files/1/0669/7533/4574/files/aboutahkah-diff-2_pc.webp",
+      "source": "ahkah"
+    },
+    {
+      "url": "https://www2.hm.com/en_us/productpage.1354990004.html",
+      "title": "Gold-colored 2-Pack Glittery Glass Ornaments at H&M Home ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrGk3KTdI607p69NiT5BHE_Pkpr4lyNomc0Q&s",
+      "image": "https://image.hm.com/assets/hm/cd/f3/cdf3cf908e044a4ac877f94ef4f79d86f39b8660.jpg?imwidth=2160",
+      "source": "H&M"
+    },
+    {
+      "url": "https://tiffanychen.fr/la-prairie-art-of-caviar-exhibition",
+      "title": "Tiffany Chen - La Prairie - Art of Caviar Exhibition",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUZG43MRn17zqsLupyj60k0FaRke-adWgIZQ&s",
+      "image": "https://cdn.myportfolio.com/ddd3f69b-96a0-4601-8d61-cd590cf3a74e/84b0c17d-a64c-418a-a4f9-63f6d4b945f0_rw_1920.jpg?h=6c876d264d0d5658160a1d24eb62d5aa",
+      "source": "Tiffany Chen"
+    },
+    {
+      "url": "https://lettresdubrassus.blancpain.com/zh-hans/issue-25/xianyuwai-yinyunei",
+      "title": "显于外， 隐于内| Lettres du Brassus",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQM4pT5pvvZkueo0aWZLVDe_l9j9G7IOhP8vw&s",
+      "image": "https://lettresdubrassus.blancpain.com/sites/default/files/styles/chapter_layout_1_desktop/public/2026-06/XXL_15GSQ_making_off_brassus_satinage_cabron_CMYK.jpg?itok=SnrNED_B",
+      "source": "Lettres du Brassus - Blancpain"
+    },
+    {
+      "url": "https://www.universalorlando.com/web/en/us/epic-universe/worlds/the-wizarding-world-of-harry-potter-ministry-of-magic",
+      "title": "The Wizarding World of Harry Potter™ - Ministry of Magic ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWUwWK7GvPtrvWs4Y6sKKfIClNpj91uB519g&s",
+      "image": "https://www.universalorlando.com/contentdata/uor/en/us/files/Images/gds/ueu-wwohp-mom-cosme-acajor-baguettes-magique-merch-wands-b.jpg",
+      "source": "Universal Orlando"
+    },
+    {
+      "url": "https://www.xuzhenart.com/product/yongshenghongtaocaihuitianwangyongchenshuidemiusi/",
+      "title": "永生－红陶彩绘天王俑、沉睡的缪斯– 徐震Xuzhen ART",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwzFs2191-UVaoJVObAThgYemwdUO7rNosBA&s",
+      "image": "https://www.xuzhenart.com/wp-content/uploads/2021/01/1-1-scaled-e1609825595552.jpg",
+      "source": "徐震Xuzhen ART"
+    },
+    {
+      "url": "https://thebowjewelry.com/pages/about",
+      "title": "The Bow Jewelry | Hand-Sculpted Jewelry",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxJFOdbBhsmuHoph-zFQFm0OmJmgVLKYqF_A&s",
+      "image": "https://thebowjewelry.com/cdn/shop/files/preview_images/cf591826dd8c4f0cb07595cfcf42d937.thumbnail.0000000000.jpg?v=1780712165&width=2048",
+      "source": "The Bow Jewelry"
+    },
+    {
+      "url": "https://www.ebay.com/b/Free-People-Satin-Coats-Jackets-Vests-for-Women/63862/bn_119551972",
+      "title": "25+ Free People Satin Coats, Jackets & Vests for Women for ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSb7SUAXLN_F9uZEtAe1ZDHGBhy884WzCyGng&s",
+      "image": "https://i.ebayimg.com/images/g/-YcAAeSwN85rAICR/s-l1200.webp",
+      "source": "eBay"
+    },
+    {
+      "url": "https://joseph-fashion.com/blogs/joseph-world-stories/bean-story",
+      "title": "INTRODUCING THE BEAN | JOSEPH GB",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSF6UnN7UrmnGULA5rjfIedxh2kM97q5A_HKA&s",
+      "image": "https://i.vimeocdn.com/video/2068048022-5222b008b7fe093eeba9f3cec0705d9830fd23f3ddd9a9e842fc9c74dd6b14d7-d?f=webp",
+      "source": "Joseph"
+    },
+    {
+      "url": "https://www.rubylane.com/item/1224585-2737/Silver-RAINE-Victorian-Shoe-Earrings-Brooch",
+      "title": "Silver RAINE Victorian Shoe Earrings and Brooch Pin Set ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2ljB3f-0ghpyjxJRGT8FfCO5BXSs3TcyHZA&s",
+      "image": "https://cdn0.rubylane.com/_podl/item/1224585/2737/Silver-RAINE-Victorian-Shoe-Earrings-Brooch-pic-7o-720:15.15-23f7573d.webp",
+      "source": "Ruby Lane"
+    },
+    {
+      "url": "https://www.chivas.com/zh-cn/stories/elevating-the-golden-hour/",
+      "title": "Elevating the golden hour - Chivas Regal",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuno_Ageh-1vFJsXgk_NOe8aUJbqb-i6pPiQ&s",
+      "image": "https://i.ytimg.com/vi/QC3mZ-0pk8Y/maxresdefault.jpg",
+      "source": "Chivas Regal"
+    },
+    {
+      "url": "https://www.brettsylvia.com/sculpture/",
+      "title": "Sculpture – Sylvia Family STUDIOS",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnJG5Ho5nqt0DgQVqH2dzz27VZtQxKoQDj5A&s",
+      "image": "https://i0.wp.com/www.brettsylvia.com/wp-content/uploads/2015/08/IMG_2889.jpg?ssl=1",
+      "source": "Sylvia Family STUDIOS"
+    },
+    {
+      "url": "https://jorocco.com/",
+      "title": "Quality Handcrafted jewelry and accessories for all",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQMGf0Cyv9xyrLIdUyo8tUDZDUZ6Q66Dy72A&s",
+      "image": "https://jorocco.com/cdn/shop/files/IMG_2675_Original.jpg?v=1764102369&width=1200",
+      "source": "jorocco.com"
+    },
+    {
+      "url": "https://www.instagram.com/p/DXUo_zVFoSJ/",
+      "title": "Three-lined Salamander are common in the swamp, but rarely ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFitGZKcACZPE71lt-FNnT0Tzv5b3MHNfJoA&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3878901765605192332",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.facebook.com/cass.jones.77/videos/its-live-love-me-anyway-cass-jones-feat-the-jensen-sisters-official-music-video/39117577047887416/",
+      "title": "Love Me Anyway Official Music Video by Cass Jones Feat. The ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTB9yD6nLnCTbB9dVW36eUaQbVYnrY-amq8dA&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=39117577047887416&get_thumbnail=1",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://www.amazon.com/-/zh_TW/Murder-Orient-Express-Daisy-Ridley/dp/B07731FMXQ",
+      "title": "Amazon.com: Murder On The Orient Express : Daisy Ridley ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9_XHhdVeRF9Zu2iT0_me7SqvXlA1X2_Lv9g&s",
+      "image": "https://m.media-amazon.com/images/I/51cAhPKzMyL.jpg",
+      "source": "Amazon.com"
+    },
+    {
+      "url": "https://www.getyourguide.com/zh-cn/lecce-l731/lecce-papier-mache-class-for-children-and-adults-t383096/",
+      "title": "莱切纸浆工艺工作坊，由当地工匠指导- 2026年（真实点评）",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtg78nyxo0-t2DaTUhWUmtlElBAjUrUAly5w&s",
+      "image": "https://cdn.getyourguide.com/image/format=auto,fit=crop,gravity=auto,quality=60,width=375,height=375,dpr=2/tour_img/35effd68ab08473980a66e2acf2dc804af83e71784034607f6e408e4606fca0a.jpg",
+      "source": "GetYourGuide"
+    },
+    {
+      "url": "https://www.reddit.com/r/projectors/comments/1tyo26w/xgimi_titan_noir_pro_review_oc/?tl=zh-hans",
+      "title": "Xgimi Titan Noir Pro 评测（原创） : r/projectors",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYYZKk-d-QyoeaMuGpc8SBjyEyMtlukoMShw&s",
+      "image": "https://preview.redd.it/xgimi-titan-noir-pro-review-v0-7hm0ffn7ap5h1.png?width=945&format=png&auto=webp&s=9b11b5904a2d6683491e11b73984d200d18b030c",
+      "source": "Reddit"
+    },
+    {
+      "url": "https://www.valdauge.com/zh/photos/",
+      "title": "照片、氛围、菜肴",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRykADh_vdZOM_Sqn9acsPjdKteyBD_hNWsUQ&s",
+      "image": "https://ugc.zenchef.com/uploaded-files/352020/albums/31166/k9NkGHhgdCCp6oevfKYXUxVsNnKzcywpx9lLhJOz.website.jpg",
+      "source": "Val d'Auge"
+    },
+    {
+      "url": "https://www.instagram.com/p/DSw-7tlD6h4/",
+      "title": "Supercalifragilisticexpialidocious — a refined introduction ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4E7rQO3vKz4cb1TY7KylgjFvy_GvB_0SZvA&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3796809585735476290",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.saveur.com/article/Recipes/Brow-Burner/",
+      "title": "The Brow Burner | Saveur",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLVj6UgpPit9hmASpi0WNDdxnPn652C9Q3rA&s",
+      "image": "https://www.saveur.com/uploads/2012/09/07/httpsrecipes.saveur.comuploadsimages1450ad503831c82cd5cce996eb460119c29e0c3d.jpeg?format=webp&optimize=high&precrop=16:9,smart",
+      "source": "Saveur"
+    },
+    {
+      "url": "https://www.hipine.com/index.php/shows/24/26.html?s=ruanjie_cms801/index/news_detail&id=926",
+      "title": "Twelve Hours of Intangible Cultural Heritage\" | Bamboo and ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToI_fZTLoPPy-FD9BPYTv2MxbvnXjQpdrUeQ&s",
+      "image": "https://www.hipine.com/ueditor/php/upload/image/20260929/1790667851818326.gif",
+      "source": "西普尼"
+    },
+    {
+      "url": "https://www.jfdaily.com/news/detail?id=1090172",
+      "title": "看完《逐玉》想学男主刮痧治病？这些痧象你得看懂！操作时还要 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_8ac6DXnSoet24XO4N_HmHpNCUmeSYjBqeg&s",
+      "image": "https://images.shobserver.com/img/2026/03/31/l_CB20260331215540429003.png",
+      "source": "www.jfdaily.com"
+    },
+    {
+      "url": "https://hsvbg.org/",
+      "title": "Naturally Delightful | Huntsville Botanical Garden",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTA9F-j13V9issTxq7_hlxTO7e1SBqfvdn09w&s",
+      "image": "https://hsvbg.org/wp-content/uploads/Floral-Orange.webp",
+      "source": "hsvbg.org"
+    },
+    {
+      "url": "https://www.marriott.com/en-us/dining.mi",
+      "title": "Marriott Bonvoy Restaurants & Bars | Inspired Global Dining",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQBRaOdqJa9xkLWbTRpTEsCXuW_xAqS49NYg&s",
+      "image": "https://cache.marriott.com/is/image/marriotts7prod/ak-budkc-gourmet-steak-and-beef-we-23527",
+      "source": "Marriott"
+    },
+    {
+      "url": "https://www.galetantique.com/collections/new-arrivals",
+      "title": "New Arrivals – Galet Antique",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQ8SOEaEkQ2B6TgdE2ivCOhN3FhkOLVawzaA&s",
+      "image": "https://www.galetantique.com/cdn/shop/files/ad013a72ff0d97220df2c00fda775623-04_ea1fafc2-1b8a-4de5-85e8-46d108d907f8.jpg?v=1771743985&width=480",
+      "source": "Galet Antique"
+    },
+    {
+      "url": "https://direct.mit.edu/leon/article-pdf/48/4/338/1576646/leon_a_01087.pdf",
+      "title": "Ethics, Ecology, and the Future: Art and Design Face the ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6iKsv2vXdgxtj7FFbp0sNtBZG3bzBbALIJQ&s",
+      "image": "x-raw-image:///64cd90f7f59a2f0b9bf5990ddcbf6ba5cbdecaaa467ae307d1f40d202c150704",
+      "source": "MIT Press Direct"
+    },
+    {
+      "url": "https://bellagio.mgmresorts.com/en/restaurants.html",
+      "title": "Las Vegas Restaurants | Buffets | Fine Dining Restaurant ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSLyyOKtT9-IQDVQSu9PUJ6Ad0wVCRtcNjZQ&s",
+      "image": "https://thelibrary.mgmresorts.com/transform/gldbP37uCRz586yY/BEL164743069.jpg",
+      "source": "Bellagio Las Vegas - MGM Resorts"
+    },
+    {
+      "url": "https://kinocheck.com/person/33sha/virgilio-delgado",
+      "title": "Virgilio Delgado - Movies, shows & videos | KinoCheck",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZycUcDwz8co1mqD3_tZVruvQ18o0cc5FxHg&s",
+      "image": "https://cdn.kinocheck.com/i/w=500,h=1000,b/0fi6mbjczk.jpg",
+      "source": "KinoCheck"
+    },
+    {
+      "url": "https://sylcomlight.com/en/collezioni/_foscari/",
+      "title": "_Foscari - Sylcomlight",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTm13yEU_5pwwWrDtY9Iy0yKRQg7m2ieqoCBA&s",
+      "image": "https://sylcomlight.com/wp-content/uploads/Foscari-BLAV.ORO_.webp",
+      "source": "Sylcom"
+    },
+    {
+      "url": "https://www.studiodong.com/auspicious-88-1",
+      "title": "Auspicious 88 — studioDONG",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUhmHhiQ6uc9o6VIhM2D4Yzp7vpakYCwWjeQ&s",
+      "image": "https://images.squarespace-cdn.com/content/v1/5e155c7184964830f5a77c82/6e82cdb9-6286-4c3a-90b9-ce641f082380/Auspicious+88+-+Lotus+of+Introspection-10.jpg",
+      "source": "studioDONG"
+    },
+    {
+      "url": "https://www.lrd.usace.army.mil/huntington/",
+      "title": "Huntington District",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeU0__cxYGIaW59PQ9dtFm3aaux3u5Ekadgw&s",
+      "image": "https://media.defense.gov/2025/Apr/23/2003695858/1920/1920/0/250423-A-ZL691-005.JPG",
+      "source": "Great Lakes and Ohio River Division - Army.mil"
+    },
+    {
+      "url": "https://www.facebook.com/hogarthcraftchocolate/videos/adding-cacao-nibs-to-ground-hazelnuts-next-batch-of-milk-hazelnut-logs-will-be-r/662557534160438/",
+      "title": "Adding cacao nibs to ground hazelnuts. Next batch of Milk ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAM_1HWODuMvt1JlBJVLqIZ7ax7XJb5nyfUQ&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=662557534160438&get_thumbnail=1",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://www.zara.com/us/en/christmas-papier-mache-bauble-place-card-holders--pack-of-3--p48296042.html",
+      "title": "CHRISTMAS PAPIER-MÂCHÉ BALL PLACE CARDS (PACK OF 3) - Golden ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcST6OLq1t_G5KkvGcLchEYzSA-eIAKLhZ3umg&s",
+      "image": "https://static.zara.net/assets/public/3a1e/3745/17aa4488b62d/7aa8210626f9/48296042303-a2/48296042303-a2.jpg?ts=1792567705472&w=560",
+      "source": "Zara"
+    },
+    {
+      "url": "https://shop.lululemon.com/p/down-and-around-jacket/i4g8ux1hct",
+      "title": "Down and Around Jacket | Women's Coats & Jackets | lululemon",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlygUdh66M6WcDSzxb9vW0uL7rOQWDmy07gg&s",
+      "image": "https://images.lululemon.com/is/image/lululemon/LW4COKS_0001_8",
+      "source": "Lululemon"
+    },
+    {
+      "url": "https://www.flipkart.com/pelonis-as823e4j-s-23-l-convection-microwave-oven/p/itme7mye5tnyk3n9?pid=PERG9F23N9VUXEEY&affid=admitad&affExtParam1=370202&affExtParam2=7dc5c048ae7038a3a964bd177a5a14d6&_refId&_appId=CL",
+      "title": "Buy BEARDO Godfather Perfume for Men Citrus, Aromatic ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDqmcKVXxKULx-Ww5Q8Jifr3N6wXEVrJwXHw&s",
+      "image": "https://rukminim3.flixcart.com/fk-p-thumbnail/720/1280/images/cgt/SELLER_CATALOG/CNC3lifz8RRZm6n3azNRqrUA/manifest.jpg?q=90",
+      "source": "Flipkart"
+    },
+    {
+      "url": "https://www.gia.edu/dam/migrated-assets/gems-and-gemology/pdf/SU85.pdf",
+      "title": "Summer 1985 Gems & Gemology",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEdm2Zl-_QaFuQQqxP7syEJZWL8zZNSotIrA&s",
+      "image": "x-raw-image:///7a9156a6951f9a1fc06f61c070a270d676cf9b5f824e934822c00c0eeec6dae1",
+      "source": "GIA"
+    },
+    {
+      "url": "https://longwoodgardens.org/gardens/our-seasons/longwood-christmas",
+      "title": "A Longwood Christmas | Longwood Gardens",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoPY8NNl_iiL5dBSXTjsh4cucYp0zD5yVCWA&s",
+      "image": "https://longwoodgardens.org/sites/default/files/styles/16x10__focal_point_scale_and_crop__sm/public/2026-11/Five-Panel Holiday Conservatory Collage.png?h=147b8207&itok=yHHO_DKu",
+      "source": "Longwood Gardens"
+    },
+    {
+      "url": "https://shopcollegewear.com/collections/woman-jackets-sweaters",
+      "title": "Women's UC Berkeley Jackets & Sweaters - Women's Berkeley ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROQ_0tPqpNhqxSSGebsAsE26smK25b5Q4vbw&s",
+      "image": "https://shopcollegewear.com/cdn/shop/files/25F02WO-The-Prodigy-Full-Zip-Windbreaker-Women-1.jpg?v=1786038285&width=533",
+      "source": "Shop College Wear"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=oz0PgmFScrA",
+      "title": "Headscratcher - YouTube",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSo1WaTJSJpnswgyZ3Z2YspYZKTSBHiXPhz0Q&s",
+      "image": "https://i.ytimg.com/vi/oz0PgmFScrA/hqdefault.jpg",
+      "source": "YouTube"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "search_type": "all",
+    "recorded_at": "2026-12-01T21:50:40",
+    "query_sha256": "f8f13535d87863d0c200b065a896fde87e4ba1dca6ec375ce329a309d1999e4c",
+    "source_path": "D:/ai game creat/ad-sentry/data/rehearsal_data/elements/68784e7868f85a6716885787003b8dd55041c2776fd8eb5f957f8c140d2d94bd/f00_person_01_a8f016.png",
+    "exact_matches": 0,
+    "visual_matches": 60,
+    "latency_s": 6.439
+  }
+}

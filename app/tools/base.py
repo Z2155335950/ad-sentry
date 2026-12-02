@@ -111,12 +111,17 @@ class ToolBudget:
 
 
 def image_search_provider() -> str:
-    """生效的图搜 provider。
+    """生效的图搜 provider；网页端设置优先于 .env。
 
     ``auto``（默认）：有 ``SERPAPI_API_KEY`` 或显式 ``SERPAPI_CACHE_ONLY=true``
     回放时走 serpapi，否则降级本地图库。演示机有 key 就默认联网，没有 key 的
     环境仍能跑本地检测，不会一上来就 unavailable。
     """
+    from app import search_settings
+
+    override = search_settings.provider()
+    if override and override != "auto":
+        return override
     provider = (settings.image_search_provider or "auto").lower()
     if provider == "auto":
         if (settings.serpapi_api_key or "").strip() or settings.serpapi_cache_only:
@@ -147,9 +152,35 @@ def _configured(tool: str) -> bool:
     if is_local_provider(tool):
         return True
     if tool in ("image_search", "logo"):
-        if tool == "image_search" and image_search_provider() == "serpapi":
-            # cache_only 即使没有 key 也算“可用”：只回放录制样例，不联网
-            return bool(settings.serpapi_api_key) or bool(settings.serpapi_cache_only)
+        if tool == "image_search":
+            from app import search_settings
+
+            provider = image_search_provider()
+            if provider == "serpapi":
+                # cache_only 即使没有 key 也算“可用”：只回放录制样例，不联网
+                return bool(
+                    search_settings.key("serpapi_api_key")
+                    or settings.serpapi_api_key
+                    or settings.serpapi_cache_only
+                )
+            if provider == "google":
+                return bool(
+                    search_settings.key("google_vision_api_key")
+                    or settings.google_vision_api_key
+                    or settings.google_application_credentials
+                )
+            if provider == "baidu_qianfan":
+                return bool(
+                    search_settings.key("qianfan_api_key")
+                    or settings.qianfan_api_key
+                    or settings.qianfan_secret_key
+                )
+            if provider == "baidu_image_search":
+                return bool(
+                    (search_settings.key("baidu_ak") or settings.baidu_image_search_ak)
+                    and (search_settings.key("baidu_sk") or settings.baidu_image_search_sk)
+                )
+            return False
         return bool(settings.google_vision_api_key or settings.google_application_credentials)
     if tool == "music":
         return bool(

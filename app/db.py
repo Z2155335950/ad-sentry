@@ -27,8 +27,9 @@ def _sqlite_pragmas(dbapi_connection, _connection_record) -> None:
     cursor = dbapi_connection.cursor()
     cursor.execute("PRAGMA journal_mode=WAL")
     cursor.execute("PRAGMA foreign_keys=ON")
-    # 多 worker 并发写时最多等 5s，避免直接抛 database is locked
-    cursor.execute("PRAGMA busy_timeout=5000")
+    # 多 worker 并发写时最多等 15s：4 路 worker 下写事务虽然短，
+    # 但 5s 容易被元素拆分/检索的长任务挤爆。
+    cursor.execute("PRAGMA busy_timeout=15000")
     cursor.close()
 
 

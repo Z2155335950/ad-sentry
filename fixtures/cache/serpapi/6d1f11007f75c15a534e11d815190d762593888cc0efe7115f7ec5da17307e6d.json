@@ -1,0 +1,548 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://play.google.com/store/apps/details?id=com.jingdong.app.mall&hl=en_IE",
+      "title": "JD.com – Apps on Google Play",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjf-YUNakEX11Te1QieuewimZaMtJty-TOGA&s",
+      "image": "https://play-lh.googleusercontent.com/MVNzUB7mgDUrhhOaWap-oCnP1lEK5XGnr3k3q6ilS2ZoNQ7JI7utMb_aA15e2Bsqy7fzAlPI6hyEMKROpFgkfw=w240-h480-rw",
+      "source": "Google Play"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=com.jingdong.app.mall&hl=en_NZ",
+      "title": "JD.com – Apps on Google Play",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS84GQMgMh1c6mUmiEFC-BB1p1x_-RuTB_eXg&s",
+      "image": "https://play-lh.googleusercontent.com/MVNzUB7mgDUrhhOaWap-oCnP1lEK5XGnr3k3q6ilS2ZoNQ7JI7utMb_aA15e2Bsqy7fzAlPI6hyEMKROpFgkfw",
+      "source": "Google Play"
+    },
+    {
+      "url": "https://sj.qq.com/appdetail/com.jingdong.app.mall",
+      "title": "京东app-官方正版软件2026最新版本免费下载-应用宝官网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBwS4BAo8j3BBakXBW6Y8mzD4S_iKV6_oxPQ&s",
+      "image": "https://pp.myapp.com/ma_icon/0/icon_7193_1795489714/256",
+      "source": "应用宝"
+    },
+    {
+      "url": "https://baike.baidu.com/en/item/Beijing JD 360 Buy E-commerce Co., Ltd./884816",
+      "title": "Beijing JD 360 Buy E-commerce Co., Ltd._Baiduwiki",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5PKfcOhzn11LrRRwn5sZxEGNBAJ2FEdVbaw&s",
+      "image": "https://gbaike-image.cdn.bcebos.com/ac6eddc451da81cb39dbfe452a30c7160924aa189ba7/ac6eddc451da81cb39dbfe452a30c7160924aa189ba7_16_9?x-bce-process=image/format,f_auto",
+      "source": "baike.baidu.com"
+    },
+    {
+      "url": "https://app.xiaomi.com/details?id=com.jingdong.app.mall",
+      "title": "手机游戏应用商店_软件商店app下载-小米应用商店",
+      "match_type": "similar",
+      "domain_kind": "official",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRU9NBvVZgWSyls-RFcpHJoVqN7sk2dDOhkkg&s",
+      "image": "https://sf0.market.xiaomi.com/thumbnail/webp/l168q80/AppStore/0f69f7d6653bf461fafa5b9c361ddb710960bf178",
+      "source": "手机游戏应用商店_软件商店app下载-小米应用商店",
+      "note": "品牌官网域名（小米）"
+    },
+    {
+      "url": "https://apps.microsoft.com/detail/xp9d4x2xd25l1d?hl=zh-CN&gl=CN",
+      "title": "京东桌面版- Windows官方下载| 微软应用商店| Microsoft Store",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTj01SuGnbVKO_JHRq_nm-5zEkBP9avbxR9IQ&s",
+      "image": "https://images-eds-ssl.xboxlive.com/image?url=4rt9.lXDC4H_93laV1_eHHFT949fUipzkiFOBH3fAiZZUCdYojwUyX2aTonS1aIwMrx6NUIsHfUHSLzjGJFxxkthJrcfYqzd0EFI65xdqUbKfcQa2llmUzQEEmHY.mS1RmRNySY4lWNbcsX7U9UwO0vQk12PYHhLuAVzLChSvjY-&format=source",
+      "source": "Microsoft Store"
+    },
+    {
+      "url": "https://ads.apple.com/cn",
+      "title": "Apple Ads",
+      "match_type": "similar",
+      "domain_kind": "official",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQna8TFFI5QfPlMv1etRq1JD7-IA8-C8VWdKA&s",
+      "image": "https://ads.apple.com/adsdam/cn/zh_cn/images/homepage/2025-08-28/apps_ss_4.png",
+      "source": "Apple",
+      "note": "品牌官网域名（Apple）"
+    },
+    {
+      "url": "https://sj.qq.com/appdetail/com.jd.jrapp",
+      "title": "京东金融app-官方正版软件2026最新版本免费下载-应用宝官网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxp-SWtoU_yLzAUsmuU2C-AMlXOhcbnu0mNA&s",
+      "image": "https://pp.myapp.com/ma_icon/0/icon_10914638_1793263826/256",
+      "source": "应用宝"
+    },
+    {
+      "url": "https://www.3m.com.cn/3M/zh_CN/car-personalization-cn/",
+      "title": "个性化汽车贴膜- 漆面保护膜- 汽车隔热膜- 改色膜| 3M官方网站 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFD5IoBHjTswt8TBUSOZTm4FuyA4667elM6w&s",
+      "image": "https://www.3m.com.cn/wps/wcm/connect/c8439eff-aa53-474e-a11e-f2a4ebcddad8/JD+icon.png?MOD=AJPERES&CACHEID=ROOTWORKSPACE-c8439eff-aa53-474e-a11e-f2a4ebcddad8-ptDZPDj&cache=none",
+      "source": "3M 中国"
+    },
+    {
+      "url": "https://www.sohu.com/a/476990017_161795",
+      "title": "京东新LOGO上线，网友：小白狗胖了，论拍照角度的重要性_搜狐网",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOTI-knbT48m0nYooQBkGm3TZm4pLjjA4lDg&s",
+      "image": "https://p0.itc.cn/q_70/images03/20210712/623d2cbe4ddf4459ab19399c53ac5162.png",
+      "source": "搜狐"
+    },
+    {
+      "url": "https://apps.microsoft.com/detail/xp9d4x2xd25l1d?hl=bn-IN&gl=CN",
+      "title": "京东桌面版- Windows-এ ডাউনলোড এবং ইনস্টল ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrxO00sp4EHKav90MrgwOUougOEx-e1Vsyrw&s",
+      "image": "https://images-eds-ssl.xboxlive.com/image?url=4rt9.lXDC4H_93laV1_eHHFT949fUipzkiFOBH3fAiZZUCdYojwUyX2aTonS1aIwMrx6NUIsHfUHSLzjGJFxxkthJrcfYqzd0EFI65xdqUbKfcQa2llmUzQEEmHY.mS1RmRNySY4lWNbcsX7U9UwO0vQk12PYHhLuAVzLChSvjY-&format=source&h=210",
+      "source": "Microsoft Store"
+    },
+    {
+      "url": "https://www.globaltimes.cn/page/202107/1228653.shtml",
+      "title": "JD, other platforms become 'more amicable' to seep into ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvpb4tvorkLMV_cmZNkMRvSs-VeXFNlR769Q&s",
+      "image": "https://www.globaltimes.cn/Portals/0/attachment/2021/2021-07-14/6c20bdae-3d32-47fa-8169-5c3aee7f381a.jpeg",
+      "source": "Global Times"
+    },
+    {
+      "url": "https://m.okjike.com/originalPosts/67d383621ab958e77e02b31d",
+      "title": "京东Plus 的App 图标比默认App 图标干净太多- 即刻App",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTarO4tqeHnuvmcC9KCLXQ18llN9E70jwqVXw&s",
+      "image": "https://cdnv2.ruguoapp.com/FunNelrd05YQTVztDtz3SOXbSTA4v3.png?imageMogr2/auto-orient/thumbnail/400x2000>",
+      "source": "即刻App"
+    },
+    {
+      "url": "https://chromewebstore.google.com/detail/京东购物助手/onadkmijcmnbepodmehedcnocmfniopg",
+      "title": "京东购物助手- Chrome Web Store",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaERoJB932bTbjdoOZpVLc3qftQhw4TkvJIw&s",
+      "image": "https://lh3.googleusercontent.com/eqPGvvEP1VeAiVqaWwRUcj309VPkiS7h7VvuuJWZqIplaWntbqSuaiZIi7ero5dwCARtwp3zTn7dMzrBEU23yO9J1g=s128-rj-sc0x00ffffff",
+      "source": "Chrome Web Store - Google"
+    },
+    {
+      "url": "https://jingdong.en.uptodown.com/android",
+      "title": "Jingdong for Android - Download the APK from Uptodown",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRg1I48MeKHslpG1i6IPHwLcuuh-L6lj9ucOQ&s",
+      "image": "https://img.utdstc.com/icon/b13/2f8/b132f8b77bb5cc78282a21f6dc26009f478777ab8e2d5009b3c178c058ebddfe:600",
+      "source": "Jingdong"
+    },
+    {
+      "url": "https://jdcorporateblog.com/jd-com-2024-singles-day-mid-festival-report-double-digit-growth-in-sales-orders-and-user-numbers/screenshot-8/",
+      "title": "Screenshot - JD Corporate Blog",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJy2z4Bm0hNpA541kg5iLH_lE2mTAfR8xFEg&s",
+      "image": "https://jdcorporateblog.com/wp-content/uploads/2024/11/joy-icon-1.jpg",
+      "source": "JD Corporate Blog"
+    },
+    {
+      "url": "https://www.logomaker.com.cn/strategy/info/32/",
+      "title": "京东新logo，Joy变白变瘦，扁平化是新趋势？ - 标智客",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSos8hj55Jhx0TVy6dupNNFPjfg8Aq59wM3wA&s",
+      "image": "https://pro.upload.logomaker.com.cn/2022/05/31/2205310614521639.jpg",
+      "source": "标智客"
+    },
+    {
+      "url": "https://www.180ai.com/jingdong.html",
+      "title": "京东- 180官网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZOaWjjmNMvehk8n6B171Z_d2ke2PsxgqxJg&s",
+      "image": "https://www.180ai.com/uploads/20230921/7dd6770b11308f388efaa1609c34b18e.png",
+      "source": "180官网"
+    },
+    {
+      "url": "https://www.uisdc.com/jd-app-11-0-vision",
+      "title": "让购物简单快乐！京东APP 11.0 深度解读：视觉篇- 优设网- 学AI ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSn3erg106abcI7lThluymvzYucIy1i7CMHyw&s",
+      "image": "https://image.uisdc.com/wp-content/uploads/2022/08/uisdc-jd-20220813-3.gif",
+      "source": "优设"
+    },
+    {
+      "url": "https://tidenews.com.cn/news.html?id=2466752",
+      "title": "快更新！抢在618前京东APP再升级",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9fp6r_3brQ5UcOr3diLb9VrmaUt7HJ2OAuA&s",
+      "image": "https://app-stc.zjol.com.cn/assets/20230510/1683709366702_645b5db68908740001c5a7c8.png",
+      "source": "潮新闻"
+    },
+    {
+      "url": "https://pag.io/en/users.html",
+      "title": "PAG官网| PAG动效",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWdbZEQjA9KvCkL-0ee1mer_14juX9uGSBxg&s",
+      "image": "https://pag.qq.com/img/jingdonglife.webp",
+      "source": "PAG官网| PAG动效"
+    },
+    {
+      "url": "https://www.bastillepost.com/hongkong/article/14486318-京東雙11購物用戶數量按年增逾20",
+      "title": "京東雙11購物用戶數量按年增逾20%",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFoWU05OQynCEhHooghd9kQYvxcsoTsJw8Wg&s",
+      "image": "https://image.bastillepost.com/1200x/wp-content/uploads/hongkong/2024/11/20241106_FI_source-web_09618-704.jpg.webp",
+      "source": "巴士的報"
+    },
+    {
+      "url": "https://www.shanghaijungle.com/what-is-jd",
+      "title": "What Is JD.com? A Complete Guide for Foreign Brands ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSp9B-VKuBv2qBDPRtJg3wbsrdtOwe0nvvr5A&s",
+      "image": "http://static1.squarespace.com/static/60e19e67d2e05f6b0c4ecd56/t/69a6b0a2db7fc05e5f36cf3d/1772531874344/JD.com.jpeg?format=1500w",
+      "source": "Shanghai Jungle"
+    },
+    {
+      "url": "https://www.woshipm.com/pd/5681203.html",
+      "title": "关于产品趣味性的一次深度探索（下） | 人人都是产品经理",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrMm8bShucwwNyAamhyGdFkc0u-EZ-OtAc9w&s",
+      "image": "https://image.woshipm.com/wp-files/2022/11/G04e15oOeg65HBPCfEqx.png",
+      "source": "产品经理"
+    },
+    {
+      "url": "https://logos.fandom.com/wiki/JD.com",
+      "title": "JD.com | Logopedia | Fandom",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLy27Ah9f39jNkThsDX_Ttu_H2B8SNuqHANw&s",
+      "image": "https://static.wikia.nocookie.net/logopedia/images/6/68/Jingdong_app_icon(2020-2021.png/revision/latest/scale-to-width-down/250?cb=20250511113913",
+      "source": "Logopedia - Fandom"
+    },
+    {
+      "url": "https://jdrdl.jd.com/Design-icon.html",
+      "title": "视觉设计-产品图标",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhqvwMjTKXuuVc5MzUa_EdhC2exIWAyXzMcw&s",
+      "image": "https://jdrdl.jd.com/assets/img/icon02.png",
+      "source": "jdrdl.jd.com"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1WtJf6oEeT/",
+      "title": "新品开箱来了！感谢达尔优给咱们寄的COOL68 Pro 磁轴键盘和A3 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4mkMSaQI6NfJAhL0D_-tJoODk9etFhWVpTQ&s",
+      "image": "https://i2.hdslb.com/bfs/archive/ba5194b3b4c2299c67a2a0d0cacb4913c22ca5b4.jpg@384w_216h_1c",
+      "source": "Bilibili"
+    },
+    {
+      "url": "https://www.foodtalks.cn/news/26421",
+      "title": "京东的小白狗又变了！-FoodTalks全球食品资讯",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-UtfHsMWuZOQVzIkCL7ytPyeybByCXt4LvQ&s",
+      "image": "https://static.foodtalks.cn/image/post/2f2fef56d86351a93519804c54ca5c2c.png",
+      "source": "FoodTalks"
+    },
+    {
+      "url": "http://www.adersj.com/index.php/View/447.html",
+      "title": "6·18年中大促，京东的小白狗又变了，愈发扁平化- 武汉logo|品牌 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQH9JNqxutSOHM6Dv_Kz3GeRxGpOfFcaLWdQ&s",
+      "image": "http://www.adersj.com/Public/upfile/article/202205190926367500.jpg",
+      "source": "包装设计-宣传册"
+    },
+    {
+      "url": "https://www.bluestacks.com/apps/shopping/jingdong-on-pc.html",
+      "title": "Download and run 京东 on PC & Mac (Emulator)",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0_7YOt4f8cIlgcDHVXI7knOfkCeDulk0YFA&s",
+      "image": "https://cdn-bgp.bluestacks.com/BGP/us/app_page_com.jingdong.app.mall.jpg",
+      "source": "BlueStacks"
+    },
+    {
+      "url": "http://animation.china.com.cn/2024-03/20/content_42729702.html",
+      "title": "京东JOY",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQotTERpCGmKBRhaEwWDTaeOCyo-Lsb9MMRQ&s",
+      "image": "http://animation.china.com.cn/pic/2024-03/20/88827d7e-70a5-44df-9b9f-2ae970a75eb8.png",
+      "source": "中国动漫官网- 中国网"
+    },
+    {
+      "url": "https://m.baike.com/wikiid/840721827902450300",
+      "title": "joy - 抖音百科",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHy1LA8y_qgZLodaokNrfbG3KP8Y8xiS4tAg&s",
+      "image": "https://p3-sdbk2-media.byteimg.com/tos-cn-i-xv4ileqgde/73f9ccd6fb724ee0a6598dc240b81b49~tplv-xv4ileqgde-cspd:187:187.image",
+      "source": "抖音百科- 互动百科"
+    },
+    {
+      "url": "https://www.cls.cn/detail/2227687",
+      "title": "京东正招募端侧AI芯片人才存算一体技术引关注",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSf2kKnWodK2iNo7_F3hVIY2N4aO9tKhXa6hw&s",
+      "image": "https://img.cls.cn/img/vcg/VCG111600536158_a5e174f3c07b40d1beeb0a8b85bd004e_1765520378.jpeg",
+      "source": "财联社"
+    },
+    {
+      "url": "https://baike.baidu.com/item/京东养车/61888646",
+      "title": "京东养车_百度百科",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQYOeTo5BbdGF2glogWmXcTEmV5w5CmuUSyA&s",
+      "image": "https://bkimg.cdn.bcebos.com/pic/ca1349540923dd54564e550f135ea4de9c82d158e206",
+      "source": "百度百科"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1m1Lqz3EKu/",
+      "title": "deepseek加蝴蝶号_哔哩哔哩_bilibili",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ33817WW0Uuq9g-_EcOPWpXF6FIJudbp39qw&s",
+      "image": "https://i0.hdslb.com/bfs/archive/afd6e8f0743c2c5cd7e84e3dd0882d52f070871c.jpg@384w_216h_1c",
+      "source": "Bilibili"
+    },
+    {
+      "url": "https://apps.microsoft.com/detail/xp8lxt54gzxzt2?hl=da-DK&gl=CN",
+      "title": "京东– Download og installer i Windows | Microsoft Store",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDTqwoJ4AdNsZSa4zRR23hJ4OjKB7Zl9v89Q&s",
+      "image": "https://images-eds-ssl.xboxlive.com/image?url=4rt9.lXDC4H_93laV1_eHHFT949fUipzkiFOBH3fAiZZUCdYojwUyX2aTonS1aIwMrx6NUIsHfUHSLzjGJFxxvOM9zevmDJAwvXfm3VT.heoDPljPgkV0.j9l8rYi9Wb10PH1Qf2RQr2D.bENmwxxU_lZ._aogbglkRBGeponYY-&format=webp",
+      "source": "Microsoft Store"
+    },
+    {
+      "url": "http://www.maps5.com/Mobile/",
+      "title": "Maps5 | Good afternoon",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8oBgzinjAPh1_ex3tVQ5uyrohJQXYILYKvA&s",
+      "image": "http://www.maps5.com/Mobile/img/jingdong-xs.png",
+      "source": "www.maps5.com"
+    },
+    {
+      "url": "https://cloud.tencent.com/developer/article/2010934",
+      "title": "京东又换logo，小狗也有颜值焦虑吗？-腾讯云开发者社区-腾讯云",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgStyMZ11ivQKxwFWvzj2EldoyQ_B0cOu3AA&s",
+      "image": "https://ask.qcloudimg.com/http-save/yehe-1341340/dcbf38266d220775c602258ec196c8f4.png",
+      "source": "腾讯云- Tencent"
+    },
+    {
+      "url": "https://www.orzlee.com/toss/2021/09/06/toss-jingdong-app-signatureget-wskey-related-signature-parameters.html",
+      "title": "折腾京东APP签名-获取wskey相关签名参数- OrzLee",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4NXTIU-iWFQX5hZic5d9vARNZg07OlPm_ng&s",
+      "image": "https://www.orzlee.com/usr/uploads/2020/12/405252220.png",
+      "source": "OrzLee"
+    },
+    {
+      "url": "https://www.kxdw.com/android/55754.html",
+      "title": "京东国际版app下载】京东海外版下载v16.2.0 安卓版-开心电玩手机版",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgPvXlXw68z7zckz0Fx78V4K3hIUBb3uuz1g&s",
+      "image": "https://img.kxdw.com/2026/0904/20260904033605747.png",
+      "source": "开心电玩"
+    },
+    {
+      "url": "https://www.nypl.org/",
+      "title": "The New York Public Library",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQz2-_OV8oTI2owEczIkUN-qprUSbTn30bV5A&s",
+      "image": "https://www.nypl.org/scout/_next/image?url=https://drupal.nypl.org/sites-drupal/default/files/styles/2_1_960/public/2026-11/DEV_Giving%20Tuesday_Homepage.png?h=ef32067e&itok=M2FtfYo2&w=3840&q=90",
+      "source": "www.nypl.org"
+    },
+    {
+      "url": "https://davies.pinpointhq.com/",
+      "title": "Jobs at Davies | Davies Careers",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQp_SiJ3jFtyVjqRjlmaeBkJeT_WoNjx8JLFg&s",
+      "image": "https://res.cloudinary.com/pinpointhq/image/upload/c_fit,dpr_3.0,f_auto,q_auto,w_400/v1/uploads/production/n4jlylrxjl7nlsygajck",
+      "source": "davies.pinpointhq.com"
+    },
+    {
+      "url": "https://griver.org/",
+      "title": "Great River Regional Library",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThX0qpN7wFCu7PLfy_gEsH5uoo7diuKO9AtA&s",
+      "image": "https://griver.org/themes/custom/griver_custom/images/slider/Hoopla.jpg",
+      "source": "griver.org"
+    },
+    {
+      "url": "https://www.pizzahut.com/",
+      "title": "Pizza Hut | Delivery & Carryout - No One OutPizzas The Hut!",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9kMw7WnyPnxzAGUJIZnIetrFkyJqvWyo_2A&s",
+      "image": "https://images.ctfassets.net/vmq7l74niu4y/7ns34RHyKLduVIdnGZU1KJ/559816109276a22971150fe9990c9f17/hutremix_hero_mobile_650x360.jpg?fm=webp&w=3840",
+      "source": "www.pizzahut.com"
+    },
+    {
+      "url": "https://sdhumane.org/",
+      "title": "San Diego Humane Society | Create a More Humane San Diego®",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgJFxa9M7yZWxxMshWGfNOb0KtCDZKI8gTeg&s",
+      "image": "https://sdhumane.org/wp-content/uploads/2026/07/SDHS-Homepage-July26.png",
+      "source": "sdhumane.org"
+    },
+    {
+      "url": "https://www.birdspeaker.com/",
+      "title": "小鸟客厅影院BIRD SPEAKER-专业打造客厅影院的音响品牌",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwaxdZhnNWRS3nvj4oMWWpJ_bzeaPWCfWn_Q&s",
+      "image": "https://www.birdspeaker.com/static/upload/image/20240805/1722841667877581.jpg",
+      "source": "www.birdspeaker.com"
+    },
+    {
+      "url": "https://311.chicago.gov/s/?language=en_US",
+      "title": "CHI 311 - Home",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkfrOFClzEbeaPLNBg4fH6dvFaQY1ajW824A&s",
+      "image": "https://311.chicago.gov/resource/iconAnimal",
+      "source": "City of Chicago"
+    },
+    {
+      "url": "https://www.hrsa.gov/about/organization/bureaus",
+      "title": "Bureaus & Offices | HRSA",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOfpoUEDPniV_YAuqq69DDtKlN77qB5SV_fg&s",
+      "image": "https://www.hrsa.gov/sites/default/files/hrsa/images/mchb-logo.svg",
+      "source": "HRSA"
+    },
+    {
+      "url": "https://www.bankofoklahoma.com/",
+      "title": "Bank of Oklahoma: Personal and business financial services ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQk79g-2ZI4-ixpCObUyk2lhDtBFRFA7enx2w&s",
+      "image": "https://www.bankofoklahoma.com/_next/image?url=https://edge.sitecorecloud.io/bokfna15473-bokf40a9-prode209-f913/media/Images/Info-Cards/Personal-Homepage/owned-auto_info-box_june_752x424.jpg?h=424&iar=0&w=752&w=3840&q=75",
+      "source": "www.bankofoklahoma.com"
+    },
+    {
+      "url": "http://www.kuaipng.com/sucai/141014.html",
+      "title": "京东新logo-快图网-免费PNG图片免抠PNG高清背景素材库kuaipng.com",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZLoHrPlTys7Pifgp7rUjWENNBOeCLkx6kBQ&s",
+      "image": "http://www.kuaipng.com/Uploads/pic/w/2023/05-25/141014/water_141014_698_698_.png",
+      "source": "快图网"
+    },
+    {
+      "url": "https://denverzoo.org/hours-admission/",
+      "title": "Hours + Admission - Denver Zoo Conservation Alliance",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAQjIaJprrpqec05V3_z3FEB-Ai3tNRdSBLg&s",
+      "image": "https://denverzoo.org/wp-content/uploads/2026/11/26-MKT-435-Winter-Marketing_Winter-Map_WEB_ENGLISH.png",
+      "source": "Denver Zoo"
+    },
+    {
+      "url": "https://pocketcasts.com/",
+      "title": "Listen to podcasts with the best free podcasting app - built ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-2EpqPgkARJjQY5A9U20IdHFrGk3gYHM6BQ&s",
+      "image": "https://static.pocketcasts.com/webplayer/assets/main-hero-D-RZs3K1.webp",
+      "source": "pocketcasts.com"
+    },
+    {
+      "url": "https://www.hpe.com/us/en/products/private-cloud.html",
+      "title": "HPE Private Cloud Solutions | HPE",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToe5h2xvdeJDOsTS3TLeSlHwybRmffpwx8Xw&s",
+      "image": "https://www.hpe.com/content/dam/hpe/shared-publishing/images-norend/bkg-wrappers/Technical-backgrounds-15-1920x1056.jpg",
+      "source": "Hewlett Packard Enterprise (HPE)"
+    },
+    {
+      "url": "https://www.clarksvilletn.gov/",
+      "title": "Clarksville, TN | Official Website",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSUO3kjS87SxMtm1M0qxPIfavgjcy3Y6ya0w&s",
+      "image": "https://www.clarksvilletn.gov/Common/Images/AlertCenter/alertBarBlink.svg",
+      "source": "www.clarksvilletn.gov"
+    },
+    {
+      "url": "https://jobs.kwiktrip.com/",
+      "title": "Kwik Careers at Kwik Trip Inc. | Kwik Trip and Kwik Star",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzQymdx8_69LiWOaQ5nkV64T4bNVs2YRvjxA&s",
+      "image": "https://cdn.phenompeople.com/CareerConnectResources/KTQKTRUS/images/Kwik-Trip-Careers-Honesty-Integrity-Icon-1678198807432.png",
+      "source": "Kwik Trip"
+    },
+    {
+      "url": "https://www.mjrtheatres.com/",
+      "title": "Home — MJR Theatres",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyb75gxz3SEwkU6TqmzvjXGCVYPzVN_AgpTw&s",
+      "image": "https://cms-assets.webediamovies.pro/cdn-cgi/image/dpr=1,fit=scale-down,gravity=auto,metadata=none,quality=85,width=1536/production/275/66c948b6ca7bcc6573e31819f1935406.png",
+      "source": "www.mjrtheatres.com"
+    },
+    {
+      "url": "https://oregonstate.edu/",
+      "title": "Oregon State University",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZlLBmimaLmWOymG8ddh_CGNL6r5T2GqsA5w&s",
+      "image": "https://oregonstate.edu/sites/default/files/2023-08/canvas.svg",
+      "source": "oregonstate.edu"
+    },
+    {
+      "url": "https://jobs.thecignagroup.com/us/en/cigna-healthcare-careers",
+      "title": "Cigna Healthcare Careers | The Cigna Group",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTekWKm_ap6exPSuvpkIVErFo2Hjp6Wwg3_pw&s",
+      "image": "https://cdn.phenompeople.com/CareerConnectResources/prod/CIGNUS/images/2-1681316330945.png",
+      "source": "The Cigna Group Careers"
+    },
+    {
+      "url": "https://www.umassmed.edu/",
+      "title": "UMass Chan Medical School",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8gSzAVHrWD6IFHMWgXAoMylmnMtT93uwQFQ&s",
+      "image": "https://www.umassmed.edu/globalassets/umms-homepage/social-media-icons/ic-grey-social-icon-bluesky.svg",
+      "source": "www.umassmed.edu"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "search_type": "all",
+    "recorded_at": "2026-12-01T22:03:34",
+    "query_sha256": "6d1f11007f75c15a534e11d815190d762593888cc0efe7115f7ec5da17307e6d",
+    "source_path": "D:/ai game creat/ad-sentry/data/rehearsal_data/elements/59c3d912637aa692626d6d684c8ee33a184e7c56f000d8dbba8931484b9b32a3/f00_product_01_f892a6.png",
+    "exact_matches": 0,
+    "visual_matches": 60,
+    "latency_s": 11.718
+  }
+}

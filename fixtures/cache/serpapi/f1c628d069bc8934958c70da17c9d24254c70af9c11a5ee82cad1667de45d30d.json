@@ -1,0 +1,492 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://www.shopglowmode.com/product/Skiing-Collection-Glow-Soft-Stretchy-Water-Repellant-Thick-Pockets-Adjustable-Straps-Flare-Leg-Relaxed-Fit-Ski-Suspender-Bib-Pants-Outdoors-Skiing-12036602118851264",
+      "title": "Skiing Collection Glow Soft Stretchy Water-Repellant Thick ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_VGYJAyDJcxv_qCcZpqqADWXua7XlSQx4Lg&s",
+      "image": "https://img.ltwebstatic.com/v4/j/pi/2025/10/17/99/176069280217e4786bb77e3bf2dca105af0e01bc9d_thumbnail_1008x.webp",
+      "source": "Glowmode"
+    },
+    {
+      "url": "https://www.outnorth.com/int/brands/aim-n/aim-n-3l-sierra-pants-pink-frost-FS738395",
+      "title": "Aim'n Women's 3L Sierra Pants Pink Frost | Buy Aim'n Women's ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHZm60MZ6-q4tWFf0pSA0IB3bbj4mJtIegkg&s",
+      "image": "https://www.fjellsport.no/assets/blobs/2101-2b153e19cb-pink-frost-3l-sierra-pants-4269-original-7d666038cd.jpeg?w=800",
+      "source": "Outnorth"
+    },
+    {
+      "url": "https://www.revolve.com/mobile/cordova-saint-moritz-ski-pant-in-peony/dp/CDOV-WP24/?d=Womens&navsrc=left&itrownum=14&itcurrpage=1&itview=01&itposition=27",
+      "title": "CORDOVA Saint Moritz Ski Pant in Peony | REVOLVE",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0QD6YNVXcRUgYDfoeptqp-WQnV19yTzv0mw&s",
+      "image": "https://is4.revolveassets.com/images/p4/n/z/CDOV-WP24_V6.jpg",
+      "source": "Revolve"
+    },
+    {
+      "url": "https://www.nencinisport.it/en/colmar-dressy-softshell-ski-pant-with-gaiter-3000760.html",
+      "title": "Colmar Dressy Softshell Ski Pant With Gaiter - Sci Pants ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTA5VTUsLZz6zXPxuFRrCjkdQk4_gOUOCmBlw&s",
+      "image": "https://www.nencinisport.it/images/format-def/background-def/end/articoli/colmar_dressy_softshell_ski_pant_with_gaiter_4259930_dettaglio_02_20261005132159.png",
+      "source": "Nencini Sport"
+    },
+    {
+      "url": "https://lovelynnboo.liteshop.tw/products/sdHQNfWxyQhEoFJpGS2bZgrc?variant=ucAPg9xoQcBPJixvNpeja32m",
+      "title": "MUMM SNOW - 極暖毛領滑雪服| 聯名｜lovelynnboo",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVfXO3I-Ozz50-sj9Ui2Jhl23zzFLyej-PBA&s",
+      "image": "https://gs.liteshop.tw/public/shops/11351/product_photos/10_1766122742.jpg",
+      "source": "聯名｜lovelynnboo - LiteShop"
+    },
+    {
+      "url": "https://us.amazon.com/GS-SNOWING-Snowboard-Insulated-Waterproof/dp/B0FKT5S4DY",
+      "title": "Amazon.com: GS SNOWING Women Baggy Ski Pants Men Snow Bibs ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbU11UdAQYfxMIXizCeGWJo5Zjfwi0JL8d_Q&s",
+      "image": "https://m.media-amazon.com/images/S/aplus-media-library-service-media/f7cae8a6-1067-4ed2-b075-02f37aa17ef3.__CR0,0,600,450_PT0_SX600_V1___.jpg",
+      "source": "Amazon.com"
+    },
+    {
+      "url": "https://www.rossignol.com/us-en/womens-jcc-softshell-ski-pants-RLPWP1035R.html",
+      "title": "Women's JCC Softshell Ski Pants | Ski pants | Rossignol",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7wb4HoK7wcCMN5jsGOyKk3oMHgU4SWIHmQg&s",
+      "image": "https://www.rossignol.com/dw/image/v2/BJJZ_PRD/on/demandware.static/-/Sites-rossignol-catalog/default/dw54dbeff5/images/large/RLPWP1035R_72DPI_01_v01.jpg?sw=1200&sh=1200",
+      "source": "Rossignol"
+    },
+    {
+      "url": "https://www.asos.com/us/asos-4505-ski-snow/4505-ski-icon-soft-shell-water-repellent-kick-flare-ski-pants-in/prd/210616147",
+      "title": "4505 Ski Icon soft shell water repellent kick flare ski ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ24RgsvzmGNNDu52iu1iq6rzGKD-rtBgcMYg&s",
+      "image": "https://images.asos-media.com/products/4505-ski-icon-soft-shell-water-repellent-kick-flare-ski-pants-in/210616147-2?$n_640w$&wid=513&fit=constrain",
+      "source": "ASOS"
+    },
+    {
+      "url": "https://jans.com/products/bogner-fire-ice-borja4-t-pant-womens",
+      "title": "Bogner Fire+Ice Borja4-T Pant - Women's – JANS",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRd0xpaOSEVGL-Gt3ooK5N2Qbq5yHXWKSUfoA&s",
+      "image": "https://jans.com/cdn/shop/files/FIB00483_Washed_Rose.01.jpg?v=1784219511&width=1920",
+      "source": "JANS"
+    },
+    {
+      "url": "https://www.colmar.com/fr/pantalon-de-ski-en-softshell-dressy/020000006XZ78250.html",
+      "title": "Pantalon de ski en softshell Dressy en coloris ROSE TULLE ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQH0hMrmPSss7BfV5RUQa46uh7vGsUjeD6o6g&s",
+      "image": "https://www.colmar.com/dw/image/v2/BDNR_PRD/on/demandware.static/-/Sites-colmar-master-catalog/default/dwdc3d1d0a/images/E-020000006XZ782-5-N.jpeg?sw=1000&sh=1375",
+      "source": "Colmar"
+    },
+    {
+      "url": "https://bluebird-bigsky.com/products/bogner-fire-ice-borja4-t-ski-pant",
+      "title": "Bogner Fire + Ice Borja4-T Ski Pant – Bluebird",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB1GJddRfdqZzX1LK-KsRW0PRPge2Mshs_Mg&s",
+      "image": "https://bluebird-bigsky.com/cdn/shop/files/264_14537575_637_1.png?v=1788896182&width=300",
+      "source": "Bluebird Big Sky"
+    },
+    {
+      "url": "https://obermeyer.com/products/w-oberreute-pant",
+      "title": "W Oberreute Pant – Obermeyer",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOr1jKLi2FzCFcbSUEp6jrX7OIJdiAkYA_1g&s",
+      "image": "https://obermeyer.com/cdn/shop/files/1520025079_S16_MQNSDE.png?v=1769021278",
+      "source": "Obermeyer"
+    },
+    {
+      "url": "https://skisises.com/nl/products/colmar-pantaloni-sci-donna-0400053-1vc-782",
+      "title": "Colmar Likely Vrouwen Broek | Ski Sises",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZXcshJc3XORsc1worin20kijwpjfQcmskeQ&s",
+      "image": "https://skisises.com/cdn/shop/files/2_73d7fbc7-50fe-4bfe-b2d3-e0ff34f3d6d9.jpg?v=1791357849&width=1600",
+      "source": "Fabbrica Ski Sises"
+    },
+    {
+      "url": "https://www.halfdays.com/products/alessandra-pant-bisou",
+      "title": "Alessandra Pant - Bisou | Halfdays",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBlODL8aqPJW7V66tlMTeKwUJnMdxJIQJtMA&s",
+      "image": "https://www.halfdays.com/cdn/shop/files/ALESSANDRAPANT_W2001A_BISOU_42.png?v=1791392134&width=1100",
+      "source": "Halfdays"
+    },
+    {
+      "url": "https://www.temu.com/mu/womens-ski-pants-snow-sports-trousers-soft--fitting-warm-ski-hiking-outdoor-sports-pants-winter-warm-bib-pants-g-601102287032763.html",
+      "title": "womens ski pants snow sports trousers soft fitting warm ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQc-fR4uEO6Cg_x_kxc3k0gPfsxn9TNy6xqpg&s",
+      "image": "https://img.kwcdn.com/product/fancy/bfec3039-e2c4-48de-a9d5-cc76e6f8c82f.jpg?imageMogr2/auto-orient|imageView2/2/w/800/q/70/format/webp",
+      "source": "Temu"
+    },
+    {
+      "url": "https://www.rossignol.com/us-en/womens-jcc-valdiz-ski-pants-RLPWP1135R.html",
+      "title": "Women's JCC Valdiz Ski Pants | Ski pants | Rossignol",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuaj3f5_9z3O4OzyPkt5zGyFi1QMbbzct1iQ&s",
+      "image": "https://www.rossignol.com/dw/image/v2/BJJZ_PRD/on/demandware.static/-/Sites-rossignol-catalog/default/dwc44d5339/images/large/RLPWP1135R_72DPI_04_v01.jpg?sw=1200&sh=1200",
+      "source": "Rossignol"
+    },
+    {
+      "url": "https://www.farfetch.com/jp/shopping/women/cordova-st-moritz-item-30355522.aspx",
+      "title": "Cordova St Moritz スキーパンツ | ピンク | FARFETCH JP",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShpAf95FKfKDb8MftDt2qdSaTWEb8zf1-euw&s",
+      "image": "https://cdn-images.farfetch-contents.com/30/35/55/22/30355522_62413739_300.jpg",
+      "source": "Farfetch"
+    },
+    {
+      "url": "https://www.gorsuch.com/products/hazel-stretch-ski-pant-103-0319",
+      "title": "Hazel Stretch Ski Pant – Gorsuch",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzHq_e1z8MANp2jAVQXsbxxKKIYbl1Cy73fA&s",
+      "image": "https://www.gorsuch.com/cdn/shop/files/BOG_HAZEL_PNK_V2_034-103-0319-pink-2.jpg?v=1764184007&width=1500",
+      "source": "Gorsuch"
+    },
+    {
+      "url": "https://www.decathlon.sg/p/women-s-ski-snowboard-pants-fr500-pink-quechua-8912772.html",
+      "title": "Women's Ski Snowboard Pants FR500 - Pink",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqNwh-FGUBik2opm2pwd7Lfa8LzVQqSKcPNA&s",
+      "image": "https://contents.mediadecathlon.com/p2562779/k$ed397a9e3d81b02fc6a1b8cbcca8933a/women-s-ski-snowboard-pants-fr500-pink-quechua-8912772.jpg?f=1920x0&format=auto",
+      "source": "Decathlon Singapore"
+    },
+    {
+      "url": "https://us.strobebrand.com/product/fab-ski-pants-sakura-pink-womens/",
+      "title": "Fab Ski Pants Sakura Pink - Women's - Strobe",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMopIAajtf1B1ujR5sWIAdWTOgXYLbK5BCzA&s",
+      "image": "https://cdn.strobebrand.com/content/uploads/2022/08/fab-skipants-sakura-pink-3.jpg",
+      "source": "Strobe - Ski & snowboard wear"
+    },
+    {
+      "url": "https://shopstartingate.com/products/holden-womens-skinny-alpine-ski-pants",
+      "title": "Holden Women's Skinny Alpine Ski Pants - The Startingate",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqlIVmoO_qgOZSMXdQ5yfvQ2Omo10q7BgxhA&s",
+      "image": "https://shopstartingate.com/cdn/shop/products/Holdenouterwear6170a444b757d06170a444b7668.368086106170a444b7668_900x_57d34c2f-608d-4060-be63-3d9aba1df344.jpg?v=1738532881",
+      "source": "The Startingate"
+    },
+    {
+      "url": "https://www.superdry.com/us/womens/ski-snowboard/ultimate-freestyle-ski-pants-272186.html",
+      "title": "womens Ultimate Freestyle Ski Pants in DULL PINK | Superdry US",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToxRHqRYbWZuKa7Z-5ZYRK5UATElqUAdEfhg&s",
+      "image": "https://images.laguna-live.sd.co.uk/zoom/upload9223368955666846266.jpg?format=auto&width=375",
+      "source": "Superdry"
+    },
+    {
+      "url": "https://www.saintbernard.com/products/bogner-fire-ice-womens-borja-ski-pant-1",
+      "title": "Bogner Fire + Ice Women's Borja Ski Pant – Saint Bernard",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtme4BoB4BKRJ_itDfoDKUQ2vFL_8DSe3BRQ&s",
+      "image": "https://www.saintbernard.com/cdn/shop/files/1453-7575x637NEONxPrimary_209583051_grande.jpg?v=1794638417",
+      "source": "Saint Bernard"
+    },
+    {
+      "url": "https://www.billabong.co.uk/a-div-riva-technical-snow-bib-for-women-blue-technical-snow-bib-for-women/F6PF08BIF2-4951.html",
+      "title": "A/DIV Riva - Technical Snow Bib for Women - Women's Blue ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRd_aEfBDXqsZNPMoEkZPrP-Jo0JTh3Gwi63g&s",
+      "image": "https://images.napali.app/global/billabong-products/all/default/xlarge/f6pf08bif2_billabong,v_4951_bck1.jpg",
+      "source": "Billabong"
+    },
+    {
+      "url": "https://www.nuuly.com/rent/products/bliss-snow-pants?color=850",
+      "title": "Bliss Snow Pants | Nuuly",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFZYFD_w0omJkgz5AQWCQfN0FuQXyIlkMZVg&s",
+      "image": "https://s7d2.scene7.com/is/image/nu/99340739_610_b?$pdp-color-tile-bottom$",
+      "source": "Nuuly"
+    },
+    {
+      "url": "https://fusalp.com/en-us/products/fuseau-de-ski-pixilae-cotton-candy",
+      "title": "Ski Pants Pixilae light pink | Fusalp",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfI7T6P_ejvEbwlPT9I46I8oxdZo1G-aCjTA&s",
+      "image": "https://fusalp.com/cdn/shop/files/I1404-2054-P0001.jpg?crop=center&height=800&v=1793182380&width=600",
+      "source": "Fusalp"
+    },
+    {
+      "url": "https://www.montecwear.com/kirin-w-ski-pants-women-soft-pink",
+      "title": "Montec Kirin W Ski Pants Women Soft Pink | Montecwear.com",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQhBn-kBLm32lsfTYZnhcZnORFR4ISfLW7-Q&s",
+      "image": "https://www.montecwear.com/images/H2196_04_kjC1gQ0.jpg?w=375",
+      "source": "Montec"
+    },
+    {
+      "url": "https://nordblanc.com/en-ro/products/women-s-violet-ski-pants-bluff-fln",
+      "title": "Ski pants women's - BLUFF violet | NORDBLANC",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQy9VkTdnLyKHAkeIrItApgsahM1qayRUPg0g&s",
+      "image": "https://nordblanc.com/cdn/shop/files/8303_FLN_4.webp?v=1785267690&width=1500",
+      "source": "Nordblanc"
+    },
+    {
+      "url": "https://us.strobebrand.com/product/terra-ski-pants-sakura-pink-womens/",
+      "title": "Terra Ski Pants Sakura Pink - Women's - Strobe",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-SsJNO6l7YDpZAS3b-1osgfN10bJz3qBi6g&s",
+      "image": "https://cdn.strobebrand.com/content/uploads/2023/11/strobe-terra-sakura-pink-6-1920x2880.jpg",
+      "source": "Strobe - Ski & snowboard wear"
+    },
+    {
+      "url": "https://www.boardriders.com/en/lu/p/roxy-rising-high-women-pink-technical-snow-pants/ERJTP03295-MDA0.html",
+      "title": "Roxy Rising High - Women Pink Technical Snow Pants | Boardriders",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-V_EFD1cPKPA9balC6WAiS2j-oBRev0kMnQ&s",
+      "image": "https://images.napali.app/multibrand/roxy/hi-res/erjtp03295_roxy,w_mda0_dtl4.jpg",
+      "source": "Boardriders"
+    },
+    {
+      "url": "https://www.ebay.com/str/rakas009",
+      "title": "Rakas-009 | eBay Stores",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNXtVwlHD9NKenfPPT4zZej4g6YhfK6Ce6jA&s",
+      "image": "https://i.ebayimg.com/images/g/GLwAAeSw-ABqchbs/s-l300.jpg",
+      "source": "eBay"
+    },
+    {
+      "url": "https://www.decathlon.ie/p/mp/women-s-ski-trousers-protest-voleta/7a0ba461-1d2a-4244-aea0-c84f9e82bf5d/c24c294",
+      "title": "Women's ski Trousers Protest Voleta | Decathlon",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTe6T_pVI45g6bAVESB65NW4xn3R46LtXb-RA&s",
+      "image": "https://contents.mediadecathlon.com/m33684183/k$c4d1b77e400e1c1712fff4817cd3c779/picture.jpg",
+      "source": "Decathlon.ie"
+    },
+    {
+      "url": "https://www.dopesnow.com/con-w-ski-pants-women-soft-pink",
+      "title": "Dope Con W Ski Pants Women Soft Pink | Dopesnow.com",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbVoYmFBa-2NYhNNuv9A1jMPaUgT5XB45WDw&s",
+      "image": "https://og-images.ridestore.org/product/dopesnow/us/con-w-ski-pants-women-soft-pink/c6ac2202e7166bfb.jpg",
+      "source": "Dope Snow"
+    },
+    {
+      "url": "https://www.protest.eu/de/lu/sunny-jr-skihose-valerianlilac-99",
+      "title": "Protest SUNNY JR Valerian Lilac | PROTEST Luxemburg",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJPCmueLTtenRR2vTYA1LXbN-zfTJa64vJzg&s",
+      "image": "https://www.protest.eu/cdn/image//dzoxODA/w:180/aHR0cHM6Ly9hc3NldHMucHJvdGVzdC5ldS9hc3NldHMvUHJvZHVjdE1lZGlhL05PT1MvR2lybHMvUGFudHMvNDQ5MDkwMDEvNDQ5MDkwMDFfMjc1X2Zyb250LnBuZz92PTE3NjIzNTE0Mjk",
+      "source": "Protest.eu"
+    },
+    {
+      "url": "https://www.roxy.lu/rising-high-pt-pink/ERJTP03232-MKP0.html",
+      "title": "RISING HIGH PT - Pink | Roxy",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1E4Yr48bLxHH0YaSFdHSNGGMm3stAwJUmKA&s",
+      "image": "https://images.napali.app/global/roxy-products/all/default/xlarge/erjtp03232_roxy,m_mkp0_frt3.jpg",
+      "source": "roxy.lu"
+    },
+    {
+      "url": "https://shopee.tw/小眾設計-不撞款🔥-RAWRWAR-奈沃-專業滑雪褲女雙板⛷️單板🏂滑雪服戶外滑雪裝備防風防水加厚保暖滑雪背帶褲-i.1001289922.28211926093",
+      "title": "小眾設計不撞款🔥 RAWRWAR 奈沃專業滑雪褲女雙板⛷️單板🏂滑雪 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyT9NHWemvtOML0xDXlc8UvMhNcFz_KjhjyQ&s",
+      "image": "https://down-tw.img.susercontent.com/file/tw-11134207-7rasj-m0e7zg4k4dzn97",
+      "source": "蝦皮購物"
+    },
+    {
+      "url": "https://www.instagram.com/p/DSpSWI_DVqO/",
+      "title": "Zara SKI ski pantalone u S vel 5.600din🏷️",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT478z7Oi4AkSEf2Zug03D4KnXNPrhOUbyF0Q&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3794644838768255202",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.skiwebshop.com/bogner-fire-ice-borja4-t-ski-pants-women-neon-pink-fire14537575-637",
+      "title": "Bogner Fire & Ice, Borja4-T ski pants women Neon pink ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSI7EQfXkWl6wnb9PkTe0_YSbz216F-2RX1Ew&s",
+      "image": "https://www.skiwebshop.com/media/catalog/product/cache/e5ea56002f9ba556801e584099581cc9/b/o/bogner-fire-ice-borja4-t-sfs73-ski-gevoerde-broek-dames-neon-FIRE14537575-637-BI-02_1.jpg",
+      "source": "SkiWebShop.com"
+    },
+    {
+      "url": "https://www.colmar.com/fr/polaire-de-ski-à-col-zippé-en-peluche/930000004XC782S.html",
+      "title": "Polaire de ski à col zippé en peluche en coloris ROSE TULLE ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJBsDZo8-8Noa96a1vaxXGLnRp_9X5xKAkjA&s",
+      "image": "https://www.colmar.com/dw/image/v2/BDNR_PRD/on/demandware.static/-/Sites-colmar-master-catalog/default/dw7f8de783/images/E-930000004XC782-5-N.jpeg?sw=800&sh=1100",
+      "source": "Colmar"
+    },
+    {
+      "url": "https://www.roxy.com/products/roxy-rising-high-short-pants-zephyr-pink",
+      "title": "Rising High Short Pants - Roxy",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRw7S4crxWthDrp_KzFk4NJJf2QpBjRMgcy8A&s",
+      "image": "https://www.roxy.com/cdn/shop/files/134H0P914_ZHY_P_1.jpg?v=1786009997&width=800",
+      "source": "ROXY"
+    },
+    {
+      "url": "https://4fstore.com/women-s-ski-trousers-membrane-50-pink-4fwaw25tftrf157-54s.html",
+      "title": "Women's ski trousers membrane 5000 - pink | 4F: Sportswear ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQELusR6MxkOI3PbvDbDpbf4u-V-NNPoMpKvA&s",
+      "image": "https://cdn.4f.com.pl/media/catalog/product/4/F/4FWAW25TFTRF1157-54S-M-10_394767_1.jpg?im=Resize=(930,920)",
+      "source": "4F"
+    },
+    {
+      "url": "https://www.rei.com/product/C09020/halfdays-genevieve-gore-tex-2l-insulated-snow-pants-womens",
+      "title": "Halfdays Genevieve GORE-TEX 2L Insulated Snow Pants ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzQeLDuKzUwNrJHvvSDVX0OnJ2TTUj70Aq-w&s",
+      "image": "https://www.rei.com/media/776a81b6-f7fd-4dcf-8737-9732fe75459c.jpg?size=784x588",
+      "source": "REI"
+    },
+    {
+      "url": "https://www.salomon.com/en-us/product/absolute-3l-lc13205/LC2944500",
+      "title": "ABSOLUTE 3L Pink / Black | Salomon",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjc-DIAPXlU5Tib8kO5dExnFzcVYGl6V5bzQ&s",
+      "image": "https://cdn.dam.salomon.com/ea4655f7-d8f1-45e9-ab73-b40100facb5d/LC2944500/PNG-2000px-max-72dpi.png?width=3840&fit=cover&optimize=medium&bg-color=f5f5f5&format=pjpg&auto=avif&crop=4:5",
+      "source": "Salomon"
+    },
+    {
+      "url": "https://www.dare2b.com/womens-effused-iii-ski-pants-pink-haze/",
+      "title": "Women's Effused III Ski Pants - Pink Haze | Dare2B",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqY0iRAS-neAjRMbY8qOGzzayS9qg5OsPoOw&s",
+      "image": "https://content.dare2b.com/DWW609_ZMT/2000/DWW609_ZMT_02_bynder_defined_type_model_021794672356.jpg",
+      "source": "Dare 2b"
+    },
+    {
+      "url": "https://www.skiwebshop.com/peak-performance-w-insulated-ski-ski-pants-women-statice-lilac-pink-peakg78011-150",
+      "title": "Peak Performance, W Insulated Ski ski pants women Statice ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-7fZGYzHrNWj_OrATKULK58byqVhoPSkybQ&s",
+      "image": "https://www.skiwebshop.com/media/catalog/product/cache/fc4fd4638318cb14c165378c5443b0d7/P/E/peak-performance-w-insulated-ski-ba-skibroek-gevoerd-dames-PEAKG78011-150-BI-01.jpg",
+      "source": "SkiWebShop.com"
+    },
+    {
+      "url": "https://www.picture-organic-clothing.com/en-us/products/wpt0120-brita-bib-pants",
+      "title": "BRITA BIB PANTS – Picture",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhgxi4KG690w_qsKxHcQw6YjKVuT4_0MYyCQ&s",
+      "image": "https://www.picture-organic-clothing.com/cdn/shop/files/WPT0120_BRITA-BIB-PANTS_ORCHID_A_P_08_8c9aa6de-580e-4f07-b3bb-540ac5861844.jpg?v=1786629488&width=1000",
+      "source": "Picture Organic Clothing"
+    },
+    {
+      "url": "https://www.montecwear.com/kirin-w-snowboard-pants-women-soft-pink",
+      "title": "Montec Kirin W Snowboard Pants Women Soft Pink | Montecwear.com",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5VfcYUJz0N8pyJgpPMxV6YUNNjGqN4aFQxg&s",
+      "image": "https://og-images.ridestore.org/product/montec/us/kirin-w-snowboard-pants-women-soft-pink/85f4655ed3a6452f.jpg",
+      "source": "Montec"
+    },
+    {
+      "url": "https://au.oneill.com/products/womens-star-slim-snow-pants-genuine-pink-1550129-14030",
+      "title": "Buy Women's Star Slim Snow Pants Online | O'Neill",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0kCYC4r_d3appFyWSMwYPV-CWKF6ZQwp2FQ&s",
+      "image": "https://au.oneill.com/cdn/shop/files/womens-star-slim-snow-pants-genuine-pink_1550129_14030_06.jpg?v=1731377734&width=1946",
+      "source": "O'Neill"
+    },
+    {
+      "url": "https://www.everestoutdoor.com/products/ski-slim-pant-blossom-pink",
+      "title": "Ski Slim Pant | Kids' Ski Pants | Everest Outdoor",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSctYfvLxreiRSRxcYVyeMsmT2JjEVCxwLuFQ&s",
+      "image": "https://www.everestoutdoor.com/cdn/shop/files/405020_102_m5.png?v=1760108894&width=1875",
+      "source": "Everest Outdoor"
+    },
+    {
+      "url": "https://www.rei.com/product/251797/roxy-rising-high-pants-womens",
+      "title": "Roxy Rising High Pants - Women's | REI Co-op",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUO8hQXKhPkcWWsVUw1m2AbfhKxcUMqf80mg&s",
+      "image": "https://www.rei.com/media/3d67aea7-7f69-44d6-970a-c71fe756dae8",
+      "source": "REI"
+    },
+    {
+      "url": "https://www.sportdepot.bg/en/product/icepeak-N_2-54012-535-618-search.html?i=10298",
+      "title": "ICEPEAK",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHPVaqVO8qSzXqTjBJhgutUFCzc-QYAbSx-g&s",
+      "image": "https://cdn.sportdepot.bg/files/catalog/detail/2-54012-535-618_03.jpg",
+      "source": "Sport Depot"
+    },
+    {
+      "url": "https://www.tenson.com/global/grace-softshell-bib-women-black-465017721-999",
+      "title": "Grace Softshell Bib Pants Women | Black | Tenson",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSxJMzPjpgsl-G0TpsN6oLDpCrCJfEAAda9Q&s",
+      "image": "https://tenson.centracdn.net/client/dynamic/images/201_23c7bda45d_465017721-723_grace_softshell_bib_pants_w_3-1350x0.jpg",
+      "source": "Tenson"
+    },
+    {
+      "url": "https://www.nencinisport.it/it/colmar-dressy-softshell-ski-pant-with-gaiter-4259930.html",
+      "title": "Colmar Dressy Softshell Ski Pant With Gaiter - Pantaloni Sci ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7JWtzU-K2hnsG67ic8nx_qQ1x_6Bvzbtp-g&s",
+      "image": "https://www.nencinisport.it/images/format-def/background-def/end/articoli_varianti_foto/colmar_dressy_softshell_ski_pant_with_gaiter_4259930_dettaglio_08_20261005132204.png",
+      "source": "Nencini Sport"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "search_type": "all",
+    "recorded_at": "2026-12-01T21:49:35",
+    "query_sha256": "f1c628d069bc8934958c70da17c9d24254c70af9c11a5ee82cad1667de45d30d",
+    "source_path": "D:/ai game creat/ad-sentry/data/rehearsal_data/elements/086a1f422080ab1f7058cc6f5113fb07300646df6bbfabe14e6cc0e29e60ba11/f00_person_01_5f4265.png",
+    "exact_matches": 0,
+    "visual_matches": 60,
+    "latency_s": 8.113
+  }
+}

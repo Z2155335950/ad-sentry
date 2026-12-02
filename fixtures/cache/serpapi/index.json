@@ -152,6 +152,246 @@
       "matches": 60,
       "exact_matches": 0,
       "visual_matches": 60
+    },
+    {
+      "sha256": "a1fc5bab2c064351a5e8e81e236ec0653d36003ee8b5147c801cbf4f43a1cf31",
+      "image": "fixtures/eval_blind/holdout_public_ads/images/honor_700_poster_dark.png",
+      "recorded_at": "2026-12-02T15:19:20",
+      "matches": 60,
+      "exact_matches": 0,
+      "visual_matches": 60
+    },
+    {
+      "sha256": "e20cb0b410eda11fe701a673b68e1ef9dd6e6eb2d94ee43b6491fd7fe134c970",
+      "image": "fixtures/eval_blind/holdout_public_ads/images/honor_700_kv_water.jpg",
+      "recorded_at": "2026-12-02T15:19:25",
+      "matches": 60,
+      "exact_matches": 0,
+      "visual_matches": 60
+    },
+    {
+      "sha256": "b3055ecb128bcef1e1464e400f946ff89ba13eeab1f542bf3fdecb44d3818222",
+      "image": "fixtures/eval_blind/holdout_public_ads/images/lixiang_l9_scene_person.jpg",
+      "recorded_at": "2026-12-02T15:19:31",
+      "matches": 56,
+      "exact_matches": 0,
+      "visual_matches": 60
+    },
+    {
+      "sha256": "ebde77110a769b2f209d43b76e4e71b3c9d1eafbfc5d85adcfa71505e8aad68b",
+      "image": "fixtures/eval_blind/holdout_public_ads/images/lixiang_l9_city_night.jpg",
+      "recorded_at": "2026-12-02T15:19:38",
+      "matches": 57,
+      "exact_matches": 0,
+      "visual_matches": 60
+    },
+    {
+      "sha256": "84a414734e2d0d82194aeb161de7c4aed26623c3533f2f015eaa077ab1d14e9f",
+      "image": "fixtures/eval_blind/holdout_public_ads/images/lixiang_l9_interior.jpg",
+      "recorded_at": "2026-12-02T15:19:44",
+      "matches": 60,
+      "exact_matches": 0,
+      "visual_matches": 60
+    },
+    {
+      "sha256": "f76676ca9d864ca469e7d03088a0eaeb216204e85c6aa62c11e7bcebe8eda637",
+      "image": "fixtures/eval_blind/holdout_public_ads/images/lixiang_l9_forest.jpg",
+      "recorded_at": "2026-12-02T15:19:53",
+      "matches": 60,
+      "exact_matches": 0,
+      "visual_matches": 60
+    },
+    {
+      "sha256": "0b637ba22ea31ea4f8c4faa35df513ad3773008ba992ef0b6da22c2b9aa29dc8",
+      "image": "fixtures/eval_blind/holdout_public_ads/images/avatr_07_kv_person.jpg",
+      "recorded_at": "2026-12-02T15:20:00",
+      "matches": 58,
+      "exact_matches": 0,
+      "visual_matches": 60
+    },
+    {
+      "sha256": "78217fc1ccbeda52834f69eb42fa4c118bc1c286f662ac93a3e348a64fed36ca",
+      "image": "fixtures/eval_blind/holdout_public_ads/images/avatr_12_showroom.jpg",
+      "recorded_at": "2026-12-02T15:20:11",
+      "matches": 58,
+      "exact_matches": 0,
+      "visual_matches": 60
+    },
+    {
+      "sha256": "fc6d56bdd6867ed070a38e5135d7f72313cb5580ffab9b16a8f6cca5616fadef",
+      "image": "fixtures/eval_blind/holdout_public_ads/images/avatr_e06_colors.jpg",
+      "recorded_at": "2026-12-02T15:20:17",
+      "matches": 59,
+      "exact_matches": 0,
+      "visual_matches": 60
+    },
+    {
+      "sha256": "a36c3a18896d573e0c539efd5f707a9ffd970845e09b3541a18910b3fe205337",
+      "image": "fixtures/eval_blind/holdout_public_ads/images/chery_tiggo9_front.png",
+      "recorded_at": "2026-12-02T15:20:24",
+      "matches": 53,
+      "exact_matches": 0,
+      "visual_matches": 60
+    },
+    {
+      "sha256": "e2ceac1d69a0d7fb931a04685c67769633094e7ebcc48530710df923fc1301b7",
+      "image": "fixtures/eval_blind/holdout_public_ads/images/chery_tiggo8_leopard.png",
+      "recorded_at": "2026-12-02T15:20:31",
+      "matches": 54,
+      "exact_matches": 0,
+      "visual_matches": 59
+    },
+    {
+      "sha256": "664d0f98a232856aac21422aa74b6b6e5cb21292ac62c862eddc8f75db6a6733",
+      "image": "fixtures/eval_blind/holdout_public_ads/images/perfectdiary_leopard_lip.jpg",
+      "recorded_at": "2026-12-02T15:20:39",
+      "matches": 43,
+      "exact_matches": 0,
+      "visual_matches": 60
+    },
+    {
+      "sha256": "b8c8c5b098abb9e4a611e05907f88f9d7bec01426b8fb4ff7577499e25ec6a7f",
+      "image": "fixtures/eval_blind/holdout_public_ads/images/perfectdiary_model_lip.jpg",
+      "recorded_at": "2026-12-02T15:20:52",
+      "matches": 42,
+      "exact_matches": 0,
+      "visual_matches": 60
+    },
+    {
+      "sha256": "6294ea84d2b3a0969ed4030a11dd0b7e2db9a7d0131d4f7b352e8c50ba9b7eaa",
+      "image": "fixtures/eval_blind/holdout_public_ads/images/lining_kv_group.jpg",
+      "recorded_at": "2026-12-02T15:20:58",
+      "matches": 54,
+      "exact_matches": 0,
+      "visual_matches": 60
+    },
+    {
+      "sha256": "a2d5daa11a386a8bf1049e84beb4e0122778268f770b60a271df9abec7eca7bf",
+      "image": "fixtures/eval_blind/holdout_public_ads/images/lining_kv_chiyan.jpg",
+      "recorded_at": "2026-12-02T15:21:04",
+      "matches": 57,
+      "exact_matches": 0,
+      "visual_matches": 60
+    },
+    {
+      "sha256": "76145dea7fbd4c0369c2399b16ccda0b2e53fbebde4629af0d65e33f32bb8057",
+      "image": "fixtures/eval_blind/holdout_public_ads/images/lining_shoe_green.jpg",
+      "recorded_at": "2026-12-02T15:21:11",
+      "matches": 52,
+      "exact_matches": 0,
+      "visual_matches": 60
+    },
+    {
+      "sha256": "c9d27c5a0b948368a72f098b81bb8e9f03a7cc283b28d3e4493157b198688f44",
+      "image": "fixtures/eval_blind/holdout_public_ads/images/lining_kv_fashion.jpg",
+      "recorded_at": "2026-12-02T15:21:18",
+      "matches": 57,
+      "exact_matches": 0,
+      "visual_matches": 60
+    },
+    {
+      "sha256": "94e8e145690468cbf816dc0054ec9787da236543920ab80b01bfb6874e92d394",
+      "image": "fixtures/eval_blind/holdout_public_ads/images/semir_puffer_closeup.webp",
+      "recorded_at": "2026-12-02T15:21:28",
+      "matches": 50,
+      "exact_matches": 0,
+      "visual_matches": 60
+    },
+    {
+      "sha256": "5142281c8181d57901dbe4fa9cd918e0115b15628c421875db2d6bc2303f3da8",
+      "image": "fixtures/eval_blind/holdout_public_ads/images/semir_brand_group.webp",
+      "recorded_at": "2026-12-02T15:21:35",
+      "matches": 56,
+      "exact_matches": 0,
+      "visual_matches": 60
+    },
+    {
+      "sha256": "20a605f40cd65d8ad1fe83c1348360a3caad923f65da82e98a534002add36b79",
+      "image": "fixtures/eval_blind/holdout_public_ads/images/semir_vertical_fashion.webp",
+      "recorded_at": "2026-12-02T15:21:42",
+      "matches": 48,
+      "exact_matches": 0,
+      "visual_matches": 60
+    },
+    {
+      "sha256": "c44e06d08ebc7382580afedab216b6d0c403e92af2f5a113e4b49c4dc25c2ce3",
+      "image": "fixtures/eval_blind/holdout_public_ads/images/yili_football_team.jpg",
+      "recorded_at": "2026-12-02T15:21:51",
+      "matches": 55,
+      "exact_matches": 0,
+      "visual_matches": 60
+    },
+    {
+      "sha256": "3101b160c3d4cebb55222bd1f13d956ddeda6e8559b1da50bf4fd7cbfe4ce3d9",
+      "image": "fixtures/eval_blind/holdout_public_ads/images/yili_shanhai_kv.jpg",
+      "recorded_at": "2026-12-02T15:21:59",
+      "matches": 58,
+      "exact_matches": 0,
+      "visual_matches": 60
+    },
+    {
+      "sha256": "ca48be26b7efc380623fd998690dbb31159f55a03dfcf7a605a8da064d9f9316",
+      "image": "fixtures/eval_blind/holdout_public_ads/images/yili_wish2030.jpg",
+      "recorded_at": "2026-12-02T15:22:04",
+      "matches": 60,
+      "exact_matches": 0,
+      "visual_matches": 60
+    },
+    {
+      "sha256": "6e0e5f644b6e4e5737ccbe0b3980a53c065b7defac1debdcf7d2aedc6b0b44d6",
+      "image": "fixtures/eval_blind/holdout_public_ads/images/mengniu_newyear.png",
+      "recorded_at": "2026-12-02T15:22:19",
+      "matches": 57,
+      "exact_matches": 0,
+      "visual_matches": 60
+    },
+    {
+      "sha256": "6c3a3459b2b5016e459d043cde46b6648e5c717de4338fff15fe5209770d2507",
+      "image": "fixtures/eval_blind/holdout_public_ads/images/mengniu_formula_orange.png",
+      "recorded_at": "2026-12-02T15:22:26",
+      "matches": 54,
+      "exact_matches": 0,
+      "visual_matches": 60
+    },
+    {
+      "sha256": "27d7076e7f75b73929e0f3f9c9daf1300ec96106085259dd659fc337772a0196",
+      "image": "fixtures/eval_blind/holdout_public_ads/images/haier_dishwasher_banner.jpg",
+      "recorded_at": "2026-12-02T15:22:32",
+      "matches": 60,
+      "exact_matches": 0,
+      "visual_matches": 60
+    },
+    {
+      "sha256": "a57918883da11e5d201c876a90f40a5034bedb2329d8e0086a316028519db338",
+      "image": "fixtures/eval_blind/holdout_public_ads/images/haier_dark_kv.jpg",
+      "recorded_at": "2026-12-02T15:22:40",
+      "matches": 58,
+      "exact_matches": 0,
+      "visual_matches": 60
+    },
+    {
+      "sha256": "00099b90358db9ca222d40bdcaae3ee6fa96e510cc87e70f749e6bc588444102",
+      "image": "fixtures/eval_blind/holdout_public_ads/images/haier_kitchen_scene.jpg",
+      "recorded_at": "2026-12-02T15:22:51",
+      "matches": 54,
+      "exact_matches": 0,
+      "visual_matches": 60
+    },
+    {
+      "sha256": "64f99f09cc125b7632a344a1a99667706934e4a6c920b0f5604d7665550dfbf6",
+      "image": "fixtures/eval_blind/holdout_public_ads/images/haier_laundry_scene.jpg",
+      "recorded_at": "2026-12-02T15:23:03",
+      "matches": 54,
+      "exact_matches": 0,
+      "visual_matches": 59
+    },
+    {
+      "sha256": "8146e2fa994cd8be17aeebe95a770ef3bedaa7694fce19142c09fb39c597fc29",
+      "image": "fixtures/eval_blind/holdout_public_ads/images/midea_smart_home_family.png",
+      "recorded_at": "2026-12-02T15:23:10",
+      "matches": 58,
+      "exact_matches": 0,
+      "visual_matches": 60
     }
   ]
 }

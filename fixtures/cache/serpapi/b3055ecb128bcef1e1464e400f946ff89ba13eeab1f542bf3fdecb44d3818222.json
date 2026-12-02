@@ -1,0 +1,519 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://www.lixiang.com/L9",
+      "title": "理想汽车移动的家",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLkxAXIm31_q08lI2EobUZdXsD7CnPfE3GPA&s",
+      "image": "https://p.ampmake.com/lilibrary/573596140617515/7e7718b0-3068-4bcd-b399-f3a2a3ca71db.jpg",
+      "source": "理想汽车"
+    },
+    {
+      "url": "https://eletric-vehicles.com/li/li-auto-launches-l9-livis-with-1650-km-combined-range-same-day-deliveries/",
+      "title": "Li Auto Launches L9 Livis With 1,650 km Combined Range, Same ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTmPj9PRbOTvxe-R3fmb9Ryv5PEwztXaKrzQ&s",
+      "image": "https://i0.wp.com/eletric-vehicles.com/wp-content/uploads/2026/05/LiAuto_L9Livis_Ext_17.jpg?w=1200&ssl=1",
+      "source": "EV"
+    },
+    {
+      "url": "https://www.jiemian.com/article/14437519.html",
+      "title": "闪电快讯｜ 全新一代理想L9发布： 搭载自研芯片和800V主动悬架 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTX-mYd3sTOU9mK6F6EinYfHmZ231hyO2C-Qw&s",
+      "image": "https://img.jiemian.com/101/original/20260516/177890297138390600_a640x364.png",
+      "source": "界面新闻"
+    },
+    {
+      "url": "https://www.ifanr.com/1666069",
+      "title": "理想L9 Livis 限时48.98 万元起！线控转向全系标配，内饰全面 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHNBdUiK1lLwPy-m6LQu7rCKwg346RZshyUQ&s",
+      "image": "https://s3.ifanr.com/wp-content/uploads/2026/05/ooop.jpeg!720",
+      "source": "爱范儿"
+    },
+    {
+      "url": "https://www.sohu.com/a/1023105447_430526",
+      "title": "全新一代理想L9正式上市售45.98-50.98万元5月17日开启交付_搜狐网",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQN6eb74pkCGZwNbGIt13Sp5CJxSYjClfz8yQ&s",
+      "image": "https://q8.itc.cn/q_70/images01/20260515/902512b86af14fa8832fa3545d014ec6.png",
+      "source": "搜狐"
+    },
+    {
+      "url": "https://autonews.gasgoo.com/articles/news/li-autos-l9-livis-core-component-supplier-overview-first-model-to-feature-dual-mach-chips-and-full-by-wire-chassis-2059474965680918529",
+      "title": "Li Auto's L9 Livis Core Component Supplier Overview: First ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTu4hjltHi8h5xO3Vm-5rkGurIpfWlu9z59gg&s",
+      "image": "https://gascloud.gasgoo.com/production/2026/05/acd3e218-4331-44a8-adc0-39780e2a042a-1779880851.png",
+      "source": "Gasgoo - 盖世汽车"
+    },
+    {
+      "url": "https://www.caiwennews.com/article/1446858.shtml",
+      "title": "理想全新L9正式上市，双版本布局45.98万元~50.98万元- 财闻网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwErwkJ_971tIS2v-r6nBHQO-JHNBiVyO1OA&s",
+      "image": "https://images.caiwennews.com/images/news/20260515_c160b523ff99482c9f5938894e229d09.jpg",
+      "source": "财闻网"
+    },
+    {
+      "url": "https://m.diandong.com/news/167534.html",
+      "title": "电动邦",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5X2WtOkuHRfHDTeNppH8z8W9HXV5VVCbfzg&s",
+      "image": "https://i2.dd-img.com/content/editor/6a072b5a4c8b4.jpg",
+      "source": "电动邦"
+    },
+    {
+      "url": "https://www.xchuxing.com/article/170494",
+      "title": "旗舰再进化一文看懂全新理想L9 Ultra/Livis 上市发布会_话题文章 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRM9f11GGuOdHPfGk6Pdkl7s2oaS8fvVBmptw&s",
+      "image": "http://s3.xchuxing.com/xchuxing/article/2026/05/15/bad30202605151520544098.jpg",
+      "source": "新出行"
+    },
+    {
+      "url": "https://www.instagram.com/p/DYWoGAkAH0H/",
+      "title": "The New Generation Li L9. PRE-ORDER NOW.",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsEnQfj8VLjbNY3d1s5-Tu76I7_R6pUdiUsg&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3897478726698464181",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://news.mydrivers.com/1/1102/1102733.htm",
+      "title": "500万以内最好的SUV换代！全新一代理想L9官宣：Livis版本售价 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSVVUMbRogvcn-KFAiTGVifpy45jhamnNTlw&s",
+      "image": "https://img1.mydrivers.com/img/20260206/52c17a0fb08f466b8a16626aca7b6b02.jpg",
+      "source": "快科技"
+    },
+    {
+      "url": "https://www.ventureatlas.org/product/li-auto-li-l9",
+      "title": "Li L9 - Li Auto - Venture Atlas",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7JfAOHOKu03OLk0WXg5WvpB4pFBluwzSE9g&s",
+      "image": "https://www.ventureatlas.org/products/li-auto-l9.jpg",
+      "source": "Venture Atlas"
+    },
+    {
+      "url": "https://xinwen.bjd.com.cn/content/s6a0bd5c2e4b03fa51a7e71d8.html",
+      "title": "面向具身智能时代的“开山之作”，理想全新一代L9上市",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYEZSNtswOrSRShXP07y1SssFzGHR4p4j3hQ&s",
+      "image": "https://static.bjd.com.cn/dams-res/editing/image/202605/18/e7260mac8d3onlev3d9jfr8u_m.jpg",
+      "source": "北京日报"
+    },
+    {
+      "url": "https://carnewschina.com/2026/02/06/all-new-li-auto-l9-livis-revealed-72-7-kwh-battery-for-340-km-ev-range/",
+      "title": "Li Auto L9 Livis revealed 72.7 kWh battery for 340 km EV range",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9qEhR-14aM377_uP_6u0enr7-47F4nt15sQ&s",
+      "image": "https://carnewschina.com/wp-content/uploads/2026/02/li_l9_livis_miit-3-800x450.jpg",
+      "source": "Car News China"
+    },
+    {
+      "url": "https://chejiahao.m.autohome.com.cn/info/25499628",
+      "title": "全新理想L9配置解析——理想L9 Livis给到夯，那Ultra版怎么样？_车 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKLHiSIrjSTXeb2jR13jB-gyJTA8W1t8R4Pg&s",
+      "image": "https://cjh2.autoimg.cn/chejiahaodfs/g33/M0A/8B/77/autohomecar__ChxpVmoITBiAch5IAAT01WvDAJo966.jpg?x_image_process=text/RU5aT-eijumSnuacug==/fontSize/12",
+      "source": "车家号- 汽车之家"
+    },
+    {
+      "url": "https://www.bitauto.my/zh/wiki/理想L9/",
+      "title": "理想L9",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpKYdaDDYZ6dN4YivjwC3OZ1-1wiJOlkxHuw&s",
+      "image": "https://global-img.bitauto.com/usercenter/yhzx/20260604/586/w1260_m0_yichecar_053962958635840.webp",
+      "source": "BitAuto Malaysia"
+    },
+    {
+      "url": "https://share-m.kakamobi.com/m.toutiao.kakamobi.com/detail/?id=3541514",
+      "title": "比官宣直降5万！全新理想L9凭什么被叫作“智能体”？",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSy5J8mGTjIR3SgiGDbHfnSZEwbUKCzfJohKw&s",
+      "image": "https://toutiao.mc-cdn.cn/toutiao-image/2026/05/15/23/792fa16a74e5480cba59f5c8f5c9d894.jpg!jpg",
+      "source": "驾考宝典智能硬件购买"
+    },
+    {
+      "url": "https://www.instagram.com/p/DUZlXFbE2go/",
+      "title": "The All-New Li L9 At Li Auto, our design philosophy is to ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIVw20eR1OJoK8jQV1ZrRpg6pwlwBxV2c_VA&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3826247319483035419",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=qY2aYiyIHxk",
+      "title": "All New 2026 Li Auto L9 Livis | Full Size Luxury SUV ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTc_3DIEVUZjWpnpzyjwMEQ5Lr9nhTeGhOEkw&s",
+      "image": "https://i.ytimg.com/vi/qY2aYiyIHxk/maxresdefault.jpg",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://www.lixiang.com/news/159.html",
+      "title": "理想汽车移动的家丨媒体中心",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPrczLJg8gd4grCffEhq9aL4-oOWgxn5wxaw&s",
+      "image": "https://p.ampmake.com/mall/20260515/cms/news/f4158871-9e32-44ec-9bea-118e7d7a0b00.jpg",
+      "source": "理想汽车"
+    },
+    {
+      "url": "https://www.evlook.com/lixiangl9/peizhi",
+      "title": "理想L9配置表】理想汽车_理想L9参数_价格单_EV视界",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCVsiEwbXH3hS1_puE_z2kB-_s67YZrqklPw&s",
+      "image": "https://img.evlook.com/evlook/upload/series/f4ecd98a4a4146a4a97958a73cc0b08e.png",
+      "source": "EV视界"
+    },
+    {
+      "url": "https://www.caiwennews.com/article/1491372.shtml",
+      "title": "全新理想L8上市，把竞争推向“具身智能” - 财闻网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7oHSTdEn08fNFLrzbAWylfLvuBbYxEuTegQ&s",
+      "image": "https://images.caiwennews.com/images/news/20260623_2e32125d2c564ef8aa97150f2520be86.jpg",
+      "source": "财闻网"
+    },
+    {
+      "url": "http://www.ifengweekly.com/detil.php?id=27064",
+      "title": "全新一代理想L9正式上市，45.98万元起售-凤凰周刊",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkvb3C1AmFlq0Da55jsiEBIL6eOHUgL-AnOw&s",
+      "image": "http://www.ifengweekly.com/upload/20260515221029_22212.jpg",
+      "source": "凤凰周刊"
+    },
+    {
+      "url": "https://carnewschina.com/2026/05/19/90-of-the-new-li-auto-l9-customers-opt-for-pricier-livis-version-report-says/",
+      "title": "90% of the new Li Auto L9 customers opt for pricier Livis ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2gGprgsBsFd7gAEoXZCKXeXFgFyUbNxEV9w&s",
+      "image": "https://carnewschina.com/wp-content/uploads/2026/05/li_auto_l9_livis_orders-800x450.jpg",
+      "source": "Car News China"
+    },
+    {
+      "url": "https://kr-asia.com/li-auto-plays-its-hand-with-the-new-li-l9-starting-at-rmb-459800",
+      "title": "Li Auto plays its hand with the new Li L9, starting at RMB ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlfohX6_dAdjojJhJavuBnJTQJNguo_1SJEw&s",
+      "image": "https://console.kr-asia.com/wp-content/uploads/2026/05/Li-Auto-Li-L9-Livis-2026-1536x1024.jpg",
+      "source": "KrASIA"
+    },
+    {
+      "url": "https://www.xchuxing.com/article/168902",
+      "title": "对话理想汽车刘立国｜真正的智能化从全面电动化开始_文章_新出行",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSOmARMYc6XPBCRwXYmw_VC_4JeuVjytwT0g&s",
+      "image": "http://s3.xchuxing.com/xchuxing/article/2026/05/06/63b7f202605062009131364.jpeg",
+      "source": "新出行"
+    },
+    {
+      "url": "https://share-m.kakamobi.com/m.toutiao.kakamobi.com/detail/?id=3483907",
+      "title": "理想L9 Livis亮相北京车展设计更豪华还有主动悬架！",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTS8P8GAE0BpPGb4UH9q6tw6hGEm9ppEIQSIw&s",
+      "image": "https://toutiao.mc-cdn.cn/toutiao-image/2026/04/24/17/ee3b862a1bb042c79f9ae59420a1ce91.png!jpg",
+      "source": "驾考宝典智能硬件购买"
+    },
+    {
+      "url": "https://m.dzplus.dzng.com/share/general/0/NEWS3398076PNPHKXSQOQDIP",
+      "title": "深度解读全新一代理想L9：大六座旗舰SUV的新标杆，全身都是“黑 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYnSOLcbYV74T91M-Q9PWcK44GQsS7xSJi9w&s",
+      "image": "https://resource.bandaoapp.com/picture/2026/05/21/2eb39c251779374015823.jpg?x-oss-process=style/thumb_650",
+      "source": "大众新闻"
+    },
+    {
+      "url": "https://xueqiu.com/5980199898/381020658",
+      "title": "马赫100芯片支撑、首搭全新L9，理想发布新一代自动驾驶架构架构 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPyIx0ycOoVLqfiYPIfzNBWA0tyQkEGczOcQ&s",
+      "image": "https://xqimg.imedao.com/19d22e656be8b1a03fe7db14.png!800.jpg",
+      "source": "雪球"
+    },
+    {
+      "url": "https://youjia.baidu.com/view/imageDetail/1006576?sername=理想L9&tab=外观&index=22",
+      "title": "有驾",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYE1-sZuy2kZOJ-ScrF6fJ3sI92XPe86wVAA&s",
+      "image": "https://youjia-image.cdn.bcebos.com/modelImage/4316da5bcac65877c632f0097e44bafe_unknow_20885_91/1779258309536/8c815e19b9c2fff350e1b276c2fdcc8b.jpg@!watermark_1",
+      "source": "有驾"
+    },
+    {
+      "url": "https://www.gneenev.com/product/electric-cars-ev/937.html",
+      "title": "Li Auto L8 2026",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsXVUj7hvfgZJBB-luo7cxadxP_KV5KqA8bA&s",
+      "image": "https://www.gneenev.com/d/images2/9.1/1_4(130).jpg",
+      "source": "topev"
+    },
+    {
+      "url": "https://medium.com/@nico.d/li-auto-l9-livis-the-tech-forward-family-suv-raising-the-bar-in-china-7c6eaed85aaa",
+      "title": "Li Auto L9 Livis: The Tech‑Forward Family SUV Raising the ...",
+      "match_type": "similar",
+      "domain_kind": "blog",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLm2J-rMfyiC3PrflQDED4jeddmi-iwLu0sg&s",
+      "image": "https://miro.medium.com/v2/resize:fit:1400/1*xQZcNs8ZFm8FGnZ3RvNonQ.jpeg",
+      "source": "Medium"
+    },
+    {
+      "url": "https://kiwiauto.en.made-in-china.com/product/ZpMYsrXbpwWj/China-Premium-Li-Auto-L9-Flagship-Electric-Automobile-Car-Safe-Reliable-Large-Space-Versatile-Driving-Experience-Export-China.html",
+      "title": "Premium Li Auto L9 Flagship Electric Automobile Car Safe ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnb6dsOmUJY6tlBGAUIcC4y7y04mNg1-tobA&s",
+      "image": "https://image.made-in-china.com/202f0j00EQlsaoFqgTcN/Premium-Li-Auto-L9-Flagship-Electric-Automobile-Car-Safe-Reliable-Large-Space-Versatile-Driving-Experience-Export-China.webp",
+      "source": "Shanghai Kiwi Auto Sales and Service Co., Ltd"
+    },
+    {
+      "url": "https://electri4ka.ua/lixiang-l9-2026",
+      "title": "Lixiang L9 2026 | Електромобіль Lixiang L9 2026 в Україні",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTa-bOimRcWlQNvXQ3IRBdqktm1Frw0pWZm-A&s",
+      "image": "https://electri4ka.ua/image/catalog/landing/Lixian/L9_Livis/Gallery/gl-livis-15.jpg",
+      "source": "Electri4ka"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=wwMyuErRLs8",
+      "title": "Li Auto L9 Livis – This Suspension Is INSANE! Full Tech ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRd_2B_kvrzfXFsDKOXfpe_cT6b6YLt-F2Hkw&s",
+      "image": "https://i.ytimg.com/vi/wwMyuErRLs8/hqdefault.jpg",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://db.auto.sina.cn/car/84778/",
+      "title": "【理想汽车2026款理想L9 Livis】报价_参数_图片– 新浪汽车",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjhrHRawn1nGcGkpnNc44e8YPLwqT6yZPZ2Q&s",
+      "image": "http://auto.sinaimg.cn/autoimg/serial/07/02/6a462ed18d70f2550207_340.jpg",
+      "source": "新浪汽车"
+    },
+    {
+      "url": "https://economy.rednet.cn/content/646049/50/15920927.html",
+      "title": "全新一代理想L9正式发布，售价45.98万元-50.98万元_热点_经济频道",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRY5gx7meWAUwcFDTY6F_SUffTEcdOgEYn6rw&s",
+      "image": "https://imgs.rednet.cn/data/24/IMAGE_TENANT_LIB/IMAGE/1776/2026/5/16/99ae644e763040cfb31bdae3a42f7b1f.png",
+      "source": "经济频道"
+    },
+    {
+      "url": "https://www.jchcar.com/vehicles/45b30d13-ca26-4a6a-b76f-cf46bb5717c6",
+      "title": "Li Auto L9 2026 Livis - Wholesale new LHD vehicle from China ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUZwYtgqekAkdQZvJyLALl8RfkybORw6wxSw&s",
+      "image": "https://jingchehui-1316749721.cos.me-saudi-arabia.myqcloud.com/newcar/0ccb8b69-11a7-4a62-b671-540231565a69.webp",
+      "source": "JCHCAR"
+    },
+    {
+      "url": "https://www.exvehicles.com/news-show-8412.html",
+      "title": "The official images of the Li L9 Intelligent Refresh Edition ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSagKTh2xTuYmw2onTEF7rfnk_84utF_88h2g&s",
+      "image": "https://www.exvehicles.com/upload/7516/image/20250508/1-309543.png",
+      "source": "Xiamen Aecoauto Technology Co., Ltd."
+    },
+    {
+      "url": "https://www.motor1.com/news/594998/li-auto-l9-design-overview/",
+      "title": "Li Auto L9 Is Probably China's Finest Family SUV",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRscKu8U5zH8gUf5Ng_f3tbTlcLmnhV4Djycg&s",
+      "image": "https://cdn.motor1.com/images/mgl/y226oe/s3/li-auto-l9.jpg",
+      "source": "Motor1.com"
+    },
+    {
+      "url": "https://aikahao.xcar.com.cn/item/3776922.html",
+      "title": "全新一代理想L9正式发布，全国统一零售价45.98万元-50.98万元-爱 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuxL8Q4-Kt2EtORs3lxj8pkOC75b6XBbBchQ&s",
+      "image": "https://img1.xcarimg.com/aikahao/e4/65/e465a4811a6e790fe69f2fef0ac218df.jpeg",
+      "source": "爱咖号- 爱卡汽车"
+    },
+    {
+      "url": "https://www.instagram.com/p/DZUTQYTjvK2/",
+      "title": "2026 Lixiang L9 Livis China's embodied intelligence flagship ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQu5wjzz2nbDxysW5uNWavVLW3mEvJgvsD1og&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3914838532853222861",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.xchuxing.com/article/170488",
+      "title": "售价45.98/50.98 万全新理想L9 Ultra/Livis 正式上市_新闻_新出行",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLk3SxaYi-_OTXlSCHPdUT9kB_RfGgLVfcRw&s",
+      "image": "http://s3.xchuxing.com/xchuxing/article/2026/05/15/a7e8920260515143450777.jpg",
+      "source": "新出行"
+    },
+    {
+      "url": "https://www.gneenev.com/product/electric-cars-ev/928.html",
+      "title": "Li Auto L9 Livis 2026",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3McLCUJGNIoIUmiLGXCjRxABMJ8z-iIUk4Q&s",
+      "image": "https://www.gneenev.com/d/images2/9.1/1_4(125).jpg",
+      "source": "topev"
+    },
+    {
+      "url": "https://chejiahao.autohome.com.cn/info/27007605",
+      "title": "品牌向上再进一步，领克900L开拓国产旗舰新赛道_车家号_汽车之家",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoAdar0SUIbwXkTmGOQLOGVfIAIWZaUA2I6w&s",
+      "image": "https://cjh2.autoimg.cn/chejiahaodfs/g33/M02/84/03/autohomecar__ChxpVWsNSSyAT2qCAAaYcdZ6MJE109.jpg?x_image_process=text/5p6B5a6i6K-E6L2m/fontSize/12",
+      "source": "车家号- 汽车之家"
+    },
+    {
+      "url": "https://dzrb.dzng.com/general/0/NEWS3398076PNPHKXSQOQDIP",
+      "title": "深度解读全新一代理想L9：大六座旗舰SUV的新标杆，全身都是“黑 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3zLRAV_axyE4NA2iQDogD1D8q70BtTQo5wQ&s",
+      "image": "https://resource.bandaoapp.com/picture/2026/05/21/95b6040f1779374017730.jpg?x-oss-process=style/thumb_650",
+      "source": "大众日报"
+    },
+    {
+      "url": "https://ncars.com.ua/gibridni-avtomobili/li/l9/",
+      "title": "ᐈ Електромобілі Li L9 з Китаю 🚗 Доставка електрокарів Li ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPwYDezzcOO1gAmC0DMZmHZt_jUmNcVHTL5w&s",
+      "image": "https://ncars.com.ua/image/data/Modelniy ryad/Li/Li L9/Банери/2026/1-desc.jpg",
+      "source": "NCars"
+    },
+    {
+      "url": "https://www.bitauto.com/article/1003107334969/",
+      "title": "终极最贵理想L9，55.98万元，心动也不会行动| BitAuto",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCHiCl9IwciJPpQgGH-89qHiwWKhfnyQbWRA&s",
+      "image": "https://global-img.bitauto.com/usercenter/yhzx/20260206/453/w1200_yichecar_037171445349949.jpg.webp",
+      "source": "www.bitauto.com"
+    },
+    {
+      "url": "https://finance.ifeng.com/c/8sdJmQjDp4Y",
+      "title": "理想汽车在“家”赛道打出新牌，L9 Livis首秀北京车展_凤凰网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0e5lZVlGbQkoWZpQW9guLmkFplevvKUxVOw&s",
+      "image": "https://x0.ifengimg.com/res/2026/D2B3641F71C87A75A50D983642795AEAB2BBF2CC_size323_w2074_h1381.jpg",
+      "source": "凤凰网财经"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=HQEWb47A8zw",
+      "title": "2027 Li Auto L9 Livis REEV — 1,400KM Range Luxury 6-Seater ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSImfYJmVjnJc_LBjOkkxlP4oXFDobkRu_3XQ&s",
+      "image": "https://i.ytimg.com/vi/HQEWb47A8zw/hqdefault.jpg",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://www.instagram.com/p/DYbXA_TlLso/",
+      "title": "2026 Lixiang L9 Livis China's embodied intelligence flagship ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgqlSS8ZgZdlSHn-DLabEtB7eE_Fr2Ts0EOQ&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3898810566600021587",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.lixiang-russia.com/news/novyj-lixiang-l9-livis-2026-aktivnoe-shassi-eksportnaya-versiya-i-perspektivy-v-rossii/",
+      "title": "Lixiang L9 Livis 2026: старт продаж, технологии и будущее ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVKdDVCn8HOb6z-FZtqV3vgd4Felps3OwnKg&s",
+      "image": "https://www.lixiang-russia.com/wp-content/uploads/start-l9-01-1024x768.webp",
+      "source": "Lixiang Авто"
+    },
+    {
+      "url": "https://k.sina.cn/article_2880620770_mabb2c8e203301latx.html?from=tech",
+      "title": "领克900L预售30.98万起，质感超越9系旗舰期待|25-35万|吉利汽车 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDNSV17K5oac_AQvBOVrqUeP_Fyf1SSyFuJg&s",
+      "image": "https://k.sinaimg.cn/n/sinakd20261201ac/200/w640h360/20261201/9ebb-7ac8927eaa19770216b6cec07b9cb3a1.jpg/w700d1q75cms.jpg",
+      "source": "新浪"
+    },
+    {
+      "url": "https://chejiahao.autohome.com.cn/info/27004201",
+      "title": "领克900L到店，外观霸气，配旋转座椅，2.0T插混动力，993马力_车 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUdYLmvhcmlotZmjMaT9UTgAkiBz8A5E_NCQ&s",
+      "image": "https://cjh2.autoimg.cn/chejiahaodfs/g33/M02/82/AE/autohomecar__Chto52sNDzOASq_VAATjIeLYEQc222.jpg?x_image_process=text/57qi5rab6K-06LuK/fontSize/12",
+      "source": "车家号- 汽车之家"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=XaDhTZ3jh1c",
+      "title": "Next-Level Tech: 2027 Li Auto L9 Livis Has What Other Brands ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1zX76a3o7fDWRT_GaURLlsJnIqTh1uCm-7w&s",
+      "image": "https://i.ytimg.com/vi/XaDhTZ3jh1c/maxresdefault.jpg",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://www.realmadrid.com/en-US/news/football/first-team/press-conference/rueda-de-prensa-de-mourinho-pre-real-sociedad-real-madrid-j23-liga-01-12-2026",
+      "title": "Mourinho: \"I trust my players a lot; we were together, and ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_cxK95CMF7BNmKtd035rBBFZs34t6PHcv4A&s",
+      "image": "https://assets.realmadrid.com/is/image/realmadrid/ND-RP-MOURINHO_HE10700?wid=1200&hei=675",
+      "source": "Real Madrid"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "search_type": "all",
+    "recorded_at": "2026-12-02T15:19:31",
+    "query_sha256": "b3055ecb128bcef1e1464e400f946ff89ba13eeab1f542bf3fdecb44d3818222",
+    "source_path": "D:/ai game creat/ad-sentry/fixtures/eval_blind/holdout_public_ads/images/lixiang_l9_scene_person.jpg",
+    "exact_matches": 0,
+    "visual_matches": 60,
+    "latency_s": 5.053
+  }
+}

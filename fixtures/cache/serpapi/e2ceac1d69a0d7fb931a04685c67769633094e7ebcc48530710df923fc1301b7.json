@@ -1,0 +1,501 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://www.chery.cn/vehicles/tiggo8leopard/",
+      "title": "第五代瑞虎8·豹款",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUUwJI7cWn5TapUaEcKQ1nlIJR1RKsGfxlRQ&s",
+      "image": "https://material.chery.cn/media/cv1pbylq/豹款-丛林绿-2x.png",
+      "source": "奇瑞"
+    },
+    {
+      "url": "https://auto.news18a.com/news/storys_297238.html",
+      "title": "20万内买中型5座SUV，奇瑞瑞虎8/长安启源Q06/钛7怎么选？-网通社 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQL3767ovNsRXUhXT2iPM8DAXYjVSz1U3_45g&s",
+      "image": "https://img1.wtsimg.com/bseries/5225/68ff1d7ab3928_12.jpg!1200",
+      "source": "网通社汽车"
+    },
+    {
+      "url": "https://www.sgpetch.co.uk/motability/chery/tiggo8",
+      "title": "Car Search | SG Petch",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwka5QJjsQhHVybpf33Vy2QyD_02e1JKq4XQ&s",
+      "image": "https://www.sgpetch.co.uk/cmsmedia/admin/content/vehicle_media/Chery/Tiggo_8_motab_image_large-99503.jpg",
+      "source": "SG Petch"
+    },
+    {
+      "url": "https://www.sytner.co.uk/chery/range/tiggo-8",
+      "title": "The TIGGO 8 | Sytner Chery",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuO_00XBJ4qHC6cUgoT0zqfUpK0eCIqJZF-Q&s",
+      "image": "https://a.storyblok.com/f/126135/2400x1350/e8b8d8e12d/tiggo-8-fossil-grey.jpg",
+      "source": "Sytner Group"
+    },
+    {
+      "url": "https://www.klostersraymondterrace.com.au/cars/new-aurora-green-2026-chery-tiggo-9-c89723",
+      "title": "2026 Chery Tiggo 9 Super Hybrid Ultimate in Aurora Green ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSI6nhx2LlxCajn_UjCXGwA1JY8RMNIvpQFrg&s",
+      "image": "https://edge.dealerstudio.com.au/photo/49519544/photo/medium-50dc54e83d3022e2132ba4f2e32b594c.png",
+      "source": "Klosters Raymond Terrace"
+    },
+    {
+      "url": "https://www.chinesecars.me/p84559.html",
+      "title": "شيري تيجو 8 موديل 2026 الجديدة كليًا: تصميمان أماميان ومحرك ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjlVzXVIH00TyS1_EReCLr5AapIexGCi3Fzg&s",
+      "image": "https://cdn3.chinesecars.me/wp-content/uploads/2025/11/image-138.png",
+      "source": "شبكة السيارات الصينية"
+    },
+    {
+      "url": "https://www.graingermotorgroup.com/chery/motability-cars/tiggo-8",
+      "title": "CHERY Tiggo 8 | Finance Available | Grainger Motor Group Chery",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1QPbSHntRvvHEfPIbZdLZeSe8HLYdxDXcng&s",
+      "image": "https://web21st.imgix.net/assets/images/new-vehicles/chery/chery-tiggo-9.png",
+      "source": "Grainger Motor Group"
+    },
+    {
+      "url": "https://www.cars2.co.uk/vehicle-details/chery-tiggo-8-super-hybrid-summit-pcp-tiggo-8-csh-summit/",
+      "title": "Chery TIGGO 8 Super Hybrid Summit Offers from Cars2 Chery…",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjr-Bxk9UMlkngN4rBGsjhQa3ckIKLJEUjsg&s",
+      "image": "https://apex4-production.s3.eu-west-1.amazonaws.com/tenant_e49d02bd-4ab4-4ea5-93e4-3c3b371da10b/media/1541/1780395753-chery-tiggo-8-csh-summit.png",
+      "source": "Cars2"
+    },
+    {
+      "url": "https://carnewschina.com/2025/09/28/all-new-chery-tiggo-8-revealed-in-official-images-q4-launch/",
+      "title": "All-new Chery Tiggo 8 revealed in official images, Q4 launch",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3ZYBfD678PGvY_HZPle7eFoqAtFyH2AcCgA&s",
+      "image": "https://carnewschina.com/wp-content/uploads/2025/09/778717d2ly1i5t9pl71z2j23341qihdw-scaled.jpg",
+      "source": "Car News China"
+    },
+    {
+      "url": "https://www.sohu.com/a/950401129_430526",
+      "title": "11月10日正式上市第五代奇瑞瑞虎8预售10.59万起_搜狐网",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwfPAAueOjywjpTjffwkP7eGZuPMwYgkSf0Q&s",
+      "image": "https://q1.itc.cn/images01/20251103/18fb072a206740d2870dadd02736743f.jpeg",
+      "source": "搜狐"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=27wEtooSbcE",
+      "title": "2026 Chery Tiggo 8 CSH - Interior and Exterior - YouTube",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQq4hZT-6fgGqBX0YkNEuyS0JrrrcaO52fKkQ&s",
+      "image": "https://i.ytimg.com/vi/27wEtooSbcE/maxresdefault.jpg",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://qcckou.com/qykx/533.html",
+      "title": "中国新燃油”时代已至！全新瑞虎8首发亮相，诠释奇瑞冠军实力 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBiFrayGYEEYGtY8o76MxETboEOnH5yx8feQ&s",
+      "image": "https://qcckou.com/wp-content/uploads/2025/09/2f2be16e593a10bcf6620fd258518c3b-16.jpg",
+      "source": "汽车出口网"
+    },
+    {
+      "url": "https://www.bitauto.com/article/1003104894343/",
+      "title": "全系1.6T+大五座，奇瑞全新瑞虎8预售开启| BitAuto",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRTgqxMDaCgLvDtKzm0PGDeqlQbzAYZzlGfQ&s",
+      "image": "https://global-img.bitauto.com/usercenter/yhzx/20251104/827/w1200_yichecar_225342582780153.jpg.webp",
+      "source": "BitAuto"
+    },
+    {
+      "url": "https://www.facebook.com/webtekno/posts/2026-model-chery-tiggo-8-tanıtıldı-chery-tiggo-8-leopard-8-16-litrelik-160-kw-ve/827768866521064/",
+      "title": "2026 model Chery Tiggo 8 tanıtıldı. 📌 Chery Tiggo 8 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSy37LQUr2FGqSTpH9yIpuZO4V6CRqnEmxIcw&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=827768816521069",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://chinachery.com/models/tiggo8leopard/",
+      "title": "CHERY Tiggo 8 Leopard Price & Specs | China Export",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdR8CJlWkXtgb5Q9NJ_sQnr-n7DtDORDwiDQ&s",
+      "image": "https://media.yutaiautos.com/topics/chinachery/20261108-launch/media/derived-2026-11-08/tiggo8leopard-card-ed573888db-960.webp",
+      "source": "Chery Tiggo 9 & Tiggo 8 Pro Price | China SUV & Hybrid Export"
+    },
+    {
+      "url": "https://kuwait.hatla2ee.com/en/new-car/chery/Tiggo-9/50364",
+      "title": "New Chery Tiggo 9 Automatic 2025 Prices and Features ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcYiNras4co-yeG0xQBqpgqHd9RMSfjFtTiw&s",
+      "image": "https://legion-images.hatla2ee.com/original_image/aa9a768a-6763-4da2-9b05-1003c9d4fa4c/medium.png",
+      "source": "kuwait.hatla2ee.com"
+    },
+    {
+      "url": "https://igarage.my/tag/chery/page/7/",
+      "title": "chery Archives - Page 7 of 33 - 爱玩库",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQz7FrtZlsGEN7XvsQWoHHcJbYlshkMR_hvaA&s",
+      "image": "https://igarage.my/wp-content/uploads/2025/09/2026-Chery-Tiggo-8-1-1080x675.jpg",
+      "source": "爱玩库"
+    },
+    {
+      "url": "https://www.carsales.com.au/cars/details/2025-chery-tiggo-9-super-hybrid-ultimate-auto-awd-my26/OAG-AD-25181748/",
+      "title": "2025 Chery Tiggo 9 Super Hybrid Ultimate Auto AWD MY26",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSM-NSrKwIGpqvAsF6M6SLXiQa3PqtQA2iWZg&s",
+      "image": "https://carsales.pxcrush.net/carsales/cars/dealer/ezg9cxw0iu1nwmwvzmdkf7sbq.jpg?pxc_method=gravityfill&pxc_bgtype=self&pxc_size=900,600",
+      "source": "2025 Chery Tiggo 9 Super Hybrid Ultimate Auto AWD MY26"
+    },
+    {
+      "url": "https://autoinforme.com.br/tiggo-8-plug-in-a-melhor-combinacao-de-combustao-e-eletricidade/",
+      "title": "Tiggo 8 Plug-in, a melhor combinação de combustão e ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0lgT-gbEbxj_9i6CQ6SQTvfnHytGyXPCBvA&s",
+      "image": "https://autoinforme.com.br/wp-content/uploads/2024/05/d21_t8pro_cores_verde.jpg",
+      "source": "AutoInforme"
+    },
+    {
+      "url": "https://www.autohled.cz/en/recenze/chery/tiggo-9-phev",
+      "title": "Chery Tiggo 9 PHEV review 2026: 428 horsepower for 1.19 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqmtvlwQeL4OOS4sCZ8OL1hi3ltvWqJxJJfA&s",
+      "image": "https://autohledmagazin.cz/api/fc/img-resizer/optimize.php?src=https://www.autohled.eu/media/images/a/chery/tiggo-9-phev/2025/exterier/chery-tiggo-9-phev-exterier-4.webp&w=3840&q=75&f=webp",
+      "source": "Autohled"
+    },
+    {
+      "url": "https://db.m.auto.sohu.com/model_6930/a/950803018_430526",
+      "title": "两种造型设计/全系搭1.6T动力全新奇瑞瑞虎8限时售9.29万元起",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2BqFizVzXlNH7LPNi6RDUUbaMiKgr8YgOcA&s",
+      "image": "https://q3.itc.cn/q_70/images01/20251104/ab0fc54db44f4122831e2c5386db8b5d.jpeg",
+      "source": "搜狐"
+    },
+    {
+      "url": "https://fordreamauto.com/cars/chery-tiggo-8-plus-2025/",
+      "title": "Chery Tiggo 8 Plus 2025 Technology and Comfortable Driving ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnQnsbOaSTaoyfBI06zkWqQYNX97LXA2NpDQ&s",
+      "image": "https://fordreamauto.com/wp-content/uploads/2025/08/FuDuiAuto_-Chery-Tiggo-8-Plus-2025_-07.jpg",
+      "source": "FuDui Auto Dealer"
+    },
+    {
+      "url": "https://www.letsdriveit.com.au/post/tiggo-9-is-top-chery",
+      "title": "Tiggo 9 is top Chery",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3ivNiwVnZweiP3PJjtyPgUEMs9W84HbM_EA&s",
+      "image": "https://static.wixstatic.com/media/3aea41_36af6da4f15243cbaa3ef4d6cf45548f~mv2.jpg/v1/fill/w_980,h_551,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/3aea41_36af6da4f15243cbaa3ef4d6cf45548f~mv2.jpg",
+      "source": "www.letsdriveit.com.au"
+    },
+    {
+      "url": "https://carnewschina.com/2024/09/17/2025-chery-tiggo-8-pro-entered-market-starting-at-16900-usd/",
+      "title": "2025 Chery Tiggo 8 Pro entered market starting at 16,900 USD",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYQMyhe50Gpjr97R5jT1rydjpis7BwDXRN7A&s",
+      "image": "https://carnewschina.com/wp-content/uploads/2024/09/1_1726327354563-5.jpeg",
+      "source": "Car News China"
+    },
+    {
+      "url": "https://www.cheryinternational.com/global/models/tiggo/tiggo8proe/index.html",
+      "title": "Chery Tiggo 8 PRO Plug-In Hybrid｜PHEV, Endurance, Tech ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRol_-VI_hZA0USBi8JwMAwORH6OrSifmyqvw&s",
+      "image": "https://www.cheryinternational.com/global/data/tms/website/html/images/tiggo8Phev/pic01_01.jpg",
+      "source": "Chery international"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=tC-hu_193Cs",
+      "title": "Cherry Tiggo 8 Super Hybrid | Detailed comprehensive walk ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJitibqlqhKivyvZrsIb4JykyZkMyA6VlZuw&s",
+      "image": "https://i.ytimg.com/vi/tC-hu_193Cs/sddefault.jpg?v=6b08f2d8",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://chejiahao.autohome.com.cn/info/23605317",
+      "title": "两种造型任选，全新瑞虎8将于11月3日正式开启预售_车家号_汽车之家",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1pJyOT7AtVxpAIb9nX_UhkgViBL1bAGEG3Q&s",
+      "image": "https://cjh2.autoimg.cn/car3.autoimg.cn/cardfs/product/g33/M0A/A5/EE/autohomecar__ChxpVWjqDyuAMalHAA55u1l1R3M238.jpg?x_image_process=text/5rK55Z-O6L2m5LqL/fontSize/12",
+      "source": "车家号- 汽车之家"
+    },
+    {
+      "url": "https://choise.ravenol.com/1-cars/97-chery/201967-tiggo-9-ii",
+      "title": "Oil for Chery Tiggo 9, II. RAVENOL oil selection.",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpEd2o9HZQh0CY8RNmz-POQ87YGUE69uiBrA&s",
+      "image": "https://apieu.lubrits.com/images/models/201967.png",
+      "source": "Oil Selection by Vehicle - RAVENOL"
+    },
+    {
+      "url": "https://www.autonews.com/chery-automobile-co/ane-chery-tiggo-launch-uk-0711/",
+      "title": "Chery Tiggo 8 launches in U.K., taking on VW, Skoda, Hyundai ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDrId4chfvxPliFlCqo9hW1Qq2VyRAlElhrw&s",
+      "image": "https://www.autonews.com/resizer/v2/PXFGF6EKEVDHNGZVNPCZA6IBCI.jpg?auth=dedf4d340cf81204f80de82cfb494dd5e3bfd553a996d5d876ccb3b872326891",
+      "source": "Automotive News"
+    },
+    {
+      "url": "https://www.autohled.cz/en/a/chery/tiggo-9-phev/t/parametry/sirka",
+      "title": "Comparison: Width Chery Tiggo 9 PHEV vs. rivals 2026",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT93XRXXpi63P2qFM4c4E84EMpal6XgjGX93A&s",
+      "image": "https://autohledmagazin.cz/api/fc/img-resizer/optimize.php?src=https://autohled.eu/media/images/a/chery/tiggo-9-phev/2025/chery-tiggo-9-phev.jpg&w=3840&q=75&f=webp",
+      "source": "Autohled"
+    },
+    {
+      "url": "https://www.bitauto.my/zh/cars/chery/tiggo8prophev/",
+      "title": "Chery Tiggo 8 PHEV 2026 马来西亚价格- 参数、图片及最新车型",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAu1FqE0aRZ8dkY7fD_8JUIeq7khbQupPIdQ&s",
+      "image": "https://global-img.bitauto.my/usercenter/autoalbum/20260826/127/w1200_yichecar_771118412747664.jpg.webp",
+      "source": "BitAuto Malaysia"
+    },
+    {
+      "url": "https://baike.baidu.com/item/第五代瑞虎8/69229820",
+      "title": "第五代瑞虎8_百度百科",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCNFdIccj53vR5m9NJR1UmpHUEo6WIvVUF3A&s",
+      "image": "https://bkimg.cdn.bcebos.com/pic/342ac65c10385343fbf219b80d4ea77eca80643822ae?x-bce-process=image/resize,m_lfit,w_536,limit_1/quality,Q_70",
+      "source": "百度百科"
+    },
+    {
+      "url": "https://www.cherysouthland.com.au/news/chery-announces-price-and-spec-for-incoming-tiggo-9-super-hybrid",
+      "title": "Chery announces price and spec for incoming Tiggo 9 Super ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSR2aDyQ2E33aCsAyuTfoig6LLhozE35PAGbg&s",
+      "image": "https://res.cloudinary.com/total-dealer/image/upload/w_1920,f_auto,q_75,c_limit/v1/production/sw7gvb1j0u8jg5di4esj3w6680x2.avif?_a=BACCg+GT",
+      "source": "Chery Southland"
+    },
+    {
+      "url": "https://www.chery.cn/vehicles/tiggo8plusnew/",
+      "title": "全新瑞虎8 PLUS",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBg9y7FlkC3hLJTUJm3_Oxv2gBMLxgjgwbEQ&s",
+      "image": "https://material.chery.cn/media/3psak10b/无版瑞虎8plus-非智驾版-青竹灰-15x.png",
+      "source": "奇瑞"
+    },
+    {
+      "url": "https://www.instagram.com/p/DYEtRvoHSK2/",
+      "title": "Luxury you can feel. Efficiency you can trust. The Chery ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScO_SBkwQo-ZFfezhDXAghXfW6vXA8D2d-GA&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=4030534754177432195",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.carwow.co.uk/chery/green",
+      "title": "Green Chery Cars for Sale | Carwow",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMJV3TnLuhtc2kpunVr_3KGkr69nHNhQlHzg&s",
+      "image": "https://deals.carwow.co.uk/image?filter[angle]=front&filter[colour]=metallic+-+forest+green,green&filter[partner]=carwow&filter[vehicle_id]=2195f802f3de0746f80d07fcbe57b286195fbcd4",
+      "source": "Carwow"
+    },
+    {
+      "url": "https://auto.news18a.com/news/storys_308675.html",
+      "title": "20万内买中型5座SUV，奇瑞瑞虎8/宋Ultra/零跑C10怎么选？_网通社号",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQci-xpaJghXA7B_AmjhybxGT0fuOMWq5WfQ&s",
+      "image": "https://img1.wtsimg.com/bseries/5225/68ff1d7ab3928_12.jpg!720",
+      "source": "网通社汽车"
+    },
+    {
+      "url": "https://www.cherymelbournecity.com.au/cars/new-aurora-green-2025-chery-tiggo-9-1121",
+      "title": "SOLD 2025 Chery Tiggo 9 Super Hybrid Ultimate in AURORA ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScFcqA8vonORDmsqPtM3laqqo2U0h-NSOXpw&s",
+      "image": "https://edge.dealerstudio.com.au/photo/49469699/photo/medium-9f7ebfe2b23393f5c36e801c1b805431.jpg",
+      "source": "Chery Melbourne City"
+    },
+    {
+      "url": "https://www.whichcar.com.au/news/chery-expands-tiggo-9-range-plug-in-hybrid-elite-model",
+      "title": "Chery expands Tiggo 9 range with new plug-in hybrid Elite model",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8fpgh4uoP4gH7G9AFRrR8Z74jetu32YFapA&s",
+      "image": "https://media.whichcar.com.au/uploads/2026/04/Chery-Tiggo-9-Elite-1.jpeg",
+      "source": "WhichCar"
+    },
+    {
+      "url": "https://chejiahao.m.autohome.com.cn/info/22411057",
+      "title": "年轻家庭看过来！瑞虎8双前脸设计亮相，四季度开售诚意拉满_车家 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCF947ZVMNLkOrwmI4UcswIlx48HHj3xqpUQ&s",
+      "image": "https://cjh2.autoimg.cn/chejiahaodfs/g33/M04/CE/1B/autohomecar__ChxpVmjX6OSAZAhiABL2keDtbD0808.png?x_image_process=text/5aSn5Liq5pKp6L2m/fontSize/12",
+      "source": "车家号- 汽车之家"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=W-WaGNyy63I",
+      "title": "All New 2025 Chery Tiggo8 Plus - Exterior And Interior - YouTube",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaI2ISbs2x1shpX6vYRR-XMKWfGNzKyNPO_Q&s",
+      "image": "https://i.ytimg.com/vi/W-WaGNyy63I/maxresdefault.jpg",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://www.zigwheels.ae/new-cars/chery+suv",
+      "title": "Chery SUV Cars - Check Latest Prices & Reviews | Zigwheels",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSE72EM_MG0CpnjxLVE0SWsKzYIZffqxsqFIA&s",
+      "image": "https://imagecdn.zigwheels.ae/large/gallery/exterior/90/2139/chery-tiggo-9-80098.jpg?tr=w-300",
+      "source": "Zigwheels UAE"
+    },
+    {
+      "url": "https://www.bitauto.com/article/1003105032636/",
+      "title": "预售价10.59万起的瑞虎8要掀桌？起售价或9.9万？ | BitAuto",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-tDCUi5w1TyCAGXVlpUVEwvLvYla2mnh_Fw&s",
+      "image": "https://global-img.bitauto.com/usercenter/yhzx/20251110/641/w1200_yichecar_275621164135290.jpg.webp",
+      "source": "BitAuto"
+    },
+    {
+      "url": "https://www.alibaba.com/product-detail/Ridever-Chery-Tiggo-3-Suv-1_1601338108667.html",
+      "title": "Wholesale Chery Tiggo 8 SUV - Turbocharged & Leather Interior",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQY__VxovAUAaOIHAIzmTnz9vabnzRAl8uqw&s",
+      "image": "https://s.alicdn.com/@sc04/kf/H2a7f79067ad047008a0bcb5c7951593fs.png",
+      "source": "Alibaba.com"
+    },
+    {
+      "url": "https://www.sayarabay.com/new-cars/chery+suv",
+      "title": "Chery SUV Cars - Check Latest Prices & Reviews | SayaraBay.com",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaXsETcOZapmJQGnynK1RE-8GynUIfddTaNQ&s",
+      "image": "https://imgcdn.sayaratbay.com/medium/gallery/exterior/90/2470/chery-tiggo-9-98864.jpg",
+      "source": "SayaraBay"
+    },
+    {
+      "url": "https://www.eet-china.com/mp/a473650.html",
+      "title": "被纳入警队，奇瑞汽车获澳洲官方认可！-电子工程专辑",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSu5AtdbGiH61pRqDXWX7S5hZ2Kvkz4HspTbA&s",
+      "image": "https://static.mianbaoban-assets.eet-china.com/xinyu-images/MBXY-CR-d19244979713b513c6dfa18d824a6d3c.png",
+      "source": "电子工程专辑"
+    },
+    {
+      "url": "https://www.cheryinternational.com/global/models/tiggo/tiggo8_new/index.html",
+      "title": "Chery Tiggo 8 PRO Plug-In Hybrid｜PHEV, Endurance, Tech ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBNZxNeO2PVDfhqcbYE80TXGzn_p-ORW7yxg&s",
+      "image": "https://www.cheryinternational.com/global/data/tms/website/html/images/tiggo8/pic02mb.jpg",
+      "source": "Chery international"
+    },
+    {
+      "url": "https://neomobilitygroup.com/models",
+      "title": "Vehicle Models — NEO Mobility Group",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfbjYigVdlB2tHCO1mRXMbiRqI0yPTWNowww&s",
+      "image": "https://nhlgxtaykikwdutqziqr.supabase.co/storage/v1/object/sign/vehicle-images/b0a7e1d9-55a3-4c20-8f46-02367a9a8703.png?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV85ZWI4NDU4Zi1iMDkzLTRiNGMtOTNjZS1jZTE0M2E5ZGIxNmUiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJ2ZWhpY2xlLWltYWdlcy9iMGE3ZTFkOS01NWEzLTRjMjAtOGY0Ni0wMjM2N2E5YTg3MDMucG5nIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc4NDE4MDA5MywiZXhwIjo0OTM3NzgwMDkzfQ.-XWj4iplbwkOlm0ssTBcXrYf5Goutb-nCT52jgYcu84",
+      "source": "NEO Mobility Group"
+    },
+    {
+      "url": "https://cherygeorgia.com/en/",
+      "title": "CheryGeorgia.com — Chery's official dealer in Georgia.",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStD6howKYlw8m3ZI0WTLGGpQgUKPoV4e-hDA&s",
+      "image": "https://cherygeorgia.com/wp-content/uploads/chery-global/data/cms/archive/202304(5)/2256/root1735119357324776-optimized.jpg",
+      "source": "CheryGeorgia"
+    },
+    {
+      "url": "https://perucar.com.pe/producto/tiggo-8-pro/",
+      "title": "New Tiggo 8 – PERUcar",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTN4452PePtfhm236n8gSm3d45EKbvNBlrr9A&s",
+      "image": "https://perucar.com.pe/wp-content/uploads/2026/04/NEW-TIGGO-8-AZUL.png",
+      "source": "PERUcar"
+    },
+    {
+      "url": "https://willstar-auto.en.made-in-china.com/product/tmgRaywUYXYv/China-Chery-Car-Tiggo-8-Plus-C-Dm-5-Door-5-7-Seaters-SUV-Car-Electric-Hybrid-Phev-Vehicles.html",
+      "title": "Chery Car Tiggo 8 Plus C-Dm 5 Door 5/7 Seaters SUV Car ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwKQgETHCU0lPX5LwaFM01bEA5vkY6QpUUdg&s",
+      "image": "https://image.made-in-china.com/2f0j00KkZoHdwWpvpq/Chery-Car-Tiggo-8-Plus-C-Dm-5-Door-5-7-Seaters-SUV-Car-Electric-Hybrid-Phev-Vehicles.webp",
+      "source": "Willstar Auto Import&Export(Shanghai) Co., Ltd"
+    },
+    {
+      "url": "https://chejiahao.autohome.com.cn/info/26822194",
+      "title": "视频】中国油车横扫海外！奇瑞这波真的赢麻了_车家号_汽车之家",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRp0lP_m_UboyGkggWjNsUde-mHyZYHsIneoQ&s",
+      "image": "https://cjh2.autoimg.cn/chejiahaodfs/g34/M00/F6/98/600x337_q100_autohomecar__ChxpV2rt0nuAB5_xACe_iH-XF58338.png",
+      "source": "车家号- 汽车之家"
+    },
+    {
+      "url": "https://insidechinaauto.com/reviews/",
+      "title": "Reviews » Inside China Auto",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQ1XMzHZVoECYVGJNx6wcb5CozTZsGBiaZvQ&s",
+      "image": "https://insidechinaauto.com/wp-content/uploads/2026/11/chery-tiggo-8-csh-review-inside-china-auto-720x405.jpg",
+      "source": "Inside China Auto"
+    },
+    {
+      "url": "https://keeyakauto.com/new-cars/chery/",
+      "title": "New Chery cars from China | KEEYAK Auto",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsIIpw4DF0Ey0_zubDFAMlfNyEZOMGEOlesg&s",
+      "image": "https://keeyakauto.com/images/model-scenes/chery-tiggo-8-20261116/chery-tiggo-8-front-left.webp",
+      "source": "KEEYAK Auto"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "search_type": "all",
+    "recorded_at": "2026-12-02T15:20:31",
+    "query_sha256": "e2ceac1d69a0d7fb931a04685c67769633094e7ebcc48530710df923fc1301b7",
+    "source_path": "D:/ai game creat/ad-sentry/fixtures/eval_blind/holdout_public_ads/images/chery_tiggo8_leopard.png",
+    "exact_matches": 0,
+    "visual_matches": 59,
+    "latency_s": 6.356
+  }
+}

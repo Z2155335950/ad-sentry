@@ -1,0 +1,393 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://www.perfectdiary.com/",
+      "title": "Perfect Diary | Makeup and Cosmetics – Perfect Diary Official",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTynvvWdzmDFF4Om8Iqcsb6iBCWK7Ne3yaH9A&s",
+      "image": "https://www.perfectdiary.com/cdn/shop/files/mb2_300x.jpg?v=1700205118",
+      "source": "www.perfectdiary.com"
+    },
+    {
+      "url": "https://macolala.com/",
+      "title": "Macolala-your beauty partner",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRb6mwFSt2KidsSf-cVb82XoGeIdXLLCVO4yw&s",
+      "image": "https://macolala.com/cdn/shop/files/10001.jpg?v=1745804605&width=1500",
+      "source": "macolala.com"
+    },
+    {
+      "url": "https://www.amazon.com/clp/B0747YVV1T",
+      "title": "Nars Powermatte Lip Pigment Potency and ... - Amazon.com",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrjfg8gEKfgXUqOLeH8gtDSBOq4oh8YkF5bg&s",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/5190Vriy7vL._AC_UL495_SR435,495_.jpg",
+      "source": "Amazon.com"
+    },
+    {
+      "url": "https://www.amazon.com/clp/B075D7C183",
+      "title": "Amazon.com: Power Matte Lip Pigment Low Rider.",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbmPJThubnamSE8KwT-td6-I7KTGTWO6i2_A&s",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/71jSQuZE1eL._AC_UL495_SR435,495_.jpg",
+      "source": "Amazon.com"
+    },
+    {
+      "url": "https://www.neimanmarcus.com/p/hourglass-cosmetics-confession-ultra-slim-high-intensity-lipstick-refill-prod202680008",
+      "title": "Hourglass Cosmetics Confession Ultra Slim High Intensity ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2QZbb51w7XVGKfoIt6QHKqVd_GdBCmIOh4g&s",
+      "image": "https://media.neimanmarcus.com/f_auto,q_auto:low,ar_4:5,c_fill,dpr_2.0,w_790/01/nm_2317564_100509_m",
+      "source": "Neiman Marcus"
+    },
+    {
+      "url": "https://www.neimanmarcus.com/p/yves-saint-laurent-beaute-rouge-pur-couture-the-slim-matte-lipstick-prod245230018",
+      "title": "Rouge Pur Couture The Slim Matte Lipstick | Neiman Marcus",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhqCP43zNO1SZZhPw6TkOZ5y6z5_ykFHSS0g&s",
+      "image": "https://media.neimanmarcus.com/f_auto,q_auto:low,ar_4:5,c_fill,dpr_2.0,w_790/01/nm_2809282_100067_b",
+      "source": "Neiman Marcus"
+    },
+    {
+      "url": "https://sergelutens.eu/products/allumette-fard-a-levres-mat-n-8",
+      "title": "Allumette | MAKE-UP | Serge Lutens",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcDmPTSeB__1YofYZAXKZ72lHwoMYmNaBnfQ&s",
+      "image": "https://sergelutens.eu/cdn/shop/products/Allumette2019-Lipstickmat8_open_RGBWeb_2000px_72dpi.png?v=1666803147&width=1024",
+      "source": "Serge Lutens"
+    },
+    {
+      "url": "https://xirancosmetics.com/why-choosing-chinese-makeup-manufacturers/",
+      "title": "Why Brands Are Choosing Chinese Makeup Manufacturers",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXlGfa63PpyzB7cvDZsfrV0kjr9NHWVoB4iA&s",
+      "image": "https://xirancosmetics.com/wp-content/uploads/2025/04/perfect-diary-lip-pigment-1024x490.webp",
+      "source": "Xiran Cosmetics"
+    },
+    {
+      "url": "https://www.nordstrom.com/s/nars-powermatte-lip-pigment-liquid-lipstick/4746215",
+      "title": "NARS Powermatte Lip Pigment Liquid Lipstick (Women) | Nordstrom",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVQFNopCps1wrJZ3E4v86q4C_GT_PBAO8ioA&s",
+      "image": "https://n.nordstrommedia.com/it/b318a756-4c7c-427f-81c9-a304299a4cc1.jpeg?h=368&w=240&dpr=2",
+      "source": "Nordstrom"
+    },
+    {
+      "url": "https://www.ebay.com/itm/225294799960",
+      "title": "NARS Powermatte Lip pigment 0.18fl oz. | eBay",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4UJfy04cEBNJJ1cVFBQ_xjd5I7WY8bknCqA&s",
+      "image": "https://i.ebayimg.com/images/g/6psAAOSw4Lpjmr2C/s-l400.jpg",
+      "source": "eBay"
+    },
+    {
+      "url": "https://www.amazon.com/clp/B0761K6WKR",
+      "title": "Amazon.com: NARS Powermatte Lip Pigment Mini Starwoman .06 Ounce",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEznJ6DF2wzp0NIUg_xtntNfHTwRVjZEY7Xg&s",
+      "image": "https://m.media-amazon.com/images/I/51M81G9JMzL._AC_UL450_SY450_QL70_.jpg",
+      "source": "Amazon.com"
+    },
+    {
+      "url": "https://www.ebay.com/itm/373761128583",
+      "title": "NARS PowerMatte Lip Pigment, Paint It Black, 0.18 oz | eBay",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYtH7vpvdOMZVGtTOBfpmtRWSyj7NmNNGFlg&s",
+      "image": "https://i.ebayimg.com/images/g/h0gAAOSwlMRhbgNB/s-l1200.jpg",
+      "source": "eBay"
+    },
+    {
+      "url": "https://www.narscosmetics.com/USA/powermatte-lipstick/999NAC0000147.html",
+      "title": "Powermatte Matte Lipstick - Longwear Pigment | NARS",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRB-yiidTVR6JqEOcKwpL_iZ49w7IIi7Hch-g&s",
+      "image": "https://www.narscosmetics.com/dw/image/v2/BBSK_PRD/on/demandware.static/-/Sites-itemmaster_NARS/default/dw3edaadf3/2024/March/PowermatteLipstick/999NAC0000147_WarmLeatherette.jpg?sw=856&sh=750&sm=fit",
+      "source": "NARS Cosmetics"
+    },
+    {
+      "url": "https://www.cosmeticsdiary.pk/products/yves-saint-laurent-rouge-pur-couture-the-slim-velvet-radical-lipstick-312",
+      "title": "YSL The Slim Velvet Radical 312 Price in Pakistan ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZtjncQR_1vNyIkV2xR8IVYe8xCWR-4-gfDw&s",
+      "image": "https://www.cosmeticsdiary.pk/cdn/shop/files/yves-saint-laurent-yves-saint-laurent-rouge-pur-couture-the-slim-velvet-radical-lipstick-312-1229377290.webp?v=1774531150&width=900",
+      "source": "cosmeticsdiary.pk"
+    },
+    {
+      "url": "https://www.spacenk.com/us/makeup/lips/lip-tint/powermatte-lip-pigment-MUK200031886.html",
+      "title": "Nars Powermatte Lip Pigment | Space NK",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpLptrmDgbDD6vXjKW8yRjmQcWFVXi82gi_Q&s",
+      "image": "https://www.spacenk.com/on/demandware.static/-/Sites-spacenkmastercatalog/default/dw0ebeb1ed/products/NARS_COSME/UK200031888_NARS_COSME_4.jpg",
+      "source": "Space NK"
+    },
+    {
+      "url": "https://lyko.com/en/nars/nars-powermatte-lip-pigment-walk-this-way",
+      "title": "NARS Powermatte Lip Pigment Walk This Way | lyko.com",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSF9iZ2SH4nv_VeGp--ugUOrLbNraxRxn5FHQ&s",
+      "image": "https://lyko.com/globalassets/product-images/nars-powermatte-lip-pigment---light-my-fire-55-ml-2751-136-0029_1.jpg?ref=FABF21CC59",
+      "source": "Lyko"
+    },
+    {
+      "url": "https://ichibanm.com/products/addiction-tokyo-the-lipstick-glazed-bomb",
+      "title": "Addiction Tokyo The Lipstick Glazed Bomb – Ichiban Mart",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqpoz0Ogu1SGF1WPeSDsrsJXnoxgvwcjpSvA&s",
+      "image": "https://ichibanm.com/cdn/shop/files/Addiction_Tokyo_The_Lipstick_Glazed_Bomb_13.webp?v=1759730586",
+      "source": "Ichiban Mart"
+    },
+    {
+      "url": "https://www.macys.com/shop/product/nars-powermatte-lip-pigment?ID=4895089",
+      "title": "NARS Powermatte Lip Pigment - Macy's",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoo9E0BKhw9BG7gjV3qLr_wZfrQewURGFtcA&s",
+      "image": "https://photos-us.bazaarvoice.com/photo/2/cGhvdG86bmFycy11aw/2e5d6d24-7150-5f71-9333-c47a9242b326",
+      "source": "Macy's"
+    },
+    {
+      "url": "https://us.amazon.com/Powermatte-Pigment-Ultra-Flexible-Color/dp/B075D6CXBP",
+      "title": "Amazon.com: Nars Powermatte Lip Pigment Ultra Flexible Long ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSy6708_QpQygRQwGAtqiAo0s17q2TfGJr0-w&s",
+      "image": "https://m.media-amazon.com/images/I/619iPoQq0tL._AC_UF350,350_QL80_.jpg",
+      "source": "Amazon.com"
+    },
+    {
+      "url": "https://ar.shein.com/Travel-Size-1-2g-316-312-YSL-Slim-Matte-Lipstick-Velvet-Matte-Texture-Warm-Red-Pear-Shade-Luxury-Aura-Versatile-For-Daily-Work-p-504332340.html",
+      "title": "Travel Size-1.2g- #316/#312: YSL Slim Matte Lipstick, Velvet ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmbrFOm6xG5urLiefT-isogyQxLC05zLA0RA&s",
+      "image": "https://img.ltwebstatic.com/v4/j/spmp/2026/06/15/75/1781525047eb8763f29713b3b998fb8426898e109d_thumbnail_750x999.webp",
+      "source": "SHEIN"
+    },
+    {
+      "url": "https://sergelutens.eu/collections/all",
+      "title": "Products",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyfrC6c9NUKLUTBtSsv7CO3AsV7CIH_9SAhQ&s",
+      "image": "https://sergelutens.eu/cdn/shop/products/Allumette2019-Lipstickmat3_open_RGBWeb_2000px_72dpi.png?height=2000&v=1666803111&width=2000",
+      "source": "Serge Lutens"
+    },
+    {
+      "url": "https://www.instagram.com/reel/Da0b1ybo-wB/",
+      "title": "Today's Project Lipstick features one of my favorite brown ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNiGi_uPckkXDbyzhf-T01o-RH6X4nzIliuQ&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3941898017394912257",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.walmart.com/ip/Nars-Powermatte-Lip-Pigment-0-18oz-5-5ml-New-In-Box-Choose-Your-Shade/457164838",
+      "title": "Nars Powermatte Lip Pigment 0.18oz/5.5ml New In Box ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1BkHqQoNZ7GISimizQvre-wTTzoakRTcdMQ&s",
+      "image": "https://i5.walmartimages.com/seo/Nars-Powermatte-Lip-Pigment-0-18oz-5-5ml-New-In-Box-Choose-Your-Shade_28f356da-b14d-4276-bd33-abbe141ee07d.3c848a165b56a397450a2944cac69070.jpeg",
+      "source": "Walmart"
+    },
+    {
+      "url": "https://www.ebay.com/itm/296248050598",
+      "title": "Nars Powermatte Lip Pigment JUST WHAT I NEEDED #2778 ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFlffAMz1yJEuInPkqj2ajL50pQwoFpEpaRQ&s",
+      "image": "https://i.ebayimg.com/images/g/554AAOSwtoNl2i6h/s-l400.jpg",
+      "source": "eBay"
+    },
+    {
+      "url": "https://care-outlet.com/en/products/nars-powermatte-lip-pigment-get-it-on",
+      "title": "NARS Powermatte Lip Pigment Get It On",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRw3qnLgwCZwsZldhK2OTANM-l7V0kOy80NQw&s",
+      "image": "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/0cd60bb9-2c75-403f-b4b2-53e643da1ba9/80cb25ac-21a6-45c9-a72b-c531a1d6110e.webp",
+      "source": "Care Outlet"
+    },
+    {
+      "url": "https://hokmakeup.com/products/revolution-pro-supreme-matte-lip-pigment-copy",
+      "title": "Buy Revolution Pro Supreme Matte Lip Pigment online – HOK Makeup",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNWUtTM2ml3nrz834-qkI0YBdXw16C6uCnyA&s",
+      "image": "http://hokmakeup.com/cdn/shop/files/5057566032001-1_e2337937-d146-40b5-a0ca-96bea351de1a.jpg?v=1757403560",
+      "source": "HOK Makeup"
+    },
+    {
+      "url": "https://www.allure.com/story/nars-powermatte-liquid-lip-pigments",
+      "title": "Allure Editors Tried the New Nars Powermatte Lip Pigments ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS63osCcoFN_ObKJflHAQofzTFx6h5hCFsG0g&s",
+      "image": "https://media.allure.com/photos/594962464343936458f47a24/master/w_1600,c_limit/NARS-Powermatte-Lip-Pigment-DOEFOOT.jpg",
+      "source": "Allure"
+    },
+    {
+      "url": "https://www.narscosmetics.eu/en/powermatte-lip-pigment/999NAC0000053.html",
+      "title": "Powermatte Lip Pigment | NARS Cosmetics",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSz8EgX1wQybMM7aXdqjB0CxVCS1j24Q4gig&s",
+      "image": "https://www.narscosmetics.eu/dw/image/v2/BCMQ_PRD/on/demandware.static/-/Sites-itemmaster_NARS/default/dw0a6a567f/hi-res/2025/Powermatte/NARS_FA22_PowermatteLipstick_PDPCrop_LipComparison_GLBL_2000x2000_v1.jpg?sw=1600&sh=1600&sm=fit",
+      "source": "Nars"
+    },
+    {
+      "url": "https://www.glambot.com/nars-powermatte-lip-pigment-done-it-again",
+      "title": "NARS Powermatte Lip Pigment Done It Again | Glambot.com ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJHBuO0OdlB9N-1vkKx-290wcyU6_T58gfIQ&s",
+      "image": "https://images.glambot.com/ece52714adfe2e91155af89afcedabf8?w=250&h=250&f=WebP&q=30",
+      "source": "Glambot.com"
+    },
+    {
+      "url": "https://www.amazon.com/clp/B0747TCPH4",
+      "title": "Amazon.com: NARS - Powermatte Lip Pigment (American Woman)",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLY94m2x4SZz9McnT093fwELGn6THicSvVHg&s",
+      "image": "https://m.media-amazon.com/images/I/41ehXEKLHcL.jpg_BO30,255,255,255_UF750,750_SR1910,1000,0,C_PI2026-bfcm-socialshare-CM-l-nondeal,TopLeft,0,0_CR0,0,1910,1000_QL100_.jpg",
+      "source": "Amazon.com"
+    },
+    {
+      "url": "https://www.narscosmetics.eu/en/somebody-to-love-powermatte-lip-pigment/0607845027805.html?bvstate=pg:6/ct:r",
+      "title": "Somebody to Love Powermatte Lip Pigment | NARS Cosmetics",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSzqkWAWMyPgs3PBW2V3Mshxo_Zkswb1XIaw&s",
+      "image": "https://www.narscosmetics.eu/on/demandware.static/-/Library-Sites-NARS-Shared-Library/default/dw3d63fd42/NarsEMEA/landing-page/Pdp-master/img4.jpg",
+      "source": "Nars"
+    },
+    {
+      "url": "https://www.yesstyle.com/en/perfect-diary-weightless-longwear-lip-stain-1-3-203-love-me-or-never/info.html/pid.1129021625",
+      "title": "PERFECT DIARY - Weightless Longwear Lip Stain (1-3) | YesStyle",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrmSb4bCdgivYKjyqkq_TSSKE4x21Qkyjp_w&s",
+      "image": "https://d1flfk77wl2xk4.cloudfront.net/Assets/97/577/XXL_p0208657797.jpeg",
+      "source": "YesStyle"
+    },
+    {
+      "url": "https://beautyhouse.com/products/nars-powermatte-lip-pigment",
+      "title": "Nars Powermatte Lip Pigment - Liquid Lipstick for Everyone",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdxC03E_4TROl32oJZbUE5VYA3xEQE7c9tgQ&s",
+      "image": "https://beautyhouse.com/cdn/shop/files/03jir1c0aa.png?v=1723941909&width=1600",
+      "source": "Beauty House"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=aLNfXBLPGnQ",
+      "title": "NARS How To: Powermatte Lip Pigment - YouTube",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9d166jbqgDEBXBrHGUoHqIfMty06t7tFUXg&s",
+      "image": "https://i.ytimg.com/vi/qjtWHC_u7kg/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLCt7vlETa0zugKiB1HlKQAtFpiUmw",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://glamcosmetics.com/products/nars-powermatte-lip-pigment-0-18fl-oz-5-5ml",
+      "title": "Nars Powermatte Lip Pigment (0.18fl.oz / 5.5ml) – Glam Cosmetics",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoT3wrzPHxmljJfjOjRXwuuIqz1xcAusBa9Q&s",
+      "image": "https://glamcosmetics.com/cdn/shop/files/eb9fd09b-2de7-44cc-8c2f-3231fe59faae-Photoroom_1024x1024@2x.png?v=1715200008",
+      "source": "Glam Cosmetics"
+    },
+    {
+      "url": "https://www.facebook.com/mabelkatherinebeautypalace/posts/ysl-beauty-rouge-pur-couture-the-slim-matte-lipstick-sale-39500kcolor-1589101112/2681668812103553/",
+      "title": "YSL Beauty Rouge Pur Couture The Slim Matte Lipstick Sale ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2ScD3A8phNhU5yZWA6sZTlFiPVNeSDBTcfw&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=2681668362103598",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://www.amazon.com/clp/B07KQ72N23",
+      "title": "Amazon.com: Nars Powermatte Liquid Lip Pigment",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjpL0FYSPB9bOiEBlntkVcjRjI5QKG5EV8Ww&s",
+      "image": "https://m.media-amazon.com/images/I/71kpoX4FwyL._AC_UL450_SY450_QL70_.jpg",
+      "source": "Amazon.com"
+    },
+    {
+      "url": "https://www.ebay.com/itm/394382026167",
+      "title": "Nars Powermatte Lip Pigment (0.18fl/5.5ml) You Pick!!Brand ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUwDOdHAbRu4-E8ZmGeljYr0YPeELDNgT0jA&s",
+      "image": "https://i.ebayimg.com/images/g/gZ8AAOSwlnpjkLdQ/s-l1200.png",
+      "source": "eBay"
+    },
+    {
+      "url": "https://www.walmart.com/reviews/product/268965906",
+      "title": "Customer reviews for NARS Powermatte Lip Pigment - Wild ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFJdaxK38iw8D8armNvpC2yt8yJJ0bEv0Xgg&s",
+      "image": "https://i5.walmartimages.com/dfw/6e29e393-e282/k2-_81300f1d-0a78-4789-a553-2df5042fc6b5.v1.jpg",
+      "source": "Walmart"
+    },
+    {
+      "url": "https://www.amazon.com/clp/B0747V865R",
+      "title": "Amazon.com: Nars Powermatte Lip Pigment Potency and ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbjFBx28GGl6HqY62zNblJ6HjOFzQAgBWC5Q&s",
+      "image": "https://m.media-amazon.com/images/I/516hm7ZOWtL.jpg",
+      "source": "Amazon.com"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=UsVwO64smCg",
+      "title": "Let's Test!: NARS Powermatte Lip Pigment - YouTube",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGKckLBWjkDrL4GzfNZq4RYJuSqGVpYxQq_Q&s",
+      "image": "https://i.ytimg.com/vi/UsVwO64smCg/maxresdefault.jpg",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://luxebykan.com/products/nars-powermatte-lip-pigment-5-5ml",
+      "title": "NARS POWERMATTE LIP PIGMENT 5.5ML – Luxe by Kan",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmLGhEhkLbXzPqK8gPmWI1sYugJhCncBWINQ&s",
+      "image": "http://luxebykan.com/cdn/shop/files/WALK_2_1.webp?v=1762948180",
+      "source": "Luxe by Kan"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "search_type": "all",
+    "recorded_at": "2026-12-02T15:20:52",
+    "query_sha256": "b8c8c5b098abb9e4a611e05907f88f9d7bec01426b8fb4ff7577499e25ec6a7f",
+    "source_path": "D:/ai game creat/ad-sentry/fixtures/eval_blind/holdout_public_ads/images/perfectdiary_model_lip.jpg",
+    "exact_matches": 0,
+    "visual_matches": 60,
+    "latency_s": 11.995
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "engine": "google",
+  "query": "李宁 李宁 时装",
+  "results": [
+    {
+      "position": 1,
+      "title": "李宁运动时尚官方网站",
+      "link": "https://lining.com/mobile/sportslife.html",
+      "snippet": "PROJECT [LX 0991]LI-NING x XLARGE®联名系列 · 001家族从零到壹启程再续 · 321 复古运动会复古运动米奇系列带你重回80年代 · 运动时尚更多时尚潮流单品点击了解."
+    },
+    {
+      "position": 2,
+      "title": "李宁运动时尚官方网站",
+      "link": "https://lining.com/sportslife/",
+      "snippet": "新品和热卖 · 鞋类 · 服装 · 配件/装备 · 主推专题 · 新品和热卖 · 鞋类 · 服装. T恤/POLO衫/背心 · 卫衣 · 外套/马甲 · 羽绒服 · 棉服 ..."
+    },
+    {
+      "position": 3,
+      "title": "Li-Ning: Summer 2023",
+      "link": "https://www.lining.com/",
+      "snippet": "Welcome to Li-Ning Summer 2023, an extreme, all-terrain experience in which anything goes, from rock climbing, biking, and hiking to motocross and ..."
+    },
+    {
+      "position": 4,
+      "title": "李宁官方网站",
+      "link": "https://store.lining.com/",
+      "snippet": "李宁，是由“体操王子”李宁先生于1990年创立的专业体育用品品牌。创始人李宁先生的传奇运动员生涯，赋予了李宁公司独一无二的运动员基因。“一切皆有可能”的理念始终贯穿 ..."
+    },
+    {
+      "position": 5,
+      "title": "李宁LI-NING – New York Fashion Week China Day · 纽约时装 ...",
+      "link": "https://www.nyfwchinaday.com/designer-brand/li-ning/",
+      "snippet": "由“体操王子”李宁先生于1991年创立，本土最具代表性的运动品牌之一。品牌发展至今，一直坚持产品与科技不断创新，坚守中国原创的理念，旨在让更多消费者有机会体验到中国 ..."
+    },
+    {
+      "position": 6,
+      "title": "Li-Ning Official Site | Innovation in Sportswear & Footwear – LI ...",
+      "link": "https://en.lining.com/",
+      "snippet": "Discover Li-Ning's official global store. Explore cutting-edge sportswear, performance sneakers, and collaborations with world-class athletes."
+    },
+    {
+      "position": 7,
+      "title": "中國李寧LNCN (@lncn_official) - Instagram",
+      "link": "https://www.instagram.com/lncn_official/",
+      "snippet": "中国李宁功夫快闪｜成龙上身中国李宁功夫系列服饰，随性洒脱，一身悠然。 LNCN Kung Fu Pop-up｜@jackiechan ..."
+    }
+  ],
+  "_meta": {
+    "recorded_at": "2026-12-02T15:49:57",
+    "latency_s": 1.87
+  }
+}

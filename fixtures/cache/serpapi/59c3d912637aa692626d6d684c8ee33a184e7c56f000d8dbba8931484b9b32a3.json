@@ -1,0 +1,503 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://m.adquan.com/case2/detail-365060",
+      "title": "京东重阳节：家，会为爱改变2次| 广告门",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3SFPf4NwEbr3rk37yMDmF6OQ42zrFnG0atA&s",
+      "image": "https://oss.adquan.com/uploads_img/1793086771454799.webp",
+      "source": "广告门"
+    },
+    {
+      "url": "https://guangtao.taobao.com/product-b16bc6075e866550bf8f34c83f10ce69a93f1f7d169f30c6fea6b670e708fb0d.html",
+      "title": "登山外骨骼机器人-登山外骨骼机器人促销价格、登山外骨骼机器人 ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZvJy5ITGpnLw8WB1PrKj923iGWWwT3ixCuQ&s",
+      "image": "https://g-search1.alicdn.com/img/bao/uploaded/i4/i4/3190518239/O1CN01fpknsh2AjWLO2nAl9_!!3190518239.jpg",
+      "source": "淘宝逛一逛"
+    },
+    {
+      "url": "https://guangtao.taobao.com/product-426ce320e9235edb84b74704c578fa452dc73392219c301d985624877e6b0e42.html",
+      "title": "极壳外骨骼租赁-极壳外骨骼租赁促销价格、极壳外骨骼租赁品牌",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHAjIoR-4Usj3It7MUtLJ-XX20IVWLKx9Y7A&s",
+      "image": "https://g-search1.alicdn.com/img/bao/uploaded/i4/i1/2208694904508/O1CN01ZOv3nE1jAicDsLLwj_!!2208694904508.jpg",
+      "source": "淘宝逛一逛"
+    },
+    {
+      "url": "https://m.sohu.com/a/1083585768_122645048",
+      "title": "2026年老人助行器推荐：迈力康外骨骼助力器，让长辈迈步更从容_ ...",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsOH8Ry7lKLBThPTO14LwueeQGtiLyh8EH_Q&s",
+      "image": "https://q7.itc.cn/q_70/images03/20261003/75c2aa7b528243378487935cd96d8f56.jpeg",
+      "source": "搜狐"
+    },
+    {
+      "url": "https://www.amazon.es/Exoesqueleto-ajustable-portátil-impermeable-caminatas/dp/B0GWN4Z84P",
+      "title": "Exoesqueleto ajustable, ayuda para caminar biónica portátil ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRH-ZlI3Nd9hjfF3ck_RGv9nGkHOlWZvCVBKg&s",
+      "image": "https://m.media-amazon.com/images/I/81tSKSOkrWL._AC_UF894,1000_QL80_.jpg",
+      "source": "Amazon.es"
+    },
+    {
+      "url": "https://guangtao.taobao.com/product-a370202531cae569ded9378d8aa7ab674358c10cabd6990cd1d71c375d701357.html",
+      "title": "家用外骨骼机器人-家用外骨骼机器人促销价格、家用外骨骼机器人 ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDxu26F2MBjcfur8g3kd4n-1udxjmBCctKUg&s",
+      "image": "https://g-search3.alicdn.com/img/bao/uploaded/i4/i3/2220278367539/O1CN01zWpvKFFOIcK9kFTU_!!4611686018427381043-0-item_pic.jpg",
+      "source": "淘宝逛一逛"
+    },
+    {
+      "url": "https://www.amazon.fr/Hypershell-Exosquelette-randonnée-Mouvement-adaptatifs/dp/B0H4TMYLGV",
+      "title": "Hypershell X Ultra S Exosquelette randonnée, 39 % effort en ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRb2JEoWcmYYN5bkji5YUQ7uNJp6CI64JTPwA&s",
+      "image": "https://m.media-amazon.com/images/I/71sw71bcpnL._AC_UF1000,1000_QL80_.jpg",
+      "source": "Amazon"
+    },
+    {
+      "url": "https://www.sohu.com/a/1089267524_100199096",
+      "title": "29元租1小时，外骨骼机器人出圈，武汉人爬山开始“外挂”了_搜狐网",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAVVBp2Q2ZeMSLJ3AK4Q_LcezMhbeH0gq4Xg&s",
+      "image": "https://q0.itc.cn/q_70/images03/20261018/7103b0aca8ca42979ec5b432fb8370fc.jpeg",
+      "source": "搜狐"
+    },
+    {
+      "url": "https://www.dealmoon.com/guide/1013041",
+      "title": "现实版死亡搁浅装备上线！》Hypershell X Pro 机械腿深度测评 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEnfrXDmoiayvZ8dY3b4q61Ru618J5nGZMEw&s",
+      "image": "https://imgcache.dealmoon.com/fsvrugccache.dealmoon.com/us2511/ugc/cb8/c12/d31/bb8900ae798a7fc22598d93x1920x1440x2880.jpeg_1080_0_3_3ca6.jpeg",
+      "source": "Dealmoon"
+    },
+    {
+      "url": "https://www.alibaba.com/product-detail/AI-Powered-Wearable-Exoskeleton-Robot-for_1601919584933.html",
+      "title": "AI Powered Wearable Exoskeleton Robot for Hiking Walking ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6dSpzmhkQHv6HKZ2Agy2WKR0-5pvADXd-cQ&s",
+      "image": "https://sc04.alicdn.com/kf/H208562601eca45b887572a51af4bbe0bh.jpg",
+      "source": "Alibaba"
+    },
+    {
+      "url": "https://guangtao.taobao.com/product-c311a051568a8ec94c24c02d830e42eb7e6867c30cd4efe8d20a7e2169a365f5.html",
+      "title": "智能助力外骨骼-智能助力外骨骼促销价格、智能助力外骨骼品牌- 淘宝",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyaICNy0kt3YCyOx2Ce0ThF-mKAQC0p9zbTg&s",
+      "image": "https://g-search1.alicdn.com/img/bao/uploaded/i4/i3/2222742914664/O1CN01SoZQHG1kKAOxnnISE_!!4611686018427381352-0-item_pic.jpg",
+      "source": "淘宝逛一逛"
+    },
+    {
+      "url": "https://finance.sina.com.cn/stock/t/2026-08-09/doc-inimrrfi6198654.shtml",
+      "title": "一万多块的机械外骨骼，用起来到底是啥感觉？_新浪财经",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMF9RmIcfVRWNZd0PzNmG6iwQ3FonDeuB4Xw&s",
+      "image": "https://n.sinaimg.cn/spider20260809/355/w660h495/20260809/5349-376f278192c64454ad6f09b448948c0d.jpg",
+      "source": "新浪财经"
+    },
+    {
+      "url": "https://mo.world.taobao.com/product/电动外骨骼助力行走.htm",
+      "title": "electric exoskeleton walking Latest Best Selling Praise ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhaZhMhThVhFaCazzK7iEXiO0Bcw-TjG06DA&s",
+      "image": "https://img.alicdn.com/imgextra/i2/2219558022596/O1CN01DeXw8W1V31HtV1f6j_!!4611686018427383236-0-item_pic.jpg_q50s50.jpg",
+      "source": "Taobao"
+    },
+    {
+      "url": "https://hao.cnyes.com/post/271475",
+      "title": "約10公斤助力！這個國慶，4斤重“登山外掛”火到峨眉山、慕田峪 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyoycLDscRbl5b5jj9mV7t82js0jwpfSYW_g&s",
+      "image": "https://hao.cnyes.com/Upload/f6c985eaab3e4db2ae942c99dc3b3e49.webp",
+      "source": "鉅亨號"
+    },
+    {
+      "url": "https://wiki.smzdm.com/p/zxzx6p1/",
+      "title": "X/微元适老化步态助行机器人【报价价格评测怎么样】-什么值得买",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTunbFpoyux7vmQBP0V3K_ekHq83RyOUK8Iqg&s",
+      "image": "https://y.zdmimg.com/202603/21/69bde2fafd55d4923.jpg",
+      "source": "百科- 什么值得买"
+    },
+    {
+      "url": "https://www.jd.com/xinghao/91925b7d48e53deea27d.html",
+      "title": "骨骼没闭合型号规格- 京东",
+      "match_type": "similar",
+      "domain_kind": "official",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzN2JHGS8ugHUxZkNYODL8oMJB-xfnFZ-GCA&s",
+      "image": "https://img12.360buyimg.com/n1/jfs/t1/533705/2/18358/123344/6ad0d680F21ac7868/0083320320241136.jpg",
+      "source": "www.jd.com",
+      "note": "品牌官网域名（京东）"
+    },
+    {
+      "url": "https://www.aibangbots.com/a/12604",
+      "title": "外骨骼机器人20强- 艾邦机器人",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkdAFE9X_svyNsPpook1x6SnXhYhN2LR_dNQ&s",
+      "image": "https://mmbiz.qpic.cn/mmbiz_png/9TL2R7QtKE8Vfcg5dlyaRDqtypGKEJcKbYM0oqIrl4znI3ibNicdlCjcKweCbICcsbDZoESglr80fW4OyvDJ8Rv4Q7K2gCa1dBmLS0oib1pRWA/640?wx_fmt=png&from=appmsg",
+      "source": "艾邦机器人"
+    },
+    {
+      "url": "https://www.amazon.it/Esoscheletro-deambulazione-impermeabile-ricaricabile-dispositivo/dp/B0H114PRD5",
+      "title": "Esoscheletro ergonomico regolabile a 6 livelli, ausilio per ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSK1-05zosz8tJLBTQIulzhz3GgrIYtq9xCFA&s",
+      "image": "https://m.media-amazon.com/images/I/619FAJc5srL.jpg",
+      "source": "Amazon.it"
+    },
+    {
+      "url": "https://www.instagram.com/p/DerlZBjiDQ_/",
+      "title": "More to explore. Less effort along the way. 🌿 Up stone ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1kT9zXJ4kuWnHzytyhetkPDdH4_fFtrYdtw&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=4011464167608850773",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://goods.taobao.com/t/zhinengdengshanzhuliqi_5067/7e9a3e00a626296f65353395dae8e1ad.html",
+      "title": "Hypershell Pro X极壳Ai外骨骼系统：徒步登山新体验，户外运动的 ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbBbksEKer-71RT-ARf4yau_BB3dX_6pDRwA&s",
+      "image": "https://img.alicdn.com/imgextra/i4/2218022840942/O1CN01D1gg8y1IpUEc32wQj_!!2218022840942.png",
+      "source": "淘宝好物网- Taobao"
+    },
+    {
+      "url": "https://tidenews.com.cn/video_detail.html?id=3082879",
+      "title": "上下山让膝盖减压很轻松，记者在黄山体验外骨骼登山“神器”",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyNy0-O_WdPoks7U9QX1cZQv6STgrsas61rQ&s",
+      "image": "https://meizi-chao-pub.8531.cn/1905159170973405186_1280px.jpg?width=1280&height=853",
+      "source": "潮新闻"
+    },
+    {
+      "url": "http://m.weiren.com/goods/detail.html?id=1584",
+      "title": "海尔外骨骼机器人W2海尔外骨骼助行机器人海外外骨骼助行器",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBiFEYBGi0m9q31QfOYizJTy2G9jm61mtPkQ&s",
+      "image": "http://image.weiren.com/o_1jd79e35l1ber1ptau3evom2at7.jpg",
+      "source": "m.weiren.com"
+    },
+    {
+      "url": "https://www.chinapress.com.my/20261008/穿登山神器可省力30-全中国逾50景区上线/",
+      "title": "外骨骼”登山神器省力30% 全中国逾50景区上线",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjtRf_csCuqSZgsjilXNYcBE_KIsqt5-QYBg&s",
+      "image": "https://www.chinapress.com.my/wp-content/uploads/2026/10/20261008_162041a.jpg",
+      "source": "中国报"
+    },
+    {
+      "url": "https://www.jd.com/hprm/1713fae3385dc4dd5d97.html",
+      "title": "潜行者外骨骼- 京东",
+      "match_type": "similar",
+      "domain_kind": "official",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9wLCF9DGHJwHShsygovfle7opRoN9FrvzgQ&s",
+      "image": "https://img12.360buyimg.com/n1/jfs/t1/577722/19/9163/2445525/6afd2208F15b2484a/00835dc5dc28f034.png",
+      "source": "www.jd.com",
+      "note": "品牌官网域名（京东）"
+    },
+    {
+      "url": "https://shopee.tw/微元外骨骼機器人輔助行走智能助行器登山助力機械腿伺候老人代步（不含運，咨客服-i.97945307.50353851788",
+      "title": "微元外骨骼機器人輔助行走智能助行器登山助力機械腿伺候老人代步 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwqw0OyfxX3-0j0MDAbvZcs_lDo6VQXOADpQ&s",
+      "image": "https://down-tw.img.susercontent.com/file/sg-11134201-81zvw-misjz543239id1",
+      "source": "蝦皮購物"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1rGsi6TEr7/",
+      "title": "智能助行机器人推荐】肯尼科技Ant-H1Pro外骨骼助行器｜超轻便 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXRenTgkstL8grampr8CxTaTXOxDWyWw63LA&s",
+      "image": "https://i2.hdslb.com/bfs/archive/43972ec9855d094f46b364da7c8ac88132f186aa.jpg@1200w_630h",
+      "source": "Bilibili"
+    },
+    {
+      "url": "https://www.instagram.com/p/DW-b1XPD0CV/",
+      "title": "災後支援】民間免費借出AI 機械腿助宏福苑居民上樓大埔宏福苑五 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsM2aqjjxsz35PpLc5ZB8iKeDamEJEovOHrA&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3872655064859407958",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://guangtao.taobao.com/product-0da0b8d105247286c1af88aeb0466ec8847af72ffdbfcbd8dbc436355b2bb0ee.html",
+      "title": "肯綮Ant-H1PRO外骨骼-肯綮Ant-H1PRO外骨骼促销价格、肯綮Ant ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQN1kVka0SYbrlhbOEWAjiAbVoR_Mhy0u8XfA&s",
+      "image": "https://g-search3.alicdn.com/img/bao/uploaded/i4/i3/2215434198987/O1CN01JcjyVh2GG6Y3pzWA4_!!4611686018427387851-0-item_pic.jpg",
+      "source": "淘宝逛一逛"
+    },
+    {
+      "url": "https://electronics.alibaba.com/supplier/manufacturing-exoskeleton",
+      "title": "Best Manufacturing Exoskeleton Suppliers for Industrial Use",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqfghRz7ovnO5m8YuuWqEE2MUaf0dGadl7Rg&s",
+      "image": "https://s.alicdn.com/@sc04/kf/Ha9c7cf17f2614a8bb2c2859380281401N.jpg_640x640.jpg",
+      "source": "ElectronicsHub by Alibaba.com"
+    },
+    {
+      "url": "https://www.facebook.com/w0933638058/posts/1588166853313586/",
+      "title": "威誠輔具醫材有限公司is in 上海.",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2NWQ4RiA0nGIafysnJXfnvBWTEmXMfJtfHg&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=890118057435145&get_thumbnail=1",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://www.taobao.com/list/item/UU1DMHNGOHg1ZjlxMy9NNWZFem02dz09.htm",
+      "title": "Hypershell Pro X Ultra S极壳Ai外骨骼助力器登山徒步辅助行走 ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgmk-uEGEcV6xXz4knC6ReI3aYche9MvS0vw&s",
+      "image": "https://img.alicdn.com/imgextra/i4/2221032807022/O1CN01LkHouGq5XTD2vH2e_!!2221032807022.jpg_q50.jpg_.webp",
+      "source": "Taobao"
+    },
+    {
+      "url": "https://www.instagram.com/p/DeOPnN9y6lz/",
+      "title": "Viralไว้เล่า 🤔WHAT เดินเท่ากันแต่ขาสั่นน้อยกว่าเพื่อน! มี ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvHNS5hy3V-2Fo0NJKHxHPehvGWOLGWITpww&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=4003205784531609971",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.dotdotnews.com/a/202604/14/AP69de18ebe4b09ea2331278c9.html",
+      "title": "有片）宏福苑善後｜居民實測外骨骼裝備讚「減少提腿力量」 料助 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxzp8M3bGTmlAj9oTFrlSTRMUiemJ052yoiw&s",
+      "image": "https://dw-media.dotdotnews.com/dams/product/image/202604/14/69de15a4e4b08c07fce4cf09.jpg",
+      "source": "點新聞"
+    },
+    {
+      "url": "https://www.amazon.co.uk/Exoskelett-Verstellstufen-ergonomische-16-Nm-Motor-Bergaufstiege/dp/B0H14RSQ4L",
+      "title": "Exoskelett mit 6 Verstellstufen zum Gehen, ergonomische ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSl48J3Nad372DZkGBYAnm-ecbE0OpZ8Go2sQ&s",
+      "image": "https://m.media-amazon.com/images/I/61QUtfYfuoL.jpg",
+      "source": "Amazon UK"
+    },
+    {
+      "url": "https://www.nature.com/articles/s42256-024-00894-8",
+      "title": "Soft robotic shorts improve outdoor walking efficiency in ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRul_TG01Ied_DCLOkmra6vaHT7v-Qi2WAy_w&s",
+      "image": "https://media.springernature.com/m685/springer-static/image/art:10.1038/s42256-024-00894-8/MediaObjects/42256_2024_894_Fig1_HTML.png",
+      "source": "Nature"
+    },
+    {
+      "url": "https://www.medicaldevice-network.com/news/us-wearable-parkinsons/",
+      "title": "US researchers develop wearable garment for Parkinson's patients",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRO2mtUQ2h_SaJ3PqH3DUaybPiZvTzaqsDKGw&s",
+      "image": "https://www.medicaldevice-network.com/wp-content/uploads/sites/23/2024/01/research.jpg",
+      "source": "Medical Device Network"
+    },
+    {
+      "url": "https://goods.taobao.com/t/diandongkangfuji_11070/9094cb9ae7bf8e6cc06adf95763eaf9b.html",
+      "title": "💪 家中有老人必看！中风偏瘫康复神器- 老人助力行走器🦾-电动 ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT37PczqTCY35Bg16WstHA8oeYu6l5dHtYMHQ&s",
+      "image": "https://img.alicdn.com/imgextra/i4/O1CN01p5x6P41WkML17RsIp_!!4611686018427383722-0-item_pic.jpg",
+      "source": "淘宝好物网- Taobao"
+    },
+    {
+      "url": "https://wap.yiwugo.com/products/980352168?spm=Zy55aXd1Z28uY29tLw==.Zy55aXd1Z28uY29tL3Byb2R1Y3RzLzk3MDA5OTU1NQ==.Zy55aXd1Z28uY29tLw==.aHR0cHM6Ly93YXAueWl3dWdvLmNvbS8=.aHR0cHM6Ly93YXAueWl3dWdvLmNvbS9tYXJrZXRzP21hcmtldENvZGU9MTAmY29kZT0xMDYw.aHR0cHM6Ly93YXAueWl3dWdvLmNvbS9zZWFyY2g/bT0xMDYwJmY9MyZzPTEwNjAwNyZxPSVFNiU5OSVCQSVFOCU4MyVCRCVFNiU5NyVBMCVFNCVCQSVCQSVFOCVBMyU4NSVFNSVBNCU4NyVFRiVCQyU4OCVFNiU5NyVBMCVFNCVCQSVCQSVFNiU5QyVCQS8lRTYlOUMlQkElRTUlOTklQTglRTQlQkElQkEvQVIlQzIlQjdWUiVFRiVCQyU4OSZtYXJrZXRDb2RlPTEw",
+      "title": "肯綮科技行走助力机器人登山助力外骨骼机器人Ant-H1 Pro_义乌购",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4f4A4eZYiKYOe3_md3_nx_iGU4QDT75n_rQ&s",
+      "image": "https://img.alicdn.com/imgextra/i4/2220278367539/O1CN01NxUGve25Yv1KYhhWL_!!2220278367539.jpg?x-oss-process=image/resize,w_300,h_300",
+      "source": "义乌购"
+    },
+    {
+      "url": "http://www.xinhuanet.com/20261005/bef9b848d8b144048646727e49efc2c7/c.html",
+      "title": "外骨骼助力登山科技赋能文旅-新华网",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3Tj8VFvoqRQTB9yc3oFlUBKPTMpGgffkpDg&s",
+      "image": "https://vodpub6.v.news.cn/yqfbzx-original/20261005/image/682c2b74-6752-42d8-a044-0a1e003dae6b.jpg",
+      "source": "新华网"
+    },
+    {
+      "url": "https://www.tiktok.com/@haier_robot/video/7708956653256854814",
+      "title": "外骨骼机器人影响日常生活吗？ | TikTok",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWX09N8KNvz_ChzSnwg2Md81tpIlofp2_eaQ&s",
+      "image": "https://www.tiktok.com/api/img/?itemId=7708956653256854814&location=0&aid=1988",
+      "source": "TikTok"
+    },
+    {
+      "url": "https://news.qq.com/rain/a/20250330A046A600",
+      "title": "能助力行走的物理外挂，被国产企业打到了0.1折",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSppp0azFCZ0UEi1qGOE1xwW67mxxSK1NJFpQ&s",
+      "image": "https://inews.gtimg.com/news_bt/OG5EnrAIptBLLjF-XD23UZvaTILF9CCCbpocZHsTmzOx0AA/641",
+      "source": "腾讯新闻"
+    },
+    {
+      "url": "https://goods.taobao.com/t/zhinengjiqiren_15485/15de75bb178979d29ce91d3e7ed3a90e.html",
+      "title": "老人腿脚无力怎么办？GoGo-H外骨骼机器人实测🤖-智能机器人-淘宝 ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2sXu_aXXihCWOI86hhmLqhH8340I_dhlNZw&s",
+      "image": "https://img.alicdn.com/imgextra/i2/2221021471607/O1CN0144rgvS1Nk3czASkhv_!!4611686018427380599-0-item_pic.jpg",
+      "source": "淘宝好物网"
+    },
+    {
+      "url": "https://www.c2.org.cn/h-nd-2656.html",
+      "title": "CICC智能可穿戴技术专业委员会挂靠单位智元研究院外骨骼产品成功 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTf7Dea7Erf3vcggqIY_d9iOMB1GAr-FOjjvQ&s",
+      "image": "https://20551066.s21i.faiusr.com/4/ABUIABAEGAAg2fqUzQYoxM3q6AUw6gQ4gQM.png",
+      "source": "中国指挥与控制学会"
+    },
+    {
+      "url": "https://www.aliexpress.com/i/1005010626068070.html",
+      "title": "Mammoth man electric mountain climbing stairs exoskeleton AI ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsbJTanaJsYKyzj_NOx-_tBZaiOVM915RIRQ&s",
+      "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sbf26f53a088a4a5e9fbe80d7a38b2f743.jpg",
+      "source": "AliExpress"
+    },
+    {
+      "url": "https://www.amazon.com/-/zh_TW/GGWJDMBD-可調式可穿戴椅-隱形座椅-可穿戴外骨骼人類-檔高度可調/dp/B0D3KWBMCC",
+      "title": "Amazon.com: GGWJDMBD 可調式可穿戴椅隱形座椅無椅子椅可穿戴外 ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLr6pnm6EVMtJ7FKvwKJkkJYx6enUUYdWrow&s",
+      "image": "https://m.media-amazon.com/images/I/714VmA0rLkL.jpg",
+      "source": "Amazon.com"
+    },
+    {
+      "url": "https://www.taobao.com/list/item/alZyd0xtYmxWdUNoeiszMGNQelM3dz09.htm",
+      "title": "中老年人外骨骼助力行走器Ai自助学习下肢康复辅助机器人太希正品 ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOq4olyxst06E5OicWr-_gyVCnwO7h5-PeZw&s",
+      "image": "https://img.alicdn.com/imgextra/i3/1812309069/O1CN013O6EwE2Grf3b85UdA_!!1812309069.png_q50.jpg_.webp",
+      "source": "Taobao"
+    },
+    {
+      "url": "https://www.facebook.com/ridertechjoy/videos/2026台北戶外展-外骨骼穿戴細節/1992100884798006/",
+      "title": "2026台北戶外展-外骨骼穿戴細節| 睿德智趣-Rider",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBg7Uy6ERj2M95OMtoxgYd7k74AFgyJOF2SA&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1992100884798006&get_thumbnail=1",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://tao.hooos.com/tag_外骨骼助力行走器机器人_2.html",
+      "title": "外骨骼助力行走器机器人】价格_图片_淘宝天猫外骨骼助力行走器 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8Ta2cunKPbZ_6Pud-2JqQcE429yDIgg3Jzw&s",
+      "image": "https://img.alicdn.com/bao/uploaded/i1/2207561453460/O1CN01r9yzUbWuchE1chua_!!4611686018427383700-2-item_pic.png_500x500q90",
+      "source": "淘宝优惠券- HOOOS"
+    },
+    {
+      "url": "https://www.waseda.jp/top/en/news/45844",
+      "title": "Light-weight, walking assistance apparatus RE-Gait® – Waseda ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQg4qyDs9-u-ZXnGvuDPMJxbYE4QRqkbpHghA&s",
+      "image": "https://www.waseda.jp/top/en/assets/uploads/2016/10/20161004_fig1.png",
+      "source": "www.waseda.jp"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DaPx9bNsira/",
+      "title": "遊戲裡的外骨骼裝置成為現實！？實測這真的有用嗎？？",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJxtZYDQCNd34tzt3av-DvhZKSbhXaYiwaog&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3931580725105666778",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.tiktok.com/@funemployee/video/7512649519738162448",
+      "title": "Renting a Chinese Robot Leg to Climb Tai Mountain: A Travel ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThTjhA45tgkXRTPisZKl6_Olpv09QLDMWUHQ&s",
+      "image": "https://www.tiktok.com/api/img/?itemId=7512649519738162448&location=0&aid=1988",
+      "source": "TikTok"
+    },
+    {
+      "url": "https://zhuanlan.zhihu.com/p/1984193283434492023",
+      "title": "15秒售罄，出货量超万台！消费级外骨骼正成为老人的“第二双腿 ...",
+      "match_type": "similar",
+      "domain_kind": "blog",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSy1bN8Vh-xcq6kWUvYUtP7niUKXfuxE2fXMw&s",
+      "image": "https://picx.zhimg.com/v2-a9e3d3535945522c99dd100f027a4b5b_1440w.jpg",
+      "source": "知乎专栏"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=nfogI_sQKlY",
+      "title": "廣交會上這一幕,讓無數人感動落淚，外籍殘障人士穿上中國“外骨骼 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHYn3RFLkjKUrc-t62ud3NA-UYzJ7Jh4ibxA&s",
+      "image": "https://i.ytimg.com/vi/NImuS1A3NTM/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLCoU5qzZ-TMyEUFFuTjVT0ZdLNZVw",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://korean.alibaba.com/product-detail/Sinodiving-Portable-Wearable-Robotic-Leg-Exoskeleton-10000044594619.html",
+      "title": "시노다이빙 휴대용 웨어러블 로봇 다리 외골격 초경량 2kg 노동 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTODF0xSGfd2fd6Bq7MpJCOKbhSD8soG7lS5A&s",
+      "image": "https://sc04.alicdn.com/kf/H51ca02138e43445bb06277eb80d867b0B.png",
+      "source": "Alibaba.com"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "search_type": "all",
+    "recorded_at": "2026-12-01T22:03:17",
+    "query_sha256": "59c3d912637aa692626d6d684c8ee33a184e7c56f000d8dbba8931484b9b32a3",
+    "source_path": "D:/ai game creat/ad-sentry/fixtures/eval_blind/digitaling_public_ads/images/digitaling_14.jpg",
+    "exact_matches": 0,
+    "visual_matches": 59,
+    "latency_s": 8.708
+  }
+}

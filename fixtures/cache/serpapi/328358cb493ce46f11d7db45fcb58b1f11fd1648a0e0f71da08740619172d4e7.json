@@ -1,0 +1,520 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://www.uniqlo.com/us/en/products/E424873-000/00",
+      "title": "Women's Crew Neck T-Shirt | UNIQLO US",
+      "match_type": "similar",
+      "domain_kind": "official",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0EoWwHrV6WBXZ9msdNlXE9bx2e6nCwewz1g&s",
+      "image": "https://image.uniqlo.com/UQ/ST3/us/imagesgoods/424873/item/usgoods_00_424873_3x4.jpg",
+      "source": "Women's Crew Neck T-Shirt | UNIQLO US",
+      "note": "品牌官网域名（优衣库）"
+    },
+    {
+      "url": "https://www.amazon.com/clp/B00A9MQD8C",
+      "title": "Amazon.com: HUE Women's Mini Crew Sock 6-pack",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_5J2UW1IXSEbhG16v9VlEMmi9TsjHpmdhrA&s",
+      "image": "https://m.media-amazon.com/images/I/51pYzdLXagL._AC_UL450_SY450_QL70_.jpg",
+      "source": "Amazon.com"
+    },
+    {
+      "url": "https://cncfabrics.com/products/broadcloth-3",
+      "title": "Gray Poly/Cotton Broadcloth",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSga0EqlxeEwUimUdJpMZ3XtE64bu2fbs389w&s",
+      "image": "https://cncfabrics.com/cdn/shop/products/20200519_102015_150x@2x.jpg?v=1599188731",
+      "source": "CnC Fabrics"
+    },
+    {
+      "url": "https://www.samsclub.com/club-finder",
+      "title": "Club Finder - Sam's Club",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6nZvMTMKRDmxnJqNujaALbL9T0TE8bHOkQg&s",
+      "image": "https://i5.samsclubimages.com/dfw/5a870ffe-9932/k2-_25f1e36d-0302-4dea-9d85-678239854e6f.v1.png",
+      "source": "Sam's Club"
+    },
+    {
+      "url": "https://www.audubon.org/seabird-institute",
+      "title": "The Seabird Institute | Audubon",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0M0cyzd515OgKYLJi3XS_3Dq0NLsIkZpWiQ&s",
+      "image": "https://media.audubon.org/2025-11/20240701-_X1A2809.jpg?width=1200&height=630&auto=webp&quality=90&fit=crop&enable=upscale",
+      "source": "National Audubon Society"
+    },
+    {
+      "url": "https://www.amazon.com/dp/B0B4F45C6Y",
+      "title": "White Fuzzy Cloud Socks for Women, Cozy Stocking Stuffers ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2kWtxNaXEJJyWILVTlrQflpHzSvanFi9Ubg&s",
+      "image": "https://m.media-amazon.com/images/I/712-2E6ubzL._AC_UY350_.jpg",
+      "source": "Amazon.com"
+    },
+    {
+      "url": "https://www.southernhouseclothing.com/collections/top-shirt",
+      "title": "Women's Tops | Southern House Clothing",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyeciaCVcVGiI_htYPse_JQMfV1ZEX1uNguw&s",
+      "image": "https://www.southernhouseclothing.com/cdn/shop/files/AN0A2756.jpg?v=1793044794&width=1200",
+      "source": "Southern House Clothing"
+    },
+    {
+      "url": "https://www.chipotle.com/chipotle-u-rewards",
+      "title": "Chipotle U — Chipotle Mexican Grill",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPkdJvx8ftPglCVUaQ4BxPns2h_OwWMrZXVw&s",
+      "image": "https://www.chipotle.com/content/dam/chipotle/pages/chipotleu/800x1438 M ChipU HP Free Food Drops.jpg",
+      "source": "Chipotle"
+    },
+    {
+      "url": "https://www.rallyhouse.com/Houston-Texans-White-H-Town-Long-Sleeve-T-Shirt-43440689",
+      "title": "Starter Houston Texans H-Town Long Sleeve T Shirt White ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaj8a78c9B9QmR-TKZ24PzBQzDcuBsLi3ppw&s",
+      "image": "https://assets.rallyhouse.com/image/upload/t_product_display/f_auto,q_auto/43440689-1.jpg",
+      "source": "Rally House"
+    },
+    {
+      "url": "https://www.indiamart.com/proddetail/50-bamboo-50-hemp-24318406548.html",
+      "title": "50% BAMBOO 50% HEMP at ₹ 755/meter | Kochi | ID: 24318406548",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQY6We3DXXuYQ3aXgXAgJDeYxH-Hm550kLbeQ&s",
+      "image": "https://5.imimg.com/data5/SELLER/Default/2021/12/BJ/AJ/JG/69770223/hemp-rose-fabric.jpg",
+      "source": "IndiaMART"
+    },
+    {
+      "url": "https://featheryournesthome.com/products/julia-duvet",
+      "title": "Julia Duvet – Feather Your Nest",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0pdUCrSlehDRFV1TcV8v55LkZkCXXFeRyWg&s",
+      "image": "https://featheryournesthome.com/cdn/shop/files/Julia_IndigoIce_464449_540x_6e4506c6-9b25-41c5-9ef0-e7710d47a909.jpg?v=1784924061&width=1445",
+      "source": "Feather Your Nest"
+    },
+    {
+      "url": "https://www.ebay.com/itm/257544658870",
+      "title": "NWT $498 Eileen Fisher IVORY Shimmering Cotton Satin Steel ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQb75asUv94B2EBP09TPD6jRutcSu0x4IIUPA&s",
+      "image": "https://i.ebayimg.com/images/g/sjMAAOSwx~hgvVAu/s-l1200.jpg",
+      "source": "eBay"
+    },
+    {
+      "url": "https://jamtrading.jp/c/categories/tops/long-sleeve-shirt/long-button-down-shirt/eaa596573",
+      "title": "古着 ラルフローレン Ralph Lauren CLASSIC FIT 長袖 ボタン ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtmVtOo-hA07YcEyJCsomLfP266odKkRZRww&s",
+      "image": "https://image.rakuten.co.jp/jam-ing/cabinet/items/eaa/5965/eaa596573_19.jpg",
+      "source": "古着屋Jam"
+    },
+    {
+      "url": "https://www.walmart.com/ip/GAP-Women-s-Long-Sleeve-Lightweight-Crew-Neck-Slub-Jersey-Tee-Bright-White-XS/5523119786",
+      "title": "GAP Women's Long Sleeve Lightweight Crew Neck Slub Jersey ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7F5O0opSIpaI2pZerK7PcfcLvP4p8dk7wbA&s",
+      "image": "https://i5.walmartimages.com/asr/94d6e42e-83bb-4613-bfdd-71c720325db9.a2c456507c9071b59585b52f1de48b37.jpeg?odnHeight=768&odnWidth=768&odnBg=FFFFFF",
+      "source": "Walmart"
+    },
+    {
+      "url": "https://www.grailed.com/listings/99261367-gucci-gucci-s-size-spring-autumn-light-bluecotton-men-s-long-sleeve-mid-length-shirt",
+      "title": "Gucci GUCCI S size Spring/Autumn light bluecotton Men's long ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSC1Kh1_K-8VCqFp9mxF6sNnauo666K08NTA&s",
+      "image": "https://media-assets.grailed.com/prd/listing/99261367/37d321b0556b48a7ad2ba0411df506cd",
+      "source": "Grailed"
+    },
+    {
+      "url": "https://www.mondialtissus.fr/entoilage-thermocollant-triplure-coton-doux-blanc-90cm-320517.html",
+      "title": "Entoilage thermocollant triplure coton doux blanc 90cm",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVPd1HTDh5xDMc8dvuAi1ObNvKcrDIDwhpUA&s",
+      "image": "https://www.mondialtissus.fr/media/catalog/product/cache/b8d4095f709e3ed27c9272fae46d22ff/0/a/0a4ac19281a8bf4aefc6ecf011fce6a413e21fea_320517.jpg",
+      "source": "Mondial Tissus"
+    },
+    {
+      "url": "https://www.taobao.com/list/item/RTRJaWR0VmpvRmRNWlYwTlU1QS9Hdz09.htm",
+      "title": "唐制帷帽古风大帽簷汉服配件毛呢四季通用遮脸面纱帽子帷帽系列 ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl-wfHUVDvbbHgjPbIvsc4B8zKuuOnWwvpwg&s",
+      "image": "https://img.alicdn.com/imgextra/i1/4611686018427383347/O1CN01VjSiRqlMLyH1wqmG_!!4611686018427383347-0-rate.jpg",
+      "source": "Taobao"
+    },
+    {
+      "url": "https://bombayshirts.com/products/bsc-100-linen-shirt-light-ecru",
+      "title": "100% Linen Shirt - Light ecru | Bombay Shirt Company",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnz8h6wHoAvIcnsYkyj171TZiUNtkENlgn8w&s",
+      "image": "https://cdn.shopify.com/s/files/1/0536/3594/0515/files/preview_images/0fec7b1844c84801986b5b850cd9ca90.thumbnail.0000000000.jpg?v=1785180830",
+      "source": "Bombay Shirt Company"
+    },
+    {
+      "url": "https://www.churchs.com/",
+      "title": "Church's Texas Chicken® | Fried Chicken, Biscuits & Sides",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhKSAO5cdKvsqhq9KyetFNm-LO_2QfFf-vZw&s",
+      "image": "https://cdn.churchs.com/images/at6verwz/production/55aaa4838d6b4dc7084745c8cc7322aecbeb1a8e-1179x870.webp?fm=webp&q=75&w=824",
+      "source": "www.churchs.com"
+    },
+    {
+      "url": "https://www.tiktok.com/@dumoluhlefmpofu/video/7711340987607551252",
+      "title": "12 Apostles songs by Bhudiza - WePostoli collection | TikTok",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUJUO6PbFUwRuw7Cbk4zhzoL4x8nSZD4ndnw&s",
+      "image": "https://www.tiktok.com/api/img/?itemId=7711340987607551252&location=0&aid=1988",
+      "source": "TikTok"
+    },
+    {
+      "url": "https://www.stjohndivine.org/",
+      "title": "Home - Cathedral of Saint John the Divine",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTTHbNSAKkOqD77uflOJXq6L041pUJIE8YIA&s",
+      "image": "https://www.stjohndivine.org/uploads/pages/Homepage-Carousel-1260-x-866-px-1794923452-0-1260x866.png",
+      "source": "www.stjohndivine.org"
+    },
+    {
+      "url": "https://www.indiamart.com/proddetail/white-polyester-knitted-fabric-2851939718955.html",
+      "title": "Plain / Solids White Polyester Knitted Fabric at ₹ 220 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNOPKDPMKtb98gAE48nkHBXsLE8YpFv5Y_VA&s",
+      "image": "https://5.imimg.com/data5/ANDROID/Default/2023/8/332281438/YX/NW/DZ/24342934/product-jpeg-250x250.jpg",
+      "source": "IndiaMART"
+    },
+    {
+      "url": "https://www.downtownurbanloft.com/shop/womens-tops/IS2XNMZXZZYAMHRZEPNZR7GP",
+      "title": "Women's Tops | Urban Loft Clothing Boutique Downtown ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGNpwuDOFYP_OVqk8SwnKv-vz9ZYctAkIBww&s",
+      "image": "https://146389961.cdn6.editmysite.com/uploads/1/4/6/3/146389961/C4P2TPUJET2QGFZO3QFRXGTU.png?width=640&optimize=medium",
+      "source": "Urban Loft Clothing Boutique Downtown McKinney Texas"
+    },
+    {
+      "url": "https://www.ebay.com/itm/354032169952",
+      "title": "Eileen Fisher Womans Size 10 White Skinny Jeans Mid Rise ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7Qy7XZil9nLUDDb7Vk0eMnkCtMbE_XLpVLQ&s",
+      "image": "https://i.ebayimg.com/images/g/uogAAOSwIppiabf-/s-l400.jpg",
+      "source": "eBay"
+    },
+    {
+      "url": "https://shopgrandaxis.com/products/contrast-square-cut",
+      "title": "Contrast Square Cut – Grand Axis",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfnGT2QAX6tSKuwLROiU9lH7F9mV6gpdMvIQ&s",
+      "image": "https://shopgrandaxis.com/cdn/shop/products/Square-CutContrastSwimWHITElayingflatPROMOGRAND-AXISswimwearIMG_32724_800x.png?v=1671148906",
+      "source": "Grand Axis"
+    },
+    {
+      "url": "https://www.etsy.com/sg-en/listing/1872858884/vefix-white-cotton-fusible-interfacing",
+      "title": "Vefix White Cotton Fusible Interfacing: Woven Stabilizer ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-eepzp-8f0T-4nDd0imW3SqAErex6s2WFSw&s",
+      "image": "https://i.etsystatic.com/12065328/r/il/7a50dd/6757598933/il_340x270.6757598933_4s4t.jpg",
+      "source": "Etsy"
+    },
+    {
+      "url": "https://www.craigslist.org/view/d/white-rock-set-of-lg-pure-white-feather/oBpgihohigYxjLS6Nx49YR",
+      "title": "Set of 2 Lg Pure White Feather Pillows. made in Canada ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgoySIk9EPO3ywjL1cp5SPnLdr6ewRaA6e9A&s",
+      "image": "https://images.craigslist.org/00a0a_dFKfigeiAQE_04d04d_600x450.jpg",
+      "source": "Craigslist"
+    },
+    {
+      "url": "https://andpizza.com/",
+      "title": "Fresh Pizza Delivery & Pickup | &pizza Bold Oblong Pies",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQW0hxvuVk1Wu3TQQVgmhMnG5-nvIvUCWJtGw&s",
+      "image": "https://andpizza.com/wp-content/uploads/2025/07/22.jpg",
+      "source": "andpizza.com"
+    },
+    {
+      "url": "https://www.fanaticscollect.com/buy-now/facae67f-d64f-4320-a22f-884f02199a07",
+      "title": "2011 Panini Justin Bieber 2.0 #63 Puzzle - bottom right on ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOOr8S_gL-rr7B-mijqnkAXsoo4dRX78qG7w&s",
+      "image": "https://img.beckett.com/images/items_stock/468286/8448398/8448461/front.jpg",
+      "source": "Fanatics Collect"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=9L7xng7NtZQ",
+      "title": "make your WHITE clothes white - YouTube",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS35dbfsW2oxUrObniBH-gQY2q03GigOF8txA&s",
+      "image": "https://i.ytimg.com/vi/9L7xng7NtZQ/mqdefault.jpg",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://tg.tc-fabric.com/100-polyester-fabric-2625635/68703944.html",
+      "title": "Матоъ барои либоси корӣ Greige Polyester Twill ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGDkYvvKNN18bpk3JryA1H4ngaH_6C1JVerw&s",
+      "image": "https://bsg-i.nbxc.com/product/30/d1/20/b4b167541a06979e9d86e06bcc.jpg",
+      "source": "Матоъҳои занона, матои пинҳонии ҷайб, бо матоъҳои Grige ..."
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1LWytziEfr/",
+      "title": "EdHardy包包女包2026新款轻奢品牌女士单肩包明星同款生日_哔哩哔 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYjZ9xZ88Sw6LK5hfpGs4A8FwPFlLH5BvgfA&s",
+      "image": "https://i2.hdslb.com/bfs/archive/4f440656e87cb8e42e6e4ff5a71f65118aff3d1d.jpg@1280w_720h",
+      "source": "Bilibili"
+    },
+    {
+      "url": "https://dnr.mo.gov/",
+      "title": "Home | Missouri Department of Natural Resources",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2YiPp4vwuxHoyjX2N3ghLxD35pMWtcmLOAg&s",
+      "image": "https://dnr.mo.gov/sites/dnr/files/media/image/2026/11/iowa-lead-azide-detonation-slider.jpg",
+      "source": "MO.gov"
+    },
+    {
+      "url": "https://www.instagram.com/p/DX9mfQlAQEv/",
+      "title": "實拍免運A BATHING APE Bape 經典美金猿人頭印花短袖短T T恤街頭 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjrPACBNAGsgCSGPiPbmVWwadGmmip7MbISw&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3890434807637119623",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.shaws.com/",
+      "title": "Grocery Delivery Near You - Order Groceries Online | Shaw's",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3atmQTd0tsTwbR_l7wUJvAI4XK7STH38SFg&s",
+      "image": "https://images.albertsons-media.com/is/image/ABS/FY26-Thanksgiving-stock-up-1542x1542?$bento-card-fullbleed-desktop$",
+      "source": "www.shaws.com"
+    },
+    {
+      "url": "https://caro-osaka-japan.com/zh/products/00058920",
+      "title": "Pristine PALM ANGELS hoodie Eagle Stars and Stripes ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8f5e5GjbjCvPaG2Cqqe8jGBgrmvv74nQKzA&s",
+      "image": "https://caro-osaka-japan.com/cdn/shop/files/00058920-9.jpg?v=1786408562&width=1080",
+      "source": "caro-japan"
+    },
+    {
+      "url": "http://www.ysjssz.com/products_3/83.html",
+      "title": "玻纤无碱膨体纱-产品中心-苏州远升环境技术有限公司",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDc9f9kfKct9roW5Vj0on7W_rQJjGf3oFFGQ&s",
+      "image": "http://www.ysjssz.com/uploads/allimg/190403/1-1Z40315110B01.jpg",
+      "source": "除尘布袋"
+    },
+    {
+      "url": "https://www.taobao.com/list/item/MTllZHRyd1JuMjVJYWtKWHd2dGoxQT09.htm",
+      "title": "武当四季道士袜子纯棉云袜男女同款汉服透气白色古装长袜道士袜子 ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRi8r4vfWOMKckOR4QXTlISIfJ2pYbLmfRcjA&s",
+      "image": "https://img.alicdn.com/imgextra/i2/4611686018427381475/O1CN01iJV2WC1cisqXMBJ1k~hdr~_!!4611686018427381475-0-rate.jpg",
+      "source": "Taobao"
+    },
+    {
+      "url": "https://www.dealmoon.com/post/2147518",
+      "title": "100%绵羊毛裤还是国内香｜从京东到洛杉矶| 社区时尚精选",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgvkivUNGLl7NtEgGfS2HPJQ2mW-GV8Hupew&s",
+      "image": "https://imgcache.dealmoon.com/fsvrugccache.dealmoon.com/ugc/f57/112/a8e/d2b970ecdae8845eb5cbfe4.jpg_1280_1280_3_151d.jpg",
+      "source": "Dealmoon"
+    },
+    {
+      "url": "https://www.greensboro-nc.gov/services/city-comes-to-you/yard-waste-collection",
+      "title": "Yard Waste | Greensboro, NC",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeauVp4IjIat6iNgQrDHBEeg-0EfQ6ITAyfA&s",
+      "image": "https://www.greensboro-nc.gov/home/showpublishedimage/35913/638542139311900000",
+      "source": "Greensboro-nc.gov"
+    },
+    {
+      "url": "https://www.reddit.com/r/DeltaAirlines/comments/1gpapjq/etiquette_question/",
+      "title": "Etiquette Question : r/DeltaAirlines",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbFpxD4_Dh-drka5KWfqE-B7w0bVtmOnkWmA&s",
+      "image": "https://preview.redd.it/etiquette-question-v0-nc7a2v3cwd0e1.jpeg?width=1080&crop=smart&auto=webp&s=b6b9686a4f7a3170090a30fece2a219771cf5491",
+      "source": "Reddit"
+    },
+    {
+      "url": "https://mypiada.com/",
+      "title": "Piada Italian Street Food",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtj2wEC_QTNGTEUH3jpUUzM_7gTRfe_UI54g&s",
+      "image": "https://mypiada.com/assets/our-story-photo-a48b688db804609613306f4e349ac3d098498bd25670d64dfacaa27084b0686e.png",
+      "source": "mypiada.com"
+    },
+    {
+      "url": "https://www.etsy.com/listing/1370437310/90s-vintage-novell-shirt-size-xl-vtg",
+      "title": "90s Vintage Novell Shirt Size XL Vtg White IT Corporation ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwq1kmN-1qyvLL5gem8aF-x2pDFX2XRfNIZg&s",
+      "image": "https://i.etsystatic.com/25732546/r/il/77c692/4529080151/il_340x270.4529080151_7y9k.jpg",
+      "source": "Etsy"
+    },
+    {
+      "url": "https://www.patchdailysupply.com/products/pbp-vintage-cotton-shirt-white",
+      "title": "P.B.P - VINTAGE COTTON SHIRT - WHITE",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnWDz-BqUTxPi6KQQe_7xVe3dySOdi9K6D8Q&s",
+      "image": "https://shoplineimg.com/60cd9dadfdff280021b32caf/6a5fd1bfc7ba47e71285bd76/800x.jpg?",
+      "source": "PBP"
+    },
+    {
+      "url": "https://zh.ifixit.com/Guide/如何修补窗帘上的破洞/142137",
+      "title": "如何修补窗帘上的破洞- iFixit 维修指南",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdLbYWFaIXgx1TotruRWQ-mV_dPDhzhc40ww&s",
+      "image": "https://guide-images.cdn.ifixit.com/igi/bfhJMX6GWts5dWIe.200x150",
+      "source": "免费维修指南"
+    },
+    {
+      "url": "https://m.yelp.com/biz/juban-cowen-dental-care-baton-rouge",
+      "title": "JUBAN COWEN DENTAL CARE - Updated November 2026 - 23 Reviews ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSF-4wwH2waGzmkQLJQkG0hoxhkDipp026zqQ&s",
+      "image": "https://s3-media0.fl.yelpcdn.com/bphoto/2gpzmvRIO9GuYlrp_8ohWg/180s.jpg",
+      "source": "Yelp"
+    },
+    {
+      "url": "https://www.dba.dk/recommerce/forsale/item/25651673",
+      "title": "damask dug | DBA",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWNZuj_zRfNrAb3wqcoD3QC6-74jcBfAGEJQ&s",
+      "image": "https://images.dbastatic.dk/dynamic/960w/item/25651673/adab789c-3202-4784-95f1-c013e1f3deec",
+      "source": "DBA"
+    },
+    {
+      "url": "http://www.chuchendai.com/information/899.html",
+      "title": "聚酰亚胺除尘布袋的优点_除尘布袋_液体过滤袋_针刺毡滤料-杭州辉 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKdHaG1c2nCdD4iHlp91JqGoQ1LKfyXnojYg&s",
+      "image": "http://www.chuchendai.com/uploads/allimg/20241223/1-241223103144G3.png",
+      "source": "除尘布袋"
+    },
+    {
+      "url": "https://www.marriott.com/loyalty/redeem.mi",
+      "title": "Redeem Marriott Bonvoy Points | Loyalty Program",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHN6M0StPR0xL2_L7XP4HAssQKOzLmipmdHg&s",
+      "image": "https://cache.marriott.com/content/dam/marriott-digital/digital-merchandising/us-canada/en_us/hero/assets_1/pdt-Boutiques-Holiday-2026-792374720136462.jpg",
+      "source": "Marriott"
+    },
+    {
+      "url": "https://jamtrading.jp/c/categories/tops/long-sleeve-shirt/long-button-down-shirt/eaa591703",
+      "title": "古着 ラルフローレン Ralph Lauren YARMOUTH 長袖 ボタンダウン ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwC4X0F3autf2Rre7ilidhLp0kTGON6SiNaA&s",
+      "image": "https://image.rakuten.co.jp/jam-ing/cabinet/items/eaa/5917/eaa591703_09.jpg",
+      "source": "古着屋Jam"
+    },
+    {
+      "url": "http://www.hifsd.com/products/p3/",
+      "title": "高性能纤维织物-无锡富仕德高科特材制造有限公司",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoGiKU6uqK9YyjrzKm3Cc2MHvUcJMqEpgHYQ&s",
+      "image": "http://www.hifsd.com/static/upload/image/20260410/1775798563966762.jpg",
+      "source": "无锡富仕德高科特材制造有限公司"
+    },
+    {
+      "url": "https://www.facebook.com/100089829466568/posts/nyhedvi-har-fået-den-lækreste-luksus-uldstrik-hjem-den-er-lavet-af-98-uld-og-er-/1089413680729604/",
+      "title": "✨Nyhed✨ Vi har fået den lækreste luksus uldstrik hjem ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-yRPYecqchP0RSOTx82VRkmlR3amVqpyu-A&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1089413647396274",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://jp.mercari.com/item/m63355872223",
+      "title": "フジボウ 半袖Ｕ首クレープシャツ Lサイズ 2枚セット - メルカリ",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2KHMfl9LZ_Iu5_fNZhPH9A-uN87ihRSnBUA&s",
+      "image": "https://static.mercdn.net/item/detail/orig/photos/m63355872223_12.jpg?1753236224",
+      "source": "メルカリ - Mercari"
+    },
+    {
+      "url": "https://www.instagram.com/onyx.fabric/reel/DXbju9NN8Dy/?hl=zh-cn",
+      "title": "N10,000 per yard Length is by 60 Kindly place order via DM",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3RPA9bJRKkF2jGPuTUwN7JwKWnqt7lsIdtw&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=4023024421565526668",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.nouryon.com/",
+      "title": "Nouryon - Chemistry that wins",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROfFOa_OjAtEI9qWY2wX8XXGB7JeurxVmYeg&s",
+      "image": "https://www.nouryon.com/globalassets/nouryon/01-home/main-navigation/menu_navigation_products_300x687.jpg?preset=image-780w",
+      "source": "www.nouryon.com"
+    },
+    {
+      "url": "https://www.amazon.sg/Texco-Unbleached-Backdrop-Apparel-Projects/dp/B0CD14WGVH",
+      "title": "Texco Inc Solid Color Cotton 60\" Unbleached Woven Muslin ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB-mkXjkmJtvLOMPJEaVMjwxioNX5FhJFrUQ&s",
+      "image": "https://m.media-amazon.com/images/I/81EB4mKNCSL.jpg",
+      "source": "Amazon.sg"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "search_type": "all",
+    "recorded_at": "2026-12-01T22:05:32",
+    "query_sha256": "328358cb493ce46f11d7db45fcb58b1f11fd1648a0e0f71da08740619172d4e7",
+    "source_path": "D:/ai game creat/ad-sentry/data/rehearsal_data/elements/91563bef8bdb09fcf0d5321139cf0b38f7ce9db4e81437257deaf297aaf72b7d/f00_person_02_ed79ec.png",
+    "exact_matches": 0,
+    "visual_matches": 60,
+    "latency_s": 8.389
+  }
+}

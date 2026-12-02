@@ -1,0 +1,64 @@
+{
+  "engine": "google",
+  "query": "海尔 海尔 厨房",
+  "results": [
+    {
+      "position": 1,
+      "title": "Haier Small Appliances - Big features",
+      "link": "https://www.youtube.com/watch?v=PnS_l1AKhsI",
+      "snippet": "Haier's compact appliances, like the 24-inch dishwasher & small fridge, offer big features for urban spaces and smaller homes."
+    },
+    {
+      "position": 2,
+      "title": "Haier Full-Size Range with Built-In WiFi",
+      "link": "https://www.youtube.com/watch?v=uhWd5pgJgkg",
+      "snippet": "See how the range works with your smart device, so you can preheat the oven remotely and start baking the moment you get home."
+    },
+    {
+      "position": 3,
+      "title": "Haier Full-Size Range with Dishwasher-Safe Knobs",
+      "link": "https://www.youtube.com/watch?v=daNPTe-4v3Q",
+      "snippet": "Time saving and convenient, see how dishwasher-safe knobs make kitchen cleanups quick and easy. To learn more about Haier full-size ranges, ..."
+    },
+    {
+      "position": 4,
+      "title": "廚電產品彙整",
+      "link": "https://www.haierpro.com.tw/category/kitchen_products/",
+      "snippet": "洗碗機，這個能讓你從繁瑣家務中解脫的廚房神器，正成為越來越多... Read more · 解放雙手，家庭新寵！ 海爾W32 AI 變頻洗碗機，高階規格兼具實惠價格!"
+    },
+    {
+      "position": 5,
+      "title": "Cooking Built-In | Haier - Teaser Series 4",
+      "link": "https://www.youtube.com/watch?v=fvjkazO8PsM",
+      "snippet": "Electric Roaster Oven: A Humble Kitchen Hero? I Want To Cook•100K ... 2027 Kitchen Design Trends: What's In, What's Out (and What to Skip)."
+    },
+    {
+      "position": 6,
+      "title": "Modern Kitchen Appliance Package",
+      "link": "https://www.pinterest.com/pin/137219119888288491/",
+      "snippet": "This line of Haier kitchen appliances is designed to meet the needs of modern life with innovative technology and intuitive controls, ..."
+    },
+    {
+      "position": 7,
+      "title": "告别等待，享受即热的美好生活——海尔智能家用即热式小厨宝",
+      "link": "https://www.sohu.com/a/1102072060_122528565",
+      "snippet": "这款小厨宝以其5500W的大功率和变频恒温技术，确保你在厨房的每一次用水都能瞬间获得理想温度，无需等待，无需多余的准备时间。无论是洗碗、清洗食材， ..."
+    },
+    {
+      "position": 8,
+      "title": "Haier: Appliances",
+      "link": "https://www.amazon.com/Appliances-Haier/s?rh=n%3A3419764011%2Cp_89%3AHaier",
+      "snippet": "Haier QAS740RMSS 24\" Electric Freestanding Range with Convection and Modular Backguard 2.9 cu. ft. Oven Capacity Storage Drawer 4 Element in Stainless Steel."
+    },
+    {
+      "position": 9,
+      "title": "Introduction to Haier Kitchen Appliances Global Collection",
+      "link": "https://www.youtube.com/watch?v=dumRAWClK-k",
+      "snippet": "Haier Kitchen Appliances Global Collection features AI smart airflow, Wi-Fi control, Bluetooth, and a gas hob timer."
+    }
+  ],
+  "_meta": {
+    "recorded_at": "2026-12-02T15:50:28",
+    "latency_s": 1.76
+  }
+}

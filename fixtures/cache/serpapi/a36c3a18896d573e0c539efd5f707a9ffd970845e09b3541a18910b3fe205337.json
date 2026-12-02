@@ -1,0 +1,492 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://www.chery.cn/vehicles/tiggo9/",
+      "title": "全新一代瑞虎9",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAIC02zvPvPUa6WoMKHd91LrChU852UEXJQA&s",
+      "image": "https://material.chery.cn/media/yuqhzy0q/蓝-2x-2.png",
+      "source": "奇瑞"
+    },
+    {
+      "url": "https://m.gasgoo.com/news/70454879.html",
+      "title": "盖世汽车",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRh6KN_40B3cvBJtgnRGQMIQIL-3JvMCVgCbQ&s",
+      "image": "https://imagecn.gasgoo.com/moblogo/News/UEditor/image/20260423/6391253372200709059324635.png",
+      "source": "盖世汽车"
+    },
+    {
+      "url": "https://www.bitauto.my/zh/wiki/奇瑞 Jaecoo 8/",
+      "title": "奇瑞Jaecoo 8",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvnCciZCuUD0574KekerzJBFGRUaVFa14dQQ&s",
+      "image": "https://global-img.bitauto.com/usercenter/yhzx/20260528/590/w1260_m0_yichecar_993222259074155.webp",
+      "source": "BitAuto Malaysia"
+    },
+    {
+      "url": "https://db.m.auto.sohu.com/model_7069/a/1057183623_114596",
+      "title": "BBA新车新姿态：全新奥迪Q9撞脸瑞虎9？谁家造型最有争议？",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQF-v8WnplRkfBLTd2eMHzfxEF3QcxLQLFi3A&s",
+      "image": "https://q3.itc.cn/images01/20260731/9d1cc1bffaed433d9848f5d4b03d51ec.jpeg",
+      "source": "db.m.auto.sohu.com"
+    },
+    {
+      "url": "https://www.bitauto.my/zh/wiki/奇瑞瑞虎9/",
+      "title": "奇瑞瑞虎9",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTO-AZo6hTFJm0RjaqGMrJVCuuJFuRRAo5ShA&s",
+      "image": "https://global-img.bitauto.com/usercenter/yhzx/20260602/600/w1260_m0_yichecar_036354860041400.webp",
+      "source": "BitAuto Malaysia"
+    },
+    {
+      "url": "https://directionselection.en.made-in-china.com/product/fxlRycUMmQaT/China-Chery-Tiggo-9X-2026-Model-2-0t-8at-Deluxe-Version-5-Seat-Midsize-SUV.html",
+      "title": "Chery Tiggo 9X, 2026 Model, 2.0t-8at Deluxe Version, 5-Seat ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqEyJa7i9VkosJ2QG01uXdfwDO66zOw_YDWw&s",
+      "image": "https://image.made-in-china.com/2f0j00VTEcQiRmTafv/Chery-Tiggo-9X-2026-Model-2-0t-8at-Deluxe-Version-5-Seat-Midsize-SUV.webp",
+      "source": "Wuhu Direction Selection Supply Chain Management Co., Ltd"
+    },
+    {
+      "url": "https://chejiahao.autohome.com.cn/info/25292012",
+      "title": "限时权益价14.69万元起，新款奇瑞瑞虎9正式上市_车家号_汽车之家",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThhpQCb3HxoUkv2WgVDYnrstxe-vtqhd3FDQ&s",
+      "image": "https://www2.autoimg.cn/chejiahaodfs/g33/M0A/21/03/400x400_0_f42_autohomecar__ChxpVmno6kSATft6AEGCxg3SFHc627.jpg",
+      "source": "车家号- 汽车之家"
+    },
+    {
+      "url": "https://auto.sina.cn/2026-08-03/detail-inikzkkm6247815.d.html?vt=4",
+      "title": "BBA新车新姿态：全新奥迪Q9撞脸瑞虎9？谁家造型最有争议？|奔驰 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsqsaFwwkMWFExc2WkHrA0UV4ZEc7pEs556Q&s",
+      "image": "https://k.sinaimg.cn/n/sinakd20114/202/w1756h846/20260803/0559-5513f3a325ad01352163f96f3b935910.jpg/w700d1q75cms.jpg?by=cms_fixed_width",
+      "source": "新浪汽车"
+    },
+    {
+      "url": "https://manual.mychery.com/T26FL1ICE/",
+      "title": "全新一代瑞虎9 | 电子说明书",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQn73UTZ7g5Q1Z5t3IQO0m-OMcd2h-PtJsYNg&s",
+      "image": "https://test2.cherymanuals.com/uploads/20260528/73d46efafb2c45b6249da379838f9aa9.jpg",
+      "source": "manual.mychery.com"
+    },
+    {
+      "url": "https://db.auto.sina.cn/car/71357/",
+      "title": "奇瑞2024款瑞虎9 2.0T 自动两驱超舒适•尊享版】报价_参数_图片 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlnDV2BO82nvKu3VRwNSSYTvlGlPt4aTidrg&s",
+      "image": "http://auto5.sinaimg.cn/autoimg/car/21/41/132244121_340.jpg",
+      "source": "新浪"
+    },
+    {
+      "url": "https://carnewschina.com/2024/06/19/2024-chery-tiggo-9-enters-market-starting-at-21000-usd/",
+      "title": "2024 Chery Tiggo 9 enters market starting at 21,000 USD",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1bTQl7Hf8nU70GP8cusRqkwnU7OrlYV3zSg&s",
+      "image": "https://carnewschina.com/wp-content/uploads/2024/06/2024-Chery-Tiggo-9.jpg",
+      "source": "Car News China"
+    },
+    {
+      "url": "https://db.auto.sohu.com/model_7069",
+      "title": "瑞虎9】瑞虎9报价_瑞虎9图片_瑞虎9参数_瑞虎9文章_瑞虎9视频_ ...",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZ6JAQ0qtaXk1pZ884pi0OhtQj9O8L7rcjCA&s",
+      "image": "https://m3.auto.itc.cn/c_zoom,w_1024/30287921.JPG",
+      "source": "搜狐"
+    },
+    {
+      "url": "https://chinachery.com/models/tiggo9/",
+      "title": "CHERY Tiggo 9 Price & Specs | China Export",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrZFqZu4WLccLtmKM0VFhXsIPJaVGtvxJm1w&s",
+      "image": "https://media.yutaiautos.com/topics/chinachery/20261108-launch/media/derived-2026-11-08/tiggo9-card-566dd41209-960.webp",
+      "source": "Chery Tiggo 9 & Tiggo 8 Pro Price | China SUV & Hybrid Export"
+    },
+    {
+      "url": "https://paultan.org/cn/2024/09/26/2025-chery-tiggo-9-launched-in-china/",
+      "title": "Chery Tiggo 9 小改款中国首发, 旗舰七人座SUV, 有2.0T纯引擎与 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQg6noB2_jDSn6kh4nWA9jdotq-sQH2dL5XUA&s",
+      "image": "https://paultan.org/cn/image/2024/09/2025-Chery-Tiggo-9-C-DM-PHEV-China-launch-3-e1727347936955-850x435.jpg",
+      "source": "paultan.org"
+    },
+    {
+      "url": "https://www.cqnews.net/1/detail/1102539311602188288/web/content_1102539311602188288.html",
+      "title": "预售丨同级独有B柱出风口奇瑞瑞虎9预售价15.5万元起--华龙网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMxC3zl5tJasjh-K5Km5rkbGIGdraC4IUYfw&s",
+      "image": "https://res.cqnews.net/url/1/2023/5/1/dYcJZqk3664xd9onGPCt8YqvdgNqlrHxXiq.png",
+      "source": "华龙网"
+    },
+    {
+      "url": "https://car-supplier.en.made-in-china.com/product/WPORkBGdfQhS/China-Brand-New-2027-Chery-Tiggo-9-2-0t-Falcon-500-Awd-SUV-5-Seater-Flagship-Family-Car-Made-in-China.html",
+      "title": "Brand New 2027 Chery Tiggo 9 2.0t Falcon 500 Awd SUV 5 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfxHiG0_P_T6xDj-Hj5Qhjal14guEhlBiL_A&s",
+      "image": "https://image.made-in-china.com/2f0j00DfvshdbWllkM/Brand-New-2027-Chery-Tiggo-9-2-0t-Falcon-500-Awd-SUV-5-Seater-Flagship-Family-Car-Made-in-China.webp",
+      "source": "Yufeng Auto Technology (Shanghai) Co., Ltd."
+    },
+    {
+      "url": "https://carnewschina.com/2022/12/27/chery-tiggo-9-is-a-new-7-seat-suv-for-china/",
+      "title": "Chery Tiggo 9 Is A New 7-Seat SUV For China",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJpvaqFwPPq1wH-MXaSiZn2Dq-JCLptskp5A&s",
+      "image": "https://carnewschina.com/wp-content/uploads/2022/12/chery-tiggo-9-00a.jpg",
+      "source": "Car News China"
+    },
+    {
+      "url": "https://www.chery.cn/vehicles/tiggo8prochampion/",
+      "title": "瑞虎8 PRO",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQC33KYsqO1BtumCH-JMPNDPv5C2236Cg4clA&s",
+      "image": "https://material.chery.cn/media/enpb2ctr/无版瑞虎8plus-45-input-2x.png",
+      "source": "奇瑞"
+    },
+    {
+      "url": "https://ichelabamotor.com/product/chery-tiggo-9/",
+      "title": "Chery Tiggo 9 China Vehicle - iChelaba Motor",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRn7Fm5eQf801Wv3dvi3WNqNQgoCX7HdEXfWg&s",
+      "image": "https://ichelabamotor.com/wp-content/uploads/2023/11/Chery-Tiggo-9-3.jpg",
+      "source": "iChelaba Motor"
+    },
+    {
+      "url": "https://www.alibaba.com/product-detail/CHERY-TIGGO-9-SUV-2023-Model_1600909727239.html",
+      "title": "Chery Tiggo 9 SUV 2023 Luxury Edition: 2.0L Turbo, 4WD ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7j0qzxgc7x3qydi78DRVeQ5ta034gPqQKlA&s",
+      "image": "https://s.alicdn.com/@sc04/kf/Hac52e019f30543c58920d1d2f1af8dfd7.png",
+      "source": "Alibaba.com"
+    },
+    {
+      "url": "https://chejiahao.m.autohome.com.cn/info/25294315",
+      "title": "奇瑞瑞虎9改款上市：全新内饰+30英寸大屏，起价14.69万元_车家号 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHbbsGOUdUHRaio0TdcoSct52tP448aF1ckA&s",
+      "image": "https://cjh2.autoimg.cn/chejiahaodfs/g34/M02/20/03/autohomecar__ChtpWGnpj8WACTIjAAIvFy5nOzA14.jpeg?x_image_process=text/5paw6L2m6L-3572R/fontSize/12",
+      "source": "车家号- 汽车之家"
+    },
+    {
+      "url": "https://www.eet-china.com/mp/a489859.html",
+      "title": "奇瑞全新一代瑞虎9车型正式上市-电子工程专辑",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQo0FkoGakXKn4ve0XBRT6ZNWdfVBfoqMdU-g&s",
+      "image": "https://static.mianbaoban-assets.eet-china.com/xinyu-images/MBXY-CR-0e9cdd68b7be8cfc8829651f6bd06b12.png",
+      "source": "电子工程专辑"
+    },
+    {
+      "url": "https://m.baike.com/wikiid/7238973655219623229",
+      "title": "奇瑞瑞虎9 - 抖音百科",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMzWP11gE3xDCsqVG3SCY7PHIJRGWQowcVtg&s",
+      "image": "https://p3-sdbk2-media.byteimg.com/tos-cn-i-xv4ileqgde/ed4f38c79d844706924663cb3081e6c6~tplv-xv4ileqgde-image.image",
+      "source": "抖音百科- 互动百科"
+    },
+    {
+      "url": "https://car.m.yiche.com/qiruit26/",
+      "title": "瑞虎9】奇瑞T26报价,奇瑞T26图片_易车",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfzW0kn4vV0bwpt0DEtujrfMs-33Zin02_PA&s",
+      "image": "https://img8.bitautoimg.com/usercenter/autoalbum/files/20260422/572/w228_yichecar_202604228127684830657265633.png.webp",
+      "source": "易车"
+    },
+    {
+      "url": "https://www.centuryautomobile.com/chery-2023-tiggo-9-57seater-suv-product/",
+      "title": "China Chery 2024 Tiggo 9 5/7seater SUV Manufacturer and ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2BLROhHYC2FfXNdgwKXLVRtOLnWQTS-aBSg&s",
+      "image": "https://cdn.globalso.com/centuryautomobile/chery-tiggo-9zhu_5.jpg",
+      "source": "Auto Industry, SUV Cars, US Automotive"
+    },
+    {
+      "url": "https://www.bitauto.com/article/1003108942746/",
+      "title": "奇瑞新款瑞虎9实车亮相，换装大尺寸双联屏，2.0T发动机| BitAuto",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBRa2NBrTL888x3Shhce6osdOgBJLVD3_MKg&s",
+      "image": "https://global-img.bitauto.com/usercenter/yhzx/20260408/859/w1200_yichecar_565140185971743.jpg.webp",
+      "source": "BitAuto"
+    },
+    {
+      "url": "https://db.m.auto.sohu.com/model_6355/a/1013177657_121253448",
+      "title": "油电同权破局而立奇瑞汽车\"新燃油之夜\"暨全新一代瑞虎9上市",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR93SKFelkhViv8WB7P5kFJthq8XHkDqYt97w&s",
+      "image": "https://q5.itc.cn/images01/20260422/a848d6c5888b40fcae8708681aa24ee0.jpeg",
+      "source": "汽车标志"
+    },
+    {
+      "url": "https://carnewschina.com/2023/04/28/chery-tiggo-9-suv-pre-sale-starts-on-april-29-priced-at-23100-usd/",
+      "title": "Chery Tiggo 9 SUV pre-sale starts on April 29, priced at ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_V3VUt6VbPZ4BISuLIkR0Z0-jahAdThKdXQ&s",
+      "image": "https://carnewschina.com/wp-content/uploads/2023/04/2-57.jpg",
+      "source": "Car News China"
+    },
+    {
+      "url": "https://www.auto-in-china.com/introducing-the-new-chery-tiggo-8-plus-a-powerful-and-stylish-suv-starting-at-rmb-109900/",
+      "title": "Introducing the New Chery Tiggo 8 PLUS: A Powerful and ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIF18KteaIyoMsllyVUeWlGRAKul566Iff5Q&s",
+      "image": "https://www.auto-in-china.com/candidate-media/2024/09/1-1-18.webp",
+      "source": "Auto in China"
+    },
+    {
+      "url": "https://chejiahao.autohome.com.cn/info/25103231",
+      "title": "新款奇瑞瑞虎9实车亮相！内饰焕然一新，增加副驾娱乐屏_车家号_ ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB4Zi8Zd8r5fIvbA1phzkUFJ4G_OCV1IEg8A&s",
+      "image": "https://cjh2.autoimg.cn/car2.autoimg.cn/cardfs/product/g34/M06/26/E9/autohomecar__ChtpWGm8ELmANux3ADPvc_WLYv4728.jpg?x_image_process=text/6L2m5aSn54Ku5ZKp/fontSize/12",
+      "source": "车家号- 汽车之家"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=T9Eq19Vb4U8",
+      "title": "Flagship of Tiggo Series, Both Luxury and Comfort, New ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNvIaSk1nrtv1L4sx3Wdj2OYlfDuN1exTQPw&s",
+      "image": "https://i.ytimg.com/vi/T9Eq19Vb4U8/maxresdefault.jpg",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://www.gneenev.com/news/industry-news/chery-auto.html",
+      "title": "Chery Auto puts TIGGO 9 flagship SUV onto market, starting ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVhs7BiLPxIHsVe6IWy-kcEdkNVUoJ57-iHw&s",
+      "image": "https://www.gneenev.com/d/images/image(325).png",
+      "source": "topev"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Chery_Tiggo_9",
+      "title": "Chery Tiggo 9 - Wikipedia",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRu7iJIm0L82hAB-sbK4vXjT3wl8AnVCIPqNA&s",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Chery_Tiggo_9_01.jpg/1280px-Chery_Tiggo_9_01.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+      "source": "Wikipedia"
+    },
+    {
+      "url": "https://www.instagram.com/p/CrKrM3NSLoJ/",
+      "title": "All-new Chery Tiggo 9 flagship SUV shown at Auto Shanghai 2023",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcRO9lhdQl8q8iN1fjgysGGHTOTzxspn279Q&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3083466888383565344",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.alibaba.com/product-detail/2025-Chery-Tiggo-9-Autos-New_1601601148062.html",
+      "title": "2025 Chery Tiggo 9 Autos New Cars 2.0T 8AT 4WD 7 Seats ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvk86q92dzUpwpLwWlCCm1ecYBt2A18kwVDQ&s",
+      "image": "https://sc04.alicdn.com/kf/H8682538ba8584d3390ac288744aa31b4h.jpg",
+      "source": "Alibaba"
+    },
+    {
+      "url": "https://auto.sina.cn/newcar/2023-05-30/detail-imyuyvky2171268.d.html",
+      "title": "奇瑞瑞虎9正式上市售价15.29-20.39万元-手机新浪汽车",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9XV4n7M5ab2g3R30oyBre8oBEbfU2ww9gCw&s",
+      "image": "https://n.sinaimg.cn/auto/transform/299/w660h439/20230525/5119-966f97e7281c51999695f99e1e2c43d3.jpg",
+      "source": "新浪汽车"
+    },
+    {
+      "url": "https://share-m.kakamobi.com/m.toutiao.kakamobi.com/detail/?id=3482021",
+      "title": "燃油车的智能反击战全新一代瑞虎9如何重新定义新公路之王？",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbEkd_qxu4SfdXXMmaKgX_TsdbWBe_BHPPfQ&s",
+      "image": "https://toutiao.mc-cdn.cn/toutiao-image/2026/04/22/21/384e6f00884c47a3825d6ee40c02ec67.jpg!jpg",
+      "source": "share-m.kakamobi.com"
+    },
+    {
+      "url": "https://www.autohled.cz/en/a/chery/tiggo-9-phev/motory",
+      "title": "Chery Tiggo 9 PHEV - engine and powertrain overview ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT93XRXXpi63P2qFM4c4E84EMpal6XgjGX93A&s",
+      "image": "https://autohledmagazin.cz/api/fc/img-resizer/optimize.php?src=https://autohled.eu/media/images/a/chery/tiggo-9-phev/2025/chery-tiggo-9-phev.jpg&w=3840&q=75&f=webp",
+      "source": "Autohled"
+    },
+    {
+      "url": "https://www.drawell-ridever.com/item/chery-tiggo-9",
+      "title": "Chery Tiggo 9",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKYdmAq0EX_0x3unwZeGkjkvBPZ3Dagvi54g&s",
+      "image": "https://file.infoservision.com/1367711957452476417/1664906318406815745.webp",
+      "source": "Drawell-China's leading automotive export supplier"
+    },
+    {
+      "url": "https://www.tiktok.com/@chinesecarsshow_/video/7642922415948860685",
+      "title": "All New 2027 Chery Tiggo 9: Exterior & Interior at Beijing ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnEFdaI6h_3QjNBtPKVSkJUuoZ55YA7cPTdw&s",
+      "image": "https://www.tiktok.com/api/img/?itemId=7642922415948860685&location=0&aid=1988",
+      "source": "TikTok"
+    },
+    {
+      "url": "https://www.qichejingwei.com/brand/range-1001.html",
+      "title": "瑞虎9全系车型大全|参数对比、价格区间、最新车型、视频、图片 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNjbc-6NqnHEoxB-aQEu7B86RFLxSCqa2KNg&s",
+      "image": "https://papu.qichejingwei.com/file/33/49/1750324153229.png!jw.max.origin",
+      "source": "汽车经纬网"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=mjLzBV0WT50",
+      "title": "2025 NEW CHERY TIGGO 9 SUV 2.0T 800km range under $25,000 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8P6R5M9CaV9TDXQ1njsRNZWzN7CowYv2-DA&s",
+      "image": "https://i.ytimg.com/vi/mjLzBV0WT50/maxresdefault.jpg",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://www.gateway2lease.com/cars/chery/tiggo9",
+      "title": "Chery TIGGO9 Lease Deals | Gateway2Lease",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAO4jjVEy0bzfAz_RgL4NpS9G_tcF55evhGA&s",
+      "image": "https://images.gateway2lease.com/vehicle/thumbs/tiggo9-CYT9",
+      "source": "Gateway2Lease"
+    },
+    {
+      "url": "https://baike.baidu.com/item/瑞虎9/62531547",
+      "title": "瑞虎9_百度百科",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQV9pJhB7f_lwvZKtO_qeTHjC7b7GWSaxEvrg&s",
+      "image": "https://bkimg.cdn.bcebos.com/smart/a8ec8a13632762d0f703fea204b01ffa513d26976823-bkimg-process,v_1,rw_16,rh_9,maxl_641,pad_1?x-bce-process=image/format,f_auto",
+      "source": "百度百科"
+    },
+    {
+      "url": "https://chejiahao.autohome.com.cn/info/27000153",
+      "title": "奇瑞全新SUV首发亮相，外观很霸气，5/7座皆可选，售价10万级_车 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCLk_5E3gsOHMnYZnGTimwvw54OoQ5Xivc_Q&s",
+      "image": "https://cjh2.autoimg.cn/chejiahaodfs/g34/M02/83/40/autohomecar__ChxpV2sMPAeACI4wAAWQvNq95_Y062.jpg?x_image_process=text/6ICB5p6X6K-06L2m/fontSize/12",
+      "source": "车家号- 汽车之家"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Chery_Tiggo_9,_front_quarter.jpg",
+      "title": "File:Chery Tiggo 9, front quarter.jpg - Wikimedia Commons",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWgcWClin6iHB8X2DhJ_oA3XAdBwvkZB51Ow&s",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Chery_Tiggo_9,_front_quarter.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "source": "Wikimedia Commons - Wikimedia.org"
+    },
+    {
+      "url": "https://www.facebook.com/autochinese/posts/cherys-flagship-suv-tiggo-9-goes-live-chery-tiggo9/535514541898750/",
+      "title": "Chery Tiggo 9 SUV officially released",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1atMwxRvwPHsP6rNj-7hE_MT1_YnT9uc6Lg&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=535513925232145",
+      "source": "Facebook"
+    },
+    {
+      "url": "http://m.chexun.com/2026-04-23/114375193.html",
+      "title": "大5座SUV终结者！岚图泰山X8预售30.29万起-车讯网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxijoKaljStSlY5qxygYoUHzUbA6UV8Pv7DQ&s",
+      "image": "http://i1.chexun.net/images/2026/0423/64963/news_default_B33413743A1690901FA8EA999EB29D51.jpg",
+      "source": "车讯网"
+    },
+    {
+      "url": "https://carnewschina.com/2023/02/28/chery-tiggo-9-suv-unveiled-in-china-with-a-price-of-23060/",
+      "title": "Chery Tiggo 9 SUV Unveiled In China With A Price Of $23,060",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR14BI9E0s_YhclT6vjUO2d0H1bSSI3FJrR_A&s",
+      "image": "https://carnewschina.com/wp-content/uploads/2023/02/chery-tiggo-9-l-1-800x732.jpg",
+      "source": "Car News China"
+    },
+    {
+      "url": "https://www.cheryinternational.com/global/models/tiggo/tiggo9/index.html",
+      "title": "Chery Tiggo 9 ｜Power, Engine, Interior｜Chery international",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTixvBWxJGN4Wg52EfwBZtVHYox-Y9BYHwoBg&s",
+      "image": "https://www.cheryinternational.com/global/data/tms/website/html/images/tiggo9/pic04_03.jpg",
+      "source": "Chery international"
+    },
+    {
+      "url": "https://db.auto.sina.cn/car/82379/",
+      "title": "奇瑞2026款瑞虎9 2.0T 自动四驱旗舰版】报价_参数_图片– 新浪汽车",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbhgnTx0uQvCXM9_qt9oY7txmu2SGdzWGa2Q&s",
+      "image": "http://auto.sinaimg.cn/autoimg/car/04/00/132200004_340.jpg",
+      "source": "新浪汽车"
+    },
+    {
+      "url": "https://motorworldgroupsxm.com/listings/chery-tiggo-9/",
+      "title": "Chery Tiggo 9 | Motorworld Group",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnIwoU6p_OPqbps_F9Dd21VH4bjjJiE2gv1g&s",
+      "image": "https://motorworldgroupsxm.com/wp-content/uploads/tiggo-9-thumb-arctic-white-1.png",
+      "source": "Motorworld Group"
+    },
+    {
+      "url": "https://m.made-in-china.com/product/New-Chery-Tiggo-9-SUV-From-China-Chery-Tiggo9-2119538982.html",
+      "title": "New Chery Tiggo 9 SUV From China Chery Tiggo9 - 2024 Tiggo 9 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4YEyK0a4eBv1Wu90AE0UtzF45dNw9FCbJgw&s",
+      "image": "https://image.made-in-china.com/2f0j00tNvbKORFMcrC/New-Chery-Tiggo-9-SUV-From-China-Chery-Tiggo9.webp",
+      "source": "Made-in-China.com"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "search_type": "all",
+    "recorded_at": "2026-12-02T15:20:24",
+    "query_sha256": "a36c3a18896d573e0c539efd5f707a9ffd970845e09b3541a18910b3fe205337",
+    "source_path": "D:/ai game creat/ad-sentry/fixtures/eval_blind/holdout_public_ads/images/chery_tiggo9_front.png",
+    "exact_matches": 0,
+    "visual_matches": 60,
+    "latency_s": 5.253
+  }
+}

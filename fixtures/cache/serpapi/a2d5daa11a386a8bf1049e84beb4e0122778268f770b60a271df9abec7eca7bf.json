@@ -1,0 +1,530 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://www.atcomm.cn/en/work/lining-curry-wide-open/",
+      "title": "Li-Ning × Stephen Curry: Wide Open | @comm",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2xd5Fb5NneEr2SQZpzdnUi5L_gWlSNWWX2Q&s",
+      "image": "https://www.atcomm.cn/case-media/20261006/lining-curry-wide-open/kv-horizontal.png",
+      "source": "www.atcomm.cn"
+    },
+    {
+      "url": "https://www.instagram.com/p/DcvaT66GNbz/",
+      "title": "Curry深圳線下見面會」—— Stephen Curry粉絲獨家見面會Giveaway ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxciY6oDAkBxrOyuylKC7Lt-3CdzeRyV55fA&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3976512714122516211",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://nowre.com/fashion/741612/liningfanwuquanxinshaoburuchuanxiliexianshidenglu-solestage-chengdoudian/",
+      "title": "李宁反伍全新「少不入川」系列限时登陆SOLESTAGE 成都店– NOWRE现客",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2WVH_6uGnRx5CHzUEhlMaCsPC4v_8WiUs7w&s",
+      "image": "https://files.nowre.com/articles/2026/08/1234-11.png?x-oss-process=image/resize,w_1200/format,jpg/quality,q_82",
+      "source": "NOWRE"
+    },
+    {
+      "url": "https://m.sohu.com/a/1068723873_138481?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+      "title": "9月9日启程！库里开启李宁时代首次中国行北京东莞深圳香港四城_ ...",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnD6OJKIV5V9OLd7VeOiAoBnYw672-YKTYrg&s",
+      "image": "https://q2.itc.cn/q_70/images03/20260828/38b613ffc0eb4533a2381ce60edfbc95.jpeg",
+      "source": "搜狐"
+    },
+    {
+      "url": "https://www.lining.my/?lang=zh-CN",
+      "title": "LI-NING – Shop Now, Pay Later via ATOME / GRABPAY",
+      "match_type": "similar",
+      "domain_kind": "official",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPc55VcP9U7U0kho3JJ8OFraGOekw33OXhaA&s",
+      "image": "https://cms-static.cdn.91app.com.my/images/original/200057/2dc4f39b-7347-4b50-b246-dcd4c14301bf-1790956788-jdtf6qoh3b_m_1920x2100_1280x1400_1124x1229_800x875_600x656_400x438.jpg",
+      "source": "LI-NING",
+      "note": "品牌官网域名（李宁）"
+    },
+    {
+      "url": "https://nowre.com/sneaker/326201/feixiangrongyaozhidianlininghudie-2018-nyfw-sankuanpeiseqiangshilaixi/",
+      "title": "飞向荣耀之巅，李宁蝴蝶2018 NYFW 三款配色强势来袭– NOWRE现客",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRzXINDke2NvlDBAcD_e5yb2kVi5VYaATVjg&s",
+      "image": "https://files.nowre.com/articles/2026/08/1234-11.png",
+      "source": "NOWRE"
+    },
+    {
+      "url": "https://www.hoopcity.co.kr/brands/lining?page=1&sortType=POPULAR",
+      "title": "LINING | 훕시티 (HOOPCITY)",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1EuZcPii_4x5PzlIJ5L8ASlAmsJPaqkDK1g&s",
+      "image": "https://static.flatten-corp.com/content_file/70/content/1793348452197.461.jpg",
+      "source": "훕시티"
+    },
+    {
+      "url": "https://www.threads.com/@edcongabrielyau/post/DdEF0vslWMz/終於等到-lininghk-公佈-2026-curry-china-tour-香港站最新動向咖喱仔-stephencurry30-香港快閃見面會-福利放送-20/",
+      "title": "終於等到lining.hk 公佈2026 Curry China Tour 香港站最新動向 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwydEK-648YHL7TLg4MxjSMHKTRiqh9zIQfQ&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/threads/DdEF0vslWMz/0/image.jpg",
+      "source": "Threads"
+    },
+    {
+      "url": "https://bbs.hupu.com/642135602.html",
+      "title": "万向皆开！李宁品牌官宣库里将于9-NBA-勇士专区-虎扑社区",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6wMiGVCE1Rr-EBYDRQstiNttSaMygN_f4IQ&s",
+      "image": "https://i1.hoopchina.com.cn/news-editor/f725f44b3f1321d666696410a7de1461_w_2560_h_1440_.jpeg",
+      "source": "虎扑"
+    },
+    {
+      "url": "https://www.instagram.com/p/DcwGr9ISFP8/",
+      "title": "2026 Curry China Tour 👌🏻 9月9至14日🏀 北京東莞深圳香港想見 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_NWtlNF70DHyY-CwfIULfuI4BTqODntIq7w&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3976707879821923324",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://baike.baidu.com/en/item/2026 Stephen Curry China Tour/5515297",
+      "title": "2026 Stephen Curry China Tour_Baiduwiki",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwwDM5B_3RktOsnJ0AnIJRNasvad95i9_UaQ&s",
+      "image": "https://gbaike-image.cdn.bcebos.com/1f178a82b9014a90f603162f2f2a2e12b31bb15140a9/1f178a82b9014a90f603162f2f2a2e12b31bb15140a9_16_9?x-bce-process=image/format,f_auto",
+      "source": "baike.baidu.com"
+    },
+    {
+      "url": "https://www.homieee.tw/item/awsw387-1-awsw387-2",
+      "title": "LiNing 李寧Curry 柯瑞透氣吸汗抗菌舒適專業籃球襪運動襪男女同 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAh93i2de0kns4qEkg1PgWf4dIf8dtPPuzmw&s",
+      "image": "https://image.bvshop.tw/7049/product/7049_6b015fa9141e2.jpg.webp",
+      "source": "Homieee Shop"
+    },
+    {
+      "url": "https://en.lining.com/",
+      "title": "Li-Ning Official Site | Innovation in Sportswear & Footwear ...",
+      "match_type": "similar",
+      "domain_kind": "official",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCdVOVXtEwhNcPcJqvs0foeawZAf0cPEFVRQ&s",
+      "image": "https://img-va.myshopline.com/image/store/1747200456727/PC-5--1.jpg?w=1920&h=597&q=100",
+      "source": "en.lining.com",
+      "note": "品牌官网域名（李宁）"
+    },
+    {
+      "url": "https://www.sohu.com/a/1068711741_121119509",
+      "title": "官宣库里中国行！9月9日开启+6天四站将前往北京东莞深圳和香港_ ...",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdWo4l2Ach7NL8snASF9Ro1HpvJ49ko4rULQ&s",
+      "image": "https://q9.itc.cn/q_70/images03/20260828/307349b5bfa846d4a80881d4577fba99.jpeg",
+      "source": "搜狐"
+    },
+    {
+      "url": "https://www.threads.com/@hkkicksgram/post/DcvlXxdH4AD/想見-stephencurry30-lininghk-舉辦活動勝出者有機會到深圳參加-stephen-curry-見面活動參加連結httpsdocsgoogle/",
+      "title": "想見@stephencurry30 ? lining.hk 舉辦活動，勝出者有機會到深圳 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6j8wJ0uoJCT0FX0gxDCTkYwhi-Db_tTNe2Q&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/threads/DcvlXxdH4AD/0/image.jpg",
+      "source": "Threads"
+    },
+    {
+      "url": "https://jingxuan.douyin.com/m/video/7591345074240660977",
+      "title": "上来就双版本？26年度榜单预定？利刃6V2黑曜石实战测评今天给 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMqh1YIp4Q_BuevgaZcg2oug3EfpFCkw9VUg&s",
+      "image": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-i-0813c000-ce/owAyEiKm8pMoAcBxxpjaVGPAA0BVCaD6AIiPW~tplv-dy-resize-origshort-autoq-75:0.jpeg?lk3s=138a59ce&x-expires=1796180400&x-signature=Chqwbv7/W1YHpfNVK6DUxtkB3cs=&from=327834062_large&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=20261118115807888B69010B98B4778EB9",
+      "source": "抖音精选"
+    },
+    {
+      "url": "https://pub-zhtb.hizh.cn/a/202609/03/AP6a98d44fe4b0f49b071c0714.html",
+      "title": "官宣！库里他真的来了！粤BA全明星赛明日正式开启购票预约",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQq6OD5NvfC1DqW0c3BabHKUUvjnrpuQNftAA&s",
+      "image": "https://pub-point.hizh.cn/images/202609/03/6a98d44f0108262d4868ff25.jpeg",
+      "source": "珠海网"
+    },
+    {
+      "url": "https://www.instagram.com/p/DdLlxb_jTM5/",
+      "title": "On the second day of @stephencurry30 's China tour in ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBtNy-q3HTTsSJA5uW87QDc_a6i9apL4RYqA&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3984443539839009090",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://finance.sina.com.cn/wm/2026-08-28/doc-inipwnxt9930929.shtml?froms=ggmp",
+      "title": "官宣！库里要来东莞了！",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfqIDIP41J4_CWQtG8DvQArxXnx-3VYvKvsg&s",
+      "image": "https://n.sinaimg.cn/sinakd20260828s/210/w1080h1530/20260828/1e33-e22d3b2aea17b9e933d30ed5489e39c4.jpg",
+      "source": "新浪财经"
+    },
+    {
+      "url": "https://news.qq.com/rain/a/20260828A0A4DH00",
+      "title": "库里中国行时间确定！北京，东莞，深圳，香港见",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRT05yUTWLxq9J3S1kOxXqhjUBJaq-WV88F0g&s",
+      "image": "https://inews.gtimg.com/om_bt/O18byD288cjk14Z1dqx04JjkPuOGBocWMajChmD9uusjgAA/641",
+      "source": "腾讯新闻"
+    },
+    {
+      "url": "https://h5.ifeng.com/c/vivoArticle/v002pvipJaTAI6EE16xM4KPPCTCmDjYeUsE2zN1nRpp7eJY__?isNews=1&showComments=0",
+      "title": "库里中国行首站走进清华附中与李宁共启“开学第一堂体育课”",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8s-Dqqf9YKLr-IL6u6ODKsKHys4wHo1qXjA&s",
+      "image": "https://x0.ifengimg.com/ucms/2026_37/9894B8D709BCA24458DEBFB7CF4D06ED2CAE9DEF_size564_w832_h554.png",
+      "source": "凤凰网"
+    },
+    {
+      "url": "https://www.hkcna.hk/hk/content/s6aa28b21e4b01e987f7c5fd6.html",
+      "title": "斯蒂芬·庫里下周開啟中國之行李寧聯乘推香港特區限定T恤",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSO3Scm9CH8FYCCtPlA7YFgVmWaUlEbduTeJw&s",
+      "image": "https://static.hkcna.hk/dams-res/editing/image/202609/08/6a9eefd6e4b012429f399b80.jpg",
+      "source": "香港新聞網"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DclWClKAkkY/",
+      "title": "리닝×커리브랜드 첫 농구화 드디어 시작이다] 안녕하세요 바스켓 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwF3tUiS_rqM0mHY6y84SwdxWKI7ueVsNtow&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3973679180582897944",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://sports.sina.cn/nba/other/2026-09-02/detail-iniqkzky4615402.d.html?vt=4",
+      "title": "库里中国行即将开启！你有哪些故事和期待？留言抽李宁球鞋 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTysgTCzuyCY3hqdFtSpGxIEQj_4ZlKqTSUMg&s",
+      "image": "https://n.sinaimg.cn/spider20260902/134/w1086h1448/20260902/9b5b-3610a2daa991b9f5d10e0b44845b2930.jpg",
+      "source": "体育- 新浪"
+    },
+    {
+      "url": "https://www.tiktok.com/@wonka_daily/video/7684567677490187521",
+      "title": "準備好再次見到柯瑞了嗎？ #籃球也有溫度#庫裡#庫裡中國行#萬向 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQa9euBrssAha_M5yca-XMACj7Ttv3k8rXZ7A&s",
+      "image": "https://www.tiktok.com/api/img/?itemId=7684567677490187521&location=0&aid=1988",
+      "source": "TikTok"
+    },
+    {
+      "url": "https://m.weibo.cn/status/5336830641442670",
+      "title": "微博",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS16mWucgTX8hE1gLGyvaIGcripg2x77XitUg&s",
+      "image": "https://wx1.sinaimg.cn/orj480/664bd01fgy1igisbfqol6j20ox0x8dqy.jpg",
+      "source": "微博"
+    },
+    {
+      "url": "https://www.facebook.com/SSportsHK/photos/nba球星史提芬居里stephen-curry-將於9月再度訪港-李寧正式公布2026庫里中國行-整段行程由9月9日至14日舉行-城市包括北京東莞深圳同香港-香/1513758800786778/",
+      "title": "SSportsHK - NBA球星史提芬居里（Stephen Curry） 將於9月再度訪 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRg0g22XO2MMrDUSqSim4GtZH3fjs3zcxdTYw&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1513758800786778",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://news.qq.com/rain/a/20260902V0DMG200",
+      "title": "库里将空降东莞亮相粤BA全明星赛，9月4日开启购票预约",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXXsbY7MH9wthJv1wP3jGJ3HGADVVGfkeGDA&s",
+      "image": "http://puui.qpic.cn/vpic_cover/y3297gsli3c/y3297gsli3c_vt.jpg",
+      "source": "腾讯新闻"
+    },
+    {
+      "url": "https://m.sohu.com/a/1077695203_120985647/?pvid=000115_3w_a",
+      "title": "一人一城信念不变，库里公开表态要终老勇士，续约决定将近！_搜狐网",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHqpeAqPUSbbc-8BzC3fs5Jf_MDQR9l5fFCw&s",
+      "image": "https://q1.itc.cn/images01/20260918/53a7518c97254e36b3fc25d6cd3d4445.jpeg",
+      "source": "搜狐"
+    },
+    {
+      "url": "https://www.youtube.com/shorts/bfEK0oqyMlQ",
+      "title": "四城五双！库里中国行超多狠货来袭！ - YouTube",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2zH-TLowUZa5cIVtzmuT3_YOakZGuHccdPA&s",
+      "image": "https://i.ytimg.com/vi/bfEK0oqyMlQ/maxresdefault.jpg",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://www.facebook.com/tkp1902culture/posts/li-ning-x-curry-brand全新香港主題印花t恤及服飾系列nba超級巨星stephen-curry於今年6月宣布與-lining展開長遠的全球戰略/1113489688299107/",
+      "title": "Li-Ning x Curry Brand全新「香港主題印花T恤」及服飾系列】 NBA ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQg3Bfl_RJ3VXgTnrNmSuqYnrgH7JyWdwUJhQ&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1113489651632444",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://www.atcomm.cn/work/lining-curry-wide-open/",
+      "title": "李宁× 库里万向皆开| @comm 艾特",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWQ2g-4l1Kf0KDnG2AfiaZUFHsQNkB_u1t8A&s",
+      "image": "https://www.atcomm.cn/assets/case-studies/lining-curry-wide-open/tifo-city.jpg",
+      "source": "comm 艾特"
+    },
+    {
+      "url": "https://zhuanlan.zhihu.com/p/1939656249152115241",
+      "title": "当赛事营销来到「参与感」时代- 知乎",
+      "match_type": "similar",
+      "domain_kind": "blog",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-7JzaApA_NBEFhrEAB7tQTiu1RIPLJ5NVjg&s",
+      "image": "https://picx.zhimg.com/v2-4757aa88e30d3a202454fddf245c4e47_1440w.jpg",
+      "source": "知乎专栏"
+    },
+    {
+      "url": "http://m.zhibo8.com/news/web/nba/2026-05-25/6a13a6ac586c0native.htm",
+      "title": "还有什么是我们没有见识过的？四个字评价文班的logo压哨三分 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTceL12P6Nn4jZ3oASvUPYFy-26WQ7Qnt6mIw&s",
+      "image": "http://tu.duoduocdn.com/uploads/day_260525/202605250933473007_thumb.jpg",
+      "source": "直播吧"
+    },
+    {
+      "url": "https://www.instagram.com/p/DdI2d4VE9A8/",
+      "title": "據悉會在屯門舉行活動，有冇Curry fans已經買定新波鞋追星 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzif9rHyfzbdzauhyGn7VDs8-XYYQNtNuk7g&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3983673382818495386",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.etsy.com/market/slam_dunk_art",
+      "title": "Slam Dunk Art - Etsy",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1dA7vWb4HmSzUL0muBAzDCVVRCsu4QGXyPg&s",
+      "image": "https://i.etsystatic.com/54454940/r/il/a945b2/8700760366/il_300x300.8700760366_awm2.jpg",
+      "source": "Etsy"
+    },
+    {
+      "url": "https://kenlu.net/2026/08/li-ning-2026-curry-china-tour/",
+      "title": "新聞分享/ 咖哩大神九月展開中國行！Li-Ning 將推WOW 12、JB4 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6n7d15mWGNE4A9gLspm0nZWtv6wXNc2UI0A&s",
+      "image": "https://kenlu.net/wp-content/uploads/2026/08/Li-Ning-2026-CURRY-CHINA-TOUR-1.jpg",
+      "source": "KENLU.net"
+    },
+    {
+      "url": "https://www.designkit.cn/hot/351562",
+      "title": "漫画风海报图片素材-漫画风海报模板免费下载-美图设计室",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOQ_5re3N2U4VOoXFidK9EfpN_cXgfYdHz1w&s",
+      "image": "https://xiuxiu-pro.meitudata.com/posters/924623af3ed190bdff35120c73c02cc8.jpg",
+      "source": "美图设计室"
+    },
+    {
+      "url": "https://www.behance.net/gallery/79507703/3X3/modules/461162333",
+      "title": "天猫斗到底3X3城市争霸赛(5) | Images :: Behance",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5assxONVP3LPYl1397qrE0tNaihRzrPAi_A&s",
+      "image": "https://mir-s3-cdn-cf.behance.net/project_modules/fs/93e3eb79507703.5cc5721788f63.jpg",
+      "source": "Behance"
+    },
+    {
+      "url": "https://wallblush.com/es-ca/products/the-goat-wallpaper",
+      "title": "The GOAT - Basketball Wallpaper",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSufmggxI4dd-Vl9gs64oFp_DBOUFeEemxzMA&s",
+      "image": "https://wallblush.com/cdn/shop/files/1_cbaaaa57-b042-4f81-b331-9e736e83b10b.jpg?v=1714503588&width=1200",
+      "source": "wall blush"
+    },
+    {
+      "url": "https://www.nba.com/bucks/tickets",
+      "title": "Tickets | Milwaukee Bucks",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpLPuxFEOHw2IQ3PjabJX6OFni4d2ABw5SXQ&s",
+      "image": "https://cdn.nba.com/teams/uploads/sites/1610612749/2026/10/BucksTicket_WebpageOptions_Module_SingleGames_1920x1080.png",
+      "source": "NBA.com"
+    },
+    {
+      "url": "https://www.qidian.com/book/1034664225/",
+      "title": "NBA禁区巨兽(体三爷)小说在线阅读-首发起点中文网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIWhI8E4q1k2BLfi5V9iiT0lerg9WnDiC2cQ&s",
+      "image": "https://bookcover.yuewen.com/qdbimg/349573/1033999807/180",
+      "source": "起点中文"
+    },
+    {
+      "url": "https://tgbleague.com/post.php?id=231",
+      "title": "TGB Basketball",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEmPwmPOBVUj_u6Aqx1qeLG-ahP27aH31gVA&s",
+      "image": "https://tgbleague.com/upload/ckeditor/images/40_20230609174532102.jpg",
+      "source": "TGB 籃球聯盟"
+    },
+    {
+      "url": "https://soso.nipic.com/q_3人篮球_g_0.html",
+      "title": "3人篮球素材-3人篮球图片-3人篮球设计模板-昵图网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfYdfIoLsNtjuOt5f1eY5ZuQqAYpcDa1u6XQ&s",
+      "image": "https://pic.huitu.com/pic/20190727/1924809_20190727175636410012_0.jpg",
+      "source": "昵图网-图片搜索,素材模板下载"
+    },
+    {
+      "url": "https://developer.cloudfone.com/device/goly_rebel/",
+      "title": "Goly Rebel 4G | Cloud Phone for Developers",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnfqa4TwcP_a2rJJLD5RE33KrXBory1E6D_Q&s",
+      "image": "https://developer.cloudfone.com/cover.png",
+      "source": "Web apps for feature phones - Cloud Phone"
+    },
+    {
+      "url": "https://www.frank-cheng.com/9ball",
+      "title": "逆轉勝| Frank Cheng",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVKhyFRmaE0JXPxJUBr18ZFO__2t4Y_UQ3uQ&s",
+      "image": "https://i.ytimg.com/vi/C56bsd7hxfY/maxresdefault.jpg",
+      "source": "Frank Cheng"
+    },
+    {
+      "url": "https://so.redocn.com/yundong/cad6bbe6d4cbb6afc9e7.htm",
+      "title": "手绘运动社图片_手绘运动社设计素材_红动中国",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgbK2ruy0CU6sSn-uMQYHw_DAC_p7Sazqr3w&s",
+      "image": "https://img.redocn.com/sheji/20170518/chuangyilanqiushezhaoxinhaibao_8230677.jpg.400.jpg",
+      "source": "设计模板- 红动中国"
+    },
+    {
+      "url": "https://www.qimao.com/zuozhe/救赎小艾_243/",
+      "title": "救赎小艾的小说作品免费阅读-NBA之胜者为王-冠军之路-七猫中文网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpkIxJwdnOsCek3oFeA-MjkwTjEv-3F3-cVQ&s",
+      "image": "https://cdn.wtzw.com/bookimg/public/images/cover/2a79/7e71b03bc4fd5fe1919adf7e089ae000_360x480.jpg",
+      "source": "七猫"
+    },
+    {
+      "url": "https://so.ooopic.com/sousuo/6282294/",
+      "title": "篮球比赛海报模板免费专题模板-篮球比赛海报模板免费图片素材 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRroie2ep4bBH52-hVYuWoLfGRrHBfZn6hSoQ&s",
+      "image": "https://pic-cdn.ooopic.com//17/01/59/17015941-a4e355e54d80505a79161ea470d2f85d.jpg?x-oss-process=image/resize,w_320/quality,q_91/sharpen,100/auto-orient,1/crop,w_320,h_556,x_0,y_0/format,webp/watermark,image_bG9nby53YXRlci52MTAucG5n,fill_1",
+      "source": "我图网"
+    },
+    {
+      "url": "https://www.shuhuangdian.com/mobile/book/qd1034865099",
+      "title": "我在NBA开挂- 就叫小新- 书荒殿",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfoD9r1YafFQPJ-VUScCJ2PVHWmZe3okttig&s",
+      "image": "https://bookcover.yuewen.com/qdbimg/349573/1034865099/600.webp",
+      "source": "书荒殿"
+    },
+    {
+      "url": "http://www.myzazhi.cn/mag_6/hqtygl.html",
+      "title": "灌篮》杂志订阅|2027年期刊杂志订阅|欢迎订阅杂志",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpZVtKOrh7WmeD3MYT2V7uQ8P7Vh8IsWYexQ&s",
+      "image": "http://www.myzazhi.cn/mag_6/images/hqtygl201918.jpg",
+      "source": "我得杂志网"
+    },
+    {
+      "url": "https://www.wenweipo.com/s/202608/29/AP6a91e952e4b0c1e50026a3da.html",
+      "title": "史提芬居里9月中國行重臨香港- 體育- 香港文匯報",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaMi5MK50_U-BQKGHIqaQQFThaWA1H9gkGhw&s",
+      "image": "https://dw-media.wenweipo.com/dams/wwpproduct/image/202608/29/6a91e943e4b08c07fd11eeb3.jpg",
+      "source": "文匯報"
+    },
+    {
+      "url": "https://uwbadgers.com/news/2026/11/30/mens-basketball-brown-to-join-the-badgers-at-semester-break",
+      "title": "Brown to join the Badgers at semester break | Wisconsin Badgers",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkh4kzJVKFYhEfe4CxFR5EG4qRTDpWr5dFCQ&s",
+      "image": "https://images.sidearmdev.com/resize?url=https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/uwbadgers.com/images/2026/11/30/Welcome_Jalen_Brown_Web.jpg&width=1600&type=jpeg",
+      "source": "Wisconsin Badgers"
+    },
+    {
+      "url": "https://www.yoyakunow.com/en/character-goods/27823-one-piece-nba-poster.html",
+      "title": "ONE PIECE × NBA MINI POSTER SET (Set of 10)",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrftnDu8apQFFX4kmf6PLShjIWmzrTXJV7ng&s",
+      "image": "https://www.yoyakunow.com/214560-large_default/one-piece-nba-poster.jpg",
+      "source": "Yoyakunow"
+    },
+    {
+      "url": "https://shop.lively.com/",
+      "title": "Senior Cell Phones and Medical Alerts | Lively",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzPniRYfxWHn_FKBNkOnaL8c5rFjBfN9FHjQ&s",
+      "image": "https://shop.lively.com/cdn/shop/files/BBB_Logo.png?v=1784152932&width=600",
+      "source": "Lively"
+    },
+    {
+      "url": "https://blackzone.in/products/goly-jolt-keypad-mobile-phone-1-77-display-2500mah-big-battery-dual-sim-wireless-fm-digital-camera-bluetooth-auto-call-recording-led-torch-sos-feature",
+      "title": "GOLY JOLT Keypad Mobile Phone | 1.77\" Display | 2500mAh Big ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRc3zrnkEO6Uka5j8NIuvSZcr2sNMMLnPufw&s",
+      "image": "https://convertway-378311506727.s3.ap-south-1.amazonaws.com/default-images/spinning.png",
+      "source": "BlackZone"
+    },
+    {
+      "url": "https://www.etsy.com/market/slam_dunk_manga_poster",
+      "title": "Slam Dunk Manga Poster - Etsy",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSm6HppsGJ815kJWsbrPF7X-zgUDheuso2kPA&s",
+      "image": "https://i.etsystatic.com/67407015/r/il/18873a/8488417851/il_fullxfull.8488417851_pmg7.jpg",
+      "source": "Etsy"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "search_type": "all",
+    "recorded_at": "2026-12-02T15:21:04",
+    "query_sha256": "a2d5daa11a386a8bf1049e84beb4e0122778268f770b60a271df9abec7eca7bf",
+    "source_path": "D:/ai game creat/ad-sentry/fixtures/eval_blind/holdout_public_ads/images/lining_kv_chiyan.jpg",
+    "exact_matches": 0,
+    "visual_matches": 60,
+    "latency_s": 5.433
+  }
+}

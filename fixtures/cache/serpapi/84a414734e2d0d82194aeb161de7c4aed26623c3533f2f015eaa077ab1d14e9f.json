@@ -1,0 +1,555 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://liautoyerevan.am/en/l9-livis/",
+      "title": "L9 Livis - Li Auto Yerevan",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIFPz6USEtGN3HozJdvX67POZofnqAd5nTmA&s",
+      "image": "https://zms.tbb.rip/webp/2d09b14d4b081a4c19535a35f3318818.webp",
+      "source": "Li Auto Yerevan"
+    },
+    {
+      "url": "https://www.caiwennews.com/article/1446858.shtml",
+      "title": "理想全新L9正式上市，双版本布局45.98万元~50.98万元- 财闻网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAbUkTbwuZOaQt25GhOBpwn5H3TucQttBgQg&s",
+      "image": "https://images.caiwennews.com/images/news/20260515_899bb00e59f04176a07931a8b522858d.jpg",
+      "source": "财闻网"
+    },
+    {
+      "url": "https://www.instagram.com/p/Dc1IlODiJI1/",
+      "title": "Lixiang L9 Livis официально вышел на российский рынок: от 12 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyCA0F9J4bGTK8-0SzQeLu0wHWQ5ldnQagbA&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3978123047619042699",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.liauto.com/L9",
+      "title": "Li Auto | Premium Smart Electric Vehicles (REV) | Official Site",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0ei5TFeUK5anyLxqL1jDZHQRtYe3oHMzEGw&s",
+      "image": "https://lilibrary-public.liauto.com/lilibrary/20260617/02fd8744-32ed-4c08-9feb-e5854b6f5183.jpg",
+      "source": "Li Auto | Premium Smart Electric Vehicles (REV) | Official Site"
+    },
+    {
+      "url": "https://db.m.auto.sohu.com/model_7861/a/1063325961_100173824",
+      "title": "22.68万元起！魏派V8X上市，车长超5米1+纯电402公里",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThxdSoEHnoTtLrv9aOFcWsrN8oB_JnuQCaZw&s",
+      "image": "https://q5.itc.cn/images01/20260815/6a4173d6f5e9469a96b80e5d77668947.png",
+      "source": "db.m.auto.sohu.com"
+    },
+    {
+      "url": "https://chejiahao.autohome.com.cn/info/25548877",
+      "title": "再谈理想L9 Livis和大众ID.ERA 9X 价差=产品综合实力差异吗？_车 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRO5MDwAet215ZZCGCrzb1Odg0-215cofeo6A&s",
+      "image": "https://cjh2.autoimg.cn/chejiahaodfs/g33/M05/F2/A4/autohomecar__ChxpVmoSjYqAGbltAAF2P6oDM2o696.jpg?x_image_process=text/5rG96L2m6Ym06Ze7/fontSize/12",
+      "source": "车家号- 汽车之家"
+    },
+    {
+      "url": "https://m-new.inabr.com/news/22718",
+      "title": "全新一代理想L9正式发布，45.98万元起售",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPRQ8-t0MD4GwRxCDyACCdNGPAVbrz99WV4g&s",
+      "image": "https://pic.inabr.com/content/2026-05-16/1e350193-5001-4383-a44e-8a29224bcd90.jpg",
+      "source": "汽车商业评论"
+    },
+    {
+      "url": "https://news.mydrivers.com/1/1106/1106303.htm",
+      "title": "学到了理想的精髓大众ID. ERA 9X内饰公布：一眼中国新势力味-快 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrigDT__UkFST5-GN3EjMRBf7-6wInoil9FQ&s",
+      "image": "https://img1.mydrivers.com/img/20260302/ba357294-76bb-433f-9680-7c028c8ffed2.jpg",
+      "source": "快科技"
+    },
+    {
+      "url": "https://westcentralpodiatry.com/L9.html",
+      "title": "LETOU乐投汽车丨LETOU乐投，给车和家赋予生命。",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2ilDghHdhJeoFrN8RuHZkmigPLllgJY11qg&s",
+      "image": "https://westcentralpodiatry.com/assets/pamp/lilibrary/573859050614320/1acc8cb7-011a-4e67-89aa-1c1490c0656a.jpg",
+      "source": "LETOU - 乐投(中文)官方网站"
+    },
+    {
+      "url": "https://blog.evsmart.net/t/tesla-model-y-l-6-seater-electric-suv-launch-in-china-expected-japan-introduction/862",
+      "title": "日本導入にも期待！ テスラ「モデルY L」待望の6人乗り電動SUVが ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-0vuSyaIieN2cmatA1gburh6MzphwW0CUZQ&s",
+      "image": "https://blog.evsmart.net/uploads/default/original/2X/b/ba9b5b02e8c1f9f11c692de7498f5aaf33f4c992.jpeg",
+      "source": "EVsmart Park"
+    },
+    {
+      "url": "https://cnevpost.com/2026/04/17/im-motors-launches-ls8-extended-range-suv/",
+      "title": "IM Motors launches LS8 extended-range SUV to expand in ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5eD4p0nDVALn37zvuhYyyPR-J7BsXkxJuvg&s",
+      "image": "https://cnevpost.com/wp-content/uploads/2026/04/2026041703074620.jpg",
+      "source": "CnEVPost"
+    },
+    {
+      "url": "https://www.roadandtrack.com/news/a74376751/yangwang-altior-mega-luxury-electric-sedan-from-china-aimed-at-rolls-royce/",
+      "title": "The Yangwang Altior is a Mega-Luxury Electric Sedan from ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfKDHIooVJ3MqNqPV2fkIwPk1BYFniIr--5g&s",
+      "image": "https://hips.hearstapps.com/hmg-prod/images/e4371898-1da3-43e4-ac8f-1567a3d875f3.jpg",
+      "source": "RoadandTrack.com"
+    },
+    {
+      "url": "https://www.instagram.com/p/DZDGAnlDMxx/",
+      "title": "⚡️ Новый Li 9 LIVIS — когда технологии встречаются с ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmKH33SJ7B1qAxz3HMn93OkvUWTC42kC4e2A&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3909993017849836565",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.autotrader.ca/editorial/new-car-previews/byd-s-yangwang-altior-is-an-ultra-luxury-chinese-flagship-that-embraces-its-heritage/",
+      "title": "BYD's Yangwang Altior is an Ultra-Luxury Chinese Flagship ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGdhPyIhl5VnpvXUFbDVR8brnrq7CKxPytDQ&s",
+      "image": "https://cms-assets.autoscout24.com/uaddx06iwzdz/2S3a3F3a1qgvDoRtezvP8U/b5a9f26fe0bcdeb72bd58fc98c8d174b/YANGWANG_ALTIOR_Studio_Photos__1_.jpg?w=1100",
+      "source": "AutoTrader.ca"
+    },
+    {
+      "url": "https://carnewschina.com/2025/07/10/onvo-l90-three-row-suv-from-nio-started-presales-in-china-27000-usd-with-baas/",
+      "title": "Onvo L90 large SUV started presales in China for 27,000 USD ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7IsYzY4ta6xe1jtgvDkTKgu2qrEi5sAoD6g&s",
+      "image": "https://carnewschina.com/wp-content/uploads/2025/07/onvo_l90-14.jpg",
+      "source": "Car News China"
+    },
+    {
+      "url": "https://news.mydrivers.com/1/1122/1122633.htm",
+      "title": "第二代骁龙5G平台上车，全新理想L9 Livis实现多项行业首发5G创新 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDiMSaZKCBqXR8h9jcihjCsKDqWVJkVLdWsw&s",
+      "image": "https://img1.mydrivers.com/img/20260515/4bb2d3942fa04ae5867e4d2173b7ef4e.jpg",
+      "source": "快科技"
+    },
+    {
+      "url": "https://cnevpost.com/2026/06/12/li-auto-sets-jun-23-launch-new-l8-suv/",
+      "title": "Li Auto sets June 23 launch for new L8 SUV, shifting to five ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3F64GKcTVxYUctJ5mwv3luPF-5gDBc7M1Kw&s",
+      "image": "https://cnevpost.com/wp-content/uploads/2026/06/2026061203310660.jpg",
+      "source": "CnEVPost"
+    },
+    {
+      "url": "https://post.m.smzdm.com/p/axkd9533/",
+      "title": "刷了100个车机隐藏功能，不如先设好一个场景：理想、小鹏、蔚来 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxTuJMrlOVkTlHLJ9LlJXL6UFa75SPffz7Kw&s",
+      "image": "https://a.zdmimg.com/202611/05/6aebf08a7baf14475.jpg_e600.jpg",
+      "source": "什么值得买"
+    },
+    {
+      "url": "https://evkx.net/articles/nio/es9-world-premiere/",
+      "title": "Nio ES9 world premiere: the flagship that sets a new ceiling ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSG5UBgB3RpVFHMuRv5mfk3HPJDpLbIqQ9RzA&s",
+      "image": "https://media.evkx.net/multimedia/models/nio/es9/es9/interior_339f8.webp",
+      "source": "EVKX"
+    },
+    {
+      "url": "https://www.instagram.com/p/DboKLVnjGN9/",
+      "title": "Go further with best-in-class REEV range. Stay longer in ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTd_QVlDv6TiYQjW4RpaW-pAu9jcOBtYqGQCQ&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3956457032236426109",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.facebook.com/aurizn/posts/rm151000-in-china-gets-you-full-size-phev-family-suv-with-1650km-combined-range-/1332758095566928/",
+      "title": "RM151,000 in China gets you - Full size PHEV family SUV with ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTp5sHbYNS4cgDrrcUI2_79YC3dYZPdZD46Mw&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1332757588900312",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://www.gasgoo.com/robot/news/70458249-首搭双马赫芯片与全线控底盘-全新理想l9/",
+      "title": "首搭双马赫芯片与全线控底盘，全新理想L9 Livis核心零部件配套 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbyLHiYjsZIVT2pzUQbzs2M6GXCIWRXZEWEw&s",
+      "image": "https://imagecn.gasgoo.com/moblogo/News/UEditor/image/20260518/6391472208843604143144231.png",
+      "source": "盖世汽车"
+    },
+    {
+      "url": "https://cnevpost.com/2026/11/23/byd-foldable-steering-wheel-traces-back-to-e-seed-gt-concept/",
+      "title": "BYD's mass-produced foldable steering wheel traces back to E ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKgvR2i7unUAW3hMnxetxAjNyhBvgkLa_oaw&s",
+      "image": "https://cnevpost.com/wp-content/uploads/2026/11/2026112309405173-1200x675.jpg",
+      "source": "CnEVPost"
+    },
+    {
+      "url": "http://www.jxautos.cn/2026/1021/470717910.html",
+      "title": "一探究竟，星途EX7为何热度居高不下？到店之后就懂了-江西汽车网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDn5IJnu--uhyWAvPgj3Rs7H5PeYroN5F7oA&s",
+      "image": "https://daydayev.com/zb_users/upload/2026/04/20260413180058177607445816802.png",
+      "source": "江西汽车网"
+    },
+    {
+      "url": "https://www.reddit.com/r/autoexpressuk/comments/1xrmvds/new_yangwang_altior_is_chinas_superluxury_answer/",
+      "title": "New Yangwang Altior is China's super-luxury answer to a ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJYdmP9wsmdpYMUIsztZByXobis-Lsuf2dPw&s",
+      "image": "https://i.redd.it/q2q891jjxj0i1.jpeg",
+      "source": "Reddit"
+    },
+    {
+      "url": "https://www.bitauto.com/news/1001100000000034496.html",
+      "title": "Yangwang U8L's official interior picture has been released ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvjXkJVN_HQltMucEcfHmThSBZS_cDSpJ7nA&s",
+      "image": "https://global-img.bitauto.com/usercenter/yhzx/20250715/27/w1200_yichecar_257007702779355.jpg.webp",
+      "source": "www.bitauto.com"
+    },
+    {
+      "url": "https://www.xchuxing.com/article/170494",
+      "title": "旗舰再进化一文看懂全新理想L9 Ultra/Livis 上市发布会_话题文章 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8rH4r3tBfRDp-sIacWU_G06jwp_qB5BiHMA&s",
+      "image": "http://s3.xchuxing.com/xchuxing/article/2026/05/15/306e3202605151541257806.png",
+      "source": "新出行"
+    },
+    {
+      "url": "https://www.hotcars.com/2022-range-rover-interior-details/",
+      "title": "A Detailed Look At The 2022 Range Rover's Magnificent Interior",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvTVjQrqCb0xK9R-y3_JEs9Io8zhZNkS7soA&s",
+      "image": "https://static0.hotcarsimages.com/wordpress/wp-content/uploads/2022/08/RR_22MY_29_LWB_Interior_261021_022.jpg",
+      "source": "HotCars"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=EjeXaJ3PraQ",
+      "title": "2027 Chrysler Phantom-X SUV ❤️ Future Luxury Redefined ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3nkyvuJscPm3jRk6b8lWD48Js9qVK82Ipvg&s",
+      "image": "https://i.ytimg.com/vi/EjeXaJ3PraQ/sddefault.jpg",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://thedriven.io/2026/11/12/chinese-luxury-ev-brand-hongqi-launches-in-australia-with-massive-six-seat-electric-suv/",
+      "title": "Chinese luxury EV brand Hongqi launches in Australia with ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9kFh1pciNOHNaEoTmXUTvGv2BsHgQOCsU0g&s",
+      "image": "https://thedriven.io/wp-content/uploads/2026/11/E-HS9_03-1024x683.jpeg",
+      "source": "The Driven"
+    },
+    {
+      "url": "https://www.caranddriver.com/news/a74377991/byd-yangwang-altior-ev-revealed/",
+      "title": "Yangwang's Altior Luxury EV Sedan Aims for Rolls-Royce's Throne",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpO9VnOenC7Z-Z2bZnyBD9CU34g9VMTXJ2Yw&s",
+      "image": "https://hips.hearstapps.com/hmg-prod/images/e85fbd36-4fed-4710-9820-288a2d5554d6.jpg",
+      "source": "Car and Driver"
+    },
+    {
+      "url": "https://www.carscoops.com/2026/05/vw-china-models-europe/",
+      "title": "VW Spent Decades Selling Europe To China, Now It Wants To ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4FdRwTDXFuOoabrgzNzHDxr6pUc_wJAM-7w&s",
+      "image": "https://www.carscoops.com/wp-content/uploads/2026/03/VW-ID-ERA-9X-002.jpg",
+      "source": "CarScoops"
+    },
+    {
+      "url": "https://www.highmotor.com/en/nio-launches-its-new-flagship-in-its-local-market-the-es9-suv.html",
+      "title": "NIO launches its new flagship in its local market: the ES9 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFfuzkRFRw-VPQToyNzDXmwPlNh3rE-Tk1TA&s",
+      "image": "https://i.bstr.es/highmotor/2026/05/NIO-ES9-China-00003-880x1173.jpeg",
+      "source": "Highmotor"
+    },
+    {
+      "url": "https://vision-mobility.de/cn/news/2026nianzhongguoguojiqichezhan-aodizaizhongguotuijinshuangpinpaizhane-390903.html",
+      "title": "2026年中国国际汽车展：奥迪在中国推进双品牌战略- 电动出行(E ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbUUh6BzBQd982QtaJk6zTGLVwLLfmgEzsHQ&s",
+      "image": "https://vision-mobility.de/sites/default/files/public/styles/_galerie_2100x1400_/public/images-news-galerie/a260776-large.jpg",
+      "source": "VISION mobility"
+    },
+    {
+      "url": "https://www.instagram.com/p/Dfl8fTiiZQt/",
+      "title": "🚘 **BYD Takes Aim at Rolls-Royce With Its Ultra-Luxury ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFLSzFFNI0MC4scauquMyTE0KKXVC-tSSfsA&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=4027891453472083448",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.genesisofmesquite.com/inventory/",
+      "title": "New Genesis Cars, SUVs in Mesquite, TX| Genesis of Mesquite",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvRxHg1MSv_LD3xkkFebVkyDYgTw-echqaYA&s",
+      "image": "https://service.secureoffersites.com/images/GetEvoxImage?styleid=487226&vin=KMUJAESC4VU366367&vehicletype=SUV&angle=032&Type=jpeg&quality=80&BackGroundColor=white&colorcode=ASA&height=350&useoverrides=True",
+      "source": "Clay Cooley Genesis of Mesquite"
+    },
+    {
+      "url": "https://jingdaily.com/posts/chinese-automotive-brands-lead-ces-2025",
+      "title": "Xpeng and BYD bring future to Consumer Electronics Show 2025 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2kqhpxfGUkwTgUd35o-_xr_EtBm1pzIgkGg&s",
+      "image": "https://jingdaily.com/_next/image?url=https://cdn.sanity.io/images/f8lauh0h/production/5656997d4ae88e1358a7046b86f9b9f921c8e52f-1589x889.png?q=95&fit=max&auto=format&w=3840&q=95",
+      "source": "Jing Daily"
+    },
+    {
+      "url": "https://camaltd.com/best-chinese-car-brands/",
+      "title": "Top 5 Chinese Car Brands You Should Know — and Why Tesla ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLZ6k2SHlbq7oiiIlU5ceuD48BuZJCv8STAw&s",
+      "image": "https://camaltd.com/wp-content/uploads/2024/07/interior-design-of-NIO.png",
+      "source": "camaltd.com"
+    },
+    {
+      "url": "https://www.rangerover.com/en-gb/index.html",
+      "title": "Range Rover: The Original Luxury SUVs | Lead by Example",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-03iPCe5WskvcO1K4lPzb2yNPIzRiNB005g&s",
+      "image": "https://www.rangerover.com/content/dam/lrdx/global/l460/27my/int/L46027GL_01_L460_27MY_BEV_BGG_EXT_HERO_Front_3_4.jpg",
+      "source": "Range Rover"
+    },
+    {
+      "url": "https://chinaevhome.com/2026/04/07/nio-es9-interior-leaks-reveal-a-mature-new-evolution-of-luxury/",
+      "title": "NIO ES9 Interior Leaks Reveal a Mature New Evolution of ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0-jYamI_hTw644qGflrWT8nfndVHMcuoCkg&s",
+      "image": "https://i0.wp.com/chinaevhome.com/wp-content/uploads/2026/04/image-96.png?resize=640,360&ssl=1",
+      "source": "ChinaEVHome"
+    },
+    {
+      "url": "https://lixiang.in.ua/li-l9-livis/",
+      "title": "Lixiang L9 Livis - купити в Україні | Характеристики Li L9 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrr2xR4LZ8GVU9S3Kk1v8Ja6SJ8axwnt2UqA&s",
+      "image": "https://lixiang.in.ua/wp-content/uploads/2026/05/li-l9-2026-slid-2.jpg",
+      "source": "Li Auto"
+    },
+    {
+      "url": "https://www.bentleymotors.com/en.html",
+      "title": "Official Bentley Motors | The Art of Handcrafted Luxury and ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTn0TPd-XjSAT9C2GiENkO_cqMNrJs4TuLNA&s",
+      "image": "https://www.bentleymotors.com/content/dam/bm/websites/bmcom/bentleymotors-com/homepage/torcal/Option 2 Homepage Main.jpg/_jcr_content/renditions/original.image_file.1286.643.file/Option 2 Homepage Main.jpg",
+      "source": "www.bentleymotors.com"
+    },
+    {
+      "url": "https://www.autonationbuickcorpuschristi.com/blog",
+      "title": "AutoNation Buick GMC Corpus Christi Blog | Buick Dealership ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYF62jkhkv2mcf0lo89a9VzXPWezZAJIBvTw&s",
+      "image": "https://www.autonationbuickcorpuschristi.com/static/dealer-28848/2027_GMC_Yukon__2_.jpg",
+      "source": "AutoNation Buick GMC Corpus Christi"
+    },
+    {
+      "url": "https://en.tenbizt.com/news/mobility/2026/04/07/nio-es9-largest-electric-suv-2026/",
+      "title": "Nio ES9: The Largest Electric SUV of 2026 - Is It the Future ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRU3YtktS6wK15ZkEyfF0QbAI3a95MdIK75Kw&s",
+      "image": "https://contents-cdn.viewus.co.kr/image/2026/04/CP-2023-0059/image-01076853-96ce-4c21-a0a6-1bf049bb1933.jpeg",
+      "source": "Nonhyeon Ilbo"
+    },
+    {
+      "url": "https://www.cadillac.com/",
+      "title": "Cadillac Luxury Vehicles | Sedans, SUVs, & Electric",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBzqWEE86px2jyvKXcT5bO43I6Mtyk26nWaw&s",
+      "image": "https://www.cadillac.com/content/dam/cadillac/na/us/english/index/home-page-refresh/mastheads/2027/nov/hp/18-11/GMLX4616002-November-2027-OPTIQ-LYRIQ-Generic-SB-Rotator-800x1200_v3.jpg?imwidth=1920",
+      "source": "www.cadillac.com"
+    },
+    {
+      "url": "https://electrek.co/2026/05/27/nio-es9-flagship-suv-launch-price-specs/",
+      "title": "NIO launches ES9 flagship SUV: China's largest EV, starting ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVaU-utvU7vDtOo5bARspueFVa-rf7Aicxjw&s",
+      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/05/Nio-Es9-interior-backseat.jpeg?quality=82&strip=all&w=1024",
+      "source": "Electrek"
+    },
+    {
+      "url": "https://www.facebook.com/AutoBuzz.my/posts/land-cruiser-land-rover-defender-nope-this-is-the-geely-galaxy-cruiser-a-serious/1217036477229382/",
+      "title": "Land Cruiser? Land Rover Defender? Nope — this is the Geely ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRh0bKRwV8KfcQMAqQFSUeOKHno__eZDhqu-A&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1217036353896061",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://www.bmwusa.com/special-offers-new.html",
+      "title": "Lease & Finance Offers - BMW USA",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4JN8D1BllmM72-qOXk_QzhHQqKkBPQ4hVlg&s",
+      "image": "https://prod.cosy.bmw.cloud/bmwusa/cosySec?COSY-EU-100-6122hImt9CiLAXY5GggJR981afpdUcpVoxQVIk9ONmd8MGx6aaV0NBAe7Zisc1HshjsOeyDAU9Jdq2J5DsZ6TRXCfur5jLjuZ2e%C35Qa1AdK5k9n8BmyGI%vaDlXwjV6DyZR1mAjtX8U0lEKZR9iKZ4REU%fM8WjDiVNL9NTMfAF3%FQrNBeaVeQBFDqgAquEeyTpBT%0qXQtDQTNTR5EyM0kQUG4XLYE5iwWR3%EGf1hUaNfwN0Jie0l1FKdfqRk0eMnNTUtKqLvFvgSMT36e6pwLQa7q7sJ35gsTsgdaGpcQcrmgwtP5PqXp1EoGoTxt04uwu3REKWz1y9Y4MhO0X2UWLJ2KRJrh3dYMUsrJanCLifrdgvr3fd7np6xaNnuvt7bge0q6EsHpF3v74cStem5sWPkEqC4choI4TvSPJujWQ6hodzmh570unOlJGFpzv2ZdweOO6Y8n1O927C9v06vYs7uoSOcN8C4AVksUPBmjQgRL4DvLjMR3vh7UPfNHzuVdRBOQBdxr4MKGndFvWAbsKiV%br0MdfoEi%U",
+      "source": "BMW USA"
+    },
+    {
+      "url": "https://www.netspeedsoftware.com/this-is-what-the-inside-of-geelys-upcoming-premium-suv-will-look-like/",
+      "title": "This is what the inside of Geely's upcoming premium SUV will ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSif5Sni8AyvcwNRQhVTxwN-GQ8A9Tva8zDg&s",
+      "image": "https://images.topgear.com.ph/topgear/images/2026/07/07/geely-galaxy-cruiser-700-2026-interior-1-1783387650.webp",
+      "source": "Netspeed Software Inc."
+    },
+    {
+      "url": "https://www.mercedesofbuckhead.com/",
+      "title": "Mercedes-Benz of Buckhead | Official Site",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6hbgFFIgtXmuk1y3UIyLGdfFhiYQf4RhkJw&s",
+      "image": "https://di-uploads-pod47.dealerinspire.com/mercedesbenzofbuckhead1/uploads/2026/09/26_WebBanner_Mercedes-Benz_G-Class_1800x760-1800x760.jpg",
+      "source": "www.mercedesofbuckhead.com"
+    },
+    {
+      "url": "https://insideevs.com/news/811352/maextro-v800-luxury-minivan-brake-failure/",
+      "title": "Chinese EVs Are Praised For Value, But This $150,000 Minivan ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkYtK7MJb7DjSSDqVfG7b6NJtHvzijZGPJmA&s",
+      "image": "https://cdn.motor1.com/images/mgl/ko8KZY/s1/maextro-v800.jpg",
+      "source": "InsideEVs"
+    },
+    {
+      "url": "https://www.jeep.com/wagoneer-s.html",
+      "title": "2025 Jeep® Wagoneer S - The Ultimate All-Electric SUV",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNUF7ZjyKYK8ZHzc5Giw_KjrZzofHZlTmFfw&s",
+      "image": "https://www.jeep.com/content/dam/fca-brands/na/jeep/en_us/2025/wagoneer-s/overview/desktop/my25-wagoneer-s-vlp-hero-main-rtb-desktop.jpg",
+      "source": "Jeep"
+    },
+    {
+      "url": "https://www.ford.com/new-trucks/",
+      "title": "New Trucks or Pickups | Pick the Best Truck for You | Ford.com",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJj4SqIDUohIkK3cpLG1FXhv4SLeI3Q5iDfw&s",
+      "image": "https://www.assets.ford.com/adobe/assets/urn:aaid:aem:951fa635-ee43-4591-acc0-372fa7bf555a/as/26_FRD_F15_64541.webp?max-quality=75&crop-names=1_3x4&width=1920",
+      "source": "Ford"
+    },
+    {
+      "url": "https://www.chevrolet.com/upcoming-vehicles/2027-trailblazer",
+      "title": "New 2027 Chevrolet Trailblazer | Small SUV | Chevrolet",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgnKZY5WxW6dHNYmkRVQvLtCs1HhtgwhsRDA&s",
+      "image": "https://www.chevrolet.com/content/dam/chevrolet/na/us/english/index/vehicles/2027/suvs/trailblazer/mov/design/2027-trailblazer-reveal-design-01-s-v3.png?imwidth=1920",
+      "source": "Chevrolet"
+    },
+    {
+      "url": "https://www.miniusa.com/build-your-own.html",
+      "title": "Build & Price Your Own Car | 2027 Configurator",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjYPID15S0oSvCyJljLJOTILAEetZAN3aqhQ&s",
+      "image": "https://cache.miniusa.com/cosy.arox?pov=walkaround&brand=WBMI&vehicle=27MM&client=NVCO&paint=P0C71&fabric=FKXJ5&sa=S01AG,S01CB,S01CR,S01D0,S01KS,S0248,S02TF,S02VB,S02XH,S0300,S0302,S0322,S0386,S03AF,S0402,S0420,S0430,S0431,S0451,S0459,S0494,S04AA,S04FN,S04NR,S04VF,S05A4,S05AC,S05AU,S05DN,S0645,S0655,S0688,S06AC,S06AD,S06AE,S06NX,S06PA,S06UQ,S07EP,S07ER,S0823,S0840,S0842,S0845,S0850,S0853,S08KL,S08R9,S08SM,S08TN,S08TT,S0925,S0992,S09T0,S0ZHI,S0ZJY,S0ZKO,S0ZNH,CTRLLIGHTSON&quality=90&sharp=100&resp=png&BKGND=TRANSPARENT&width=767&angle=45&cut=3",
+      "source": "MINI USA"
+    },
+    {
+      "url": "https://www.huffineskiamckinney.com/",
+      "title": "New & Used Kia Dealership in McKinney, TX | Huffines Kia ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLA_4TCSVRFQC_OJreXZc9S1jL2YXipAaTxw&s",
+      "image": "https://d2v1gjawtegg5z.cloudfront.net/uploads/files/002/212/910/original/2027-kia-telluride-hev.jpg?1786718235",
+      "source": "www.huffineskiamckinney.com"
+    },
+    {
+      "url": "https://www.newportlexus.com/new-vehicles/",
+      "title": "438 New Cars Trucks SUVs in Stock - Irvine | Newport Lexus",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjeRd5c5LmaDoAhHiGNxGhfdTpLhJSqvlfuA&s",
+      "image": "https://vehicle-images.carscommerce.inc/88ff-110004318/JTJBDADB4TA013909/95b725a763d79d7567d6c9c7116e66ac.jpg",
+      "source": "Newport Lexus"
+    },
+    {
+      "url": "https://www.lincoln.com/",
+      "title": "Lincoln.com | Modern Luxury SUVs",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaTXnaEeFORzVhQH5ch4mJNMc0ES02Wz4r-w&s",
+      "image": "https://www.assets.lincoln.com/adobe/assets/urn:aaid:aem:f9cd78cf-5655-4fc7-881c-3a3a7efe18ac/as/26_WL_home_bb_v6_carousel.webp?max-quality=75&crop-names=4_16x9&width=2160",
+      "source": "www.lincoln.com"
+    },
+    {
+      "url": "https://automobiles.honda.com/prologue",
+      "title": "2026 Honda Prologue - All-Electric SUV",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfjI0j5C6_hMSF1ga6bN6yHdRp_YxINCDi0w&s",
+      "image": "https://automobiles.honda.com/-/media/Honda-Automobiles/Vehicles/2026/Prologue/Prologue-Promo-Banner/MyFirstEV-campaign/EV-Banner/2027-honda-prologue-touring-north-shore-pearl-back-desert-road-s.jpg?sc_lang=en",
+      "source": "Honda Autos"
+    },
+    {
+      "url": "https://www.lexus.com/models/categories/suvs",
+      "title": "Lexus Luxury SUV | LX, GX, TX, RX, RZ, NX, UXh, TZ",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTR30u0ekxyUGGhPf0S6PyOYC9vfRlm2mOzrA&s",
+      "image": "https://www.lexus.com/content/dam/lexus/images/microsites/suvs/tiles/Lexus-LX-SUV-LEX-LXG-MY24-0027.01-555x400.jpg",
+      "source": "Lexus"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "search_type": "all",
+    "recorded_at": "2026-12-02T15:19:44",
+    "query_sha256": "84a414734e2d0d82194aeb161de7c4aed26623c3533f2f015eaa077ab1d14e9f",
+    "source_path": "D:/ai game creat/ad-sentry/fixtures/eval_blind/holdout_public_ads/images/lixiang_l9_interior.jpg",
+    "exact_matches": 0,
+    "visual_matches": 60,
+    "latency_s": 5.166
+  }
+}

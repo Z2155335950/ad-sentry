@@ -7,7 +7,6 @@ from app.config import settings
 from app.pipeline import elements, fastsam
 from PIL import Image
 
-INPUT = fastsam.INPUT_SIDE
 COEFFS = fastsam.MASK_COEFFS
 
 

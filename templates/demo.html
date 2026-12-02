@@ -1,9 +1,20 @@
 {% extends "base.html" %}
 {% block title %}演示 · 素材哨兵{% endblock %}
+{% block head %}
+<style>
+  .holdout-cta {
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 24px; flex-wrap: wrap; padding: 22px 24px; margin-top: 22px;
+  }
+  .holdout-cta h2 { margin-top: 4px; font-size: 19px; letter-spacing: -.015em; }
+  .holdout-cta .muted { margin-top: 6px; font-size: 13px; }
+  .holdout-cta .eyebrow { margin: 0; }
+</style>
+{% endblock %}
 {% block content %}
 <section class="hero">
   <div>
-    <p class="eyebrow">Demo mode · 离线回放</p>
+    <p class="eyebrow">离线回放 · 预置结果</p>
     <h1 class="display">五个场景，<br><em>断网</em>也能跑完。</h1>
     <p class="lede">
       预置完整结果：从信号卡片、证据链到人工复核全链路可复现，不调用外部工具。
@@ -11,9 +22,9 @@
   </div>
   <div>
     <ol class="assure" aria-label="回放内容">
-      <li><span class="n">01</span><span><strong>风险卡片</strong><span class="d">按等级排序，附证据链</span></span></li>
-      <li><span class="n">02</span><span><strong>授权台账</strong><span class="d">过期、地域与范围核验</span></span></li>
-      <li><span class="n">03</span><span><strong>复核动作</strong><span class="d">确认或驳回，写回数据库</span></span></li>
+      <li><span><strong>风险卡片</strong><span class="d">按等级排序，附证据链</span></span></li>
+      <li><span><strong>授权台账</strong><span class="d">过期、地域与范围核验</span></span></li>
+      <li><span><strong>复核动作</strong><span class="d">确认或驳回，写回数据库</span></span></li>
     </ol>
     <p class="muted" style="margin-top: 16px">
       启动时设 <code>DEMO_MODE=true</code>。其余素材走
@@ -21,6 +32,20 @@
     </p>
   </div>
 </section>
+
+{% if holdout_available %}
+<section class="panel holdout-cta">
+  <div>
+    <p class="eyebrow">30 张公开广告 · 批量回放</p>
+    <h2>一次看完 30 张素材的检测结果</h2>
+    <p class="muted">留出集的系统汇总结论、逐元素风险与来源线索；按等级筛选、逐张展开依据。</p>
+  </div>
+  <div class="row tight">
+    <a class="btn primary" href="/demo/holdout">打开 30 张回放</a>
+    <a class="btn" href="/demo/replay30">放入 30 张 · 真实检测</a>
+  </div>
+</section>
+{% endif %}
 
 <div class="scenario-grid">
   {% for s in scenarios %}

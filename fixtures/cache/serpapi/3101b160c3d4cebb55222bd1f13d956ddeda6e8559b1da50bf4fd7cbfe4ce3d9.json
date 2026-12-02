@@ -1,0 +1,537 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://www.chinanews.com.cn/cj/2025/06-23/10436584.shtml",
+      "title": "伊利以领军者姿态与中国体育事业一路同行-中新网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSI9Cn7jp84OUxg_6wsm25CY5DBlLQBpxShSQ&s",
+      "image": "https://www.chinanews.com/cr/2025/0623/1002257199.JPG",
+      "source": "中国新闻网"
+    },
+    {
+      "url": "https://x.com/hoppang121/status/1936834074578182162",
+      "title": "元气豆沙包 on X: \"Yili's new promotion poster. Quoting her ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTX0dIHYikNq6_rIO7nBsCmT-JgX-0Iko2Uww&s",
+      "image": "https://pbs.twimg.com/media/GuEEUi4WMAAso7a?format=webp&name=large",
+      "source": "X"
+    },
+    {
+      "url": "https://xueqiu.com/4830049643/387753287",
+      "title": "伊利股份（600887）：利润率创历史新高、分红75%，为什么选择 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaLsxyRGOOPxCxtkEpJzADS08rmqtDHqdHzg&s",
+      "image": "https://xqimg.imedao.com/19e059628da318833fd1c70e.png",
+      "source": "雪球"
+    },
+    {
+      "url": "https://user.guancha.cn/main/content?id=1508985&s=fwtjgzwz",
+      "title": "上半年营收净利双增，伊利全品类业务稳居行业第一",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVnDWUzvCZ4291rW627gtL3wqIJXNVcrRR5Q&s",
+      "image": "https://i.guancha.cn/bbs/2025/08/29/20250829194327951.jpg?imageView2/2/w/500/format/jpg",
+      "source": "user.guancha.cn"
+    },
+    {
+      "url": "https://henan.china.com/news/roll/2026/0612/062026_732729.html",
+      "title": "从亚洲第一到全球五强：伊利集团连续12年领跑的“硬核”实力-中华新闻",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqt9zGqyoz3Hp-feM_vxmeiH07kbrPuXgtpw&s",
+      "image": "https://pic.cnmtpt.com/Uploadfiles/20260605/2026060519201012796.002.jpeg",
+      "source": "中华网河南"
+    },
+    {
+      "url": "https://xinwen.bjd.com.cn/content/s64885fede4b042ca9e8dc413.html",
+      "title": "以热爱助力杭州亚运伊利成为杭州亚运会官方乳制品独家供应商",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaJU2hIDTGXYpzfdguzPuSogLaO2JUhXAfwg&s",
+      "image": "https://static.bjd.com.cn/dams-res/editing/image/202312/26/658a6f58d5de9bf281540bec.jpeg",
+      "source": "xinwen.bjd.com.cn"
+    },
+    {
+      "url": "http://www.bqweekly.com/information/1232.html",
+      "title": "伊利以领军者姿态与中国体育事业一路同行- 北青周刊官网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjYsyrmh_lEEwsWOPEUgL2ZUy6GaqkAuRzIw&s",
+      "image": "http://www.bqweekly.com/uploads/20250623/85d978c124f8ce33baacfbc915075f40.png",
+      "source": "北青周刊"
+    },
+    {
+      "url": "https://www.xiashusj.com/",
+      "title": "Z6·尊龙凯时「中国」官方网站",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTytLQYMypPYCtjAzleA4h8RcES5htP0eW0tQ&s",
+      "image": "https://www.xiashusj.com/uploads/2025-06-24/4193664e-0235-4fa4-992b-efef576fcb0c1750734831318.jpg",
+      "source": "www.xiashusj.com"
+    },
+    {
+      "url": "https://www.sohu.com/a/723032417_121117455",
+      "title": "神同步！亚运开幕式和我想到一块了！_搜狐网",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHaTHMUNaTxv-T70qHI1MhjdI8fhbZ9HslbQ&s",
+      "image": "https://p9.itc.cn/q_70/images03/20230924/a81b8bb43c244756ab1ac9b6752a7cca.jpeg",
+      "source": "搜狐"
+    },
+    {
+      "url": "http://ruyetoutiao.com/brand/2022-02-09/1513.html",
+      "title": "中国健儿持续闪耀赛场！双奥企业伊利助力中国冰雪闪耀绽放_乳业头条",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScaPTDCQfSmrSLSKmDHAQ_KZvE7Le-cVv9kg&s",
+      "image": "http://ruyetoutiao.com/d/file/p/2022/02-09/12ca82eef562d6b8a7aedb074bcfcbc3.png",
+      "source": "乳业头条- 乳业头条"
+    },
+    {
+      "url": "http://www.eeo.com.cn/2026/0309/807432.shtml",
+      "title": "新春营销战再升级，花式破圈各亮奇招；市场监管总局重拳打击直播 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-jcm0yI-vKKcx6cjU9_5c5oz3iRk4KHkApw&s",
+      "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/1203DCCEB92AB72E7752C4F54A477582.jpg",
+      "source": "经济观察网"
+    },
+    {
+      "url": "https://www.sohu.com/a/772364253_118622",
+      "title": "倒计时100天！双奥伊利携手中国体育健儿“伊起向巴黎”_搜狐网",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6RrOlHE_3cUDudXa3u5IYJYLQ5BOacFPBPQ&s",
+      "image": "https://q7.itc.cn/q_70/images03/20240417/e9722a842e4249d7afeecdf1115399a0.jpeg",
+      "source": "搜狐"
+    },
+    {
+      "url": "http://business.china.com.cn/2022-02/22/content_41883150.html",
+      "title": "北京冬奥官方合作伙伴伊利旗下金领冠护航下一代奥运健儿_商业 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQESM2eVRrWrJXmxgWOGbBbcvuUwvSTm8vYdQ&s",
+      "image": "http://p2.cri.cn/M00/53/2F/rBABDGITT3SAZi8QAAAAAAAAAAA667.600x337.jpg",
+      "source": "中国商务- 中国网"
+    },
+    {
+      "url": "https://www.adquan.com/article/345722",
+      "title": "品牌扎堆的奥运赛事，谁是赢家？ | 广告门",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqvErNPQ2f5754diBVnIvd2z2YglrrNk2wIQ&s",
+      "image": "https://oss.adquan.com/upload/20240808/1723102328253850.png",
+      "source": "广告门"
+    },
+    {
+      "url": "https://daoinsights.com/news/yili-winter-sports/",
+      "title": "Yili artfully subverts the classic winter-sports ad",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSN2uwTr9zAXI-D0KGj2id2ZHKfgOPYAO1g7Q&s",
+      "image": "https://daoinsights.com/wp-content/uploads/2026/02/伊利X徐志胜，硬核大片请查收_2_伊利_来自小红书网页版-576x1024.jpg",
+      "source": "Dao Insights"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1rr4y1h7A3/",
+      "title": "詹姆斯和谷爱凌太伟大了！两个人竟有如此之多共同点！_哔哩哔哩_ ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR01a1_U-pFxSdeKys2N9_zcDCVnK8Z2WP9tw&s",
+      "image": "https://i2.hdslb.com/bfs/archive/d167f087298ba69add0fa0c3fd1c4c481dd0cb1e.png@1200w_630h",
+      "source": "Bilibili"
+    },
+    {
+      "url": "https://www.ourchinastory.com/zh/12210",
+      "title": "巴黎奧運趣聞篇｜中國企業借奧運走出國際力爭吸睛又吸金| 體育 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaOEwjmKL7z7zG-5zl72zdRsGNaOqQMKLXHA&s",
+      "image": "https://www.ourchinastory.com/images/content/sports/2024/07/ChineseBrandinParisOlympics６_x2.jpg",
+      "source": "當代中國"
+    },
+    {
+      "url": "https://www.foodtalks.cn/news/11140",
+      "title": "17年坚持品质初心，这个品牌竖起了年轻化新标杆-FoodTalks全球 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8X2pvYNAEjQmbYDo_3NuS-ZTl7P7cKXND6A&s",
+      "image": "https://static.foodtalks.cn/image/news/d39759a1c784b28e6e008d871db4f56caf77.png",
+      "source": "FoodTalks"
+    },
+    {
+      "url": "https://www.752000.com/page1000603?product_id=382",
+      "title": "伊利纯牛奶250ml*16盒/整箱",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUjRMz5F2-0lZGB8HXPIC_SZDpM26-6SGBbw&s",
+      "image": "https://img.alicdn.com/imgextra/i1/299244686/O1CN01zJbOFd1kUEfkIyvRZ_!!299244686.jpg",
+      "source": "www.752000.com"
+    },
+    {
+      "url": "https://m.36kr.com/p/2901597036698502",
+      "title": "从鲁豫撞脸到沙师弟撞色，伊利的奥运营销断层领先-36氪",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSu2-vfHbVg2LvWPVjklWMYlVUMPAtF0XHBdA&s",
+      "image": "https://img.36krcdn.com/hsossms/20240811/v2_926faeb0a1e04bd48bc5db77840388d9@5950193_oswg2420568oswg1496oswg728_img_png?x-oss-process=image/quality,q_80/format,jpg/interlace,1",
+      "source": "36氪"
+    },
+    {
+      "url": "https://www.nbd.com.cn/articles/2024-08-08/3497641.html",
+      "title": "为什么伊利和奥运是天作之合| 每日经济新闻",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOgt9nq7VL3b69OJ0lxu4h3uq3aQwSu2ERTQ&s",
+      "image": "https://image.nbd.com.cn/uploads/articles/images/1611705/2595d82ebd8440bebea144b3757df954.jpg",
+      "source": "每日经济新闻"
+    },
+    {
+      "url": "http://www.news.cn/food/20230614/bd620308493045cd9ddae6175abb14df/c.html",
+      "title": "伊利成为杭州亚运会官方乳制品独家供应商，推出江南主题新品-新华网",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8fjPAZVmbf49bFhxUMYlgeVef72itr8U8Qw&s",
+      "image": "http://www.news.cn/food/20230614/bd620308493045cd9ddae6175abb14df/20230614bd620308493045cd9ddae6175abb14df_20230614886386ac014d4d53af2a2c0d9ebe64d5.jpg",
+      "source": "新华网"
+    },
+    {
+      "url": "https://www.adquan.com/article/319350",
+      "title": "无热爱，不青春】，伊利携手“双苏”致敬中国青年| 广告门",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2jyLNxwaAm-ckgQf6HyXLKocpTTLbPPUc6g&s",
+      "image": "https://oss.adquan.com/upload/20221010/1665364559859695.png",
+      "source": "广告门"
+    },
+    {
+      "url": "https://www.foodinc.com.cn/2021/08/08/20210809001/",
+      "title": "蓄力十七年打造奥运品质，伊利见证“蓄力人”高光时刻| 小食代",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQypvU4opapbKlqL3EvFHNmTWUG_EkgwgiPaw&s",
+      "image": "https://www.foodinc.com.cn/wp-content/uploads/2021/08/1-5-1024x405.jpg",
+      "source": "小食代"
+    },
+    {
+      "url": "https://www.mengniuir.com/pdf/presentation/2022ir_ppt_sc.pdf",
+      "title": "PowerPoint 簡報",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRa-OAAQDEfXMjQh_1oPBU5jME6z4WvJrpPhQ&s",
+      "image": "x-raw-image:///8a75cc571aeb2419fd8b6b0dbc8606a1aa03705376136d4407ac631fc7e6eb10",
+      "source": "蒙牛乳业"
+    },
+    {
+      "url": "https://xueqiu.com/8957560212/293485199",
+      "title": "伊利股份浅析（一）|2023年报及2024一季报财报解读$伊利股份 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTm7F4vjUfVGW8qaeeBDnkqc1m1jeW9IKMajw&s",
+      "image": "https://xqimg.imedao.com/1900b5633d1c8423fc63458b.png!800.jpg",
+      "source": "雪球"
+    },
+    {
+      "url": "https://www.sohu.com/a/595241411_121474299",
+      "title": "为什么品牌方越来越倾向于找体育明星代言？_搜狐网",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0iR8hd5-0YFKv12PkPG1udE2wazMcRIlilg&s",
+      "image": "https://p5.itc.cn/q_70/images03/20221025/9d340403d2684cc38f859b1adead4168.jpeg",
+      "source": "搜狐"
+    },
+    {
+      "url": "https://finance.sina.com.cn/wm/2026-03-12/doc-inhqsteu1977068.shtml",
+      "title": "三十而励载恩前行| 初心坚守，只为“一杯好奶”_新浪财经",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTS6UWRtcKoumCATohA6Dzid0RuElroMpizTg&s",
+      "image": "https://n.sinaimg.cn/spider20260312/88/w1080h608/20260312/2484-0c29ed8d92135ac7480b625a2adc3949.jpg",
+      "source": "新浪财经"
+    },
+    {
+      "url": "https://socialbeta.com/article/110227",
+      "title": "万豪酒店开怀跨界，喜剧演绎「全心相待」 待客艺术｜SocialBeta",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1-fapW6pbCBcXWWc8f30DHFhZredAPUX9TA&s",
+      "image": "https://socialbeta.oss-cn-hangzhou.aliyuncs.com/upload/22771-1770606485.jpg?x-oss-process=image/resize,m_fill,w_630,h_420,limit_0/auto-orient,1/format,jpg",
+      "source": "SocialBeta"
+    },
+    {
+      "url": "https://www.foodtalks.cn/news/61394",
+      "title": "笑亖在评论区！志胜因为名字接了个广告？！网友：画面真不含AI ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUCTZhD4JSAZfdgHC6ozWXF6n6oyTcO2xj0g&s",
+      "image": "https://static.foodtalks.cn/image/post/d8fecf143ad8e3f2dc9655a6b2bff38c.png",
+      "source": "FoodTalks"
+    },
+    {
+      "url": "https://www.instagram.com/p/Cdvm5WcPwXY/",
+      "title": "🤔How long have you been hearing that \"drinking milk before ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQs2UuaNt9sbiD96IIUlrI5AC2cNdPrELrww&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3208960239034708247",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.campaignasia.com/article/panda-mascot-eileen-gu-among-winners-in-olympics-brand-fest/v5su3u8djbaya7lza5cv6vh9u5",
+      "title": "Panda mascot, Eileen Gu among winners in Olympics brand fest ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzgwt5tUTulQLUHChMsmrQP2cD5H4USNXovg&s",
+      "image": "https://www.campaignasia.com/media/CAS/collage olympics.jpg",
+      "source": "Campaign Asia"
+    },
+    {
+      "url": "http://ex.chinadaily.com.cn/exchange/partners/82/rss/channel/cn/columns/80x78w/stories/WS64890845a310dbde06d2340c.html",
+      "title": "伊利重磅携手杭州亚运，为热爱勇立潮头",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoyPLNGHu48q-l6zaXSEv6kqRMzJ5e8LLGrw&s",
+      "image": "https://img3.chinadaily.com.cn/images/202306/14/64890845a310dbde2d5b8cb4.jpeg",
+      "source": "China Daily"
+    },
+    {
+      "url": "https://socialbeta.com/article/109658",
+      "title": "欧洲杯，伊利突突突突突围｜SocialBeta",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqiceQtXu9CD2sxwjQQtS0IXT22fFcDDEURA&s",
+      "image": "https://socialbeta.oss-cn-hangzhou.aliyuncs.com/upload/212038-1719199466.jpg",
+      "source": "SocialBeta"
+    },
+    {
+      "url": "http://www.banyuetan.org/qyzx/detail/20221018/1000200033137541666081375878171471_1.html",
+      "title": "伊利签约内马尔，“梅罗内”聚首或成品牌王牌-半月谈",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAw2YMW6f3uzviySmNxzaUul-2-pOCePwm1Q&s",
+      "image": "http://img7.banyuetan.org/group1/M00/02/86/CpAAPmNOYl-ANBXtAAD3QYD9prI940.png",
+      "source": "半月谈"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=XB4HdTZT1Zk",
+      "title": "奥运冠军合集】祝贺谷爱凌夺冠，快来看看冬梦里都有哪些奥运冠军 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPPzVhf4d9sV_cEjRL_Oz7klKMAm6xfnvBXA&s",
+      "image": "https://i.ytimg.com/vi/XB4HdTZT1Zk/maxresdefault.jpg",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://product.suning.com/0000000000/12282051726.html",
+      "title": "伊利纯牛奶250ml*21盒/箱【价格图片品牌报价】-苏宁易购",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuyLxWqFJ-9krtRlvaMh2bZZADJRMJG0hWlw&s",
+      "image": "https://imgservice.suning.cn/uimg1/b2c/image/AWwUw34Uxd8fjxus2rV6Yw.jpg_800w_800h_4e_80Q_is",
+      "source": "苏宁易购"
+    },
+    {
+      "url": "https://city.sina.com.cn/news/2023-08-11/detail-imzfutfz9201366.shtml",
+      "title": "从大运会到世界奶业大会，伊利臻浓持续向世界发出品牌强音_手机 ...",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZvet5pbqcTOT1yyfVrsaCIiDcN0jCbpDNsA&s",
+      "image": "http://n.sinaimg.cn/spider20230811/682/w1000h482/20230811/0821-0ef2b0fe1dfe6e6efa8568c0b2a34f02.jpg",
+      "source": "新浪城市"
+    },
+    {
+      "url": "https://www.rechuan.net/article-4729-1.html",
+      "title": "倒计时百天！伊利奥运定制装重磅亮相- 品牌营销- 热传网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfAKhz2iUqUKWoj9mwmprappn4uGcRCEu_Sg&s",
+      "image": "https://www.rechuan.net/data/attachment/portal/202404/18/160004g8o753prz3urqsqn.png",
+      "source": "热传网"
+    },
+    {
+      "url": "https://www.sohu.com/a/740908424_115533",
+      "title": "禹唐奥运营销洞察| 深挖运动员价值——品牌奥运营销的弯道超车良策 ...",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1-Y7432sEvheKSjAmp067WGLupiDBn_YC3Q&s",
+      "image": "https://p8.itc.cn/images01/20231202/5782db6188194d71b051c7a5449e0410.jpeg",
+      "source": "搜狐"
+    },
+    {
+      "url": "https://sports.tom.com/202501/4230563856.html",
+      "title": "威力不凡，361°丁威迪三代签名鞋DVD3正式开售_TOM体育",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcQfyH3JXBPA1Z3XqWxczAcHm_1ooqHXpxmg&s",
+      "image": "https://imgs.tom.com/whyz/202501/4171338580/THUMBNAIL0e1c5714b8b0ce50.jpg",
+      "source": "TOM体育"
+    },
+    {
+      "url": "https://www.itopmarketing.com/index.php/News/show/id/13806/lmid/197",
+      "title": "伊利到底有没有赞助世界杯？-TopMarketing|TopMarketing官方网站",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRROU2UynKJoacDyL4KA15xoFsheqkDGRi_nQ&s",
+      "image": "https://www.itopmarketing.com/Public/Uploads/image/20221219/20221219212221_40846.png",
+      "source": "TopMarketing"
+    },
+    {
+      "url": "https://www.yili.com/uploads/2026-10-29/38d4851a-f4fb-478c-8805-6d15e6e407da1793274847646.pdf",
+      "title": "Untitled",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyPZhXMaku75WApI4lovrHtmX-FGnup_SZBg&s",
+      "image": "x-raw-image:///f59e519b4f09e6f498d2bfe873bd96551affdee3ebdf68f6da1cb58586bf09ee",
+      "source": "www.yili.com"
+    },
+    {
+      "url": "http://m.cnr.cn/chanjing/health/20230614/t20230614_526287793.html",
+      "title": "伊利成为杭州亚运会官方乳制品独家供应商，重磅推出水墨江南主题 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDcLPbhQu3QpTCY7QyZOcYPXXS_WyXNTykog&s",
+      "image": "https://mediabluk.cnr.cn/img/cnr/CNRCDP/2023/0614/612c3ad5e3532168670881741510749710.png?auth=bca8371c80b519e238c0f00cc4759c72",
+      "source": "央广网"
+    },
+    {
+      "url": "https://job.lzu.edu.cn/html/74/article/2026/91602.html",
+      "title": "名企校招｜安踏集团2027届全球校园招聘正式启动！——兰州大学就业 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRj_jYZL4Ji-bmjD4cjbw0VQjJTpHdJXeuqcA&s",
+      "image": "https://job.lzu.edu.cn/ueditor/upload/image/20260901/1788234315678055220.png",
+      "source": "兰大就业创业- 兰州大学"
+    },
+    {
+      "url": "https://news.qq.com/rain/a/20260720A09IQR00",
+      "title": "不依靠顶级赞助，却声量生意双赢，伊利做对了什么？",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0TKrdxCilLCaR1_ING6TL8OlHduqi4wOL3A&s",
+      "image": "https://inews.gtimg.com/om_bt/OuOt2kpolR8W1mjKomBq14NDjooJ6njqOUcJJUihE5qQcAA/641",
+      "source": "腾讯网"
+    },
+    {
+      "url": "https://ent001.com/top_100/",
+      "title": "环球娱乐网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxt_iIfREhfZ_ftiu42ESkKP2xTB9vwcAblg&s",
+      "image": "https://ent001.com/static/upload/image/20211203/1638493334452859.jpg",
+      "source": "环球娱乐网"
+    },
+    {
+      "url": "http://www.news.cn/food/20240814/7e0d20f168b2493aafd35ed35aa19539/c.html",
+      "title": "撬动合作伙伴奥运战役收官——赋能企业创新增长，撬动新势能-新华网",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSq7iZp0DSuL-kcNCy2ErzCKAG796dEvZGLGw&s",
+      "image": "http://www.news.cn/food/20240814/7e0d20f168b2493aafd35ed35aa19539/202408147e0d20f168b2493aafd35ed35aa19539_20240814404abd6aa5c64e37bb57611025ead27b.png",
+      "source": "新华网"
+    },
+    {
+      "url": "http://m.eeo.com.cn/2024/0731/676554.shtml",
+      "title": "经济观察网-“莎头”组合改写国乒历史，伊利携手00后共赴奥运荣耀 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2xiuAEAxZDcGabZ24ySNrMabCCURMiB6uWg&s",
+      "image": "https://ums.eeo.com.cn/ufs/file-parser/6f/images/00004.jpeg",
+      "source": "经济观察网"
+    },
+    {
+      "url": "https://socialbeta.com/campaign/19541",
+      "title": "伊利邀你共看「球迷打脸行为大赏」｜SocialBeta",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0kI8tyZU4xQijeUWkrfMZB_9h8yyV0Bc0xQ&s",
+      "image": "https://socialbeta.oss-cn-hangzhou.aliyuncs.com/upload/198246-1705146722.jpg",
+      "source": "SocialBeta"
+    },
+    {
+      "url": "https://www.jinwujiang.com/index.php?s=/index/index/award",
+      "title": "金梧奖",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnmf9Dln5AtUhZP5ET5UVyr9ZF8BlXz_BqZg&s",
+      "image": "https://reviewimg.jinwujiang.com/20250730152131df61e2090.jpg",
+      "source": "金梧奖"
+    },
+    {
+      "url": "https://m.adquan.com/creative/detail/361222",
+      "title": "有一种青春叫梅罗：伊利与球迷进行的一场真诚对话| 广告门",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQewqgg4GeBBGWVCSBfd7ed8kLXjIl-W50SBA&s",
+      "image": "https://oss.adquan.com/uploads_img/1781261579ba6d10c6973bc3e9.jpg",
+      "source": "广告门"
+    },
+    {
+      "url": "https://baike.baidu.com/en/item/Isn't It Just Tug of War?/938322",
+      "title": "Isn't It Just Tug of War?_Baiduwiki",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQnrE5fPzm6w2sodfGrbv_a39xPYqWB1VHxQ&s",
+      "image": "https://gbaike-image.cdn.bcebos.com/b3b7d0a20cf431adcbef0b7d9760bbaf2edda3cc3262/b3b7d0a20cf431adcbef0b7d9760bbaf2edda3cc3262_3_4?x-bce-process=image/format,f_auto",
+      "source": "baike.baidu.com"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=rpmJryO8TF4",
+      "title": "華語劇台(頻道89)｜超越｜體育競技劇｜李庚希｜胡軍｜沙溢 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmKwbtrDbgZtLHiT5YOc-EOqTmhaqeNfzs5Q&s",
+      "image": "https://i.ytimg.com/vi/rpmJryO8TF4/maxresdefault.jpg",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://upload-yyj.by-health.com/upload/files/0818133812718_Semi-annual Report 2022 (Compact Edition)-0818.pdf",
+      "title": "BY-HEALTH Co., Ltd Semi-annual Report 2022",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiAIEvTY2f6RDchkHw-oW77-2QVw8mc9TYIA&s",
+      "image": "x-raw-image:///6d98a11630544c9a01888697f5f36866253bc2049a66a3b39a1e34d5ee95c900",
+      "source": "汤臣倍健"
+    },
+    {
+      "url": "https://news.17173.com/content/09302026/224124633.shtml",
+      "title": "王者荣耀》荣耀永不止步，亚运卫冕夺金！",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkTJtZtm1OuIDOlK8Ln8oLufiIP4bqUh-uoA&s",
+      "image": "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/tYkGlTbudzmgwbu.jpg",
+      "source": "新闻- 17173"
+    },
+    {
+      "url": "https://tidenews.com.cn/news.html?id=2496583",
+      "title": "AI辅助设计，伊利的这款亚运定制装纯牛奶很杭州",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTylDn2HcyqMh2TXq30xkIvRHM19gvDGNIG6Q&s",
+      "image": "https://app-stc.zjol.com.cn/assets/20230614/1686725258170_6489628a9bcbb700011ff320.jpeg?width=720&height=321",
+      "source": "潮新闻"
+    },
+    {
+      "url": "https://home.ifeng.com/c/8sTTItoC33u",
+      "title": "TATA木门爱拼日启幕在即十年携手国际乒联以中国实力致静非凡_凤凰网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjtwWbdqnaIz7RUDkRMy8wP4qtTQojnqFMVA&s",
+      "image": "https://x0.ifengimg.com/ucms/2026_17/425573AA9E69951CBA80F5260C8C74627602DEE1_size119_w1200_h638.jpg",
+      "source": "家居- 凤凰网"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "search_type": "all",
+    "recorded_at": "2026-12-02T15:21:59",
+    "query_sha256": "3101b160c3d4cebb55222bd1f13d956ddeda6e8559b1da50bf4fd7cbfe4ce3d9",
+    "source_path": "D:/ai game creat/ad-sentry/fixtures/eval_blind/holdout_public_ads/images/yili_shanhai_kv.jpg",
+    "exact_matches": 0,
+    "visual_matches": 60,
+    "latency_s": 6.718
+  }
+}

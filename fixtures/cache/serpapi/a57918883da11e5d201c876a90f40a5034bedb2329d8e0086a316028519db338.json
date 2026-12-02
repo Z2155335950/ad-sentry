@@ -1,0 +1,543 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://www.haier.com/markets/2026seeker/",
+      "title": "为探索而生凭感知而行｜海尔Seeker套系L4级AI智能体家电官方专题 ...",
+      "match_type": "similar",
+      "domain_kind": "official",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4Xs0ktjJixVq_5aklpX6fFR11-RmDPi0c4w&s",
+      "image": "https://www.haier.com/markets/2026seeker/images/xs/seeker1_swiper10-1_1.png",
+      "source": "Haier",
+      "note": "品牌官网域名（海尔）"
+    },
+    {
+      "url": "https://www.yzwb.net/news/ch/202604/t20260428_347245.html",
+      "title": "海尔智家发布2026一季报：国内经营利润逆势增长，加码股东回报",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_245IExAgtKB2KHgr3AnTxpGmhxpeIfDrtA&s",
+      "image": "https://imgcdn.yzwb.net/5666_1777351584000.png?imageMogr2/thumbnail/1080x>/strip/ignore-error/1|imageslim",
+      "source": "紫牛新闻"
+    },
+    {
+      "url": "https://sd.china.com/cjzx/20000936/20261110/26026603.html",
+      "title": "让冰洗、厨电“主动懂你”！海尔智家全球首发AI衣食生活场景方案 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgQ0iBlFf3zNflz6xSYj20LKHNe9v-qI90Kg&s",
+      "image": "https://img3.utuku.imgcdc.com/650x0/sd/20261110/1e8cf089-3553-49c4-8f02-3ba24c070f34.jpg",
+      "source": "中华网山东频道"
+    },
+    {
+      "url": "https://www.huawei.com/en/media-center/transform/14/12-midea",
+      "title": "From bottle caps to smart manufacturing - Huawei",
+      "match_type": "similar",
+      "domain_kind": "official",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSme0uwM8XH0w7W1C3x26276I8B6hJtQoFVxA&s",
+      "image": "https://www-file.huawei.com/dam/asset/view/120859acc2004763b19005b207598d79.jpg",
+      "source": "Huawei",
+      "note": "品牌官网域名（华为）"
+    },
+    {
+      "url": "https://www.dailyqd.com/guanhai/446375_1.html",
+      "title": "海尔智跑之家亮相“海尔·2026青岛马拉松博览会”-青报网-青岛日报官网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhEve5TERCCWuxtAJynP_diN4VXVuRHCdghA&s",
+      "image": "https://img.guanhai.com.cn/a/10001/202604/4380fd357278eb654cbce51f4c58ab32.png",
+      "source": "青岛新闻"
+    },
+    {
+      "url": "https://wy.cheaa.com/2023/1215/630177.shtml",
+      "title": "丈夫有小秘密了？和九牧i50智能马桶有关？_静音_九牧_i50智能 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6rusW_SNlMbu-at3n61ZTRGZB_qJzEz_FMA&s",
+      "image": "https://upload.cheaa.com/2026/0908/1788828991255.jpg",
+      "source": "中国家电网"
+    },
+    {
+      "url": "https://post.m.smzdm.com/p/axkd69e4/",
+      "title": "一机四筒带AI之眼：海尔新家电真长眼睛了，这次你掏钱吗？_智能 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4kuaSXOtokc48_8_DsASWKWExbZdI_upcWA&s",
+      "image": "https://a.zdmimg.com/202611/16/6afa7e6b1e2f87501.jpg_fo742.jpg",
+      "source": "什么值得买"
+    },
+    {
+      "url": "https://zhuanlan.zhihu.com/p/394555391",
+      "title": "回归需求本质，重塑生活感知- 知乎",
+      "match_type": "similar",
+      "domain_kind": "blog",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQul3GOpXG9IXZg3N_9sPBP4w29EGDsrzYNJw&s",
+      "image": "https://picx.zhimg.com/v2-a4f1e8351130071ea36e71c53d0df1b4_r.jpg?source=172ae18b",
+      "source": "知乎专栏"
+    },
+    {
+      "url": "https://k.sina.cn/article_6105713761_v16bedcc61020021oqe.html?from=news&subch=onews",
+      "title": "北美市场对海尔智家影响有多大？剔除后利润实现10%以上增长|家电 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRu2AjmfOIdmB-bO1a2krRlT5AwUGDiixn_sw&s",
+      "image": "http://k.sinaimg.cn/n/sinakd20260428s/600/w1920h1080/20260428/f379-4eb96a6338179dc05501ca9efa9d5d21.jpg/w700d1q75cms.jpg",
+      "source": "新浪"
+    },
+    {
+      "url": "https://ifdesign.com/en/winner-ranking/project/turing-20-series/681668",
+      "title": "iF Design - TURING 2.0 SERIES",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdcLrJ5JCxqcqbDNXsEemoAK7o_mi9I3hCiQ&s",
+      "image": "https://ifdalivestorage.blob.core.windows.net/user-uploads/1141636/681668/ce3d7fc4-6c56-434f-a023-1777cb7f7114/2.jpg",
+      "source": "iF Design Award"
+    },
+    {
+      "url": "https://news.samsung.com/us/samsung-most-recommended-home-appliance-tv-brand-according-to-acsi/",
+      "title": "Samsung is Most Recommended Home Appliance and TV Brand ...",
+      "match_type": "similar",
+      "domain_kind": "official",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkWtBOJniPmc2hrB64zAyit3mhXRF5C2MzFw&s",
+      "image": "https://img.us.news.samsung.com/us/wp-content/uploads/2025/09/08154942/samsung-bespoke-ai.png",
+      "source": "Samsung Newsroom",
+      "note": "品牌官网域名（三星）"
+    },
+    {
+      "url": "https://post.m.smzdm.com/p/az8od87n/",
+      "title": "双11门店买西门子，先问型号是哪个渠道的：对完7家店8型号价目表 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3UKcVw7J79H9jt8TuB9q36WEJgtVwJx4rFg&s",
+      "image": "https://a.zdmimg.com/202610/24/6adc4f4b52dfc5477.jpg_fo742.jpg",
+      "source": "什么值得买"
+    },
+    {
+      "url": "https://news.samsung.com/sg/reliability-you-can-trust-with-samsung-appliances",
+      "title": "Reliability You Can Trust with Samsung Appliances – Samsung ...",
+      "match_type": "similar",
+      "domain_kind": "official",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2sOiqDC-RB1HVGqdzQkuQZCO4Sdk7piRJ_w&s",
+      "image": "https://img.global.news.samsung.com/sg/wp-content/uploads/2026/08/DA-Feature-Story-1024x579.png",
+      "source": "Samsung Newsroom",
+      "note": "品牌官网域名（三星）"
+    },
+    {
+      "url": "https://sd.china.com/luqi/20000938/20261125/26032963.html",
+      "title": "以AI重塑生态价值——海尔连续5年蝉联生态品牌“领航者”-中华网山东",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeOv0VUgPg9-q-oNLncZdA87FSZl4kWQEX-g&s",
+      "image": "https://img2.utuku.imgcdc.com/650x0/sd/20261125/b7361212-9dbe-404d-a071-ec68a2690208.png",
+      "source": "中华网山东频道"
+    },
+    {
+      "url": "https://tech.tom.com/202607/4941095602.html",
+      "title": "2026世界人工智能大会开幕，海尔承建国家级中试基地、工业世界 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRygt_Jo_Oe_5OC-xZcCJot-f4tmqVnBu_qog&s",
+      "image": "https://imgs.tom.com/whyz/202607//4941095602/CONTENT56e673db025e352d.jpeg",
+      "source": "TOM科技"
+    },
+    {
+      "url": "https://finance.sina.com.cn/wm/2026-03-27/doc-inhsmnzu2071468.shtml",
+      "title": "多重冲击下，海尔智家2025年业绩双创新高_新浪财经",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4MWPAmojIWQnCRf5VEe18nj0EM6F8chkbCQ&s",
+      "image": "https://n.sinaimg.cn/spider20260327/87/w1080h607/20260327/e002-a740c2c6031a6fc6c94902155fa7ec8b.png",
+      "source": "新浪财经"
+    },
+    {
+      "url": "https://chejiahao.autohome.com.cn/info/25940525",
+      "title": "美的“可爱多”系列家电—健康、智能与情绪价值的家居生活_车家号_ ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6JzOHOpwAfmqIpmTKVwko30QkEbvJCuycFQ&s",
+      "image": "https://cjh2.autoimg.cn/chejiahaodfs/g34/M0A/7B/3E/autohomecar__ChxpV2pQ8pqAXZArAAIeUt94MVs501.jpg?x_image_process=text/5Lit5bGx5Lm-5aO55bCP6IuP5ZWG5Yqh6L2m5Y2H57qn/fontSize/12",
+      "source": "车家号- 汽车之家"
+    },
+    {
+      "url": "https://www.robam.com/product/detail/747.html",
+      "title": "老板至薄嵌入式冰箱LEB28",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIsbchAi15f7wbhG2VphDphFH2kzBGQzJpkw&s",
+      "image": "https://www.robam.com/uploads/20260514/4d33d1121e1442003dcdbfb7fb30f117.jpg",
+      "source": "老板电器"
+    },
+    {
+      "url": "https://gagadget.com/en/557198-lg-to-unveil-new-ai-enabled-washer-and-dryer-combo-at-ces-2025/",
+      "title": "LG unveils new washers and dryers at CES 2025",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-pUl7x8m-MekjhbO7vQlLj-3GyuOH5Om6vg&s",
+      "image": "https://gagadget.com/media/cache/e0/26/e026a51fc8a5492d3bf2475b867b3efa.webp",
+      "source": "Gagadget.com"
+    },
+    {
+      "url": "https://www.sohu.com/a/551113024_111100",
+      "title": "主动智能！美的智慧家定调全屋智能发展新方向_搜狐网",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcGbZuE2U0DCLo7cMzgsBNAPDCONcRfJXZBQ&s",
+      "image": "https://p4.itc.cn/q_70/images01/20220525/7fbd1f47f224407ab3b208667cb2f3bd.jpeg",
+      "source": "搜狐"
+    },
+    {
+      "url": "https://www.colmo.com.cn/turing-2-0_",
+      "title": "TURING 2.0套系",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2oiw4-Xt3TWC1qN7zHRWcseDDIyEBdXx70g&s",
+      "image": "https://cn-res.midea.com/content/dam/colmo/colmo-index0718/index/turing-2-0套系/1920-820px横版改.jpg",
+      "source": "COLMO"
+    },
+    {
+      "url": "https://www.pinterest.com/giottozhl/",
+      "title": "Heron Zhang (giottozhl) - Profile | Pinterest",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSf4_rGTNy53ZRcAGa1ZznviEco3PQmx_ivmg&s",
+      "image": "https://i.pinimg.com/236x/ec/17/81/ec1781b30cfbb14227563d857d687b8f.jpg",
+      "source": "Pinterest"
+    },
+    {
+      "url": "https://post.m.smzdm.com/p/am96d0ov/",
+      "title": "海尔云溪系列洗衣机选购全攻略:3.0、4.0、5.0版本之间有什么 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzsIHC-gG7qJtz0wqb8xVhPUKthL31lr8_pw&s",
+      "image": "https://am.zdmimg.com/202606/15/6a2f96984ab476202.png_e1080.jpg",
+      "source": "post.m.smzdm.com"
+    },
+    {
+      "url": "http://news.zdwang.com/a/202610/19102282.html",
+      "title": "AI家电主动服务、智慧场景覆盖全屋……中国家电把未来生活带到全球 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQY1B13QjWxjR5y2uQxsrbplY9ysRw3hNU5Pg&s",
+      "image": "http://www.zdwang.com/uploadfile/2026/1019/20261019015637200.png",
+      "source": "新闻中心- 智电网"
+    },
+    {
+      "url": "https://news.qq.com/rain/a/20260428A044HQ00",
+      "title": "海尔智家发布2026一季报：国内经营利润逆势增长，加码股东回报",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8QIatErNsx8FmPgqNO4KhZ7C76UA1AY-C-w&s",
+      "image": "https://inews.gtimg.com/om_bt/OnRK-M1GSXrPckJcj9-bDQdst5af5ByaQZrCRYkVT-PksAA/641",
+      "source": "腾讯新闻"
+    },
+    {
+      "url": "https://news.samsung.com/mx/como-samsung-combina-tecnologia-y-durabilidad-para-ofrecer-electrodomesticos-mas-confiables",
+      "title": "Cómo Samsung combina tecnología y durabilidad para ...",
+      "match_type": "similar",
+      "domain_kind": "official",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqp2A2U36l1VbfhbAKXAdCIX9DhKY06hdE4A&s",
+      "image": "https://img.global.news.samsung.com/mx/wp-content/uploads/2026/09/03101657/Why-Samsung_Full-ver_thumbnail_NT-1000x563.jpg",
+      "source": "Samsung Newsroom",
+      "note": "品牌官网域名（三星）"
+    },
+    {
+      "url": "https://zhuanlan.zhihu.com/p/2045877559347435350",
+      "title": "万元预算厨电推荐：老板i1 Pro烟灶套系参数拆解与购买建议- 知乎",
+      "match_type": "similar",
+      "domain_kind": "blog",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2M3RKtjI93CT5e9ZVFSixWw2XpiLrdB04_Q&s",
+      "image": "https://pic2.zhimg.com/v2-c0364e148d7bf08339f3c966e26f35cb_1440w.jpg",
+      "source": "知乎专栏"
+    },
+    {
+      "url": "https://www.gree.com/",
+      "title": "珠海格力电器股份有限公司网站",
+      "match_type": "similar",
+      "domain_kind": "official",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJA3uVPzVEWZ6Jaz06VQQHGxZNbQWwNkcqvg&s",
+      "image": "https://assets.gree.com/res/images/-fb4ea923cf524b7aaea6.jpg.webp",
+      "source": "www.gree.com",
+      "note": "品牌官网域名（格力）"
+    },
+    {
+      "url": "https://www.smarthey.com/detail/432194402659.html",
+      "title": "西门子家电亮相AWE2026：以AI全场景协同与大师全嵌美学重塑智能 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJtPaLkk0XpuviqcUqRYgbbU4opgTxv8HKBw&s",
+      "image": "https://img6.donews.com/img/2026/03/12/img_pic_141773315350.jpeg",
+      "source": "SmartHey - 打破沟通边界"
+    },
+    {
+      "url": "https://www.xinfei.com/",
+      "title": "新飞官网- 智慧除菌臻爱生活",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhwZo-vWn1ssqHLd3ZiVLkl4Yj9sTAsWciog&s",
+      "image": "https://www.xinfei.com//uploads/20210923/bf636d006bdb5014f73102b614f9a57d.jpg",
+      "source": "www.xinfei.com"
+    },
+    {
+      "url": "https://m.jiemian.com/article/14115774.html",
+      "title": "锚定“好房子”向“好家居”升级，厨电行业开启新一轮转向升级| 界面新闻",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8FJoHzZ7J1d0R09APObqfo8KvbD2HqL-pSA&s",
+      "image": "https://img.jiemian.com/101/original/20260315/177358596725961900.jpeg",
+      "source": "界面新闻"
+    },
+    {
+      "url": "https://www.cqszzs.com/brand-22/7542.html",
+      "title": "安徽荣事达智能家电家居有限公司_品牌故事_中国质量监管网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7KOcKM9AwiDtlRWILkoZi3Ju8p3c-KKGcug&s",
+      "image": "https://www.cqszzs.com/uploads/upother/image/20260807/1786105893734496.png",
+      "source": "中国质量监管网"
+    },
+    {
+      "url": "http://ex.chinadaily.com.cn/exchange/partners/82/rss/channel/cn/columns/snl9a7/stories/WS62a011d7a3101c3ee7ad96f1.html",
+      "title": "高端家电如何持续？卡萨帝在米兰给出新方向",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR371c3xS3Hx11uz5BglZHp3Dl-gGWs65OepQ&s",
+      "image": "http://cds.chinadaily.com.cn/dams/capital/image/202206/08/62a010a3e4b013b65bf43903.jpeg",
+      "source": "China Daily"
+    },
+    {
+      "url": "https://www.colmo.com.cn/",
+      "title": "COLMO 国际高端科技家电",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6t1MFxeJrECv4b4ZDV4foJVcf9Gv9BK0hjg&s",
+      "image": "https://cn-res.midea.com/content/dam/colmo/colmo-index0718/index/睿极套系/首页banner/1722-822睿极.png",
+      "source": "www.colmo.com.cn"
+    },
+    {
+      "url": "https://www.zqbao.com.cn/news/25564.html",
+      "title": "AI场景突围，海尔大白电逆势增长跑赢白电周期- 中企资讯网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1l80j-0Y7syeDQW_yrSKrq8rYGmJbDImPXg&s",
+      "image": "http://i2023.danews.cc/upload/doc/20261107/6aeefa1e7ca0a/media/image3_sm.jpeg",
+      "source": "中国企业报"
+    },
+    {
+      "url": "https://www.gicisky.net/en/NewsInfo-209.html",
+      "title": "离线语音之超高性价比HLK-V20 - - Hi_Link - Gicisky - Shenzhen ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrNHJNhZKwf4xJhVm7ApR3PdM7Q17iRBhDqA&s",
+      "image": "https://www.gicisky.net/uploads/article/q4nw0da2y95o2.jpeg",
+      "source": "电源模块-蓝牙模块-串口模块-雷达模块"
+    },
+    {
+      "url": "https://www.fotile.com/product/11422.html",
+      "title": "BCD-508W-...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTX_nyQSJwpb_cNRw8gcXw-GRvdyFGN3-XUyA&s",
+      "image": "https://hsimage.fotile.com/202605191512479635273.jpg",
+      "source": "方太官网"
+    },
+    {
+      "url": "https://www.showmetech.com.br/en/Bespoke-AI-Samsung-Showcases-Connected-Home-Products-in-Mexico/",
+      "title": "Bespoke AI: Samsung showcases connected home products in Mexico",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShE1sHe8oISH_DWf0JTBqrne5bw1WynuQToA&s",
+      "image": "https://www.showmetech.com.br/wp-content/uploads//2025/06/destacada-bespoke-ai-showmetech-2-1920x1024-1-1920x1024.jpg",
+      "source": "Showmetech"
+    },
+    {
+      "url": "https://www.ifanr.com/1577726",
+      "title": "在这些AI 家电里，我们看见了未来家的样子| AWE 2024 前瞻| 爱范儿",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_ULoIX7uQkiv-Mm4ia-FlVWxJ4qyJ0FcJIQ&s",
+      "image": "https://s3.ifanr.com/wp-content/uploads/2024/03/AWE1.jpg!720",
+      "source": "爱范儿"
+    },
+    {
+      "url": "https://www.ecentime.com/deal/espace-menager-youhui-202208221439ccx7",
+      "title": "又到一年搬家高峰季！快给家里换上全新好用的家用电器！洗衣烘干 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRswpKYC-XJeVbvJEaQUeLLu9ctJWmNjUjQUA&s",
+      "image": "https://imagecache.ecentime.com/post/cf/2208/6303790ec038e.jpeg",
+      "source": "ECENTIME"
+    },
+    {
+      "url": "https://www.leikeji.com/article/75223",
+      "title": "AWE26 终极前瞻：不止家电，科技巨头开卷「Agent」能力- 雷科技",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIAk2NiUz5KBOV1e_nmQX-mSOCD6nrgt2IWg&s",
+      "image": "https://img.leikeji.com/resource/img/6ee8d4fc55734aa6a425cd5c033ba459.JPEG",
+      "source": "雷科技"
+    },
+    {
+      "url": "https://www.sohu.com/a/392426335_313745",
+      "title": "抱紧小米、激进扩张，云米还能狂奔多久？_搜狐网",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuECxNpAg7znVbMSkhSRNtDTudG8B0JesVXA&s",
+      "image": "http://5b0988e595225.cdn.sohucs.com/images/20200501/1d1ebe9186664f1eb481ef500d12462d.png",
+      "source": "搜狐"
+    },
+    {
+      "url": "https://www.meida.com/",
+      "title": "美大，集成灶行业开创者与领导者",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQG-Lg5JOEVB4kJYUT1q_zHpS5DVuwUr1j2ug&s",
+      "image": "https://www.meida.com/uploadfile/202604/4c75bcbc4769511.jpg",
+      "source": "www.meida.com"
+    },
+    {
+      "url": "https://cn.haier-energy.com/newlist.html?id=2066424731463753730",
+      "title": "海尔新能源E-Tower Ultra，以“AI+全能模块化”引领新一代户储一体机",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtacQEuSfiWMQLLYwygh1NgVuqMafIGHYZXg&s",
+      "image": "https://cn.haier-energy.com/upload/1/cms/content/editor/1781508975726.png",
+      "source": "海尔新能源- 海尔新能源官网"
+    },
+    {
+      "url": "https://www.yuntingai.com/sousuo/无为市人民广场改造项目中标单位?page=7",
+      "title": "cem客户体验管理内容搜索页-云听CEM官网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTn7VQWTWYe8l1BgFvXeCpGMrXwklcl_M9eA&s",
+      "image": "https://www.yuntingai.com/uploads/images/20240626/d0303080feeba68757af034db13a60f7.png",
+      "source": "cem客户体验管理内容搜索页-云听CEM官网"
+    },
+    {
+      "url": "http://www.suki.com.cn/catid-35.html",
+      "title": "蒸烤一体机- 产品中心-广东索奇实业有限公司",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYzJxezabAoTZLG0Eg2Bqnr1vWD9paB4gABQ&s",
+      "image": "http://www.suki.com.cn/uploadfile/image/20261109/20261109084725084144.jpg",
+      "source": "www.suki.com.cn"
+    },
+    {
+      "url": "https://cj.sina.cn/articles/view/5044281310/12ca99fde02002hnlm",
+      "title": "开创多筒时代后，海尔洗衣机又开创AI洗护智能体时代_新浪财经",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5nbBAsLfJOf6ZoDKZJGWeUVXkgNekvU8aNw&s",
+      "image": "https://k.sinaimg.cn/n/sinakd20260312s/266/w640h426/20260312/2986-a4d7233984621d98eb62f676c27885a9.jpg/w700d1q75cms.jpg",
+      "source": "新浪财经"
+    },
+    {
+      "url": "http://www.hea.cn/special/2026/FOTILE/",
+      "title": "方太AWE2026：引领可持续幸福厨居生活新范式",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8jE5OnZll0_ar96S_Fe08p9WM45eSDDvrZQ&s",
+      "image": "http://upload.hea.cn/2026/0318/1773831194315.jpg",
+      "source": "家电网"
+    },
+    {
+      "url": "https://www.yicaiglobal.com/news/bshs-china-arm-will-drive-german-home-appliance-giants-global-innovation-china-chief-says",
+      "title": "BSH's China Arm Will Drive German Home Appliance Giant's ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVRZJUFB8Tpdu2sMsshbmx1qj0TnEjrOuC-g&s",
+      "image": "http://img.yicaiglobal.com/src/image/2024/11/72394836063941.jpg",
+      "source": "Yicai"
+    },
+    {
+      "url": "https://m.sjzydnxx.com/product/36.html",
+      "title": "西门子家电完善售后体系，坚持服务创新产品大全石家庄有点牛传媒 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXxitAVP_qxi96abfF_xHPvRwonNaNR3i9jA&s",
+      "image": "https://m.sjzydnxx.com/uploads/image_120209/202511/23/8558a062b979363270a84847f6b4555b-1744x890.jpg",
+      "source": "石家庄有点牛传媒有限公司"
+    },
+    {
+      "url": "https://consumer.panasonic.cn/news/product-launch/news250320.html",
+      "title": "百年匠心智慧怡居，松下冰箱发布NORUVI SEA挪威海系列新品-松下家电",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ74jMYXQGWglAiKJm2_xPKrI8l6QZRcoALIQ&s",
+      "image": "https://consumer.panasonic.cn/template/panasonic/assets/images/news/newspage/news1-3.jpg",
+      "source": "松下家电- 松下中国"
+    },
+    {
+      "url": "https://www.meida.com/kitchen-replacement/",
+      "title": "厨改焕新_美大，集成灶行业开创者与领导者",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQx5UU7DAhZ09QnLWSpa9g0t5tbHad-qtAwCQ&s",
+      "image": "https://www.meida.com/uploadfile/202604/203260c5b1855bc.jpg",
+      "source": "美大，集成灶行业开创者与领导者"
+    },
+    {
+      "url": "https://www.expozg.com/h-nd-607.html",
+      "title": "海尔舒海：家电AI化+具身化，加速“无人家务”从愿景到落地- 2027 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRh1zupTGav_bX9v2MFTFR9PeG5i1t49mW_HA&s",
+      "image": "https://17548744.s21i.faiusr.com/2/ABUIABACGAAgw5a7yQYoifidiwQwuAg4jgU.jpg",
+      "source": "上海家电展"
+    },
+    {
+      "url": "https://www.instagram.com/p/Df3u9wqEzIy/",
+      "title": "除了两款手机以外，还有一系列的小米家电公布！⚡️🔥 首先是 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQV_JEGzZFYAYwb_1SEpkZYJS43V5ifzeIuPA&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=4032225954604509090",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://news.tom.com/202606/4404080435.html",
+      "title": "小Lin说”做客京东618洗衣机超级直播日对话品牌高管解码家庭分区 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDE7VHeampxKT_aFDhCI6wuMqA1YsQ01mn4g&s",
+      "image": "https://imgs.tom.com/whyz/202606//4822407770/THUMBNAILc9b6faab09e620d6.jpg",
+      "source": "TOM资讯"
+    },
+    {
+      "url": "https://pioneer-bt.ru/kbt/",
+      "title": "PioneerHome",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTD9umhW0vAVgwcEiT7_ysoeOEfabAtUZHcHA&s",
+      "image": "https://pioneer-bt.ru/kbt/images/block_5_i1.webp",
+      "source": "Официальный сайт бытовой техники Pioneer AI"
+    },
+    {
+      "url": "https://www.uqite.com/jd/19415.html",
+      "title": "colmo是什么品牌，高端AI科技家电品牌（隶属于美的旗下） —【有 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3D2WJWvEWYfWXs-pHRLYWb-tNjskJDdBKuQ&s",
+      "image": "https://www.uqite.com/uploads/allimg/211227/11_211227180439_1.png",
+      "source": "有奇评测"
+    },
+    {
+      "url": "https://ifdesign.com/en/winner-ranking/project/carsateall-scene-exclusive-custom-refrigerator/583362",
+      "title": "iF Design - Carsate·All-scene exclusive custom refrigerator",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQZmlMMEX-b11AA7cTUT8FdxgS1uuVBiYItA&s",
+      "image": "https://ifdalivestorage.blob.core.windows.net/user-uploads/16363/c97c925b-b492-42ac-aee0-d9f286a832c1",
+      "source": "iF Design Award"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "search_type": "all",
+    "recorded_at": "2026-12-02T15:22:40",
+    "query_sha256": "a57918883da11e5d201c876a90f40a5034bedb2329d8e0086a316028519db338",
+    "source_path": "D:/ai game creat/ad-sentry/fixtures/eval_blind/holdout_public_ads/images/haier_dark_kv.jpg",
+    "exact_matches": 0,
+    "visual_matches": 60,
+    "latency_s": 7.359
+  }
+}

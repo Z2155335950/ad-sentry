@@ -20,7 +20,9 @@ import hashlib
 import json
 import logging
 import math
+import threading
 import time
+from collections import deque
 from io import BytesIO
 from pathlib import Path
 
@@ -31,6 +33,32 @@ from app.config import settings
 from app.tools import base
 
 logger = logging.getLogger(__name__)
+
+_recent_lock = threading.Lock()
+_recent_searches: deque[float] = deque()
+
+
+def _note_search() -> None:
+    """记录一次真正外发的搜索（缓存回放不计）。仅用于页面提示，不做硬限流。"""
+    now = time.time()
+    with _recent_lock:
+        _recent_searches.append(now)
+        while _recent_searches and now - _recent_searches[0] > 3600:
+            _recent_searches.popleft()
+
+
+def recent_search_count(window: float = 3600.0) -> int:
+    now = time.time()
+    cutoff = now - window
+    with _recent_lock:
+        while _recent_searches and _recent_searches[0] <= cutoff:
+            _recent_searches.popleft()
+        return len(_recent_searches)
+
+
+def reset_recent_searches() -> None:
+    with _recent_lock:
+        _recent_searches.clear()
 
 UPLOAD_URL = "https://serpapi.com/image"
 SEARCH_URL = "https://serpapi.com/search"
@@ -44,7 +72,9 @@ EXACT_MERGE_LIMIT = 10
 
 
 def _api_key() -> str:
-    key = (settings.serpapi_api_key or "").strip()
+    from app import search_settings
+
+    key = (search_settings.key("serpapi_api_key") or settings.serpapi_api_key or "").strip()
     if not key:
         raise base.ToolUnavailable("未配置 SERPAPI_API_KEY")
     return key
@@ -299,6 +329,7 @@ def search_cached(image_path: str | Path, *, allow_live: bool) -> dict:
     started = time.perf_counter()
     image_id = upload_image(prepare_upload(path))
     payload = search_image_id(image_id)
+    _note_search()
     data = normalize_response(payload)
     data["_meta"] = {
         "search_type": "all",
@@ -333,6 +364,7 @@ def search_exact_cached(image_path: str | Path, *, allow_live: bool) -> dict:
     started = time.perf_counter()
     image_id = upload_image(prepare_upload(path))
     payload = search_image_id(image_id, search_type="exact_matches")
+    _note_search()
     data = normalize_response(payload, search_type="exact_matches")
     data["_meta"] = {
         "search_type": "exact_matches",

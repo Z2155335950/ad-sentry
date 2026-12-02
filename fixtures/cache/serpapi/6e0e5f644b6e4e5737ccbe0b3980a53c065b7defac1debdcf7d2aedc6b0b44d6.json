@@ -1,0 +1,532 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://www.mengniu.com.cn/",
+      "title": "蒙牛官网",
+      "match_type": "similar",
+      "domain_kind": "official",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTatySk1k949AFwwk_ZyYoQP172Rp-6yWwSIw&s",
+      "image": "https://img.mengniu.com.cn/Uploads/Mnnew/Picture/2026/09/01/s6a963d4d65b58.png",
+      "source": "www.mengniu.com.cn",
+      "note": "品牌官网域名（蒙牛）"
+    },
+    {
+      "url": "https://m.tech.china.com/hea/articles/20260910/202609101958219.html",
+      "title": "拼出团圆有金喜！蒙牛携手美团开启中秋国庆双节狂欢_中华网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMDVXq_F2lt9lvS6HQykQZ-ZWLPhsxbbx0cQ&s",
+      "image": "http://i2023.danews.cc/upload/doc/20260910/6aa1f7bc70d60/media/image1_sm.jpg",
+      "source": "中华网"
+    },
+    {
+      "url": "https://m.stnn.cc/detail/6acef73938930222089c389b.html",
+      "title": "牛气九月｜总裁高飞亮相央视讲述乌兰布和故事，两款特医食品获批 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMHu-i_K-9V-w1J1WA2zNaZr0uPSmO-POjPA&s",
+      "image": "https://stnn-data.oss-cn-hongkong.aliyuncs.com/self-collect/6a1fbffb336ffb0d8b63a3da/mmbiz_png/57cGocd0XGA4feNjHvsQDlJygVdribkuwDQKzGrQmmqwWibRxBQQdXgxweqv3zEibeo9ssSIRMsDeU4Usiau5KD3q5s0GNAOGdBfveiaazN8tob4/640",
+      "source": "星岛环球网"
+    },
+    {
+      "url": "https://post.m.smzdm.com/p/amor5x7z/",
+      "title": "回顾蒙牛的冬奥朋友圈：跨越山海为要强点赞__什么值得买",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMMO1PuczYpxML82EYbt9oyFN5eAJz22ciYw&s",
+      "image": "https://a.zdmimg.com/202602/26/699fc1f50ee3c2277.jpg_fo742.jpg",
+      "source": "什么值得买"
+    },
+    {
+      "url": "https://xiaozhan.me/tags/蒙牛精选牧场/",
+      "title": "蒙牛精选牧场| XIAOZHAN.ME by 肖战粉丝小飞侠",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJ7THZUxhrFhl8c4szh-T-i9ryvos-hbvwEA&s",
+      "image": "https://2026.xiaozhan.me/images/202601/5251636643760143-001NSDZyly1i8z0fwj6rgj618g0p0qs502-cover.webp",
+      "source": "XIAOZHAN.ME by 肖战粉丝小飞侠"
+    },
+    {
+      "url": "https://m.baidu.com/bh/m/detail/ar_9554927551937000614?frsrcid=rec",
+      "title": "喝牛奶肚子咕咕叫？3招可缓解｜全民营养周③",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4VJjPwYqM5dExe1Qoz27d5H3XJVTV3fPaEg&s",
+      "image": "https://pic.rmb.bdstatic.com/bjh/240514/dump/c0f70a7765288e910176dc0149faf392.jpeg?x-bce-process=image/auto-orient,o_1/resize,w_1242,limit_1/quality,Q_86/format,f_auto",
+      "source": "m.baidu.com"
+    },
+    {
+      "url": "https://ffp.airchina.com.cn/app/product/detail?id=830209",
+      "title": "凤凰知音",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPZ4CJ_LwzNDoukPIhNWI-eAsPmapCWKmL3g&s",
+      "image": "https://static.airchina.com.cn/upload/t/sQdqlYaRSDlb1h_hXABjO8jC5EE=/filters:format(webp)/img/20260116/1768569972750093457.jpg",
+      "source": "凤凰知音"
+    },
+    {
+      "url": "https://cj.sina.cn/articles/view/2721691601/a239b7d1020017hzy",
+      "title": "蒙牛“要强接彩头”活动火热开启！“回家、出游、冬奥”春节大礼包 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8bqSXdGOitaYDA9Lg5ny6viWaPZeOR3e5qg&s",
+      "image": "https://k.sinaimg.cn/n/sinakd20260119s/382/w760h422/20260119/55dd-c98f12ae3e53c5483d7b50c513188ff1.png/w700d1q75cms.jpg",
+      "source": "新浪财经"
+    },
+    {
+      "url": "https://webcast.amemv.com/douyin/webcast/reflow/7687581383275219712?sec_user_id=MS4wLjABAAAACEOetH4X522epyz-zQDzssLuwUk_B4kiM5Rpw8-MTRs",
+      "title": "蒙牛福利官-鄠邑区的直播",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyIZPgV_VOg928sMhI4WDh1_BsgCTgjC28GQ&s",
+      "image": "https://p11.douyinpic.com/aweme/720x720/aweme-avatar/tos-cn-i-hf2m9xxmck_be278e96444b4725bf668efe59942ced.jpeg?from=3067671334",
+      "source": "抖音"
+    },
+    {
+      "url": "https://1118.cctv.com/2026/01/31/ARTI83kxImPymRR18vWN3VEc260131.shtml",
+      "title": "蒙牛携手总台共赴米兰冬奥，以要强精神铸乳业强国名片_广告频道_ ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDrRYUmEi4wMycmrK0DU_biLnTXYU1PM0xVw&s",
+      "image": "https://p1.img.cctvpic.com/photoworkspace/contentimg/2026/01/31/2026013122201518112.png",
+      "source": "中央广播电视总台总经理室- 央视网"
+    },
+    {
+      "url": "https://baby.ifeng.com/c/8pxlGVcElk9",
+      "title": "蒙牛春节营销暖心开局，携手腾讯发起“要强接彩头”全民福利活动_ ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaBqrF7hW1u8hg7fsBH-Utm-1K3sbSyPeulg&s",
+      "image": "https://x0.ifengimg.com/res/2026/D9F7FA3BA51949B56222CF4C417DA634E3D2DE04_size638_w690_h504.png",
+      "source": "凤凰网"
+    },
+    {
+      "url": "https://www.itopmarketing.com/info21856",
+      "title": "别再无效赞助！蒙牛CNY×冬奥的“品效销”打法才叫增长 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYPUPGlX_oDE6efSyDWjLgEHO4FwiR1YOgWQ&s",
+      "image": "https://www.itopmarketing.com/uploads/image/20260211/1770820959100883.png",
+      "source": "TopMarketing"
+    },
+    {
+      "url": "https://www.sohu.com/a/653404835_121147429",
+      "title": "年在一起，为爱要强- 蒙牛的春节档来了！_搜狐网",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSt-L4o-m9TnoWFwTDtBNrmA4lPZs1rXI56iw&s",
+      "image": "https://p8.itc.cn/images01/20230313/9a867ad88577466a8faf54338a4f2bc8.jpeg",
+      "source": "搜狐"
+    },
+    {
+      "url": "https://zhuanlan.zhihu.com/p/2011008787184650006",
+      "title": "在米兰冬奥会，我看到了中国人骨子里的“要强” - 知乎",
+      "match_type": "similar",
+      "domain_kind": "blog",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8noc0Gz5PJbsgHCqlAQEbE-aWZxHl0Ctbkw&s",
+      "image": "https://picx.zhimg.com/v2-d22410c896346d7f715a16f815b5ec3d_1440w.jpg",
+      "source": "知乎专栏"
+    },
+    {
+      "url": "https://user.guancha.cn/main/content?id=1351328&s=fwzwyzzwzbt",
+      "title": "从中国品牌变成全球品牌，体育给了蒙牛怎样的推动力？",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRc0ArMA1IaHUkl3ZVQRGv8TOQ_jAJfzrxJZQ&s",
+      "image": "https://i.guancha.cn/bbs/2024/12/20/20241220114759195.png?imageView2/2/w/500/format/png",
+      "source": "user.guancha.cn"
+    },
+    {
+      "url": "https://finance.sina.com.cn/jjxw/2025-04-01/doc-inerrxpk7303032.shtml",
+      "title": "蒙牛集团总裁高飞：让消费者“喝上奶、喝好奶、喝对奶”_新浪财经",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrViW71z6qj-YVLsyz3JR4XmSkRYQXROCZrQ&s",
+      "image": "http://n.sinaimg.cn/spider20250401/645/w1078h367/20250401/8bad-fa648dea1c2fde86460a51f9f4eb5c1e.jpg",
+      "source": "新浪财经"
+    },
+    {
+      "url": "https://www.adquan.com/article/344017",
+      "title": "前置营销抢占先机，蒙牛再次提醒你“奥运会要来了” | 广告门",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvwm8BIsedAz0xf2ys2P78S4LLPnv9bSDyfg&s",
+      "image": "https://file.adquan.com/pic/171751806090f9e372cb96b347.jpg",
+      "source": "广告门"
+    },
+    {
+      "url": "https://www.fangan88.com/report/23442.html",
+      "title": "2026年蒙牛乳业年度行销类创意设计项目活动方案-快消零售方案 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQG4PFOVFtSM9_rquWrC77L2o6rjAhOeDsfgw&s",
+      "image": "https://www.fangan88.com/public/uploads/images/20260213/1770944324500364.jpg",
+      "source": "方案巴巴"
+    },
+    {
+      "url": "https://www.mengniuir.com/sc/cal.aspx",
+      "title": "中国蒙牛乳业有限公司",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNMX4fuQfThIghzT0KT6DEmBz9bJt04zeo9w&s",
+      "image": "https://www.mengniuir.com/img/logo.png",
+      "source": "中国蒙牛乳业有限公司"
+    },
+    {
+      "url": "https://www.yinliaobrand.com/article/2046.html",
+      "title": "蒙牛营养普惠工程荣获第二届“内蒙古慈善奖”-饮料品牌网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQr59VwBcNIvKZLb8oyzpPaUqVaxbTcW3e4bw&s",
+      "image": "https://www.yinliaobrand.com/ueditor/php/upload/image/20251126/1764115522164967.jpg",
+      "source": "饮料品牌"
+    },
+    {
+      "url": "https://www.foodtalks.cn/news/40854",
+      "title": "伊利推兔子舞、六个核桃包高铁专列，2023春节营销谁是“年度最佳 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzT4o0bqax7OYYVqCC_-5DMWtXE_i_0Q8QUw&s",
+      "image": "https://static.foodtalks.cn/image/news/c7f88bf6c4007e3ef1445d272d9e0b4bc948.jpg",
+      "source": "FoodTalks"
+    },
+    {
+      "url": "https://guangtao.taobao.com/product-1836af5f34292d14e3dbee807d21016a2cdabdb64d4c3f24b9219644b621d0cd.html",
+      "title": "蒙牛红枣牛奶-蒙牛红枣牛奶促销价格、蒙牛红枣牛奶品牌- 淘宝",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVeR9ZPACtXW72O-IxZZfkyVN21QGMb2wd1Q&s",
+      "image": "https://g-search3.alicdn.com/img/bao/uploaded/i4/i1/2222215049581/O1CN01Rc2E7GBYE4C1chua_!!4611686018427384173-2-item_pic.png_360x360q90.jpg_.webp",
+      "source": "淘宝逛一逛"
+    },
+    {
+      "url": "https://ffp.airchina.com.cn/app/product/detail?id=841616",
+      "title": "凤凰知音",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ41XO7F6IUh3FIN4Px7mKpai2OTPlK9PHujA&s",
+      "image": "https://static.airchina.com.cn/upload/t/bMZDVmdPz8sP-x7fMAePYRYBgAk=/filters:format(webp)/img/20260306/1772766215841063680.png",
+      "source": "凤凰知音"
+    },
+    {
+      "url": "https://www.chinaglobalmall.com/products/NxZOjQtnZOWR2WRF2",
+      "title": "Mengniu breakfast milk walnut flavor nutritious breakfast milk",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfEBvw-YWQ4dk6XmP88s8LqRmbcd5j2z2XhA&s",
+      "image": "https://img.alicdn.com/imgextra/i2/2218740901990/O1CN01vPu7Yr1QZTJrwFlYu_!!4611686018427381862-0-item_pic.jpg_640x640q90.jpg",
+      "source": "ChinaGlobalMall"
+    },
+    {
+      "url": "https://zhuanlan.zhihu.com/p/2004605993087174289",
+      "title": "蒙牛冬奥出圈：给“一生要强的中国人”拍了部大片- 知乎",
+      "match_type": "similar",
+      "domain_kind": "blog",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMgI7RJu2KvsaW1euTftf9aTlWCn8bF74BtA&s",
+      "image": "https://pic4.zhimg.com/v2-030ecd340060306cb8eae1a97a7a1b83_1440w.jpg",
+      "source": "知乎专栏"
+    },
+    {
+      "url": "https://www.mengniu.com.cn/news/group_news/detail/20707.html",
+      "title": "呼马”要强开跑，蒙牛携手万名跑者犇向健康未来_蒙牛官网",
+      "match_type": "similar",
+      "domain_kind": "official",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZhUqXCkHjY7RYMrPTymiMcCttQZedGF8cIw&s",
+      "image": "https://img.mengniu.com.cn/Uploads/Mnnew/Picture/2024/09/23/u66f0ca565d4b8.jpg",
+      "source": "蒙牛官网",
+      "note": "品牌官网域名（蒙牛）"
+    },
+    {
+      "url": "https://www.sohu.com/a/796220866_228864",
+      "title": "又一次被张艺谋的开幕震撼了，这次蒙牛又选对了_搜狐网",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6fKxATnwEQYefVP3dZFNTNf8UE9mnLplwPA&s",
+      "image": "https://q6.itc.cn/images01/20240726/2758834472ba472fb2b2d3e045ab66e4.jpeg",
+      "source": "搜狐"
+    },
+    {
+      "url": "https://www.phoenixmiles.com/app/product/detail?from=searchPage&id=770446",
+      "title": "凤凰知音",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNV2b6tVvLZG5TAvMd6YVh9CxcsKCv3QE2dw&s",
+      "image": "https://static.airchina.com.cn/upload/t/P4P09Wz29h4HsCKfETdLAHZ-jnQ=/filters:format(webp)/img/20250904/1756951579977022687.jpg",
+      "source": "凤凰知音"
+    },
+    {
+      "url": "https://www.niuza.com/2023/03/23/815762.html",
+      "title": "蒙牛旗舰店】纯牛奶250mL领61元券拍2件48盒淘礼金+劵后94.8元包 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSKXrB7PLVTxw7DLIhK7H1BhuqnABJ5cAhmA&s",
+      "image": "https://gw.alicdn.com/bao/uploaded/i4/1790973264/O1CN01Mps0QK1ZyxaAUUi6P_!!1790973264.jpg_Q75.jpg",
+      "source": "牛杂网"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1c5411C7jT/",
+      "title": "2024广告]伊利臻浓牛奶2024新年广告(黄晓明)_哔哩哔哩_bilibili",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6kguOSEaO8C_UBHUSUqBnABeLh_D9CRUIXg&s",
+      "image": "https://i1.hdslb.com/bfs/archive/18bf9f5f3c55c6dbf1ec155521b6d482f9ee3ecc.jpg@1200w_630h",
+      "source": "Bilibili"
+    },
+    {
+      "url": "http://www.ce.cn/cysc/sp/wy/202409/01/t20240901_39124227.shtml",
+      "title": "每日鲜语创造好鲜奶新标准，受更多消费者喜爱_中国经济网——国家 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjsvlhHblXA2yIBRBImmr64BmfG2T7UQCWvA&s",
+      "image": "http://www.ce.cn/cysc/sp/wy/202409/01/W020250415706811929095.jpg",
+      "source": "中国经济网"
+    },
+    {
+      "url": "https://post.m.smzdm.com/p/apw3gr89/",
+      "title": "蒙牛怎么样：从品质到责任，全面解析这家乳业领军企业的多维 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTysdp0yGlMMQNSc9zG-RRJBlgF6BVH9vq1Q&s",
+      "image": "https://a.zdmimg.com/202601/19/696ddf0330cc04988.jpg_a320.jpg",
+      "source": "post.m.smzdm.com"
+    },
+    {
+      "url": "http://www.news.cn/ci/20240517/b845b84ed45e478d8537f967b656c0e7/c.html",
+      "title": "奥运TOP伙伴蒙牛“要强”闪耀奥预赛成为每个人运动的合作伙伴-新华网",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaatCJQqumyfxRGCxyq7M9VcKGkIuiF1yiFg&s",
+      "image": "http://www.news.cn/ci/20240517/b845b84ed45e478d8537f967b656c0e7/20240517b845b84ed45e478d8537f967b656c0e7_2024051795c3192408834e76a2ad65cd3d3f14c0.png",
+      "source": "新华网"
+    },
+    {
+      "url": "https://socialbeta.com/campaign/21884",
+      "title": "蒙牛为家乡健儿上大分｜SocialBeta",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5YUczDubt3rj08mp7-NSaoiXt3g0jYZmXUg&s",
+      "image": "https://socialbeta.oss-cn-hangzhou.aliyuncs.com/upload/198246-1722397757.jpg",
+      "source": "SocialBeta"
+    },
+    {
+      "url": "https://www.instagram.com/p/DfKAE3qHWBx/",
+      "title": "🧧✨ 祥瑞新春· 新春嘉年华| LOGO REVEAL ✨🧧 新春的喜悦，藏在 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGMVyVhwYNntCqLGurZxw-EtvHBigFAjCUFw&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=4019995183656283770",
+      "source": "Instagram"
+    },
+    {
+      "url": "http://www.mediaempire.com.cn/project/news/show/id/4633.html",
+      "title": "全景体育网为什么那么多品牌选择在奥运会期间进行赞助？|代言背书",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSv5zllJGAM0wxghhEegmXACHey6aduACVr1g&s",
+      "image": "https://q7.itc.cn/images01/20240801/0cb302aed1764b219873ce199255666a.jpeg",
+      "source": "全景体育网"
+    },
+    {
+      "url": "https://www.yunyingpai.com/media/1032771.html",
+      "title": "一个月，蒙牛两次奥运出手– 运营派",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrDOLGyoJKwzXMazP4oV-j6j4cRllHKL5PwQ&s",
+      "image": "https://image.yunyingpai.com/wp/2024/06/yyMTORwXIjJMWjJgqRxr.jpeg",
+      "source": "运营派"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=6f8gShr_370",
+      "title": "ASTRO 2021 贺岁主题曲- ［元气满满MooMoo哒］I D'VOL Dance ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOdeP-gaka9jcSELruFkoJ2Af2CXRGh_-A4w&s",
+      "image": "https://i.ytimg.com/vi/6f8gShr_370/mqdefault.jpg",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://cj.sina.cn/articles/view/1215209095/486e9e8702701jjzs",
+      "title": "最艺术米兰冬奥营销榜，蒙牛做到了两个唯一，直接封神_新浪财经",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-dJnq4RWwFbwFcRvkyzSuAYo60gM7Tdmnhg&s",
+      "image": "https://k.sinaimg.cn/n/sinakd20112/631/w1275h956/20260215/019b-4b69ee17ba579107190256e48a445e2b.png/w700d1q75cms.jpg",
+      "source": "新浪财经"
+    },
+    {
+      "url": "http://1118.cctv.com/special/vipkh/20110112/105866.shtml",
+      "title": "新春牛运传万家鸿运金兔送祝福_cctv.com提供",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3N6zr-NE5pEJ5EsJD_aAAXtoFuaSvsB9eiA&s",
+      "image": "http://1118.cctv.com/special/vipkh/20110112/images/1294798188527_20110112095117771.png",
+      "source": "央视网"
+    },
+    {
+      "url": "http://imidf.cmstop.com/2024/m/",
+      "title": "2024中国经济传媒大会暨融合发展交流大会",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqNJoN_qVjDO5SwrN7HfvUs1BNe8S8jxUDfQ&s",
+      "image": "http://imidf.cmstop.com/2024/res/pic/16 mnjt.png",
+      "source": "思拓合众"
+    },
+    {
+      "url": "http://www.foodszs.com/news/129291.html",
+      "title": "蒙牛全新吉祥物正式亮相！",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-GBxyTKHXeiVqSN2Kr8krpjrEKDWaLL5pQw&s",
+      "image": "http://www.foodszs.com/upload/news/image/20190814/20190814094546_0591.jpg",
+      "source": "食品招商网"
+    },
+    {
+      "url": "https://ex.chinadaily.com.cn/exchange/partners/82/rss/channel/cn/columns/sz8srm/stories/WS6a59cf95a310d709c2fbe150.html",
+      "title": "体育大年“新纪元”，在微博与用户“玩”在一起",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhFCaQ6_do2PSqLiOj8byLxKNV7KiBps_gBQ&s",
+      "image": "http://cds.chinadaily.com.cn/dams/capital/image/202607/17/6a59a9e76b8eadfd6e9d5c97_m.jpeg",
+      "source": "China Daily"
+    },
+    {
+      "url": "https://www.mint.ca/en",
+      "title": "Canadian Coins, Gold, Silver & More | The Royal Canadian Mint",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkWkptDDZ3ecFe9KzjMsIu2yNt0DQovGYC2A&s",
+      "image": "https://www.mint.ca/globalassets/products/2026/l11/12302494-2027-lunar-year-of-the-goat-10-g-9999-pure-gold-bar-premium-bullion/12302494_packfront_1200.png?hash=639316261260000000",
+      "source": "www.mint.ca"
+    },
+    {
+      "url": "https://user.guancha.cn/main/content?id=1584982&s=fwzwyzzwzbt",
+      "title": "蒙牛春节营销暖心开局，携手腾讯发起“要强接彩头”全民福利活动",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsGZu5qBMZnZu4Ujgk0r354Xee8u4GfpdRlw&s",
+      "image": "https://i.guancha.cn/bbs/2026/01/16/20260116153042359.jpg?imageView2/2/w/500/format/jpg",
+      "source": "user.guancha.cn"
+    },
+    {
+      "url": "https://www.hitoradio.com/mobile/hitpoint_inner.php?id=1758",
+      "title": "2021牛轉好運迎新春（行動裝置）",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCBH8Ga6EYwX3XnkktWs0CmBGCglDSNtogOw&s",
+      "image": "https://www.hitoradio.com/media/music/topic_pic/big/1758_1.jpg",
+      "source": "Hitoradio.com"
+    },
+    {
+      "url": "https://www.mengniu.com.cn/news/group_news/detail/20051.html",
+      "title": "中国加油！蒙牛携手26位品牌代言人为家乡奥运健儿打Call_蒙牛官网",
+      "match_type": "similar",
+      "domain_kind": "official",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIo-Yx29laa18333u8ufnUnbxiEBWHuavusg&s",
+      "image": "https://img.mengniu.com.cn/Uploads/Mnnew/Picture/2024/07/30/u66a8664c214c8.jpg",
+      "source": "蒙牛官网",
+      "note": "品牌官网域名（蒙牛）"
+    },
+    {
+      "url": "https://www.eeo.com.cn/2025/0829/749616.shtml",
+      "title": "蒙牛2025年半年报：创新求变，让消费者喝上奶、喝好奶、喝对奶 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3IN8dO8THMt7WhEEnaHZTeBmWv592NPcZZw&s",
+      "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/C9E3E550506C05DDCC6C4B2386C2922C.jpg",
+      "source": "经济观察网"
+    },
+    {
+      "url": "https://m.tech.china.com/hea/hea/20250928/202509281741232.html",
+      "title": "科技赋能营养升级，蒙牛以自主创新筑牢乳业强国根基_中华网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJVYnCCyGJVQyB0NfVFDHaqSjOTZjwpRzfow&s",
+      "image": "http://i2023.danews.cc/upload/doc/20250928/68d8c3ec275cc.png",
+      "source": "中华网"
+    },
+    {
+      "url": "https://www.winchannel.net/cn/news-20181207.html",
+      "title": "赢销通—蒙牛2019年客户年会召开赢销通助力扬帆“世界牛”新征程！",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSt5jjzT_AH7LtU7dqXCzyTS-08SE6wtXdTjQ&s",
+      "image": "https://www.winchannel.net/cn/img/news-20181207.jpg",
+      "source": "赢销通"
+    },
+    {
+      "url": "https://www.iqiyi.com/a_19rrhwztxh.html",
+      "title": "2020知识春晚》综艺完整版-高清正版免费在线观看-爱奇艺",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRorqyrDCFuvpZzW-om_aiDCG7XsxIdcqnQmw&s",
+      "image": "https://pic1.iqiyipic.com/image/20220822/49/08/a_100379993_m_601_m13_579_772.jpg",
+      "source": "爱奇艺"
+    },
+    {
+      "url": "https://www.facebook.com/uob.my/posts/contest-closed-celebrate-the-year-of-the-horse-with-uob-and-stand-a-chance-to-wi/895067029835749/",
+      "title": "CONTEST CLOSED] Celebrate the Year of the Horse with UOB and ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQghMgME888rln5slyYgq2gMwGKXyF2I2_KYQ&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1302279371929236",
+      "source": "Facebook"
+    },
+    {
+      "url": "http://www.bjzbwh.cn/ProDetail.aspx?Proid=43",
+      "title": "家佳康CNY营销-北京中博盛视文化传播有限公司",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSx5ZYrPTaSSAi7O84cfNFbJV3d_u48tOSs0A&s",
+      "image": "http://www.bjzbwh.cn/upload/image/20250704/6388725084520159995498500.jpg",
+      "source": "www.bjzbwh.cn"
+    },
+    {
+      "url": "https://www.sina.cn/news/detail/5263313275191928.html",
+      "title": "开幕还得看张艺谋#有些“开幕”，不是一场仪式，而是一代人的记忆 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCqzsyPiEnsw6-5kcsPbp40DQkXdLhWmNX6w&s",
+      "image": "http://wx3.sinaimg.cn/middle/647a313agy1ia0q1dhuxrj21hd0u0q5z.jpg",
+      "source": "新浪"
+    },
+    {
+      "url": "https://www.jd.com/jiage/1320e2910b65a7ba4bc0.html",
+      "title": "蒙牛奶特朱古力价格报价行情- 京东",
+      "match_type": "similar",
+      "domain_kind": "official",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRv72PBUHCxMXOd0UC4HHT0wEdpDk2HMF8w_A&s",
+      "image": "https://img12.360buyimg.com/n1/jfs/t1/524837/40/2520/380281/6aa3ba8bFabf16623/00834e64e6476df9.png",
+      "source": "www.jd.com",
+      "note": "品牌官网域名（京东）"
+    },
+    {
+      "url": "https://m.bjnews.com.cn/detail/161043252415381.html",
+      "title": "央视牛年春晚Logo发布：鼠归牛到竞辉煌",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFp90OuLEWndE2wgZG4FRbT7CAen__1xG4uQ&s",
+      "image": "https://media.bjnews.com.cn/image/2021/01/12/5013066475360038283.jpg",
+      "source": "新京报"
+    },
+    {
+      "url": "https://www.joox.com/my-en/single/cEzYbzEhpgyACN_2xNPehQ==",
+      "title": "JOOX",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWZNLqAkjlehXJfy9y1iVqsD6p0X4K3nM7Mw&s",
+      "image": "https://image.joox.com/JOOXcover/0/bc7b50eef30d7285/1000?.jpg",
+      "source": "JOOX"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "search_type": "all",
+    "recorded_at": "2026-12-02T15:22:19",
+    "query_sha256": "6e0e5f644b6e4e5737ccbe0b3980a53c065b7defac1debdcf7d2aedc6b0b44d6",
+    "source_path": "D:/ai game creat/ad-sentry/fixtures/eval_blind/holdout_public_ads/images/mengniu_newyear.png",
+    "exact_matches": 0,
+    "visual_matches": 60,
+    "latency_s": 13.32
+  }
+}

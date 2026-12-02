@@ -1,0 +1,555 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://se.pinterest.com/pin/724657396337715042/",
+      "title": "OnePlus AI",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoo9U-PEm4frofNJoWxvtJ1TgmAwysCcRp7g&s",
+      "image": "https://i.pinimg.com/736x/9c/bd/0c/9cbd0c5ee8b90cac750d168efb5c4cc2.jpg",
+      "source": "Pinterest"
+    },
+    {
+      "url": "https://stock.adobe.com/search?k=\"pixel+phone\"",
+      "title": "Pixel Phone\" Images – Browse 90 Stock Photos, Vectors, and ...",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTp3PR2ZdWyi0Ct6QcdRTUb-mTjkuZEO8wDfQ&s",
+      "image": "https://t4.ftcdn.net/jpg/10/23/72/21/360_F_1023722119_3fpkIhWdVeBmeeaH8ZVUF572jn2oGgOB.jpg",
+      "source": "Adobe Stock"
+    },
+    {
+      "url": "https://www.senukai.lt/p/mobilusis-telefonas-xiaomi-15t-68156-256-gb-pilka-sp/12low",
+      "title": "Mobilusis telefonas Xiaomi 15T 68156, 256 GB, pilka sp ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJf6CwoJAvOLKHP2vOvCGQ5KA2WnrL2fjU-w&s",
+      "image": "https://new.ksd-images.lt/display?path=aikido/store/f3694ff3b884527eef428ca7f5093501.jpeg&op=resize&w=414&q=75",
+      "source": "Senukai"
+    },
+    {
+      "url": "https://www.softbank.jp/mobile/special/smaho-taiken-navi/google-pixel/google-pixel-10-pro-fold/ai/?tab=magicsuggest",
+      "title": "AI で生活を便利に | Google Pixel 10 Pro Fold | スマホ体験ナビ",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlQSqoP9BYTPKXEEk30dvHkr3a91cORNZECQ&s",
+      "image": "https://www.softbank.jp/mobile/set/data/special/smaho-taiken-navi/google-pixel/google-pixel-10-pro-fold/img/shared/frame_2.webp",
+      "source": "www.softbank.jp"
+    },
+    {
+      "url": "https://phoneframe.site/en",
+      "title": "Phone Frame Studio — Browser-Local Phone Mockup Generator",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxdRqGOXzGPegFbOL8yKEmcF6GfMPtZ2xAhQ&s",
+      "image": "https://phoneframe.site/assets/frame-assets/vivo-x300-pro.svg",
+      "source": "phoneframe.site"
+    },
+    {
+      "url": "https://www.ksenukai.lv/ru/p/mobil-nyy-telefon-xiaomi-15t-pro-71369-512-gb-seryy-tsv/12kmt",
+      "title": "Мобильный телефон Xiaomi 15T PRO 71369, 512 GB, серый цв ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPbioxXUvpriUQDx9SnktmNN-7HjfjIEBjdA&s",
+      "image": "https://new.ksd-images.lt/display?path=aikido/store/55984098e7f189ff1ae582616c2e313c.jpeg&op=noop",
+      "source": "Ksenukai.lv"
+    },
+    {
+      "url": "https://catalog.onliner.by/mobile/xiaomi/15ultra161tbglwh",
+      "title": "Xiaomi 15 Ultra 16GB/1TB международная версия (белый ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQElxdLn2bH1e-Ysf4XGzBls00ADQWmu20iHg&s",
+      "image": "https://imgproxy.onliner.by/iQRaRVxge6YNe7oQ8ZDd4YsxQh-v_A5Fg4n3wlyrlH8/w:700/h:550/z:2/f:jpg/aHR0cHM6Ly9jb250/ZW50Lm9ubGluZXIu/YnkvY2F0YWxvZy9k/ZXZpY2UvMjAyNS9l/MmJjYzM0NTY3YzVi/YWUzNjI1NDBkMTA3/ZjVmY2MzMC5qcGc",
+      "source": "Каталог Onlíner - Onliner"
+    },
+    {
+      "url": "https://www.mercadolibre.com.ar/celular-xiaomi-17-ultra-5g-dual-sim-512gb-16gb-ram-camara-200mpx-blanco/p/MLA67964906",
+      "title": "Celular Xiaomi 17 Ultra 5g Dual Sim 512gb 16gb Ram (camara ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTGwJKs62Ley5is5oDoJuMSbGu7uspvhBMPg&s",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_721536-MLA110393133893_042026-O.webp",
+      "source": "Mercado Libre"
+    },
+    {
+      "url": "https://lexfordfinancial.morty.com/",
+      "title": "Lexford Financial , Powered By Morty",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJO_HMeE9V0Kpb8YwFuYwj0iajIrfgWphBNA&s",
+      "image": "https://lexfordfinancial.morty.com/_astro/iphoneFrame.DVsZ9TRf.png",
+      "source": "Morty"
+    },
+    {
+      "url": "https://www.theclub.com.hk/en/campaigns/club-wellbeing-app.html",
+      "title": "Club Wellbeing App | The Club",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQr0g5E8VGj2OExWThLjTvEvUOTcxtsc15MHw&s",
+      "image": "https://www.theclub.com.hk/etc.clientlibs/theclub-spa-react/clientlibs/clientlib-react/resources/static/media/mobile_frame_black.a77b613a.png",
+      "source": "The Club"
+    },
+    {
+      "url": "https://www.amazon.com/CRUTOP-Assemble-Pre-Screwed-Prefinished-Paintable/dp/B0DYTC4HKC",
+      "title": "CRUTOP Reday to Assemble Interior Prehung Door Jamb Kit ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQb7NeE_3A2HzSMwTQ86fjP7DIoT2NkXM2Cew&s",
+      "image": "https://m.media-amazon.com/images/I/41mPTyuB54L._AC_UF894,1000_QL80_.jpg",
+      "source": "Amazon.com"
+    },
+    {
+      "url": "https://georgemumford.kartra.com/page/QuickHitterApp",
+      "title": "Quick Hitters App by George Mumford",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTT-ciBO7ny2FKpqASulirf6V2hztpGWUUUQw&s",
+      "image": "https://d2uolguxr56s4e.cloudfront.net/img/kartrapages/kp-component/mockup/kp-iphone-light.png",
+      "source": "Kartra"
+    },
+    {
+      "url": "https://sportsparent.app/",
+      "title": "Sports Parent - Game Day like a Pro.",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0HL30WSTMhrG-0iMnZlFg5l4E0mtyvBUm5g&s",
+      "image": "https://sportsparent.app/_next/static/media/iphone-17-pro-max-orange.df2e6c26.svg",
+      "source": "sportsparent.app"
+    },
+    {
+      "url": "https://app.leonardo.ai/generation/image/统一规范-画幅3-4-画面中心大面积纯白空白区域-用于自行叠加试卷-仅画面四周做装饰边框-肌理-3e97299a-11fe-4740-abd1-8c7771b1d04e",
+      "title": "统一规范画幅3 4 画面中心大面积纯白空白区域用于自行叠加试卷仅 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-yFAtQl3aClrJokQts0MQCrMCaMLHRtn2SQ&s",
+      "image": "https://cdn.leonardo.ai/users/2d5d6fd4-0230-4db3-b4f7-d3580ee80591/generations/1f1b7910-197c-62e0-9746-bb067c1f7196/gpt-image-2_统一规范：画幅3_4，画面中心大面积纯白空白区域（用于自-0.jpg",
+      "source": "Leonardo.Ai App"
+    },
+    {
+      "url": "https://arvutitark.ee/en/smart-devices/phones/xiaomi-redmi-note-17-sky-teal-699-2396-x-1080-pixels-qualcom-1661262",
+      "title": "Xiaomi Redmi Note 17 4G 4GB RAM 128GB Teal - Arvutitark",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmj_Xd1ScdU6S5Ck-7sx9w6IvE7M4J1KglUQ&s",
+      "image": "https://media.arvutitark.ee/eqkmKp4EyP0jICZVTRtHKU0j1pA=/trim/fit-in/800x800/https://cms.arvutitark.ee/storage/media-hub-olev/2026/09/1143662/original.jpg",
+      "source": "Arvutitark"
+    },
+    {
+      "url": "https://zh.wikipedia.org/zh-cn/File:Trial_pit.svg",
+      "title": "File:Trial pit.svg - 维基百科，自由的百科全书",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRI7o0ABycarHxKJKrivNH98RfhdiAcauf9WA&s",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Trial_pit.svg/960px-Trial_pit.svg.png?utm_source=zh.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+      "source": "维基百科- Wikipedia"
+    },
+    {
+      "url": "https://www.adhesivelabelinc.com/product/ultima-2000-3-blank-hobart/",
+      "title": "Ultima 2000 3\" Blank Hobart | Adhesive Label",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHG3jUKs7z46ag4Ks8gVKR0oKz_aI7EFzVqA&s",
+      "image": "https://www.adhesivelabelinc.com/wp-content/uploads/2026/07/1827BAL-2.png",
+      "source": "Adhesive Label"
+    },
+    {
+      "url": "https://www.creativefabrica.com/frames/aztec-frame-images-2HJVlitD2/",
+      "title": "Aztec Frame Images - Download Free & Premium Transparent ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4JOs2K6LQ9JtAm3N9L7H4FX06pPG9p74Ldg&s",
+      "image": "https://images.creativefabrica.com/products/previews/2024/09/05/vSjQHyQjI/2leeEQOwJ9OLNtAxOR3JSls09mo-mobile.jpg",
+      "source": "Creative Fabrica"
+    },
+    {
+      "url": "https://app.leonardo.ai/generation/image/统一规范-画幅3-4-画面中心大面积纯白空白区域-用于自行叠加试卷-仅画面四周做装饰边框-肌理-78aff580-bcfe-48a2-bf65-39c2d5ac3233",
+      "title": "统一规范画幅3 4 画面中心大面积纯白空白区域用于自行叠加试卷仅 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3Z2mOpxDJhdn1d2HuOE9rvXj2LRmDAuVqAQ&s",
+      "image": "https://cdn.leonardo.ai/users/5cbfdd72-f7cd-4eb3-b409-abf7c69f1839/generations/1f1ad655-1593-6920-a112-36b92bf56bf6/gpt-image-2_统一规范：画幅3_4，画面中心大面积纯白空白区域（用于自-0.jpg",
+      "source": "Leonardo.Ai App"
+    },
+    {
+      "url": "https://www.drivethrurpg.com/en/product/188302/black-white-3-page-background",
+      "title": "Black & White 3 Page Background - The Knotty-Works | Page ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGmnC7XStveeoFuLBnNJxztEv7UJuOvJfDMA&s",
+      "image": "https://d1vzi28wh99zvq.cloudfront.net/images/5790/188360-thumb200.webp",
+      "source": "DriveThruRPG"
+    },
+    {
+      "url": "https://www.vecteezy.com/vector-art/68698272-minimalist-smartphone-with-white-full-screen-view",
+      "title": "Minimalist smartphone with white full-screen view 68698272 ...",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShS7fYyL5UlrSU0TtkhZSNEBeI9_wfNN2vqg&s",
+      "image": "https://static.vecteezy.com/system/resources/previews/068/698/272/non_2x/minimalist-smartphone-with-white-full-screen-view-vector.jpg",
+      "source": "Vecteezy"
+    },
+    {
+      "url": "https://en.ac-illust.com/clip-art/25179510",
+      "title": "Free Vectors | Frame-37",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJostEcuuoOjCBw83IXbjT8haiGjCdRfu6KA&s",
+      "image": "https://thumb.ac-illust.com/b9/b9f197b0a0a5e396cc595dc198ca534d_t.jpeg",
+      "source": "illustAC"
+    },
+    {
+      "url": "https://www.semplice.com/showcase/vincent-venema",
+      "title": "Vincent Venema – Semplice",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTElnix9AOUhDm9tiuT4aAdu-ZHMUbFn0qW3g&s",
+      "image": "https://www.semplice.com/wp-content/themes/semplice7-child/images/ipad.png",
+      "source": "Semplice"
+    },
+    {
+      "url": "http://titoappliances.com/products.html",
+      "title": "OUR PRODUCTS",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAF7vTho7Nt5Iou4WfaHQElocpSZ05ilW-3w&s",
+      "image": "http://titoappliances.com/wpimages/wp4bacec3c_06.png",
+      "source": "Tito Appliances"
+    },
+    {
+      "url": "https://www.grape-official.com/baby-shower",
+      "title": "BABY SHOWER | Mysite",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUztOD9_ISvLDu9zwWPmCJTss7dALnx5YUhA&s",
+      "image": "https://static.wixstatic.com/media/860599_4a87ea04fa1742d5a597fa9d0c8d6cb6~mv2.png/v1/fill/w_280,h_469,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/860599_4a87ea04fa1742d5a597fa9d0c8d6cb6~mv2.png",
+      "source": "www.grape-official.com"
+    },
+    {
+      "url": "https://app.leonardo.ai/generation/image/统一规范-画幅3-4-画面中心大面积纯白空白区域-用于自行叠加试卷-仅画面四周做装饰边框-肌理-043eb72f-7dd5-4039-b12a-c54e716fe2a1",
+      "title": "统一规范画幅3 4 画面中心大面积纯白空白区域用于自行叠加试卷仅 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDgsAjeHKxw-FfBMK_RNBcuJdj1tFLrSmwfA&s",
+      "image": "https://cdn.leonardo.ai/users/dc1be3a0-796d-4a8c-80e4-e18bbe322f67/generations/1f1bec33-ee39-6b40-98d0-b5fe8b32a4f0/gpt-image-2_统一规范：画幅3_4，画面中心大面积纯白空白区域（用于自-0.jpg",
+      "source": "Leonardo.Ai App"
+    },
+    {
+      "url": "https://bjenterprisescacfp.org/providers.html",
+      "title": "Providers",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6Ha8ne8GgiMkj7i1ffytaqv5IGKN4xdEakA&s",
+      "image": "https://bjenterprisescacfp.org/images/white-page-background-u4099.png",
+      "source": "BJ Enterprises"
+    },
+    {
+      "url": "https://www.marleemedia.net/",
+      "title": "Marlee Media - Image Matters",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTh6HVA9nIcA31bRTnWm3sVq5i8D1u1FTuWqg&s",
+      "image": "https://www.marleemedia.net/index_htm_files/2.png",
+      "source": "www.marleemedia.net"
+    },
+    {
+      "url": "https://arvutitark.ee/en/smart-devices/phones/xiaomi-redmi-note-17-4g-4ram-128gb-black-1659923",
+      "title": "Xiaomi REDMI Note 17 17,8 cm (6.99) 128 GB Sort - Arvutitark",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTk9ZAOhdqlENPgM0qIfSkxGF9XeyrCV_sgQ&s",
+      "image": "https://media.arvutitark.ee/f0soKdVaERrqPMKXSOpnVFZssZA=/trim/fit-in/400x400/filters:format(webp)/https://cms.arvutitark.ee/storage/media-hub-olev/2026/09/1143675/original.jpg",
+      "source": "Arvutitark"
+    },
+    {
+      "url": "http://www.thelawnguy.net/",
+      "title": "Home",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWLn4L-qh0s5w8w6zCut7grppPSOAnApmrlg&s",
+      "image": "http://www.thelawnguy.net/Web_Background_copy.jpg",
+      "source": "www.thelawnguy.net"
+    },
+    {
+      "url": "https://www.pierplates.com/products_8563.html",
+      "title": "products_8563",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqGCbL-5gssZOg3Ksk9RjxzR1EEuv0a6XdiQ&s",
+      "image": "https://www.pierplates.com/images/obj3269geo2333shd310pg42p2.png",
+      "source": "Dan's Pier Plate"
+    },
+    {
+      "url": "https://www.medataccess.com/",
+      "title": "医数康成-Medataccess",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpdeAOviYxgrKUMYz_dimifN7-XwSzc7qklA&s",
+      "image": "https://19915405.s61i.faiusr.com/4/AD0IjcW-CRAEGAAgiNPx6AUozsWJowEwrAI4twM.png",
+      "source": "www.medataccess.com"
+    },
+    {
+      "url": "http://smartpostalcenters.com/signs.html?no_redirect=true",
+      "title": "Sign Company Lake of the Ozarks | Sign Shop Osage Beach",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLC2dpe_-pDAp-we6dCAz1IcUwU_pLPEebew&s",
+      "image": "http://smartpostalcenters.com/images/smart postal header frame.png",
+      "source": "Smart Printing Centers"
+    },
+    {
+      "url": "https://www.honeyfoundation.org/corporate-kindness-education/",
+      "title": "Corporate Kindness Education - The Honey Foundation",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmGHIE_4qMYTMT0PTwMYPogLgDIJ2Zo2xrjg&s",
+      "image": "https://www.honeyfoundation.org/wp-content/uploads/2022/04/our-dream2.png",
+      "source": "The Honey Foundation"
+    },
+    {
+      "url": "https://aldrichtech.com/payment",
+      "title": "Payment — Aldrich Technology Consulting",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpWl77otw6tEQLwAE_wYH8i8trLDRRLissyw&s",
+      "image": "https://images.squarespace-cdn.com/content/v1/55011bbbe4b01ff57b7e70c4/1512581754441-9H6ZTQ3VKPV19ONFVFRF/AldrichTech_FINAL_KO.png",
+      "source": "Aldrich Technology Consulting"
+    },
+    {
+      "url": "https://jandjrentals.com/122-124hunt.html",
+      "title": "Rent Apartment in Warrensburg Mo | Warrensburg Apartments ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQb1reUxbItDDz3w0RpeAybxgDY0xZSbFGrw&s",
+      "image": "https://jandjrentals.com/index_html_files/44.png",
+      "source": "Warrensburg Apartments for Rent - J&J Rentals"
+    },
+    {
+      "url": "https://www.wissonrobotics.com/en/h-col-417.html",
+      "title": "万勋科技（深圳）有限公司- Wisson Robotics Official Website",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjvzbxahVkY8v5ICOj_4YBfm-a1Hf2W5b_lw&s",
+      "image": "https://12794934.s61i.co99.net/4/AD0ItviMBhAEGAAg67v5lQYowLq1oAIwsgk45gM.png",
+      "source": "万勋科技"
+    },
+    {
+      "url": "http://supportsanfran.com/",
+      "title": "Support SanFran",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsHNfCdZRmFtWK6KJ4XRJnJJHIgEiiEA617g&s",
+      "image": "http://supportsanfran.com/wpimages/wpa57bc17b_06.png",
+      "source": "supportsanfran.com"
+    },
+    {
+      "url": "https://www.instagram.com/p/DY12DqljhfD/",
+      "title": "Bride Character I created for TOKELAU @wagglebeegames ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSE50UmgHIPATggzREscf3q1GGlsKUo3UH8XA&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3906019828377242341",
+      "source": "Instagram"
+    },
+    {
+      "url": "http://www.hufsoft.net/",
+      "title": "Hufnagel Software",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQJt_1_sRIap6qcvJeOXmvuvQSd1ho43HaSw&s",
+      "image": "http://www.hufsoft.net/wpimages/wp303e1c55_06.png",
+      "source": "www.hufsoft.net"
+    },
+    {
+      "url": "https://store.scantron.com/103188-scantron-designexpert-6x5-form-500-pkg/",
+      "title": "103188 Scantron DesignExpert 6x5 Form(500/PKG) - Scantron",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqWK9L1uTAKzxhrMKrHjGKGymr6-SeE6yMjw&s",
+      "image": "https://cdn11.bigcommerce.com/s-30cdzu3o6a/images/stencil/1280x1280/products/276/859/103188-10-1__86596.1715875083.jpg?c=1",
+      "source": "Scantron Store"
+    },
+    {
+      "url": "https://www.amazon.com/White-Felt-20-Yards-Wholesale-Bolt/dp/B00DC4ANKS",
+      "title": "Amazon.com: 72\" White Felt-20 Yards Wholesale by The Bolt",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQssvlmOK8iyJTaLlciDQKZJkY697-brfBKFA&s",
+      "image": "https://m.media-amazon.com/images/I/310GNULko1L._AC_UF350,350_QL50_.jpg",
+      "source": "Amazon.com"
+    },
+    {
+      "url": "http://www.qdgaoyuan.com/gongchenghuojiang844/",
+      "title": "工程获奖- 青岛高园建设咨询管理有限公司",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTG89j9H05IEqb_CQ8-WFWDjEvqBAmMDqAnrQ&s",
+      "image": "http://www.qdgaoyuan.com/template/pc/skin/images/u158.png",
+      "source": "青岛高园建设咨询管理有限公司"
+    },
+    {
+      "url": "https://mariaponamareva.com/en",
+      "title": "Maria Ponamareva",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjvLVyU5SYPCPydJBpz1ajINbXohxYPJqrNA&s",
+      "image": "https://optim.tildacdn.net/tild3531-3465-4332-b030-613038626636/-/resize/600x/-/format/webp/Rectangle_65.png.webp",
+      "source": "mariaponamareva.com"
+    },
+    {
+      "url": "https://www.facebook.com/SHPENYCFans/videos/new-official-shpe-logo-shpe-leading-hispanics-in-stemnew-shpe-nyc-logo-coming-so/628024791064681/?locale=zh_CN",
+      "title": "New Official SHPE Logo!! 🔥🔥🔥 SHPE: Leading Hispanics in ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqPLWzZTMWbEn9_iDn5yLxpqamoHNjVOavug&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=628024791064681&get_thumbnail=1",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://www.taylormadeinteriors.com/praise",
+      "title": "Praise | Taylormade Interiors",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTl14R581PpH38o88hkNyUVCfviu_s_9Y9FA&s",
+      "image": "https://static.wixstatic.com/media/10886b_e9284605170249e9b605d95513277a8b~mv2.jpg/v1/crop/x_6,y_0,w_1923,h_1406/fill/w_301,h_220,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/10886b_e9284605170249e9b605d95513277a8b~mv2.jpg",
+      "source": "Taylormade Interiors"
+    },
+    {
+      "url": "http://www.coffeeaddictgame.com/",
+      "title": "Coffee Addict Game - NOW AVAILABLE - From Playvue.com",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwIgIZXV3qYGArG4yMwuXPVtxOxHvlVdBbbg&s",
+      "image": "http://www.coffeeaddictgame.com/img/coffeeaddict-gamepage-frame.png",
+      "source": "www.coffeeaddictgame.com"
+    },
+    {
+      "url": "https://www.webmobilefirst.com/zh/mockups/",
+      "title": "设备模型下载- 101 个免费透明PNG | Mobile FIRST",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJM1jft7zT4iUNQAyZAvkzi_FG4NEKd8kEtA&s",
+      "image": "https://www.webmobilefirst.com/img/homepage/devices/google-pixel-11-pro-2026.png",
+      "source": "www.webmobilefirst.com"
+    },
+    {
+      "url": "http://www.brotherplastic.com/contact.htm",
+      "title": "HK Office",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPYVp7G1kttGGOwm-zlkzLWte0CFmT3c6r8A&s",
+      "image": "http://www.brotherplastic.com/images/dise.gif",
+      "source": "www.brotherplastic.com"
+    },
+    {
+      "url": "http://www.wingedfootfoundation.org/",
+      "title": "Home",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDSZk5oZ1StPiCqNdGi7dt854X7fZnJEG0cw&s",
+      "image": "http://www.wingedfootfoundation.org/wpimages/wp5bbc8798_06.png",
+      "source": "www.wingedfootfoundation.org"
+    },
+    {
+      "url": "https://health.baidu.com/m/detail/ar_9868896580562359234",
+      "title": "信元动药推出新品妙妥信-米氮平软膏，用于宠物猫体重管理",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuUgy4NAbd84DOglseZTb-ZTEZ07WAPEvJ3w&s",
+      "image": "https://pic.rmb.bdstatic.com/bjh/news/ddca6527fdd7444f5d81d557ee24f7f1.png",
+      "source": "Baidu Health"
+    },
+    {
+      "url": "http://www.extremeheatprotection.com/extreme-high-temperature-heat-flame-fire-resistant-silica-knitted-woven-braided-square-twisted-rope.html",
+      "title": "High Temperature Heat Flame Resistant InSilMax Silica ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSJrZCAwY0QMUV_H4Ch5_L2-xIsnNbdeAfGg&s",
+      "image": "http://www.extremeheatprotection.com/images/bv03309.png",
+      "source": "Extreme Heat Protection Firesleeve High Temperature Sleeve ..."
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=com.yqbing.jihu",
+      "title": "雀影- Apps on Google Play",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9XiSsOxPChu2BeUfCM0d3CR3zMre5Y4LEsQ&s",
+      "image": "https://play-lh.googleusercontent.com/H8sd5AjI9fTrO_D6nSNF__vhfuSxBn8UgGWIhU5pjt5QYgEnUKT_O_bG3porb9ptmzDzX7bYI12ybny8ECmyhg=w526-h296-rw",
+      "source": "Google Play"
+    },
+    {
+      "url": "https://mathmadnessbooks.com/about.html",
+      "title": "Math Madness by JAK Publishing - About Us",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdlwZkT-mdiX5dOcUeewpu56hT30YfoVso1Q&s",
+      "image": "https://mathmadnessbooks.com/files/QuickSiteImages/body_top.gif",
+      "source": "Math Madness by JAK Publishing"
+    },
+    {
+      "url": "https://www.uptownrestoration.com/gallery.htm",
+      "title": "Uptown Restoration: Gallery",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ55UHap0x__lqknIdB1ogK7c07CTaMKptSiw&s",
+      "image": "https://www.uptownrestoration.com/graphics/bgBand.gif",
+      "source": "Uptown Restoration"
+    },
+    {
+      "url": "http://www.zoo-o.com/",
+      "title": "斑马传邑官网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfmSeQnndrArNGg3cpQC0XtlSwKWr-PJn8jg&s",
+      "image": "http://27501417.s61i.faiusr.com/4/AD0I6caODRAEGAAg4Kv7hgYotM2p0QIw-gI4zgM!300x300.png",
+      "source": "www.zoo-o.com"
+    },
+    {
+      "url": "https://www.audreystonecreative.com/",
+      "title": "Visual Design | Audrey Stone Creative Design | Denver Colorado",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-R5kcGRRJNBDvvBmH4Els2X9cN1n6WDM2Tg&s",
+      "image": "https://static.wixstatic.com/media/ab9789_7d91a35d787843749680a70b3419a211~mv2.gif",
+      "source": "www.audreystonecreative.com"
+    },
+    {
+      "url": "https://kitano-seeds.com/usa.html",
+      "title": "Kitano Seeds",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTG8njxdkWgOd4iBjaLXKRi-txoVxufWdPhkw&s",
+      "image": "https://kitano-seeds.com/images/banner_border.png",
+      "source": "Kitano Seeds"
+    },
+    {
+      "url": "http://www.quanqinet.com/wap/form.php?channel_id=24581942&username=quanminwang",
+      "title": "360广告位申请_山东全企网络科技有限公司",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOomW5VOADXFh3zFx7QNdIzlIRr-vsIE4KoA&s",
+      "image": "https://aimg8.dlssyht.cn/u/1594441/wap/rongqi/800_1500/1594441/8744/17486585_1575538418.png?t=2818",
+      "source": "山东全企网络科技有限公司"
+    },
+    {
+      "url": "https://www.coreyrosenschwartz.com/",
+      "title": "HOME | COREY ROSEN SCHWARTZ",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOte6wKOQ5_eyB-cDy64DDogsbv-dB1H74iQ&s",
+      "image": "https://www.coreyrosenschwartz.com/Home_files/shapeimage_29.png",
+      "source": "www.coreyrosenschwartz.com"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "search_type": "all",
+    "recorded_at": "2026-12-02T15:19:20",
+    "query_sha256": "a1fc5bab2c064351a5e8e81e236ec0653d36003ee8b5147c801cbf4f43a1cf31",
+    "source_path": "D:/ai game creat/ad-sentry/fixtures/eval_blind/holdout_public_ads/images/honor_700_poster_dark.png",
+    "exact_matches": 0,
+    "visual_matches": 60,
+    "latency_s": 8.661
+  }
+}

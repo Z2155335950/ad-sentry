@@ -1,0 +1,466 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://www.semir.com/",
+      "title": "森马· 再造新常服- 森马集团",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRUpVsf-8k_D-8XXv1WyWPIh4L2fyclNefCg&s",
+      "image": "https://www.semir.com/assets/editorial/brand-intro-1.webp",
+      "source": "www.semir.com"
+    },
+    {
+      "url": "https://www.mercari.com/us/item/m64396025394/",
+      "title": "Nike ACG Lunar Lake PrimaLoft Therma-FIT ADV | Mercari",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDkMHf11ZRMINM2jezDNDJfTLA3hTFUjH-cw&s",
+      "image": "https://u-mercari-images.mercdn.net/photos/m64396025394_4.jpg?width=2560&quality=75&_=1771288377",
+      "source": "Mercari"
+    },
+    {
+      "url": "https://soera-store.com/products/alina-hooded-puffer-jacket",
+      "title": "Alina Hooded Puffer Jacket - Cropped Puffer Jacket for Women ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhu9DyIctO6hDlWfVDHVmxM9dPXC-H2hudbw&s",
+      "image": "http://soera-store.com/cdn/shop/files/soera-jackets-alina-hooded-puffer-jacket-3256809559753038-uu1764062902176794482-burgundy-xl-5143852.jpg?crop=center&height=1200&v=1794061920&width=1200",
+      "source": "SOERA"
+    },
+    {
+      "url": "https://www.tiktok.com/discover/the-shelter-coffee-arroyo",
+      "title": "The Shelter Coffee Arroyo | TikTok",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9bIvbES0o05bQi7n73ZyV7rJ0F7ZzSJWD6w&s",
+      "image": "https://www.tiktok.com/api/img/?itemId=7707125708996332831&location=0&aid=1988",
+      "source": "TikTok"
+    },
+    {
+      "url": "https://www.uniqlo.com/us/en/products/E478577-000/00",
+      "title": "Women's Seamless Down Parka | UNIQLO US",
+      "match_type": "similar",
+      "domain_kind": "official",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1S-2-huhT2_m0tpNEq__k4h-hDoIkWekJWA&s",
+      "image": "https://image.uniqlo.com/UQ/ST3/us/imagesgoods/478577/item/usgoods_36_478577_3x4.jpg?width=300",
+      "source": "Women's Seamless Down Parka | UNIQLO US",
+      "note": "品牌官网域名（优衣库）"
+    },
+    {
+      "url": "https://www.aritzia.com/us/en/product/the-superpop-puff™/133980001.html",
+      "title": "The SuperPOP Puff™ - Aura Shine™ | Aritzia US",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeuqY3emz8BfrOd01gatfxPUTYseZDcaj7tw&s",
+      "image": "https://assets.aritzia.com/image/upload/c_crop,ar_1920:2623,g_south/q_auto,f_auto,dpr_auto/f26_a05_133980_33421_off_a",
+      "source": "Aritzia"
+    },
+    {
+      "url": "https://www.lulufanatics.com/item/104130/lululemon-featherweight-900-down-fill-long-puffer-jacket-rockwood",
+      "title": "Lululemon Featherweight 900-Down-Fill Long Puffer Jacket ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOr-Jnf5WQgJJX_UV6S6lxdcNAjOtvo33eQA&s",
+      "image": "https://storage.googleapis.com/lulu-fanatics/product/104130/1280/lululemon-featherweight-900-down-fill-long-puffer-jacket-rockwood-071195-556679.jpg",
+      "source": "lulu fanatics"
+    },
+    {
+      "url": "https://www.halfdays.com/products/louise-down-jacket-americano",
+      "title": "Halfdays | Louise Down Jacket",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTw2mhYsfv5dJuqCiEYDTSzWQmCMJhclBwpMg&s",
+      "image": "https://www.halfdays.com/cdn/shop/files/LouiseDownJacket-Americano-2_grande.png?v=1787596777",
+      "source": "Halfdays"
+    },
+    {
+      "url": "https://www.toryburch.com/en-us/clothing/coats/hooded-down-nylon-jacket/189801.html",
+      "title": "Hooded Down Nylon Jacket: Women's Designer Coats | Tory Burch",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQh2FwRbv7r41z5kggEt3uXYD3jrO2EKpf1eg&s",
+      "image": "https://s7.toryburch.com/is/image/ToryBurch/style/hooded-down-nylon-jacket-on-model-back.TB_189801_778_20260915_OMBAC.pdp-1200x1200.jpg",
+      "source": "Tory Burch"
+    },
+    {
+      "url": "https://fibflx.com/products/oversized-hooded-down-puffer-jacket",
+      "title": "Fibflx Women's Oversized Hooded Down Puffer Jacket",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQGrpWCEPUw4kBgWpfch3VRYdGzkZSbHDARQ&s",
+      "image": "http://fibflx.com/cdn/shop/files/Oversized-Hooded-Down-Puffer-Jacket-Fibflx-521421974_1200x1200.jpg?v=1793698852",
+      "source": "Fibflx"
+    },
+    {
+      "url": "https://www.instagram.com/p/DeKHkquDs_0/",
+      "title": "Jennie @jleegit for @columbia1938",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTX_u2UHCEMcLHpZez82nspIszKwHwwecSn0w&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=4001340315747130700",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://global.sixty-percent.com/products/asclo-mount-hood-padded-jumper-5color",
+      "title": "ASCLO Mount Hood Padded Jumper (5color) - ASCLO | 60 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRshbGShrgko07DF-KuIRoGZib2AgZRJa-mng&s",
+      "image": "https://img.sixty-percent.com/_/w1200/plain/gs://forty-percent_uploads/image/2026/09/c0961a80-d224-4249-95eb-147217f08470.jpg",
+      "source": "SIXTYPERCENT - 60%"
+    },
+    {
+      "url": "https://www.massimodutti.com/us/hooded-down-jacket-l03278419",
+      "title": "Hooded down jacket · Red | Massimo Dutti",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSREQX_cvPeqFHfqoDkTmgaQ9gdNGiA-PjPxQ&s",
+      "image": "https://static.massimodutti.net/assets/public/dbe9/19cc/af0b4f8d875c/45e3c926171b/03278419600-t/03278419600-t.jpg?ts=1788859529682",
+      "source": "Massimo Dutti"
+    },
+    {
+      "url": "https://www.manilagrace.com/en-us/products/piumino-medio-satin-ruches-testa-di-moro-testa-di-moro",
+      "title": "Satin Mid-Length Down Jacket with Ruffles Dark Brown ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1WGMUxGi0UbTvB9lNG7i3ZjYd7Xkn4UKUcA&s",
+      "image": "https://www.manilagrace.com/cdn/shop/files/W6JK062NUME009_01.jpg?v=1785855666&width=1920",
+      "source": "Manila Grace"
+    },
+    {
+      "url": "https://jack1t.com/en-us/products/jack1t-short-puffer-jacket-women-cloud-crop-down-mocha",
+      "title": "Short Puffer Jacket Women - Cloud Crop Down Puffer Mocha ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2wFT3uD0qqatPvz8_aFa3jVEgNzYR2xUzLw&s",
+      "image": "https://jack1t.com/cdn/shop/files/W110OUA20069A06_CLOUD_CROP_PUFFER__MID_BROWN-M1-JACK1T.jpg?v=1789587595",
+      "source": "JACK1T"
+    },
+    {
+      "url": "https://www.halfdays.com/en-ck/products/louise-down-jacket-americano",
+      "title": "Halfdays | Louise Down Jacket",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOlQZ0eZcVDsB06eqJaCj19gr3DL9cS7JyeQ&s",
+      "image": "http://www.halfdays.com/cdn/shop/files/LouiseDownJacket-Americano-1_1200x1200.png?v=1787596777",
+      "source": "Halfdays"
+    },
+    {
+      "url": "https://www.thenorthface.com/en-ie/exploration/our-journal/how-to-choose-an-insulated-jacket",
+      "title": "How to Choose an Insulated Jacket for Extreme Cold | The ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkxOPpjedCTZiVW6Ul3Qs7dnRSktVMphzWcA&s",
+      "image": "https://assets.thenorthface.eu/image/upload/c_limit,w_1080/q_auto:best,f_auto:image,d_na.png/v1770373393/260206-tnf-ss26-articles-insulated_jacket-section4-img1-m",
+      "source": "The North Face"
+    },
+    {
+      "url": "https://www.mytheresa.com/us/en/women/gucci-quilted-down-jacket-brown-p01228193",
+      "title": "Quilted down jacket in brown - Gucci | Mytheresa",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWgrNjYQ1Dbv2VjRugO0qFx8qxT4OeReX8Bw&s",
+      "image": "https://www.mytheresa.com/image/356/402/30/51/P01228193_d1.jpg?image_c_version=2026-09-11T13:01:34.733Z",
+      "source": "Mytheresa"
+    },
+    {
+      "url": "https://www.anthropologie.com/shop/varley-canton-down-jacket",
+      "title": "Varley Canton Down Jacket | Anthropologie",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjsAWzThcywgRE67wRd1VD4ay93rwaJ9dJLQ&s",
+      "image": "https://images.urbndata.com/is/image/Anthropologie/4144529130368_026_b",
+      "source": "Anthropologie"
+    },
+    {
+      "url": "https://www.aritzia.com/us/en/product/the-super-puff₂o™/133409013.html",
+      "title": "The Super Puff₂O™ - AlpenGlaze™ | Aritzia US",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRipmIWFEPgTdz0wpcKtE9fc_wD1WCW8Resew&s",
+      "image": "https://assets.aritzia.com/image/upload/c_crop,ar_1920:2623,g_south/q_auto,f_auto,dpr_auto/f26_a05_133409_33421_on_e",
+      "source": "Aritzia"
+    },
+    {
+      "url": "https://www.on.com/en-us/products/ascent-puffer-jacket-w-1wg3045/womens/urchin-apparel-1WG30454968",
+      "title": "Women's Ascent Puffer Jacket | Purple & Brown | On United States",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXmYN_9aFA_O6XCfTIbjC5evThmZCgQE3YaQ&s",
+      "image": "https://images.ctfassets.net/hnk2vsx53n6l/7aRxQPTPscCpTbQcxd6Ge/93ea35b11bb3b643e1f3a45977b79220/c1df4bf47971771a07c3555ef3b299bc20c9f7fd.jpg?fm=webp",
+      "source": "On Running"
+    },
+    {
+      "url": "https://hikingpatrol.com/products/element-down-jacket-maroon",
+      "title": "ELEMENT DOWN JACKET – Hiking Patrol",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-z-etuL8Lp9vn6sOGV1W0u690zF8uVgU8kQ&s",
+      "image": "https://hikingpatrol.com/cdn/shop/files/2025.08.07-Hik1ingPatr1olAW26_S54_0772_7418e302-022f-484f-8e63-2b0f9d1b60b8.jpg?v=1757518252&width=2200",
+      "source": "Hiking Patrol"
+    },
+    {
+      "url": "https://www.zara.com/us/en/padded-anorak-80-down-20-feather-filling-water-resistant-windproof-recco--technology-ski-collection-p08073027.html",
+      "title": "PADDED ANORAK 80% DOWN 20% FEATHER FILLING WATER RESISTANT ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJYcW6ozXFr1S4PUhiRhX1eY5ifwAYuM56VA&s",
+      "image": "https://static.zara.net/assets/public/42bb/472c/c13a4cc58c9b/99b1013f7624/08073027172-e7/08073027172-e7.jpg?ts=1794827329946",
+      "source": "Zara"
+    },
+    {
+      "url": "https://www.hellyhansen.com/en_global/hh-arc-down-jacket-54104",
+      "title": "Unisex HH Arc Down Jacket | Helly Hansen Global",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTU_lCpks8y7jcqTzrXqlvLg0wxSBbXT03GHg&s",
+      "image": "https://www.hellyhansen.com/media/catalog/product/5/4/54104_792-3-onbody1.jpg?height=900&auto=webp&format=pjpg",
+      "source": "Helly Hansen"
+    },
+    {
+      "url": "https://us.rudsak.com/products/gloria-8126821-espresso",
+      "title": "GLORIA - 8126821 Espresso",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTntcfCQOpnnmEeQgvT9BOYgqHyLEO2m9T_kg&s",
+      "image": "https://us.rudsak.com/cdn/shop/files/FW26_Gloria_8126821_Espresso_Women_Outerwear_Puffer-6.webp?v=1792762708&width=1024",
+      "source": "us.rudsak.com"
+    },
+    {
+      "url": "https://www.moncler.com/en-us/women/outerwear/short-down-jackets/legerete-square-quilted-hooded-short-down-jacket-brown-L20931A00177597YW2624.html",
+      "title": "Brown Legerete Square-Quilted Hooded Short Down Jacket ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRj2slYr_YwuFlMGXoCbkiOYfFv_Av7pTFpTA&s",
+      "image": "https://moncler-cdn.thron.com/api/v1/content-delivery/shares/dpx6uv/contents/L20931A00177597YW262_5/image/L20931A00177597YW262_5",
+      "source": "Moncler"
+    },
+    {
+      "url": "https://lt.tommy.com/logo-embroidery-water-repellent-down-jacket-ww0ww51515gt3",
+      "title": "Logo Embroidery Water Repellent Down Jacket | Brown | Tommy ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2rAIX0asMa4yw0PS79vs0vJzsro5x3vUCPw&s",
+      "image": "https://tommy-europe.scene7.com/is/image/TommyEurope/WW0WW51515_GT3_alternate5?$b2c_updp_m_mainImage_1920$",
+      "source": "Tommy Hilfiger® Lithuania"
+    },
+    {
+      "url": "https://us.maxmara.com/p-9486086506048-seia-bordeaux",
+      "title": "Roomy puffer jacket in water-repellent plain-weave fabric ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAUYK75b-UX-LQ1NJo7YrE9-KGhByxNLmx3w&s",
+      "image": "https://b2c-media.maxmara.com/sys-master/m0/MM/2026/2/9486086506/048/s3details/9486086506048-b-seia_thumbnail.jpg",
+      "source": "Max Mara"
+    },
+    {
+      "url": "https://www.fashionesta.com/de-eu/dolce-gabbana-pufferjacke-bordeaux",
+      "title": "Dolce & Gabbana Pufferjacke Bordeaux günstiger › Outlet ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTdGMlzf71IEg26mdrlGIFjkncbW3Z4n_80w&s",
+      "image": "https://cdn.fashionesta.com/media/catalog/product/cache/1200x1200/17f82f742ffe127f42dca9de82fb58b1/8/9/89821_3.jpg?893060826",
+      "source": "Fashionesta"
+    },
+    {
+      "url": "https://www.24s.com/en-us/legerete-hooded-puffer-jacket-moncler_MC1JE7CW",
+      "title": "Women's Legerete hooded puffer jacket | MONCLER | 24S",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsDDowsKJNEos5Si1A7BqldxMlOP7evgCr3w&s",
+      "image": "https://www.24s.com/static/images/rRtCsS69-xcOAro7wjA9juTdNCM=/fit-in/555x625/342b1e1a6d354b7eabf49accf892693e",
+      "source": "24S"
+    },
+    {
+      "url": "https://www.wconcept.com/product/-jp-623-lightweight-hoody-down/721090766.html",
+      "title": "Atelier Nain](JP-623) Lightweight Hoody Down",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZqvefBFhcwX4r1HNjdsNM-jFaTfd65ckB0A&s",
+      "image": "https://cdn.wconcept.com/contents/extract/p/byyjweb.jpg3.kr/1a084963e50/6cff3/30/W0eJDDiLm0a8OPFWWgVqnh8HxWk.jpg",
+      "source": "W Concept"
+    },
+    {
+      "url": "https://www.mytheresa.com/us/en/women/moncler-legerete-hooded-down-jacket-brown-p01204829",
+      "title": "Legerete hooded down jacket in brown - Moncler | Mytheresa",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRj7AyH1qZk-EIIA3WnQZKq8rMkKYJ7BEd2nQ&s",
+      "image": "https://www.mytheresa.com/image/1094/1238/100/ef/P01204829_d1.jpg?image_c_version=2026-09-23T12:55:45.683Z",
+      "source": "Mytheresa"
+    },
+    {
+      "url": "https://www.jelenew.com/products/cloud-puffer-jacket-mulberry-purple",
+      "title": "Cloud Puffer Jacket - Urban Outdoor Clothing | Jelenew",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdpUlRdEwI6X-jzKrtrCeNHPrbUqBR3Xvc5A&s",
+      "image": "https://www.jelenew.com/cdn/shop/files/88b892fd92dfea8bf77ebb074c6aaa79_844ab7a1-633a-4843-a1c6-5b43d839d99e_2048x.jpg?v=1760597089",
+      "source": "Jelenew"
+    },
+    {
+      "url": "https://www.air-force.com/puffer-jacket",
+      "title": "Order Airforce Puffer Jackets Online",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTL4lmpIp4OoagfnRZ46i_HbjHaMOE3TIN4-w&s",
+      "image": "https://www.air-force.com/media/catalog/product/cache/25d41fa3056bf8d06f588bdc7e759cd6/f/r/frw1459_655_1.jpg",
+      "source": "AIRFORCE"
+    },
+    {
+      "url": "https://www.everlane.com/products/f-otwr-mlc-puff-sht-brn",
+      "title": "EverPuff™ Cloud Short Puffer | Coffee Bean – Everlane",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_Fw4aqurhKRfO0q731OEBZvCZuYwIFYVt1g&s",
+      "image": "https://www.everlane.com/cdn/shop/files/2026-09-20_F-OTWR-MLC-PUFF-SHT-BRN_03.jpg?v=1789795134&width=2048",
+      "source": "Everlane"
+    },
+    {
+      "url": "https://www.boohooman.com/us/product/boohooman-essential-regular-fit-midweight-padded-hooded-puffer-jacket_cmm27689",
+      "title": "Chocolate Essential Regular Fit Midweight Padded Hooded ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSA_QTp4gHFlTITu0urEuBgiuF40eLXN3xVwA&s",
+      "image": "https://mediahub.boohooman.com/cmm27689_chocolate_xl_4",
+      "source": "boohooMAN"
+    },
+    {
+      "url": "https://naoko-store.com/products/umbria-bitter-sweet-down-jacket",
+      "title": "Umbria Bitter Sweet Down Jacket – NAOKO-STORE.com",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQd3z_G-qqRLG7zlNdoxvUsL2VzSF1SfM563g&s",
+      "image": "https://naoko-store.com/cdn/shop/files/CopyofNAOKO22.09124933.jpg?v=1791450707&width=2000",
+      "source": "Naoko Studio"
+    },
+    {
+      "url": "https://www.nordstrom.com/s/moncler-vivantesse-quilted-puffer-jacket/9014533",
+      "title": "Moncler Vivantesse Quilted Puffer Jacket (Women) | Nordstrom",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhEgxsWoY1-R2yBh4Ics1PP2UnBx3ltTx7VA&s",
+      "image": "https://n.nordstrommedia.com/it/f5896ee9-4d36-4cd5-be0b-99353e54a05b.jpeg",
+      "source": "Nordstrom"
+    },
+    {
+      "url": "https://us.burberry.com/detachable-sleeve-nylon-langdale-puffer-jacket-p81294921",
+      "title": "Detachable Sleeve Nylon Langdale Puffer Jacket in Vineyard ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4GiAsy7pKnjDse3-rYKsTCjLL9fLAP7R6Ag&s",
+      "image": "https://assets.burberry.com/is/image/Burberryltd/C61ED53F-3D8E-4411-B5CD-6F1F77C9B765?$BBY_V3_ML_1$&wid=1501&hei=1500",
+      "source": "Burberry"
+    },
+    {
+      "url": "https://www.instagram.com/p/De-66kdCvOl/?__d=1?utm_source=ig_embed!",
+      "title": "It's Soft Girl Winter. ☁️ Wrap yourself in the wildly soft ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0VWzcLHLtCMcXt9O4A-l8nuRc90BVCkDfBg&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=4016906670382447631",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://en.moco.com/products/hooded-padded-jacket",
+      "title": "MO&Co. Women's Hooded Padded Jacket",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrJp2ZihYG5sA4L0bAp7YVUB9t2XYwDHnJyA&s",
+      "image": "http://en.moco.com/cdn/shop/files/MBD4EIN041A78_detail_01.jpg?crop=center&height=1200&v=1730269640&width=1200",
+      "source": "MO&Co."
+    },
+    {
+      "url": "https://berghaus.com/de-eu/products/optimorph-daunenjacke-unisex-chakra-4a100072002",
+      "title": "Optimorph Daunenjacke Unisex - Chakra | Berghaus",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPhr8JeIlV5gT_NC18vXeSWjXHM3uPni1T9w&s",
+      "image": "https://berghaus.com/cdn/shop/files/4-A100072002-C2.jpg?v=1787638510&width=368",
+      "source": "Berghaus"
+    },
+    {
+      "url": "https://charlottewarehousesale.com/shop/charter-club-womens-packable-hooded-puffer-xlarge/",
+      "title": "CHARTER CLUB WOMENS PACKABLE HOODED PUFFER-XLARGE ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR84h-tr4fSOutgfVQu1IDo8n53m0UAM76jXw&s",
+      "image": "https://charlottewarehousesale.com/wp-content/uploads/2026/02/49-8-600x600.jpg",
+      "source": "Charlotte Warehouse Sale"
+    },
+    {
+      "url": "https://www.aritzia.com/us/en/product/the-super-puff₂o™-shorty/133411.html",
+      "title": "The Super Puff₂O™ Shorty - AlpenGlaze™ | Aritzia US",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1E2aDkLOc5kwlMgJFDKcLs9ucPk7rInORQg&s",
+      "image": "https://assets.aritzia.com/image/upload/q_auto,f_auto,dpr_auto,w_1920/f26_a05_133411_33421_on_a",
+      "source": "Aritzia"
+    },
+    {
+      "url": "https://www.next.us/en/style/su864063/v08927",
+      "title": "Buy Tommy Hilfiger Brown Ultra Lightweight Down Ripstop ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTr_IvgPVZ7Mzk_MIFMeQZDGQc5bHGAEmi45A&s",
+      "image": "https://xcdn.next.co.uk/common/items/default/default/itemimages/3_4Ratio/product/lge/V08927s.jpg?im=Resize,width=750",
+      "source": "Next US"
+    },
+    {
+      "url": "https://www.bluefly.com/products/10087_ss-l20931a00177597yw262-parent",
+      "title": "Moncler Women Legerete Short Down Jacket – Bluefly",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgq0tiRYeXtlu9PQStj9GiBrVankPLTp3Drg&s",
+      "image": "https://www.bluefly.com/cdn/shop/files/fw26---moncler_20main---l20931a00177597yw262.jpg?v=1792243170&width=200",
+      "source": "Bluefly"
+    },
+    {
+      "url": "https://lagarconne.com/products/ps26au013-auralee-super-light-nylon-ripstop-down-blouson",
+      "title": "Super Light Nylon Down Blouson – La Garçonne",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaYuCAGYVUPRTD7XBdyB_yD04QXMzbWRKSLA&s",
+      "image": "https://lagarconne.com/cdn/shop/files/puffburgundy3_4096x4096.jpg?v=1763065792",
+      "source": "La Garçonne"
+    },
+    {
+      "url": "https://lilystudio.com/products/lily-relaxed-stand-collar-puffer-down-jacket",
+      "title": "LILY Relaxed Stand Collar Puffer Down Jacket – LILY Official ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdG-oKpOBpKGqzlvbxpaLLaPPn9g21nGwvyw&s",
+      "image": "https://lilystudio.com/cdn/shop/files/126429DD918701-6_a98d24df-20ce-40d3-9ef9-a9d22edfd73a.jpg?v=1794281384&width=1600",
+      "source": "LILY Clothing"
+    },
+    {
+      "url": "https://www.peakperformance.com/us/product/w-glissade-down-jacket-g80470.html",
+      "title": "Glissade Down Ski Jacket Women | Peak Performance",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSM2RxkGu9WovRyDEdMnaVveIoNhsBW9MQCDQ&s",
+      "image": "https://www.peakperformance.com/us/media/catalog/product/cache/47a61cd39417a8407e88c1f76cc311d9/article_images/G80470050/G80470050_41b26a464d214015982490b313b3b0e2.jpg?optimize=low&format=pjpg&auto=webp&width=1440&crop=3:4",
+      "source": "Peak Performance"
+    },
+    {
+      "url": "https://www.asos.com/us/arket/arket-puffer-long-line-jacket-in-burgundy-wine/prd/209483794",
+      "title": "ARKET puffer long line jacket in burgundy wine | ASOS",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTruW0nn0ZjcPtled_XpkU3mNumUGVk0MAR7A&s",
+      "image": "https://images.asos-media.com/products/arket-puffer-long-line-jacket-in-burgundy-wine/209483794-2?$n_640w$&wid=513&fit=constrain",
+      "source": "ASOS"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "search_type": "all",
+    "recorded_at": "2026-12-02T15:21:28",
+    "query_sha256": "94e8e145690468cbf816dc0054ec9787da236543920ab80b01bfb6874e92d394",
+    "source_path": "D:/ai game creat/ad-sentry/fixtures/eval_blind/holdout_public_ads/images/semir_puffer_closeup.webp",
+    "exact_matches": 0,
+    "visual_matches": 60,
+    "latency_s": 8.728
+  }
+}

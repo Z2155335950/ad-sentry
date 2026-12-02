@@ -32,6 +32,15 @@ from app.workers import postprocess
 
 logger = logging.getLogger(__name__)
 
+# SQLite 在长任务里“先读后写”会撞快照升级（database is locked），busy_timeout 等不到。
+# 单进程多 worker 下偶发；录屏/演示不能出现失败行，这里对锁冲突做有限次自动重排队。
+MAX_LOCK_RETRIES = 2
+_LOCK_RETRIES: dict[int, int] = {}
+
+
+def _is_db_locked(exc: Exception) -> bool:
+    return "database is locked" in str(exc).lower()
+
 
 def _load_fixture() -> dict:
     path = settings.fixtures_dir / "fake_findings.json"
@@ -150,7 +159,9 @@ def claim_next_job() -> int | None:
 
 def process_job(job_id: int) -> None:
     try:
-        with Session(engine) as session:
+        # 不在 commit 后过期 ORM 对象：抽帧/OCR 期间读属性会开启只读事务，
+        # 多 worker 并发时随后第一次写会撞上 SQLite 快照升级（database is locked）。
+        with Session(engine, expire_on_commit=False) as session:
             job = session.get(Job, job_id)
             if job is None:
                 return
@@ -250,6 +261,7 @@ def process_job(job_id: int) -> None:
             job.finished_at = utcnow()
             session.add(job)
             session.commit()
+            _LOCK_RETRIES.pop(job_id, None)
 
             # 素材级汇总结论：元素证据+资产级 Finding 去重后给一个结论，
             # 卡片/批次/CSV 都以它为准；后台补搜完成后由 postprocess 重算。
@@ -271,18 +283,46 @@ def process_job(job_id: int) -> None:
             logger.warning("飞书通知失败 job=%s", job_id, exc_info=True)
     except Exception as exc:  # 单任务失败不拖垮 worker
         logger.exception("job %s failed", job_id)
+        _handle_job_failure(job_id, exc)
+
+
+def _handle_job_failure(job_id: int, exc: Exception) -> None:
+    """失败落库；SQLite 锁冲突先有限次重排队，避免演示批次出现失败行。"""
+    locked = _is_db_locked(exc)
+    attempts = _LOCK_RETRIES.get(job_id, 0) + 1 if locked else 0
+    try:
         with Session(engine) as session:
             job = session.get(Job, job_id)
             if job is not None:
+                if locked and attempts <= MAX_LOCK_RETRIES:
+                    _LOCK_RETRIES[job_id] = attempts
+                    job.status = JobStatus.queued.value
+                    job.stage = None
+                    job.error = None
+                    job.started_at = None
+                    job.finished_at = None
+                    session.add(job)
+                    session.commit()
+                    logger.warning(
+                        "job %s 数据库锁冲突，第 %d 次重排队", job_id, attempts
+                    )
+                    return
+                _LOCK_RETRIES.pop(job_id, None)
                 job.status = JobStatus.failed.value
                 job.error = str(exc)[:500]
                 job.finished_at = utcnow()
                 session.add(job)
                 session.commit()
+    except Exception:  # 状态回写也撞锁时保持 running，需人工处理
+        logger.exception("job %s 状态回写失败", job_id)
 
 
 async def warmup_tools() -> None:
     """进程级预热：只在启动时跑一次，避免每个 worker 循环重复加载模型。"""
+    if settings.extract_enabled and (settings.ocr_engine or "auto").lower() != "none":
+        from app.pipeline import ocr
+
+        await asyncio.to_thread(ocr.warmup)
     if settings.element_matter_warmup:
         from app.pipeline import matting
 

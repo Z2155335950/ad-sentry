@@ -1,0 +1,505 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://www.dealmoon.cn/6398-haier-yunxi-4-0-upgraded-washer-dryer-set/6278310.html",
+      "title": "补贴：海尔云溪4.0升级款洗烘套装¥6398.82",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROwWw7QimRC9FhWuBi3uGc_BKsy2iWbUmXEw&s",
+      "image": "https://imgcache.dealmoon.com/thumbimg.dealmoon.com/us2611/dealmoon/03b/168/034/2c7e8ba23026a8cc32719a6x800x800x34.jpeg_480_0_3_3318.jpeg",
+      "source": "Dealmoon"
+    },
+    {
+      "url": "https://wiki.smzdm.com/p/d4e6015/",
+      "title": "Haier 海尔云溪4.0系列XQG100-BLDE582HU1+GA100-STF582HU1 热泵 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxcnYBuXpe9tKc-wSr5sGeI4sXVm-mJ7Zjjw&s",
+      "image": "https://y.zdmimg.com/202511/11/69130b16885328429.png",
+      "source": "百科- 什么值得买"
+    },
+    {
+      "url": "https://www.samsung.com/us/business/laundry/dryers/bespoke-7-6-cu-ft-bespoke-ai-ultra-capacity-front-load-gas-dryer-with-ai-home-and-ai-optidry-in-dark-steel-sku-dv90f53agsa3/",
+      "title": "DV90F53AGSA3 | 7.6 cu. ft. Bespoke AI Ultra Capacity Front ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfhOhGv3Wm_KWxI6_CsIPmTEQ4uZURjpAhpA&s",
+      "image": "https://images.samsung.com/is/image/samsung/p6pim/us/dv90f53agsa3/gallery/us--dv90f53agsa3-550007190?$product-details-jpg$",
+      "source": "Samsung"
+    },
+    {
+      "url": "https://www.sohu.com/a/499146989_121240181",
+      "title": "独立烘干机和洗烘一体机哪个好？用过后才知道，难怪都这样选_搜狐网",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6jtst5VWIt2I8FpruxePJUDfO5x7NuKcPoA&s",
+      "image": "https://p3.itc.cn/images01/20211104/30af5276c7c14cac8b929d4f91476ed8.jpeg",
+      "source": "搜狐"
+    },
+    {
+      "url": "https://world.taobao.com/item/cEhya3BQZ0xNQXNoTXJsV21acGJXZz09.htm",
+      "title": "莎莎同款】雲溪5.0高奢版海爾洗烘套裝大容量洗衣機變頻熱泵-淘寶 ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvYH7QasrJwGD_gcD-EEpHB3xbWiKOtDktMQ&s",
+      "image": "https://img.alicdn.com/imgextra/O1CN01ngOthQ83scK1chua_!!6000000001582-2-yinhe.png_300x300q50.jpg_.webp",
+      "source": "淘寶- Taobao"
+    },
+    {
+      "url": "https://www.dealmoon.com/cn/5717-haier-yunxi-4-0pro-washer-dryer-set-10kg-dryer/6215712.html",
+      "title": "国家补贴：Haier 云溪4.0Pro 洗烘套装10KG+烘干机¥5398.26",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhlJAb99Zgjis6Z7tWn4bSXXFbdgu7Rr6xSg&s",
+      "image": "https://imgcache.dealmoon.com/thumbimg.dealmoon.com/us2610/dealmoon/70b/419/96a/a5cd01919db3ca3bd342be6x1500x1500x131.jpeg_480_0_3_118a.jpeg",
+      "source": "Dealmoon"
+    },
+    {
+      "url": "https://www.midea.com/my/laundry/washer-dryer-combo/laundry-suite/midea-laundry-suite.ml19f100d80wt",
+      "title": "Midea Laundry Suite",
+      "match_type": "similar",
+      "domain_kind": "official",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThIdU_IurAPEOozulq9V0QvCrjd_x-rYfjhw&s",
+      "image": "https://web-res.midea.com/content/dam/midea-aem/my/my-new/pdp/laundry/combo/ML19F100D80WT/PD-Laundry-Combo-ML19F100D80WT-MF19F100D80WT-3-1040x1040-new-1040x1040.jpg",
+      "source": "Midea",
+      "note": "品牌官网域名（美的）"
+    },
+    {
+      "url": "https://product.suning.com/0000000000/945154112.html",
+      "title": "海尔(Haier)10公斤大容量洗烘套装光等离子直驱滚筒洗衣机双擎 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSv3RKsOamTDrSAgh57vvq3bcglvwVAa-fiXA&s",
+      "image": "https://imgservice.suning.cn/uimg1/b2c/image/7gpMsArgUXyYVyxArCv0GQ.jpg_800w_800h_4e_80Q_is",
+      "source": "苏宁易购"
+    },
+    {
+      "url": "https://k.sina.cn/article_6573140378_187ca299a001013pbk.html?from=fashion",
+      "title": "孙颖莎x海尔洗衣机：以AI智慧洗护方案破解赛场衣鞋洗护难题|海尔 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ65ufgqjYwR5FzqZi-j7WvIEgzfvcVFzy-_Q&s",
+      "image": "http://k.sinaimg.cn/n/sinakd20261013ac/434/w1200h834/20261013/fa00-5c06d8ed08aac69447f69d90d863c140.jpg/w700d1q75cms.jpg",
+      "source": "新浪- 新浪网"
+    },
+    {
+      "url": "https://www.tcl.com/cn/zh/washing-machine/c6-g100c6-di-h100c6",
+      "title": "TCL滚筒洗衣机烘干机套装C6-10KG洗+10KG烘| TCL官网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTa4AlO9-eh3ERdbw4gYp_bhg-PwMO6HUehBA&s",
+      "image": "https://aws-obg-image-lb-3.tcl.com/content/dam/brandsite/region/china/washing/c6/picture/1.jpg?t=0&w=800&webp=true&dpr=2.625&rendition=1068",
+      "source": "TCL"
+    },
+    {
+      "url": "https://www.homedepot.com/p/LG-WashTower-Stacked-SMART-Laundry-Center-4-5-Cu-Ft-Front-Load-Washer-7-4-Cu-Ft-Gas-Dryer-in-Black-Steel-w-Steam-WKGX201HBA/314744322",
+      "title": "LG WashTower Stacked SMART Laundry Center 4.5 Cu.Ft. Front ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVW0ufRRflzjxzpiZh_sWf35WvniOpKW3IGg&s",
+      "image": "https://images.thdstatic.com/productImages/346c9910-5ad6-4bf3-a996-7fdda7e9232c/svn/black-steel-lg-laundry-centers-wkgx201hba-64_600.jpg",
+      "source": "The Home Depot"
+    },
+    {
+      "url": "https://goods.taobao.com/t/xihongtaozhuang_7227/80a4f1e5b6ce54141af4a4db91ad1a2d.html",
+      "title": "海尔洗烘套装实测🏠告别阳台晾衣焦虑-洗烘套装-淘宝好物网",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdGqUxJjGnYGJ8rlglO0OT8tNMNEHPv-Shkg&s",
+      "image": "https://img.alicdn.com/imgextra/i3/3402329517/O1CN01CatWEg2KAqOqoq4oJ_!!3402329517.jpg",
+      "source": "淘宝好物网- Taobao"
+    },
+    {
+      "url": "https://dealshaker.com/deal/hir-jng-yn-j-k-ydng-bng-r-kun-xin-hu-shu-tish-1948EF52DF",
+      "title": "DealShaker: 海尔云溪77E 洗烘套装（云溪4.0 系列）",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-Hw9qYdM6yKSyA4Qlx6x5lU2PHJ0D9cfbIw&s",
+      "image": "https://dealshakerprod.blob.core.windows.net/default/assets/large_1778663048278--157404414jpg_9IGyISfUEUmKoKpW24HmBA.jpg",
+      "source": "DealShaker"
+    },
+    {
+      "url": "https://tw.buy.yahoo.com/gdsale/Panasonic國際牌-10公斤免曬衣機乾衣機-12公斤滾筒含堆疊層架洗衣機NA-VS120RW-11900828.html",
+      "title": "Panasonic國際牌10公斤免曬衣機乾衣機+12公斤滾筒含堆疊層架 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDKaiR3TvY0rhDFWrRJLr73h9hEAbDjIWfpw&s",
+      "image": "https://img.yec.tw/zp/MerchandiseImages/1B33671C08-SP-21572118.jpg",
+      "source": "Yahoo購物中心"
+    },
+    {
+      "url": "https://www.bestbuy.com/product/lg-4-5-cu-ft-he-smart-front-load-washer-and-7-4-cu-ft-electric-dryer-washtower-with-steam-and-built-in-intelligence-black-steel/J7G564PZRS/sku/6420312/openbox",
+      "title": "LG 4.5 Cu. Ft. HE Smart Front Load Washer and 7.4 Cu. Ft ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLaOqp7N-YkljtilsmyA0kxaTkn9Gde6T4Xg&s",
+      "image": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6420/6420312cv1d.jpg;maxHeight=750;maxWidth=345?format=webp",
+      "source": "BestBuy.com"
+    },
+    {
+      "url": "https://www.midea.com/us/laundry/ventless-pump-dryers/4-4-cu-ft-compact-heat-pump-dryer.mlhe27h7bcg",
+      "title": "Midea 4.4 cu. ft. Compact Heat Pump Dryer (Charcoal Grey ...",
+      "match_type": "similar",
+      "domain_kind": "official",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbAa-Bv_XM36yb1eyfhtfsmGevIXUhQuKjaQ&s",
+      "image": "https://web-res.midea.com/content/dam/midea-aem/us/laundry/front-load-dryer/mlhe27h7bcg/features/MLHE27H7BCG-GrDry-Feature-Banner3-Desktop.jpg/jcr:content/renditions/MLHE27H7BCG-GrDry-Feature-Banner3-Desktop.webp",
+      "source": "Midea",
+      "note": "品牌官网域名（美的）"
+    },
+    {
+      "url": "https://www.toplineac.com/products/Whirlpool/whirl/wfh5424sj.html",
+      "title": "WFH5424SJ by Whirlpool - Compact ENERGY STAR® Ventless Heat ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdEjtGUBEd0jAflO9Z7ogNoj77J7Cp-pELkw&s",
+      "image": "https://images.webfronts.com/cache/meqfjuajuptb.jpg?imgeng=/w_500/h_500/m_letterbox_ffffff_100",
+      "source": "Top Line Appliance Center"
+    },
+    {
+      "url": "https://post.m.smzdm.com/p/a82ldpr0/",
+      "title": "海尔云溪5.0买D3版反而便宜？12kg和10kg真实差距看这3点_洗衣机_ ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLM2EdW2_QTNDM9NjoI2HeF_X3MqJ5zVWftg&s",
+      "image": "https://a.zdmimg.com/202608/17/6a827789960a11916.jpg_fo742.jpg",
+      "source": "什么值得买"
+    },
+    {
+      "url": "https://ffp.airchina.com.cn/app/product/detail?id=812399",
+      "title": "凤凰知音",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPgczII-zZ3WTkz4CxFAA3GqJbUGN3eqh6ag&s",
+      "image": "https://static.airchina.com.cn/upload/t/g6afwnbCAkoO4X4GAxfZU2CAU9g=/670x670/img/store/1765/1764645712714.jpg",
+      "source": "凤凰知音"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1XynP6nE3c/",
+      "title": "小天鹅三筒懒人洗护专家_哔哩哔哩_bilibili",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtAYlrUUEvF2Zb_K0b5oHSq8ucWY2C-KI_cA&s",
+      "image": "https://i1.hdslb.com/bfs/archive/c9f1b3a2bb74f4f405409043fe6c58acfc370d45.jpg@1200w_630h",
+      "source": "Bilibili"
+    },
+    {
+      "url": "https://www.notebookcheck.net/New-Xiaomi-smart-Washer-Dryer-Set-Pro-launches.1180866.0.html",
+      "title": "New Xiaomi smart Washer Dryer Set Pro launches ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQA1-q-NfYazzqo_tEKoj-H6bu2ZEtrRyEyqg&s",
+      "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Xiaomi-Mijia-Washer-Dryer-Set-Pro.png",
+      "source": "Notebookcheck"
+    },
+    {
+      "url": "https://www.homedepot.com/p/Samsung-Bespoke-5-3-cu-ft-Ultra-Capacity-Smart-Front-Load-Washer-in-Brushed-Navy-with-AI-OptiWash-and-Auto-Dispense-WF53BB8900AD/320703580",
+      "title": "Samsung Bespoke 5.3 cu. ft. Ultra-Capacity Smart Front Load ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpeIIZ1UWOcLSI6h1S2wioJoRbNJoB1o_4oQ&s",
+      "image": "https://cf-images.us-east-1.prod.boltdns.net/v1/jit/66036796001/e3a12fee-0181-4c59-a96c-0fc3dff37286/main/1280x720/6s602ms/match/image.jpg",
+      "source": "The Home Depot"
+    },
+    {
+      "url": "https://chnfi.com/gjs/2026/0522/52848.html",
+      "title": "抖音618开售首日：海尔登顶大家电多品类前列_中华金融网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlf9B4a6ACOLEmzWPnIW-MMg9kZXA7TUg4iQ&s",
+      "image": "http://hssz.oss-cn-shenzhen.aliyuncs.com/2605191720581584862970.jpeg",
+      "source": "中华金融网"
+    },
+    {
+      "url": "https://www.red-dot.org/zh/project/little-swan-78843",
+      "title": "Red Dot Design Award: Little Swan",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQK7OooC7VsYVmuTxjoWFfRtZfuGvcD7DtDdQ&s",
+      "image": "https://www.red-dot.org/index.php?f=173979&token=7875f79441354a33e45b7d6ab7d8f1b1838e8a7d&eID=tx_solr_image&size=large&usage=slider",
+      "source": "Red Dot Design Award"
+    },
+    {
+      "url": "https://www.wepost.com.my/recommends/items/taobao-G35QZ3Ub63JjwwRhnN.html",
+      "title": "云溪5.0 D3] 海尔高配新品大容量洗烘套装全自动双擎热泵洗衣机 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQphfjfI1PIViJcCbYPptzpAm_S4qanI28hKA&s",
+      "image": "https://img.alicdn.com/bao/uploaded/O1CN01MjnDEe1UmzRt2WbHH_!!6000000002561-0-yinhe.jpg",
+      "source": "WePost 全民代运"
+    },
+    {
+      "url": "https://www.merlinstv.com/products/lg-stacked-washerdryer-electric-laundry-center-with-wi-fi-wkhc252hba",
+      "title": "LG Stacked Washer/Dryer Electric Laundry Center with Wi-Fi ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAGoenhmkcfI9R4ldAz4PbSdQZkxRUR2f2VQ&s",
+      "image": "https://www.merlinstv.com/cdn/shop/files/794748_4_800x.jpg?v=1742321997",
+      "source": "Merlin's TV"
+    },
+    {
+      "url": "https://www.banhuat.com/haier-stacking-kit-graphite-black-99373.html",
+      "title": "HAIER STACKING KIT GRAPHITE (BLACK) | 99373",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwTW9S6lT4a5AYbk35hNWBwh2C2Bd0RTBoDw&s",
+      "image": "https://www.banhuat.com/image/cache/data/theme/products/home-appliances/laundry/HAIER/99373/my-11134207-7r991-lqd5tau2rlmmfe_230925113311-650x650_0.webp",
+      "source": "Ban Huat Electrical Sales & Services"
+    },
+    {
+      "url": "https://design-milk.com/samsung-bespoke-washer-and-dryer-has-the-blues/",
+      "title": "Samsung Bespoke Washer and Dryer Has the Blues",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRAE5-cfcdozYZG9lUr_Dm6_Y708RVpMhjAg&s",
+      "image": "https://design-milk.com/images/2022/08/Samsung-Bespoke-Laundry_Navy-Lifestyle-scaled-1.jpg",
+      "source": "Design Milk"
+    },
+    {
+      "url": "https://www.pcrichard.com/midea-washer-mlhw27s7bcg/MLHW27S7BCG.html",
+      "title": "Midea 24 in. 2.7 cu. ft. Smart Stackable Front Load Washer ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQj4xFwK68sqhmz7uUqdbHYOX6tBjSEPmGALQ&s",
+      "image": "https://www.pcrichard.com/dw/image/v2/BFXM_PRD/on/demandware.static/-/Sites-pcrichard-master-product-catalog/default/dw4de2e38c/images/hires/AZ13_MLHW27S7BCG.jpg?sw=800&sh=800&sm=fit",
+      "source": "PC Richard"
+    },
+    {
+      "url": "https://goods.taobao.com/t/xihongtaozhuang_7227/755d47c32e6e9edf27caf6b85518b7ec.html",
+      "title": "卡萨帝洗烘套装，让衣物护理更轻松！💫💖-洗烘套装-淘宝好物网",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTrYgHcYx8DpoMjY8tUGH-HhQb9tUpvTaQJQ&s",
+      "image": "https://img.alicdn.com/imgextra/i4/2195500306/O1CN01PYGTMU1E8CGi4x02W_!!2195500306.jpg",
+      "source": "淘宝好物网- Taobao"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1ZWKC6TEx1/",
+      "title": "海尔云溪5.0滚筒洗烘套装评测：10KG直驱双擎热泵烘干机，懒人家 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNIv4R1mmVIRh0ZI3dRtgE7iBrPf_tVg341g&s",
+      "image": "https://i1.hdslb.com/bfs/archive/e90999723f5cc230bef0813f0211e51e342d5bc6.jpg@1200w_630h",
+      "source": "Bilibili"
+    },
+    {
+      "url": "https://www.instagram.com/reel/C9Zv8p0siQs/",
+      "title": "Our new Laundry Centre is an all-in-one solution ideal for ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWv8HUtexwmdA58knc0uHODj_IyImA4I2iTw&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3411969068971992108",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.haier.co.nz/laundry/washing-machines/12kg-plus-9kg-600-series-laundry-centre-heat-pump-dryer-hlc1290ctb2-62606.html",
+      "title": "12kg + 9kg 600 Series Laundry Centre, Heat Pump Dryer ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHy1v-QW4e7U_JOlMnwQ1fWsy_r4drLndLDg&s",
+      "image": "https://dam.fisherpaykel.com/KZ3PKN00/at/7f8zrnmjhzm6wt3r5qmkpgg/haier-04-feature-HLC1290CTB2-insitu-au-nz-2400-00.jpg?width=600",
+      "source": "Haier New Zealand"
+    },
+    {
+      "url": "https://ifdesign.com/en/winner-ranking/project/little-swan-washing-machine/741175",
+      "title": "iF Design - Little swan Washing Machine",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUVlDt8wFfJimW_6bAtoO0Ch64MwKxtwEekg&s",
+      "image": "https://ifdalivestorage.blob.core.windows.net/user-uploads/73640/mid-size/741175/b1878a83-d471-4276-bacf-ee0f982dff19/5.png",
+      "source": "iF Design Award"
+    },
+    {
+      "url": "https://www.goodhomesmagazine.com/kitchens/get-the-gold-standard-in-drying-efficiency-with-haier/",
+      "title": "Get the gold standard in drying efficiency with Haier ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNyk1LPSYjdw_fO0_MPfOX1x7gEK0Xt6MVGQ&s",
+      "image": "https://www.goodhomesmagazine.com/wp-content/uploads/2024/01/4.jpg",
+      "source": "Good Homes Magazine"
+    },
+    {
+      "url": "https://www.brandsmartusa.com/products/appliances-laundry-garment-care-front-load-washers-bespoke-ai-laundry-combo-all-in-one-5-3-cuft-ultra-capacity-washer-with-bespoke",
+      "title": "Bespoke AI Laundry Combo™ All-in-One 5.3 CuFt Ultra Capacity ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZHCNXBEWDWg9X2235SyoBxe8IH0ewhlr2AA&s",
+      "image": "https://www.brandsmartusa.com/cdn/shop/files/e63cc70b-375c-441d-b33f-f90554270fe8.jpg?v=1794354951",
+      "source": "BrandsMart USA"
+    },
+    {
+      "url": "https://www.farmers.co.nz/electrical/whiteware/washing-machines-dryers/haier-600-series-12kg-washer-9kg-heat-pump-dryer-hlc1290ctb2-7043492",
+      "title": "Haier 600 Series 12kg Washer & 9kg Heat Pump Dryer ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSml0pPWxyHykfxcXsK_twvYCXy95q4O3yBOA&s",
+      "image": "https://www.farmers.co.nz/INTERSHOP/static/WFS/Farmers-Shop-Site/-/Farmers-Shop/en_NZ/product/70/43/492/7043492_00_W1200_H1565.jpg",
+      "source": "Farmers"
+    },
+    {
+      "url": "https://www.panasonic.com/tw/consumer/washing-machine/washing-and-drying/stacked/nh-vs100hp.html",
+      "title": "堆疊式洗烘衣機NH-VS100HP-B - Panasonic 台灣",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzh_H0hABRMUbobfZrbkUqW8PKJW0PoUS9Mw&s",
+      "image": "https://panasonic.scene7.com/is/image/Panasonic/ast-3073992?fmt=jpeg&wid=1920&hei=1024&rect=0,64,1920,896",
+      "source": "Panasonic"
+    },
+    {
+      "url": "https://www.alibaba.com/product-detail/15KG-Stacking-Kit-Washing-Machine-Front_1601516671406.html",
+      "title": "Philgo 15KG Tower Washing Machine with 7KG Dryer - Smart Wash",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSszsnyclpW7Fjw7F0fPf_lBei1QT79UpXvg&s",
+      "image": "https://sc01.alicdn.com/kf/H1f565907384848299b3aab5ecf70f00e6.png",
+      "source": "Alibaba"
+    },
+    {
+      "url": "https://post.m.smzdm.com/p/a7026gp9/",
+      "title": "4.0Pro、5.0洗烘套装有什么区别？该怎么选？",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-3egWh4hw1eF5FvWpxvCkeFZEDtw3YQpaPw&s",
+      "image": "https://am.zdmimg.com/202606/03/6a203458f7b877277.png_e1080.jpg",
+      "source": "post.m.smzdm.com"
+    },
+    {
+      "url": "https://www.toshiba-lifestyle.com/my/laundry/combo",
+      "title": "Combo | Toshiba Lifestyle Malaysia",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThzYpejjBM5yrjs2Q7CW6dTJ3wRtAMq5yBUw&s",
+      "image": "https://www.toshiba-lifestyle.com/content/dam/toshiba-aem/my/my-new/pdp/laundry/combo/twd-t40bz140wmw(mg)/TWD-T40BZ140WMW-MG-01.png/jcr:content/renditions/TWD-T40BZ140WMW-MG-01.webp",
+      "source": "www.toshiba-lifestyle.com"
+    },
+    {
+      "url": "https://www.toplineac.com/products/Whirlpool/whirl/wfh5424sw.html",
+      "title": "WFH5424SW by Whirlpool - Compact ENERGY STAR® Ventless Heat ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzmfnK4CzfJ8gXlSBPP6ZAJQMy5WO_INa6Ag&s",
+      "image": "https://images.webfronts.com/cache/merycdsngbyx.jpg?imgeng=/w_500/h_500/m_letterbox_ffffff_100",
+      "source": "Top Line Appliance Center"
+    },
+    {
+      "url": "https://www.yk01.com.tw/products/nh-vs100hp-b",
+      "title": "Panasonic 國際10公斤淨護完美熱泵除濕式乾衣機NH-VS100HP-B ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEyFRVBXTqep_BiZuEJvJwD-JUi5Sj7Z0rXA&s",
+      "image": "https://cdn1-next.cybassets.com/s/files/27674/ckeditor/pictures/content_1eab677d-7426-45ca-ac60-52c52d779bcc.jpg",
+      "source": "雅光電器"
+    },
+    {
+      "url": "https://www.warnersstellian.com/product/12006/samsung-wh46dbh500ev",
+      "title": "Samsung WH46DBH500EV : Warners' Stellian",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtPAXrIbpB28dMWZsV3wi2mK5zK98LGBaYNA&s",
+      "image": "https://images.webfronts.com/cache/frydggvyaeua.png",
+      "source": "Warners' Stellian"
+    },
+    {
+      "url": "https://kabo.com.tw/shop/c32/panasonic-1-c32/c33/panasonic-松下-堆疊式洗烘衣機-淨護溫水滾筒洗衣機-洗-脫12kg-2/",
+      "title": "Panasonic 松下堆疊式洗烘衣機-淨護溫水滾筒洗衣機洗/脫12kg/烘 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlSUCe01XDCfkL4gdweWnY1ArrEtmtQmPRzQ&s",
+      "image": "https://kabo.com.tw/wp-content/uploads/2024/08/未命名-9.jpg",
+      "source": "Kabo佳麗寶家電批發"
+    },
+    {
+      "url": "https://www.midea.com/global/laundry/laundry-suite",
+      "title": "All-in-One Easy Care - Midea Global",
+      "match_type": "similar",
+      "domain_kind": "official",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2ZnkCQ6LKgucwOIW0xmbd0SNgRuIWMTdm-w&s",
+      "image": "https://web-res.midea.com/content/dam/midea-aem/global/official/laundry-product-category-page/laundry-suite/pc/11-场景图轮播-5.jpg/jcr:content/renditions/11-场景图轮播-5.webp",
+      "source": "Midea",
+      "note": "品牌官网域名（美的）"
+    },
+    {
+      "url": "https://www.haier.com/markets/2026haier1111/",
+      "title": "海尔商城双十一开门红-海尔官网",
+      "match_type": "similar",
+      "domain_kind": "official",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZ3-90h_FP6OvmiWQ-LZDtFV33j4jshfYo2Q&s",
+      "image": "https://www.haier.com/markets/2026haier1111/images/xs/ssy_prod2-1.png",
+      "source": "Haier",
+      "note": "品牌官网域名（海尔）"
+    },
+    {
+      "url": "https://www.instagram.com/p/C81fFTIMdTJ/",
+      "title": "Discover the next level of laundry care with our 𝗠𝗢𝗩𝗢𝗡 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYhitpCVq03z5GBDt98g1x1E_xtoesGXxfOw&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3401761782387241138",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://goods.taobao.com/t/xihongtaozhuang_7227/07acf864aca8f18a0d39104c72a0aa0d.html",
+      "title": "告别繁琐洗衣，开启便捷生活！✨🌈-洗烘套装-淘宝好物网",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxuz4YHECB9BX-HKBNgHaMWaRWjLaBA2iyAQ&s",
+      "image": "https://img.alicdn.com/imgextra/i3/2221094925690/O1CN01bUUPJB1ru4kNwLVQK_!!2221094925690.jpg",
+      "source": "淘宝好物网- Taobao"
+    },
+    {
+      "url": "https://www.homeanddecor.com.sg/shopping/panasonic-v-series-washing-machine-dryer",
+      "title": "Panasonic V Series Washing Machine & Dryer Review | Home ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSY_2VJ0qqgllZq44h9xit67cIvj8UTb1wZcQ&s",
+      "image": "https://cassette.sphdigital.com.sg/image/homedecor/a334eb8b37776a138dbce2194af2074289ea0a87186b4df8366fef91812bde52?w=1000&q=85",
+      "source": "Home & Decor Singapore"
+    },
+    {
+      "url": "https://www.alibaba.com/product-detail/High-Performance-Smart-Laundry-12-KG_1601458900294.html",
+      "title": "High Performance Smart Laundry 12 KG DD Motor Optional Home ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYF02djzyVFD8Qza5_MMWShvwjp3MP83MAcA&s",
+      "image": "https://sc04.alicdn.com/kf/He565425033324005b99a549a2e2e495cI.jpg",
+      "source": "Alibaba"
+    },
+    {
+      "url": "https://post.m.smzdm.com/p/aqkp7m0v/",
+      "title": "洗衣机、洗烘一体机、洗烘套装选购指南！看懂这些才能不花 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ87np4iK7hu6EsPJD9s4l3JB9CZ-nmloXdDA&s",
+      "image": "https://am.zdmimg.com/202509/26/68d6785ce33362515.png_e1080.jpg",
+      "source": "什么值得买"
+    },
+    {
+      "url": "https://ferniehearthandhome.com/products/whirlpool-24-in-compact-front-load-ventless-heat-pump-laundry-tower-ywfh5424sj",
+      "title": "Whirlpool 24-in Compact ENERGY STAR® Certified Ventless Heat ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbI3TFydJW05Af_eB8VzwqwjOd6LBLXi_eUw&s",
+      "image": "https://ferniehearthandhome.com/cdn/shop/files/869793_3_800x.jpg?v=1763652155",
+      "source": "Fernie's Appliance and Fireplace Store"
+    },
+    {
+      "url": "https://www.merlinstv.com/products/samsung-all-in-one-electric-laundry-center-wd90f53avsus",
+      "title": "Samsung All-in-One Electric Laundry Center WD90F53AVSUS",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPiyafp3te42Z0PP68jtgLuAle-ZACwjZ14Q&s",
+      "image": "https://www.merlinstv.com/cdn/shop/files/855777_6_500x.jpg?v=1756559648",
+      "source": "Merlin's TV"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "search_type": "all",
+    "recorded_at": "2026-12-02T15:23:03",
+    "query_sha256": "64f99f09cc125b7632a344a1a99667706934e4a6c920b0f5604d7665550dfbf6",
+    "source_path": "D:/ai game creat/ad-sentry/fixtures/eval_blind/holdout_public_ads/images/haier_laundry_scene.jpg",
+    "exact_matches": 0,
+    "visual_matches": 59,
+    "latency_s": 10.46
+  }
+}

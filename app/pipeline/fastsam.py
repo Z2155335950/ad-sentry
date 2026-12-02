@@ -32,7 +32,6 @@ logger = logging.getLogger(__name__)
 INPUT_SIDE = 1024
 MASK_SIDE = 256
 MASK_COEFFS = 32
-NUM_CLASSES = 1
 
 _session = None
 _session_failed = False

@@ -1,0 +1,477 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://www.sohu.com/a/1089556736_122950385",
+      "title": "2026年卫浴改造实录：落地智能马桶和挂壁式马桶哪个好？瑞尔特与 ...",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaMXl5xoihBdYZWjaXXYC0bjCkPwV4m_LgYA&s",
+      "image": "https://q0.itc.cn/q_70/images03/20261019/c25dfb3a7e3d4107b0d2c71911b5e27d.png",
+      "source": "搜狐"
+    },
+    {
+      "url": "https://m.adquan.com/case2/detail-365060",
+      "title": "京东重阳节：家，会为爱改变2次| 广告门",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEJqNUp12U5EpTWvRa_mUAyEjKugRv-Gc_-A&s",
+      "image": "https://oss.adquan.com/uploads_img/1793086767663446.webp",
+      "source": "广告门"
+    },
+    {
+      "url": "https://www.alibaba.com/product-detail/MUBI-Automatic-Sensor-Flush-Intelligent-Bidet_11000035687034.html",
+      "title": "MUBI Automatic Sensor Flush Intelligent Bidet Toilet ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnmbUbwOI1AaTOPzzOHTm3_wb0vUow1jST5Q&s",
+      "image": "https://sc04.alicdn.com/kf/Hd67ddcd2b6b549e0be91e5359059042eJ.jpg_350x350.jpg",
+      "source": "Alibaba"
+    },
+    {
+      "url": "https://guangtao.taobao.com/product-f5e5b5db784eb888f6f94f130c102ae5f5995e6c8dfefd070b2b6e6a5e54ff03.html",
+      "title": "适老智能马桶-适老智能马桶促销价格、适老智能马桶品牌- 淘宝",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQgQbvydLHWxidI8wl7ZMy3gK0cMdFGSGPcQ&s",
+      "image": "https://g-search3.alicdn.com/img/bao/uploaded/i4/i2/2207230584077/O1CN01BQlwoh1fzJuquWvp6_!!2207230584077.png_360x360q90.jpg_.webp",
+      "source": "淘宝逛一逛"
+    },
+    {
+      "url": "https://www.amazon.sg/Whemyreat-Armrests-Adjustable-Seniors-Disabled/dp/B0FPX3VQ4M",
+      "title": "Whemyreat Toilet Seat Raiser with Armrests Toilet Seat ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvscaisQKKRqwrBBuVi7PfFTj6qnar6xQfvg&s",
+      "image": "https://m.media-amazon.com/images/I/71vesGg0eKL._AC_UF350,350_QL80_.jpg",
+      "source": "Amazon.sg"
+    },
+    {
+      "url": "https://www.shobserver.cn/news/detail?id=1211538",
+      "title": "消保委测25款智能坐便器老年友好度：15款坐圈高度达标，起身助力 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxmwTSkotm1j30sRWDH2V3cM7cyo6xMxd6TQ&s",
+      "image": "https://images.shobserver.com/img/2026/11/10/l_CB20261110200134153045.png",
+      "source": "www.shobserver.cn"
+    },
+    {
+      "url": "https://www.amazon.com/EPLO-Toilet-Shiled-Comfort-Elongated/dp/B0F9FB1YMF",
+      "title": "EPLO E18MAX Bidet Smart Toilet,1000G MaP Flush,Auto Open ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgREDAEdzRAfKK_4JJncPdmFacOHwnzpIbnw&s",
+      "image": "https://m.media-amazon.com/images/I/61feUywJGAL._AC_UF350,350_QL80_.jpg",
+      "source": "Amazon.com"
+    },
+    {
+      "url": "https://wiki.smzdm.com/p/jy5z0gv/",
+      "title": "瑞尔特2023新款智能马桶无水压限制泡沫盾脚感翻盖全自动坐便器F3 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYpW5S39siWT-FNfq-nqLqjYQh4ZDnBw0ogA&s",
+      "image": "https://y.zdmimg.com/202605/25/6a13fd90246c47758.png",
+      "source": "商品百科- 什么值得买"
+    },
+    {
+      "url": "https://www.jd.com/jiage/737e6ffbf7605eebf60.html",
+      "title": "摩瑞尔净化器价格报价行情- 京东",
+      "match_type": "similar",
+      "domain_kind": "official",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsf8efO5gprvO8wTauRbwt6hm9TsFZRHbxAw&s",
+      "image": "https://img12.360buyimg.com/n1/jfs/t1/462518/2/4342/144540/6a388bd0Fbdf7386f/0083457457c27c60.jpg",
+      "source": "www.jd.com",
+      "note": "品牌官网域名（京东）"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DbD3_bNxwkw/",
+      "title": "Un sanitario que facilita sentarse y levantarse, adicional ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCPKrq1R-rWCOfL37evRIkGOlDxbPAxBc3kw&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3946243949614008624",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.amazon.co.uk/Frame，Folding-Arms，Heavy-Support-Handicap-Disabled/dp/B0D4Q6LFMM",
+      "title": "Toilet Safety Frame，Folding Toilet Safety Rails,Toilet ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTF-rcZuq601agVYccJnTvLbsnU4andU0N5Ew&s",
+      "image": "https://m.media-amazon.com/images/I/61+1MBFkVsL.jpg",
+      "source": "Amazon UK"
+    },
+    {
+      "url": "https://shopee.tw/新品免打孔浴室扶手-防滑扶手-馬桶扶手-固定扶手-借力器-輔助器-起身輔助-馬桶扶手欄杆老人孕婦安全衛生間扶手廁所坐便器-i.317934673.26187199540",
+      "title": "新品免打孔浴室扶手防滑扶手馬桶扶手固定扶手借力器輔助器起身 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWkZPMnMZCNe0CntmcfYG838hseQo5q4bmzg&s",
+      "image": "https://down-tw.img.susercontent.com/file/tw-11134207-7rbk9-makzbvszpt94af",
+      "source": "蝦皮購物"
+    },
+    {
+      "url": "https://www.sohu.com/a/1076141596_122950385",
+      "title": "老人用的落地智能马桶怎么选？恒洁、惠达、松下、瑞尔特真实体验 ...",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfszjRtbkETQkfJ8XTudf4dQVja2FksfDqHA&s",
+      "image": "https://q6.itc.cn/q_70/images03/20260915/326cb9f89db64e35a1ad4f3f62aae12d.png",
+      "source": "搜狐"
+    },
+    {
+      "url": "https://wiki.smzdm.com/p/ydvrq9j/",
+      "title": "R&T/瑞尔特AI自清洁轻智能马桶手机支架【报价价格评测怎么样 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3U8wNS7efDO_8dTXsU4UuNZ71mY56817vwQ&s",
+      "image": "https://y.zdmimg.com/202603/02/69a545e76a99d2537.png_a640.jpg",
+      "source": "百科- 什么值得买"
+    },
+    {
+      "url": "https://www.jd.com/phb/key_98557a9c08bbaaa28c1d.html",
+      "title": "座便器200排行榜- 京东",
+      "match_type": "similar",
+      "domain_kind": "official",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEdvqZs3VeQ7DDry5mz8bLtui-WawH5Fx52g&s",
+      "image": "https://img10.360buyimg.com/n4/s330x330_jfs/t1/525228/38/14471/155970/6abb8126Fb32403ec/0083320320ce0d4d.jpg",
+      "source": "www.jd.com",
+      "note": "品牌官网域名（京东）"
+    },
+    {
+      "url": "https://shopee.vn/Tay-vịn-bồn-cầu-cao-cấp-tải-trọng-200kg-(hàng-có-sẵn-giao-luôn)-giá-đỡ-nhà-vệ-sinh-cho-người-cao-tuổi-an-toàn-chắc-chắn-i.212505888.29607715693",
+      "title": "Tay vịn bồn cầu cao cấp tải trọng 200kg (hàng có sẵn giao ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnP7klDEcNUou35kv6UtwH0iwadrP1hb-2yw&s",
+      "image": "https://down-vn.img.susercontent.com/file/vn-11134207-820l4-mhapkcz7bu2w24",
+      "source": "Shopee"
+    },
+    {
+      "url": "https://pro.panasonic.cn/panasonicLight/hproduct/templeType/1353",
+      "title": "松下电器（中国）有限公司",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVHnW3T__ZSF8lDLrwSWqEqwrLprOzxMlnXg&s",
+      "image": "https://pro.panasonic.cn/panasonicLight/upload/userfiles/images/20211201153433.jpg",
+      "source": "松下电器（中国）有限公司"
+    },
+    {
+      "url": "https://m.ageclub.net/article-detail/10967",
+      "title": "防摔马桶、哨兵燃气灶、轮椅机器人……盘点AWE2026上的养老黑科技 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4nektvj5Bp7QpkBRWDCDeJz8yu-YngI37qQ&s",
+      "image": "https://image.ageclub.net/image/20261022/d2579bb3cd73410ea5bcc59cd796bda5.jpg?wx_fmt=png&from=appmsg",
+      "source": "AgeClub"
+    },
+    {
+      "url": "https://www.walmart.com/ip/KFFKFF-3-hole-Adjustable-Toilet-Safety-Rail-Bathroom-Support-Frame/18749660665",
+      "title": "KFFKFF 3-hole Adjustable Toilet Safety Rail, Bathroom ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQdBFmya0ujfpMS3K5LKDGu8x4lwHI9N-KBg&s",
+      "image": "https://i5.walmartimages.com/asr/da555841-6eaf-4618-8fa8-fba798c0dd78.7dfc7d4820ee4bf989683ba65521ba36.jpeg",
+      "source": "Walmart"
+    },
+    {
+      "url": "https://www.core77.com/posts/121453/A-Modular-Adaptable-Toilet-Designed-for-All-Mobility-Types",
+      "title": "A Modular, Adaptable Toilet Designed for All Mobility Types ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTf6VuF95sv-4w_GOjELzatjSpVC7X593s2Fw&s",
+      "image": "https://s3files.core77.com/blog/images/1374967_81_121453_iglSy_PYA.jpg",
+      "source": "Core77"
+    },
+    {
+      "url": "https://www.rakuten.com.tw/shop/jbpwhh/product/p1chkmkik/",
+      "title": "歡迎詢價可開發票]移動馬桶孕婦坐便器塑料家用成人室內便攜老年 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3C7CtyduZ2FWuhDxFUOUgYlGoUSFOBMOBBQ&s",
+      "image": "https://tshop.r10s.com/f6b/674/ae0e/befb/b3c7/fe67/e84e/4358f4a1a7a555aa9bda12.jpg?_ex=486x486",
+      "source": "樂天市場"
+    },
+    {
+      "url": "https://www.walmart.com/ip/Ktaxon-Portable-Bucket-Toilet-with-Removable-Storage-Shelf/1920679146",
+      "title": "Ktaxon, Portable Bucket Toilet, White, Removable Storage ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSh2MiEVRQV17_nnMyGAOkHG4tLKzS2Mty9xw&s",
+      "image": "https://i5.walmartimages.com/asr/22f6e152-fb03-4169-b059-efb4eee409c0.942c5c9487a8a8150e7884098bc80d9d.jpeg",
+      "source": "Walmart"
+    },
+    {
+      "url": "https://www.accio.com/plp/toilet-frame-with-arms",
+      "title": "Toilet Frame with Arms for Seniors",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReL6Xj2UM7LBBiJJHERM7G1gtFfgPBFIkwLA&s",
+      "image": "https://s.alicdn.com/@sc04/kf/H478c6f1bc0364d7c8b6d4d057c78764bs.png_300x300.jpg",
+      "source": "www.accio.com"
+    },
+    {
+      "url": "https://www.homedepot.com/p/INSEEDE-Tankless-One-Piece-Smart-Bidet-Toilet-with-Auto-Flush-Heated-Seat-Warm-Water-Foot-Sensor-Remote-Control-White-HD2STSL61BW06/700233162",
+      "title": "INSEEDE Tankless One-Piece Smart Bidet Toilet with Auto ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ77CNBBQ3Ked3YbNbLITDmPeNMSWW_xEoP8w&s",
+      "image": "https://images.thdstatic.com/productImages/562c9a8257fe468ea8b900d7169fb142/svn/white-inseede-bidet-toilet-seats-hd2stsl61bw06-e1_600.jpg",
+      "source": "The Home Depot"
+    },
+    {
+      "url": "https://www.sohu.com/a/1054846071_122950385",
+      "title": "RESMO瑞摩带扶手智能马桶真实体验：给爸妈装了一台，全家都说好 ...",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9ePBMAThH54K1MELRK4vah2TPDvbPxhJhhQ&s",
+      "image": "https://q0.itc.cn/q_70/images03/20260726/839a574030474539994e5e300b739531.png",
+      "source": "搜狐"
+    },
+    {
+      "url": "https://store.shopping.yahoo.co.jp/compass-seeker/10005918.html",
+      "title": "ポータブルトイレ アイリスオーヤマ TP-420V : コンパスシーカー ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTExSPU0ycDjP7PohoByKTgtc5Qsl1LJ6PULA&s",
+      "image": "https://item-shopping.c.yimg.jp/i/n/compass-seeker_10005918_3_d_20221130094655",
+      "source": "Yahoo!ショッピング - Yahoo! JAPAN"
+    },
+    {
+      "url": "https://product.suning.com/0030004295/000000012437763219.html",
+      "title": "海尔智能马桶EF702-3U1双动力305坑距扶手助力【价格图片品牌报价 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4xl15k0yYbbEjBFiI6dntb5Gh8X5pgFrkGg&s",
+      "image": "https://imgservice.suning.cn/uimg1/b2c/image/Lc0G1wcOGoOhPw6j-LTk1A.jpg_800w_800h_4e_80Q_is",
+      "source": "苏宁易购"
+    },
+    {
+      "url": "https://jiji.ng/surulere/decor-accessories/an-accessible-toilet-with-integrated-support-arms-toilet-grab-rails-pp8oDdzAOX1EUYhjmu5ADX1m.html",
+      "title": "An Accessible Toilet With Integrated Support Arms (Toilet ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUowsrQvtiZ5R7CIf4bCTD-u0bwBAv-nMvcw&s",
+      "image": "https://pictures-nigeria.jijistatic.net/204391206_NjIwLTYyMC1mZDI4ZWMwMTcz.webp",
+      "source": "Jiji"
+    },
+    {
+      "url": "https://www.jd.com/jiage/98551f251af7735d5aec.html",
+      "title": "泰山安全扶手价格报价行情- 京东",
+      "match_type": "similar",
+      "domain_kind": "official",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_E-7BcUzdpjG7T9C9mVCaf6FVSkg__T3pcQ&s",
+      "image": "https://img12.360buyimg.com/n1/jfs/t1/544432/7/4738/71325/6acda664Fcf0cfb33/00833203206347a5.jpg",
+      "source": "www.jd.com",
+      "note": "品牌官网域名（京东）"
+    },
+    {
+      "url": "https://mag.addmaker.tw/2023/03/24/studio-doozy-violet/",
+      "title": "行動不便者也可輕鬆使用的無障礙馬桶模組Violet - 加點製造誌",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKWXQSzAMbDPxqKnKLzDXNR70G0X8Nx_ej7A&s",
+      "image": "https://mag.addmaker.tw/wp-content/uploads/2023/03/1374964_81_121453_FcjfqVRUO-880x550.jpg",
+      "source": "加點製造誌- AddMaker"
+    },
+    {
+      "url": "https://www.alibaba.com/product-detail/High-end-Hotel-Restroom-Smart-Toilet_1601402814835.html?priceId=31af0a3b5d604523bee9591f4bf4b68f",
+      "title": "High-end Hotel Restroom Smart Toilet Family Ensuite Smart ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkVma4GrQN1qvnhF7TGX_uCNherOtbBiKY6Q&s",
+      "image": "https://sc04.alicdn.com/kf/H68bf10b26e4c4438844f5e01812fb9b7W.png",
+      "source": "Alibaba.com"
+    },
+    {
+      "url": "https://post.m.smzdm.com/p/al38zr0e/",
+      "title": "央视曝光适老化改造缩水账！轮椅采购1450元出货价425元，双 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMWlpxkI5qTDMQ-DPfFK_Q50gK6tIPnzyCUw&s",
+      "image": "https://a.zdmimg.com/202610/25/6ade1609d3e875540.png_e600.jpg",
+      "source": "post.m.smzdm.com"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=UTfXVnbaMsI",
+      "title": "創科KOL》爺爺患柏金遜決心設計坐廁- YouTube",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGmbLhzMfPdAXmJLzdw7HgPTH8FPe-594Lnw&s",
+      "image": "https://i.ytimg.com/vi/UTfXVnbaMsI/mqdefault.jpg",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://www.easy66.com.hk/en/products/watolet-commode",
+      "title": "ShangNing] Japanese Automatic Packaging Toilet Chair",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQibsr4xfWiBs-JqvYeT8m0WYdviCkIPihWfA&s",
+      "image": "https://img.shoplineapp.com/media/image_clips/68ecbcaa642eb60018be523e/original.png?1760345257=&owner_id=5ae6ce1510abb9c9010000c4",
+      "source": "www.easy66.com.hk"
+    },
+    {
+      "url": "https://www.dealmoon.cn/1972-huida-light-smart-toilet-quiet-flush-with-tank/6305102.html",
+      "title": "惠达轻智能马桶轻音冲带水箱¥1972.00",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAxPeIcGWEuhDO5B82Xvy-KkDyfrvcw0DEaQ&s",
+      "image": "https://thumbimg.dealmoon.com/us2611/dealmoon/10a/a98/445/f96b4d4f6b8d8ba21943022x800x800x138.jpeg",
+      "source": "Dealmoon"
+    },
+    {
+      "url": "https://www.castadivahome.com/products/cd-k060-smart-toilet",
+      "title": "Casta Diva K060 Integrated Smart Toilet with Bidet",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsYBJrWCdowBlXwv1sXvWuqtID4ai3gl1FvQ&s",
+      "image": "https://www.castadivahome.com/cdn/shop/files/Smart_System_for_the_Whole_Family.webp?v=1793345971&width=3840",
+      "source": "Casta Diva"
+    },
+    {
+      "url": "https://www.amazon.co.jp/アイリスオーヤマ-IRIS-OHYAMA-TP-420V-ポータブルトイレ/dp/B003B0XQDY",
+      "title": "Amazon | アイリスオーヤマ ポータブルトイレ ホワイト TP-420V ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEeFN9TiF-j7jrnq8fmZ-EhFYQb24gYu6vFA&s",
+      "image": "https://m.media-amazon.com/images/I/61Jo6qMPO-L._AC_UF894,1000_QL80_.jpg",
+      "source": "www.amazon.co.jp"
+    },
+    {
+      "url": "https://www.homedepot.com/p/DEERVALLEY-Tankless-Elongated-Smart-Bidet-Toilet-1-28-GPF-in-White-with-Auto-Flush-Heated-Seat-Warm-Air-Dryer-Digital-Display-DV-1S0159/329684095",
+      "title": "DEERVALLEY Tankless Elongated Smart Bidet Toilet 1.28 GPF in ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNnAwwktf_Ovjh3M5uHATjdK8l99LGUFmqqQ&s",
+      "image": "https://cf-images.us-east-1.prod.boltdns.net/v1/jit/1834613806001/2d64c9fe-982e-42bc-aecf-171285390a67/main/1280x720/39s200ms/match/image.jpg?pubId=66036796001",
+      "source": "The Home Depot"
+    },
+    {
+      "url": "https://eplo.com/products/eplo-smart-toilet-e18pro",
+      "title": "EPLO E18PRO Smart Toilet with Bidet - One-piece Auto Flush ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQl4jntyIOqhW2PMdWshBBk1finVIyjwesncA&s",
+      "image": "https://eplo.com/cdn/shop/files/3_1824c7ff-f02c-453e-a2c0-76d375dbf37f_large.png?v=1774926342",
+      "source": "EPLO smart toilets"
+    },
+    {
+      "url": "https://mo.world.taobao.com/product/瑞尔特智能马桶.htm",
+      "title": "realt smart toilet Latest Best Selling Praise Recommendation ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCCokBuGbDCL6I8wrQ94I8ZBAI-JXXg7cs1w&s",
+      "image": "https://img.alicdn.com/imgextra/i2/25552586/O1CN01ZoiYDvZkS9K1chua_!!4611686018427381450-0-item_pic.jpg_q50s50.jpg",
+      "source": "Taobao"
+    },
+    {
+      "url": "https://blossomus.com/products/smart-toilet-st09-01",
+      "title": "Smart Toilet with Heated Seat, Auto Flush, and Multi ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTA-l_uqXS1jVuwLlXKzrWXYAlb4O-UhTAp2A&s",
+      "image": "https://blossomus.com/cdn/shop/files/FootTouchFlush.jpg?v=1774039805&width=2000",
+      "source": "Blossom"
+    },
+    {
+      "url": "https://www.clearhalo.com/products/modern-floor-mounted-urine-toilet-siphon-jet-toilet-bowl-with-toilet-seat",
+      "title": "Modern Floor Mounted Toilet Siphon Jet Toilet Bowl with ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_NevkVXo6IKMd_lQZZ9scrl2CMHIs35NhKQ&s",
+      "image": "https://www.clearhalo.com/cdn/shop/products/1200x1200_0fc124d9-a041-477f-a415-d343e7ba317d.jpg?v=1682862055&width=1946",
+      "source": "Clearhalo"
+    },
+    {
+      "url": "https://24h.pchome.com.tw/prod/DEDW02-A900JDPCS",
+      "title": "家用馬桶椅室內馬桶椅移動馬桶防臭馬桶椅家用廁所椅馬桶扶手椅 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRg9kPC-21p62dKTWLFkcwzROFVgbczg-75Ng&s",
+      "image": "https://img.pchome.com.tw/cs/items/DEDW02A900JDPCS/i010013_1761560736.jpg",
+      "source": "PChome 24h購物- PChome Online"
+    },
+    {
+      "url": "https://www.wayfair.com/home-improvement/pdp/kohler-leap-one-piece-elongated-smart-toilet-dual-flush-lbpr9262.html",
+      "title": "Kohler Leap™ One-Piece Elongated Smart Toilet, Dual-Flush ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRt_I1db1fWtIxkwpe3FLaZ4T2qgBj1fhPpow&s",
+      "image": "https://assets.wfcdn.com/im/16121979/resize-h800-w800^compr-r85/3422/342237683/Leap™+One-Piece+Elongated+Smart+Toilet,+Dual-Flush.jpg",
+      "source": "Wayfair"
+    },
+    {
+      "url": "https://www.tona.com/product-smart-toilet-with-heated-seat.html",
+      "title": "Hands Free Smart Toilet with Heated Seat- Tona Bath",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0Y4OMjQ93j8H6kzFsekv8MRfANXTwL9--Kg&s",
+      "image": "https://5006573163189405-1732090106252-2694824.cdn.site.joinf.com/5006573163189405/6HhD2pAckH.jpg?imageMogr2/thumbnail/300x300/strip/pad/1/color/I0ZGRkZGRg==/sharpen/100/format/webp/ignore-error/1/auto-orient",
+      "source": "TONA.com"
+    },
+    {
+      "url": "https://www.casainc.com/products/antibacterial-ceramic-smart-bidet-toilet-with-heated-seat-built-in-deodorizer",
+      "title": "One-Piece Smart Toilet with Heated Seat, Automatic Lid ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1_t5ispGQj7IXSZvFVK32I2CuXy5EsPp32g&s",
+      "image": "https://www.casainc.com/cdn/shop/files/3-824.jpg?v=1776221962&width=1946",
+      "source": "Casainc"
+    },
+    {
+      "url": "https://waterlesstoiletshop.com/product/package-white-green-toilet-100-easy-with-spare-container/",
+      "title": "Package White Green Toilet 100 Easy with Spare Container ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1o4sSEgudUiLf8S8DAtUP1rKc_uIY8hAs2w&s",
+      "image": "https://waterlesstoiletshop.com/wp-content/uploads/2025/12/Green-Toilet-100-Easy-White-Compost-Toilet-cutaway-image-640x640.jpg",
+      "source": "Waterless Toilet Shop"
+    },
+    {
+      "url": "https://es.homary.com/en/item/modern-smart-one-piece-elongated-smart-toilet-with-built-in-tank-and-aromatherapy-51558.html",
+      "title": "Self Cleaning Heated Seat Japanese Toilet With Bidet Spray ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxNZnu-PAOF7-OMVLhJH2V9piWH0LfKF1nqQ&s",
+      "image": "https://img5.su-cdn.com/cdn-cgi/image/width=1000,height=1000/mall/file/2026/06/10/2500x2500_71cada6f04c2885f895b2dbe5d7e56a6.jpg",
+      "source": "Homary"
+    },
+    {
+      "url": "https://www.kleinanzeigen.de/s-anzeige/toilette-klappbar-aufstehhilfe-ohne-bohren-ce-zertifiziert-neu/2974675245-84-7613",
+      "title": "Toilette Klappbar aufstehhilfe Ohne Bohren CE-zertifiziert ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4fXL6qC3qsYQKotnzIqIeQdJttqrTBkOABA&s",
+      "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/82/828c8f60-24e3-4e32-a88e-6ca4032c5304?rule=$_59.AUTO",
+      "source": "Kleinanzeigen"
+    },
+    {
+      "url": "https://skyflex.au/product/u7-smartoilet/",
+      "title": "U7 Watermark Smartoilet - Skyflex",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDq2hvj7Qkm0d2HvW0C1vVO43JWpnUyxvHyw&s",
+      "image": "https://skyflex.au/wp-content/uploads/2026/05/U74_01-1.jpg",
+      "source": "Skyflex"
+    },
+    {
+      "url": "https://www.lowes.com/pd/FORNO-ACQUA-Smart-Toilet-with-continious-instant-heated-water-Bidet/5017174783",
+      "title": "FORNO ACQUA Elite Touchless 1000 MaP White (Heated Seat ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRI9N4vb2ahMjhZuoa_vkmLKBQxhKjCTp0zYg&s",
+      "image": "https://mobileimages.lowes.com/productimages/63b5f6e7-f8a2-493d-8667-9848e3c78759/74357053.jpeg?size=pdhism",
+      "source": "Lowe's"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "search_type": "all",
+    "recorded_at": "2026-12-01T21:51:46",
+    "query_sha256": "b7382954725bcc612b9f99cbfb3bc19c4a15d324aa21c290c72bc5f31b58f117",
+    "source_path": "D:/ai game creat/ad-sentry/data/rehearsal_data/elements/25b069ee71318e90bab76215361351e42e4a046bd381e3acbc083fb39b43b73d/f00_product_00_01f899.png",
+    "exact_matches": 0,
+    "visual_matches": 60,
+    "latency_s": 10.883
+  }
+}

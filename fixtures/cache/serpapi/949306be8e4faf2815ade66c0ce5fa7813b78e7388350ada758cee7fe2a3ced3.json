@@ -1,0 +1,431 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://m.adquan.com/case2/detail-365060",
+      "title": "京东重阳节：家，会为爱改变2次| 广告门",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgIl9wcC6aWSyB1tZOgtmxhp7OmhPtZEqgpQ&s",
+      "image": "https://oss.adquan.com/uploads_img/1793086770309627.webp",
+      "source": "广告门"
+    },
+    {
+      "url": "https://www.amazon.com/MCombo-Recliner-Loveseat-Console-Holders/dp/B0FT8NJL5M",
+      "title": "Amazon.com: MCombo Zero Wall Recliner Loveseat, 2-Seat Power ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXNSNfSjt6BltbsTE1-AhqsTIFwfeexSA0cQ&s",
+      "image": "https://m.media-amazon.com/images/I/91IM1Y78EVL._AC_UF350,350_QL80_.jpg",
+      "source": "Amazon.com"
+    },
+    {
+      "url": "https://www.taobao.com/list/item/ZGJIc3lIRVNzaEdJOUJScjBBamFBUT09.htm",
+      "title": "芝华仕头等舱真皮电动助起老人躺椅沙发单椅含USB充电功能 ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7Q6TGgtrc6uthAlUYtYglpzCRgy-s-6is6A&s",
+      "image": "https://img.alicdn.com/imgextra/i3/706084574/O1CN01XnE9ah1jewj7nyXVp_!!4611686018427387614-2-item_pic.png",
+      "source": "Taobao"
+    },
+    {
+      "url": "https://www.amazon.com/Garvee-Recliner-Adjustable-Charging-Chenille/dp/B0G7YYS3HL",
+      "title": "Amazon.com: Garvee Power Recliner Glider Chair with Smooth ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiOFacVf-WdhAo3L-ie_w5wg6S9lBJiT2kIA&s",
+      "image": "https://m.media-amazon.com/images/I/81TDxaouASL._AC_UF894,1000_QL80_.jpg",
+      "source": "Amazon.com"
+    },
+    {
+      "url": "https://www.amazon.com/Recliner-Elderly-Oversized-Infinite-Position/dp/B0F9PQSPSB",
+      "title": "Amazon.com: Dual Motor Power Lift Recliner for Elderly with ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT54mrknL9iSAK0MDt81rLHRQvUmmWaQcAVSQ&s",
+      "image": "https://m.media-amazon.com/images/I/81U7ah60EhL.jpg",
+      "source": "Amazon.com"
+    },
+    {
+      "url": "https://www.dealmoon.com/cn/2698-cheers-k135-genuine-leather-single-sofa-chair-recliner-swivel-rocker/6274973.html",
+      "title": "芝华仕K135 真皮单人沙发椅转摇躺椅¥2698.74",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTORP1TuhObw6ahea1D9hMww_QC1m9U0SxIQ&s",
+      "image": "https://thumbimg.dealmoon.com/us2611/dealmoon/d5c/a73/3aa/71ec1b24813b2b99d38e9eex800x800x98.jpeg",
+      "source": "Dealmoon"
+    },
+    {
+      "url": "https://www.alibaba.com/product-detail/Best-Price-Furniture-Electric-Living-Room_1600838541718.html",
+      "title": "Nice Price Furniture Electric Living Room Sofa Recliner ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWS60sHX27O_CgXaBravqrVjRo6zcFadzEvw&s",
+      "image": "https://s.alicdn.com/@sc04/kf/Hae26380dce0e48eb8df9206f3eb9cf7cw.jpg_720x720q50.jpg",
+      "source": "Alibaba.com"
+    },
+    {
+      "url": "https://wiki.smzdm.com/p/ndommnv/",
+      "title": "CHEERS/芝华仕助起升降电动躺椅【报价价格评测怎么样】-什么值得买",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQabPqgz8rywoPtAy1aEEMplxUlT0aslEPj5A&s",
+      "image": "https://y.zdmimg.com/202504/07/67f3a74e00b6a1054.jpg_a640.jpg",
+      "source": "百科- 什么值得买"
+    },
+    {
+      "url": "https://www.jd.com/jiage/737732d51fecbece8df.html",
+      "title": "桔子按摩椅价格报价行情- 京东",
+      "match_type": "similar",
+      "domain_kind": "official",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_eNDNl46zzj5sZUCz_1Wbz3G_xwF4SgNRpA&s",
+      "image": "https://img12.360buyimg.com/n1/jfs/t1/543515/15/8198/181628/6ad0a1cbF38429bc9/00833203206b20fc.jpg",
+      "source": "www.jd.com",
+      "note": "品牌官网域名（京东）"
+    },
+    {
+      "url": "https://guangtao.taobao.com/product-a0a2a3b95b9d8c55bc1f515d022ee2347d13cf820415fa54867c83be3767a50d.html",
+      "title": "中老年按摩沙发-中老年按摩沙发促销价格、中老年按摩沙发品牌- 淘宝",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQu0fYplgBm25vZ9zERir49FsWH4w4PwbwJlA&s",
+      "image": "https://g-search2.alicdn.com/img/bao/uploaded/i4/i3/2211897317283/O1CN013vpL1b23ffhD2jY9C_!!4611686018427385763-0-item_pic.jpg_360x360q90.jpg_.webp",
+      "source": "淘宝逛一逛"
+    },
+    {
+      "url": "https://www.macys.com/shop/product/lehboson-lift-chair-recliners-electric-power-recliner-chair-sofa-for-elderly-caramel?ID=18650227",
+      "title": "Lehboson Lift Chair Recliners, Electric Power Recliner Chair ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRX71gxXSz3fREIgv2Ur-zSiH86kWVpm8g1uQ&s",
+      "image": "https://slimages.macysassets.com/is/image/MCY/products/1/optimized/28368871_fpx.tif?$filterlrg$&wid=327",
+      "source": "Macy's"
+    },
+    {
+      "url": "https://www.lowes.com/pd/Garvee-Oversized-Wide-Recliner-Chair-Heat-and-Vibration-Massage-360-Degree-Swivel-Rocker-Chair-with-Cup-Holders-Side-Pocket/8794819",
+      "title": "Garvee Oversized Wide Recliner Chair Heat and Vibration ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxg3AKlVY6VcFn3C9kWxe-kNWL6cBWyXUcTQ&s",
+      "image": "https://mobileimages.lowes.com/productimages/97ce11d6-5211-4ec6-b4dc-f7ad6ca6d4f8/79155873.jpeg?size=pdhism",
+      "source": "Lowe's"
+    },
+    {
+      "url": "https://www.amazon.com/EONIX-Recliner-Espresso-Headrest-Extended/dp/B0HMCDBLVY",
+      "title": "Amazon.com: EONIX Large Triple Motor Zero Gravity Power ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiMuUzUuXtX5Y83OEyFMAZTrAXoBl4QviV2Q&s",
+      "image": "https://m.media-amazon.com/images/I/81cjO7LUudL._AC_UF894,1000_QL80_.jpg",
+      "source": "Amazon.com"
+    },
+    {
+      "url": "https://www.bedbathandbeyond.com/Home-Garden/Elderly-Power-Lift-Recliner-Chair-Study-Room-Reading-Chair-with-Side-Pocket-and-USB-Port-Faux-Leather-Rivet-Trim-Lazy-Sofa/41297405/product.html",
+      "title": "Elderly Power Lift Recliner Chair, Study Room Reading Chair ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQy3gMALnhY1Ln8MSZjc4QJVg1RgxXp-gYKUQ&s",
+      "image": "https://ak1.ostkcdn.com/images/products/is/images/direct/b7f3d0205b8131a668c5e13196224e8000c17dd0/Elderly-Power-Lift-Recliner-Chair,-Study-Room-Reading-Chair-with-Side-Pocket-and-USB-Port,-Faux-Leather-Rivet-Trim-Lazy-Sofa.jpg?impolicy=medium",
+      "source": "Bed Bath & Beyond"
+    },
+    {
+      "url": "https://www.homedepot.com/p/Homy-Casa-GJKNJB-36-2-in-Pillow-Top-Arm-Faux-Leather-Rectangle-Sofa-w-Massage-and-Heat-and-Power-Lift-Recliner-in-Caramel-Brown-GJKNJB-BROWN/337502258",
+      "title": "Homy Casa GJKNJB 36.2 in. Pillow Top Arm Faux Leather ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNQKA6v03GXky_z9r8FOnkSsl_SY0IPop4rw&s",
+      "image": "https://images.thdstatic.com/productImages/1da6ac84-ea1a-46a9-b8f5-542768a0e3ad/svn/brown-homy-casa-sofas-couches-gjknjb-brown-1d_600.jpg",
+      "source": "The Home Depot"
+    },
+    {
+      "url": "https://www.lstheaterseating.com/power-recliners/reclining-home-movie-theater-seats.html",
+      "title": "Brown Home Movie Theater Seats - Leather Home Theater Recliner",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRiYlNGDYzCtdttdjb8CSYKlouQbTPZwlBvEA&s",
+      "image": "https://www.lstheaterseating.com/wp-content/uploads/2021/04/home-movie-theater-seats.jpg",
+      "source": "Linsen Seating"
+    },
+    {
+      "url": "https://www.homedepot.com/p/aisword-Brown-360-Faux-Leather-Manual-Swivel-Rocker-Recliner-Chair-with-Massage-and-Heat-Nailhead-Trim-Side-Pocket-AD3224S00029/338325499",
+      "title": "aisword Brown 360° Faux Leather Manual Swivel Rocker ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTkkBsPJX0tM5bRrxj1_-oqikM2lci_oGp_Q&s",
+      "image": "https://images.thdstatic.com/productImages/c7e0c5ef-eab9-4653-8dea-02073479f46a/svn/brown-aisword-recliners-ad3224s00029-64_600.jpg",
+      "source": "The Home Depot"
+    },
+    {
+      "url": "https://www.amazon.com/Recliner-Elderly-Oversized-Infinite-Position/dp/B0F9PQTRQ3",
+      "title": "Amazon.com: Dual Motor Power Lift Recliner for Elderly with ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjYVAbmmnyFQ12tw6MJMV0-ulHFygLER-XOg&s",
+      "image": "https://m.media-amazon.com/images/I/710FQUiYYVL._AC_UF350,350_QL80_.jpg",
+      "source": "Amazon.com"
+    },
+    {
+      "url": "https://www.wayfair.com/furniture/pdp/red-barrel-studio-brisen-445-w-oversized-faux-leather-glider-push-back-recliner-suaa1435.html?piid=124005747",
+      "title": "Red Barrel Studio® Brisen 44.5'' W Oversized Faux Leather ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9Gk54MKK6JhK3KpuR0yL9FWI84vM60dAi5Q&s",
+      "image": "https://assets.wfcdn.com/im/00896798/resize-h800-w800^compr-r85/4217/421729521/Brisen+44.5''+Wide+Classic+and+Soft+Faux+Leather+Glider+Manual+Recliner.jpg",
+      "source": "Wayfair"
+    },
+    {
+      "url": "https://www.alibaba.com/product-detail/Modern-Functional-Reclining-Leather-Sofa-Chairs_1601963645770.html",
+      "title": "Modern Functional Reclining Leather Sofa Chairs Extendable ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeU31fyJ9kt1ndPm81r0ZZGiOrVS446s-klg&s",
+      "image": "https://sc04.alicdn.com/kf/Hecdd34585d764dedab56db044868942cg.jpg",
+      "source": "Alibaba"
+    },
+    {
+      "url": "https://www.lowes.com/pd/IdealHouse-Extra-Wide-Recliner-Chair-for-Adults-PU-Leather-Single-Sofa-Massage-and-Heat-Oversized-Lounge-Chair-for-Living-Room-or-Bedroom-Brown/105198590",
+      "title": "IdealHouse Extra Wide Recliner Chair for Adults - PU Leather ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQl48i1hGalbIciUlFFF4YeptQ_ITSU1UxMHw&s",
+      "image": "https://mobileimages.lowes.com/productimages/40c60df2-6921-43b3-a545-66ee1a4f437c/93481145.jpeg?size=pdhz",
+      "source": "Lowe's"
+    },
+    {
+      "url": "https://www.garvee.com/products/garvee-oversized-recliner-chairs-with-heat-pho-3383ng4k",
+      "title": "Recliner & Massage with 21.6 inches - Swivel | GARVEE",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRB22gL_ckP2tdkE4RP_TU6_y8jG-bXS0b71g&s",
+      "image": "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/81GH0ixu7aL.webp?v=1749542873",
+      "source": "GARVEE"
+    },
+    {
+      "url": "https://www.amazon.com/Recliner-Massage-Elderly-Overstuffed-Recliners/dp/B0D9WHYJ1Y",
+      "title": "Amazon.com: UOPYNE Large Power Lift Recliner Chair with ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-IJFyEl8vQSiL-Tqnn8Xr6Cj-dKUKUxVMhA&s",
+      "image": "https://m.media-amazon.com/images/I/71l2dUwgwoL._AC_UF350,350_QL50_.jpg",
+      "source": "Amazon.com"
+    },
+    {
+      "url": "https://www.nfm.com/flexsteel-henry-3-piece-power-reclining-living-room-set-in-caramel-67750844/67750844.html",
+      "title": "Flexsteel Henry 3-Piece Power Reclining Living Room Set in ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmBlBPAb2vrFRMBf0BLGwDqr3ijjuyKd08RQ&s",
+      "image": "https://www.nfm.com/dw/image/v2/BDFM_PRD/on/demandware.static/-/Sites-nfm-master-catalog/default/dw36d0475a/images/067/75/67750844-10.jpg?sw=1000&sh=1000&sm=fit",
+      "source": "NFM"
+    },
+    {
+      "url": "https://gvawood.com/es/products/electric-sofa-chair-living-room-modern-simple-functional-recliner-balcony-leisure-chair-home-leather-single-chair",
+      "title": "Genuine Leather Electric Recliner Chair",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAEVcYFPKJ-sODYjAyeteLfLP1idREZdjlaQ&s",
+      "image": "https://gvawood.com/cdn/shop/files/990fl0iru1752481121195_O1CN01c4ge8c1nJehEY55sx_1105025069-1752481121194_fixed.jpg?v=1759496153&width=790",
+      "source": "GVAwood"
+    },
+    {
+      "url": "https://guangtao.taobao.com/topic-198190142",
+      "title": "头等舱客厅革命-淘宝逛一逛",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_Pq1aYpbD4hDGSGEBPE76iIEVTSmSER2q9w&s",
+      "image": "https://img.alicdn.com/bao/upload/O1CN01gS34rf1jFkwVr3hIM_!!6000000004519-2-yinhe.png",
+      "source": "淘宝逛一逛- Taobao"
+    },
+    {
+      "url": "https://www.garvee.com/products/garvee-oversized-manual-recliner-chair-ergonomic-phk-38v9jsq6",
+      "title": "Oversized Manual Recliner Chair with 350 Pounds | GARVEE",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_pRgcoApLTgiJFNsU2osUst0GrRFGYKQ5Iw&s",
+      "image": "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/shopify_2Fai_images_2Ftmphjm12j02.jpg?v=1780306293",
+      "source": "GARVEE"
+    },
+    {
+      "url": "https://www.walmart.com/ip/Muumblus-Power-Lift-Recliner-Chair-Electric-Recliners-for-Elderly-Heat-and-Massage-PU-Leather-Sofa-Chair-for-Living-Room-Bedroom-Brown/3681633265",
+      "title": "Muumblus Large Power Lift Assist Recliner Chair for Elderly ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcST-dJy0yvoXmpAs7jlurQ4Vf8hgWymMmIoAA&s",
+      "image": "https://i5.walmartimages.com/asr/28f164f8-5a25-4208-9046-b0d1a5ae32cc.39c8c90f6ff4570afedd3ff338c5bacb.jpeg?odnHeight=768&odnWidth=768&odnBg=FFFFFF",
+      "source": "Walmart"
+    },
+    {
+      "url": "https://www.homedepot.com/p/aisword-Wine-Red-Genuine-Leather-Manual-Swivel-Glider-Recliner-Chair-with-Massage-and-Heat-Nailhead-Trim-Side-Pocket-AD3224S000-14/337467002",
+      "title": "aisword Wine Red Genuine Leather Manual Swivel Glider ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNjq51wFt68al-pmFdwekvH1XLg6tCwUzJwQ&s",
+      "image": "https://images.thdstatic.com/productImages/58d9c070-8cbb-4777-9f80-a67c4c917ee9/svn/wine-red-aisword-recliners-ad3224s000-14-66_600.jpg",
+      "source": "The Home Depot"
+    },
+    {
+      "url": "https://www.jasiway.com/products/jasiway-power-reclining-sofa-with-dual-recliners-usb-ports-leather-recliner-couch-for-living-room",
+      "title": "JASIWAY Power Reclining Sofa with Dual Recliners & USB Ports ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkYn0j3e0e7xs8XKsmmBPijoYHu82sJZO0eg&s",
+      "image": "https://www.jasiway.com/cdn/shop/files/jasiway-power-reclining-sofa-with-dual-recliners-usb-ports-leather-recliner-couch-for-living-room-5.jpg?v=1776045398",
+      "source": "JASIWAY Furniture"
+    },
+    {
+      "url": "https://hydeline.com/products/venice-zero-gravity-power-reclining-sofa",
+      "title": "Venice Zero Gravity Power Reclining Sofa Collection ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVQ_sDZaNpOpxXKJVe0LzTzlxbXIyEXG3s3A&s",
+      "image": "https://hydeline.com/cdn/shop/files/67076-30V02-LP2362_9.jpg?v=1780563300&width=1600&height=",
+      "source": "Hydeline Furniture"
+    },
+    {
+      "url": "https://www.walmart.com/ip/Bonzy-Home-Recliner-Comfortable-Arms-and-Back-Faux-Leather-Single-Reclining-Chair-Sofa-for-Living-Room-Bedroom-Coffee/13475955257",
+      "title": "Bonzy Home Recliner, Faux Leather Reclining Chair Sofa ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTH5LtPnZOjGFWJn_FxFI0rihMBt5PT8Rrp4A&s",
+      "image": "https://3d.walmartimages.com/entities/offerings/interactiveMedia/13475955257_20260826023417003451/13475955257-poster-1787712711.jpg",
+      "source": "Walmart"
+    },
+    {
+      "url": "https://www.lowes.com/pd/GarveeLife-PU-Leather-Extra-Wide-Manual-Recliner-Chair-for-Adults-with-Massage-Heat-Oversized-Lazy-Recliner-with-1-5X-Thick-Sponge-Comfort-for-Living-Room-Bedroom-Brown/105112897",
+      "title": "GarveeLife PU Leather Extra Wide Manual Recliner Chair for ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTa4hckUelVKmqkVsxceU-TKjkx3N47Hwl8RQ&s",
+      "image": "https://mobileimages.lowes.com/productimages/b7239e31-0c12-4ff9-a5c2-895cd94db8ca/91763498.jpeg",
+      "source": "Lowe's"
+    },
+    {
+      "url": "https://gvawood.com/products/electric-sofa-chair-living-room-modern-simple-functional-recliner-balcony-leisure-chair-home-leather-single-chair",
+      "title": "Genuine Leather Electric Recliner Chair",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQhGquBFHDFNOJoeUeynrUSEmm-CWEcq4K7w&s",
+      "image": "https://gvawood.com/cdn/shop/files/preview_images/1d9b438fbcef42de9ef118deb1e85ef4.thumbnail.0000000000.jpg?v=1759495952",
+      "source": "GVAwood"
+    },
+    {
+      "url": "https://amerlifehome.com/products/arlo-dual-motor-power-lift-recliner",
+      "title": "Dual Motor Power Lift Recliner Elderly Oversized Lay Flat ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsDgPOQZSs7gyk2smSlbzCM1Ti9tyX5-lZHA&s",
+      "image": "https://amerlifehome.com/cdn/shop/files/Arlo-Dual-Motor-Power-Lift-Recliner-Amerlife-39006617.jpg?v=1743756236&width=1946",
+      "source": "Amerlife"
+    },
+    {
+      "url": "https://www.alibaba.com/product-detail/JKY-Furniture-ZOY-Power-Lift-Recliner_1600287629313.html",
+      "title": "ZY Power Lift Recliner Chair with Heated & Massage Functions ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQt77SOtm4a-xGaXTm4TiKb6pqt6R6bT3zENw&s",
+      "image": "https://sc04.alicdn.com/kf/Hdc4aa31d7b7140de8dafe72c2a7f2bc1L.jpg",
+      "source": "Alibaba"
+    },
+    {
+      "url": "https://www.jd.com/jiage/98475766607020b77ba4.html",
+      "title": "美式沙发单人价格报价行情-美式沙发单人多少钱价格表- 京东",
+      "match_type": "similar",
+      "domain_kind": "official",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6chYNrKX4pSRSJv6OFB037Rq36ZXfkGy_GQ&s",
+      "image": "https://img12.360buyimg.com/n1/jfs/t1/591510/6/3806/183286/6b047376Fb2aaf941/00833203205921f7.jpg",
+      "source": "www.jd.com",
+      "note": "品牌官网域名（京东）"
+    },
+    {
+      "url": "https://www.lowes.com/pd/KERDOM-PU-Leather-Power-Recliner-Chair-with-Massage-Heat-USB-Charging-Side-Pocket-270-Degree-Swivel-Glider-Rocker-for-Nursery-Bedroom-Home-Theater/9667065",
+      "title": "KERDOM PU Leather Power Recliner Chair with Massage Heat USB ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRiNg3wxqFqUyPz_iBzpcRp8bJ10fVmE11JOQ&s",
+      "image": "https://mobileimages.lowes.com/productimages/574e38d6-3de7-4ec4-9c13-1dde6dc120db/88705224.jpeg",
+      "source": "Lowe's"
+    },
+    {
+      "url": "https://www.amazon.com/Leather-Oversized-Recliner-Chair-Upholstered/dp/B0DBHN25T3",
+      "title": "Leather Oversized Recliner Chair - Manual ... - Amazon.com",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRf_EDhsXL8Fb2lms1VTfypeS2b612E_c0lXw&s",
+      "image": "https://m.media-amazon.com/images/I/71zgydH8YdL._AC_UF894,1000_QL80_.jpg",
+      "source": "Amazon.com"
+    },
+    {
+      "url": "https://lphomefurniture.com/recliner-and-motion-furniture/lift-mechanisms/400ez-two-motor-lift",
+      "title": "400ez™ Two-Motor Lift from Leggett & Platt Home Furniture",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQV4BggETqdVD3TydjYWFYmLGYymOAkArm-JQ&s",
+      "image": "https://cdn.leggett.com/lpfurniturecomponents/400eztwomotors4_900x600_cm.jpg",
+      "source": "Leggett & Platt Home Furniture"
+    },
+    {
+      "url": "https://www.homedepot.com/p/OrangeOne-Cognac-Brown-Modern-Genuine-Leather-Recliner-Accent-Chair-with-Solid-Wood-Legs-and-Adjustable-Footrest-Set-of-2-SN-034-01-2HD/341636824",
+      "title": "OrangeOne Cognac Brown Modern Genuine Leather Recliner ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWLJSlcBjqBll8KZmJTRZqRmy0pl2KkjUjXg&s",
+      "image": "https://images.thdstatic.com/productImages/f4ca8f0f-789c-470a-8668-45e6f3fdcc7e/svn/cognac-brown-2-orangeone-recliners-sn-034-01-2hd-64_600.jpg",
+      "source": "The Home Depot"
+    },
+    {
+      "url": "https://gtplayer.com/products/gt7135",
+      "title": "Power Lift Recliner GT7135 – GTPLAYER US",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxmrbolxEmksqwZSkI2Kt9BDWrsuQm5vNlxw&s",
+      "image": "https://gtplayer.com/cdn/shop/files/GT7135-BROWN.webp?v=1744161356&width=1206",
+      "source": "gtplayer us"
+    },
+    {
+      "url": "https://www.mcombo.com/products/oversized-power-recliner-chair-with-adjustable-headrest-for-big-and-tall-zero-gravity-recliner-with-heat-vibration-massage-usb-type-c-ports-cup-holders-for-living-room-6186?variant=52824393318718",
+      "title": "Oversized Power Recliner Chair with Heat and Massage 6186 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDXxuV2qPpRGF56fWexqAQxM7Gl1gukQ2M5Q&s",
+      "image": "http://www.mcombo.com/cdn/shop/files/1_fdfb02db-787f-4acb-8724-6f977d4d6539.jpg?v=1767495390",
+      "source": "MCombo"
+    },
+    {
+      "url": "https://www.walmart.com/ip/Spruce-Spring-Genuine-Leather-Wall-Hugger-Power-Recliner-with-Dual-Motors-Brown-Medium/18829421677",
+      "title": "Spruce & Spring Genuine Leather Wall Hugger Power Recliner ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQs4Q7Hl3e7bwYrbuHbV1NIi8fJSxUIjfuvA&s",
+      "image": "https://i5.walmartimages.com/seo/Spruce-Spring-Genuine-Leather-Wall-Hugger-Power-Recliner-with-Dual-Motors-Brown-Medium_d8f96eeb-713e-47f4-b257-16d978daa204.b3550c0d6ec4785033c6e1fb4fec1b99.jpeg",
+      "source": "Walmart"
+    },
+    {
+      "url": "https://ivansmith.com/products/xara-leather-power-console-loveseat-butternut-852989",
+      "title": "Xara Leather Power Console Loveseat – Ivan Smith Furniture",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDg40tSsovMAJ00--kuN8WcgikafHWK4lORg&s",
+      "image": "https://ivansmith.com/cdn/shop/files/85298927.jpg?crop=center&height=1360&v=1782319868&width=1920",
+      "source": "Ivan Smith Furniture"
+    },
+    {
+      "url": "https://ivansmith.com/products/bradenton-leather-push-back-recliner-buckskin-797979",
+      "title": "Bradenton Leather Push Back Recliner – Ivan Smith Furniture",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQK7JHwTER5YQd3dRrKEkl411ZRcKibqMenkA&s",
+      "image": "https://ivansmith.com/cdn/shop/files/797979B.jpg?crop=center&height=1360&v=1783584129&width=1920",
+      "source": "Ivan Smith Furniture"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "search_type": "all",
+    "recorded_at": "2026-12-01T21:52:48",
+    "query_sha256": "949306be8e4faf2815ade66c0ce5fa7813b78e7388350ada758cee7fe2a3ced3",
+    "source_path": "D:/ai game creat/ad-sentry/fixtures/eval_blind/digitaling_public_ads/images/digitaling_13.jpg",
+    "exact_matches": 0,
+    "visual_matches": 60,
+    "latency_s": 9.588
+  }
+}

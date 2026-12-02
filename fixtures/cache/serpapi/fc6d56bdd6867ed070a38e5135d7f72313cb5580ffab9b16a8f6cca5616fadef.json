@@ -1,0 +1,546 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://www.avatr.com/en",
+      "title": "AVATR Global | Intelligent Luxury EV Companion",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGKvIF3ffkn8Uwfq3q7_94y8xBan5Hhp7VDw&s",
+      "image": "https://static.avatr.com/pc-website/images/home3.0/e06-color/v2/car-color_01.jpg",
+      "source": "www.avatr.com"
+    },
+    {
+      "url": "https://www.avatr.com/en/06",
+      "title": "AVATR 06 | Luxury Sports Sedan",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMtsHmUDpHSQ3UvQSuqKo7vvny8CqLQOQvCA&s",
+      "image": "https://static.avatr.com/pc-website/images/car06/v5/pc/color_01.png",
+      "source": "www.avatr.com"
+    },
+    {
+      "url": "https://avatruae.com/avatr-12-review-premium-electric-gran-coupe-in-uae/",
+      "title": "AVATR 12 Review: Premium Electric Gran Coupe in the UAE",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzlJIfuvwwVA9_4xg8st_80s9vtjcm7RAgUg&s",
+      "image": "https://avatruae.com/wp-content/uploads/2026/06/Butterfly-Design-and-Active-Aerodynamics.png",
+      "source": "AVATR UAE"
+    },
+    {
+      "url": "https://avatrjo.com/Models/12.aspx",
+      "title": "AVATR 12 | Futuristic Luxury Gran Coupe",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2DPuguVDSYUbhOkl2bJ0vQhJfebGibRukOA&s",
+      "image": "https://avatrjo.com/assets/images/car12/pc/car-color_04.jpg?v=3",
+      "source": "avatrjo.com"
+    },
+    {
+      "url": "https://www.facebook.com/theelectricvikingfb/posts/more-than-190000-owners-registered-for-huaweis-qiankun-driving-contest-as-empty-/1575875851226773/",
+      "title": "Huawei Qiankun driving contest remote parking test",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQc3p3haUid8ka9HXQE7Busv4AOUdwwlCyXxg&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1575875814560110",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://electric-supercars.pl/modele/avatr-12/",
+      "title": "Avatr 12 | ELECTRIC-SUPERCARS.PL",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfd6AajidXN3U9PsMRvK74k3JdDTHA0TV_-A&s",
+      "image": "https://electric-supercars.pl/wp-content/uploads/2026/06/avatr_12_1__14.webp",
+      "source": "electric-supercars.pl"
+    },
+    {
+      "url": "https://www.talenetauto.com/Product/A/AVATR/Avatr_Technology/Avatar_12/1865.html",
+      "title": "Avatr 12 2025 Ultra Pure Electric Edition Four-wheel Drive ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNBtHxBLmeXi_mntUQ7vU0dl_NDAVjz-kdIw&s",
+      "image": "https://www.talenetauto.com/d/file/p/2024/03-13/d3875d1271e30b9e5e2a0cf4a3f84389.webp",
+      "source": "China Car Export-Talenetauto"
+    },
+    {
+      "url": "https://www.zeekr.eu/en-nl/001/sportedition",
+      "title": "Premium Electric Cars & Luxury SUVs | Zeekr",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWpUY3wvd_S0sfS2q0-FO7mcWbFfVbDMWd5Q&s",
+      "image": "https://www.datocms-assets.com/128969/1751467605-zeekr_001_sportedition_black_side-1.jpg?auto=format,compress,enhance&q=65&w=1440",
+      "source": "Zeekr"
+    },
+    {
+      "url": "https://www.auto-in-china.com/hot-vehicles/lynk-co-10-em-p-240-awd-ultra-sport-edition-new-vehicle-export-no-180-day-waiting-period/",
+      "title": "Lynk & Co 10 EM-P 240 AWD Ultra Sport Edition | New Vehicle ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkKgY7484jZqaRfMqDGhhqUbygtxEc2tcaaQ&s",
+      "image": "https://www.auto-in-china.com/candidate-image?path=2026/04/a6426dfcc580bef89ccd97.png&width=1280",
+      "source": "Auto in China"
+    },
+    {
+      "url": "https://www.xpeng.com/gb/model/l03",
+      "title": "XPENG - Official Website | XPENG Motors – XPENG",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRjvQBuAHMKzaD6UO73aRLI0ovIH23xFqRUQ&s",
+      "image": "https://s-cdn.xpeng.com/commoncms/prod/2026-07-03/99b81115e01d453eaeed9c226a5b7085.png?name=Pc-P8-6@1.5x&x-oss-process=image/resize,w_1920/format,webp/quality,Q_80",
+      "source": "XPENG - Official Website | XPENG Motors – XPENG"
+    },
+    {
+      "url": "https://avatrjo.com/Models/06.aspx",
+      "title": "AVATR 06 | Luxury Sports Sedan",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQK7VHC9L5sTvbzM4E1UfvDWcUU3PODxrLtNg&s",
+      "image": "https://avatrjo.com/assets/images/car06/pc/color_01.png",
+      "source": "avatrjo.com"
+    },
+    {
+      "url": "https://electrek.co/2026/02/06/xiaomi-reveals-990-horsepower-yu7-gt-performance-suv-with-186-mph-top-speed/",
+      "title": "Xiaomi reveals 990-horsepower YU7 GT performance SUV | Electrek",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZiZ6AbzmqqG3SiO3Ge4tGjkUV3hzbd5l4WQ&s",
+      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/02/Xiaomi-Yu7-GT-Hero.jpg?quality=82&strip=all&w=1600",
+      "source": "Electrek"
+    },
+    {
+      "url": "https://m.made-in-china.com/product/2024-Changan-Avatar12-4WD-Gt-Hatchback-New-Energy-Avatar-EV-Avatr-12-Electric-Car-with-Competitive-Price-in-China-2036313872.html",
+      "title": "2024 Changan Avatar12 4WD Gt Hatchback New Energy Avatar EV ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQONXZklh-AhF57WpYAGGBx-EEnI6n2z6bvQ&s",
+      "image": "https://image.made-in-china.com/365f3j00VYUothDsOKpi/2024-Changan-Avatar12-4WD-Gt-Hatchback-New-Energy-Avatar-EV-Avatr-12-Electric-Car-with-Competitive-Price-in-China.webp",
+      "source": "Made-in-China.com"
+    },
+    {
+      "url": "https://chinesecarbrands.net/avatr/model/avatr-12/",
+      "title": "Avatr 12 UK | Price & Launch (Not Yet Available in UK)",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCCIhws8BqA-_goFcVvMbiRRux5eLoyoIWDA&s",
+      "image": "https://chinesecarbrands.net/wp-content/uploads/2026/08/avatr-12.png",
+      "source": "Chinese Car Brands"
+    },
+    {
+      "url": "https://shanghaimotors.ru/catalog_cars/avatr-12/",
+      "title": "Конфигуратор Avatr 12",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAbMiTXColLYTkdvpMkhYJyWBU4P-2ePE4RA&s",
+      "image": "https://shanghaimotors.ru/wp-content/uploads/2024/10/vatr-12-3.webp",
+      "source": "Шанхай Моторс"
+    },
+    {
+      "url": "https://www.xpeng.com/model/p7plus",
+      "title": "XPENG P7+ | Luxury Electric Sedan | P7 Plus",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROO0bXqrfHJf_bmf8RDFMrSSoJ95MxJsleXA&s",
+      "image": "https://s-cdn.xpeng.com/commoncms/prod/2025-12-29/2b16568065a44d47aa7eaae6a51b4870.png",
+      "source": "XPENG"
+    },
+    {
+      "url": "https://news.qq.com/rain/a/20261010A04AO900",
+      "title": "小鹏P7+黑武士套装实车亮相，配全新极夜黑外观，内饰配专属设计",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTi5rFX9ddo8Ye6GUG7myoqxum2gNWnMOpQjA&s",
+      "image": "https://inews.gtimg.com/om_bt/OgNotb_w5GamZHuOpSJ7ePRehFEFqHpgiyqM0SRJU-erwAA/641",
+      "source": "腾讯新闻"
+    },
+    {
+      "url": "https://carnewschina.com/2025/03/20/avatr-06-hits-chinese-dealerships-pre-orders-open-march-27-ahead-of-april-launch/",
+      "title": "Avatr 06 hits Chinese dealerships: pre-orders open March 27 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRo9iEYAOTFJQzO-AWdymwxxpCm_A8HK6KL8Q&s",
+      "image": "https://carnewschina.com/wp-content/uploads/2025/03/weixin-image_20250320081306-1-800x473.jpg",
+      "source": "Car News China"
+    },
+    {
+      "url": "https://lynkco-cars.ru/catalog/10/128153896",
+      "title": "Купить LYNK & CO 10 2026 в наличии в Москве — 5 900 000 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNMAEWbwo38as10QHU3XLy9RYy3mAgEoHGgg&s",
+      "image": "https://static.tildacdn.com/tild6531-6431-4831-b363-633639316334/c11.webp",
+      "source": "Lynk & Co в России"
+    },
+    {
+      "url": "https://fcautokh.com/",
+      "title": "First Class Auto - #1 EV Dealership in Cambodia | Electric ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRa0TpENxCEnYw9EElN6k1DbmHzJxQq2qCAVA&s",
+      "image": "https://static.avatr.com/pc-website/images/home3.0/e06-color/car-color_01.jpg?v=4",
+      "source": "fcautokh.com"
+    },
+    {
+      "url": "https://chinaevhome.com/2026/10/09/xpeng-adds-black-styling-package-to-p7-amid-sales-decline/",
+      "title": "XPeng Adds Black Styling Package to P7+ Amid Sales Decline ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRs41Rk1Ox9WfURLye3US4TgS54yP5jPJ-wTA&s",
+      "image": "https://chinaevhome.com/wp-content/uploads/2026/10/006erGLUgy1ihvtr42aklj31hc0u0kg1-e1791518156649.jpg",
+      "source": "ChinaEVHome"
+    },
+    {
+      "url": "https://www.instagram.com/p/DV08oZxjiaK/",
+      "title": "Where elegance meets darkness, the XPENG P7 Midnight Black ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfdOJkanHZFGtD_QEPyTdYk5ZKcZzNEtFD_g&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3851970086077130830",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://licarco.com/avatr-11",
+      "title": "🔋Avatr 11 AWD Features, Price, and Comparisons - Licarco",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQ5T6pgoBnaseb9DXFnoDVrZ7xItVtEEcQMQ&s",
+      "image": "https://dolubatarya.com/uploads/2022/04/avatr-11-performance-black-scaled.jpg",
+      "source": "Licarco"
+    },
+    {
+      "url": "https://www.avatrthailand.com/car-model",
+      "title": "car_model | Avatr",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjhzv0fI6FabbT6gbDRiui_-5lfhTDQQAwPg&s",
+      "image": "https://www.avatrthailand.com/web/image/44619-0b81abf3/car-color_07-1.webp",
+      "source": "AVATR Thailand by Infinite Automobile"
+    },
+    {
+      "url": "https://jinyuautos.com/product/nio-et9-2025-electric-car/",
+      "title": "NIO ET9 Chinese Electric Luxury Sedan - Jinyu Autos",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnsVfUFyUgJMaAuUadSLBkRngLQstiynVKrA&s",
+      "image": "https://jinyuautos.com/wp-content/themes/yootheme/cache/3f/NIO-ET9-2025-Model-100-kWh-Executive-Signature-Edition-Luxury-Dual-motor-Sedan-Black-3faf7d88.jpeg",
+      "source": "Jinyu Autos"
+    },
+    {
+      "url": "https://cnevpost.com/2024/02/26/im-motors-launches-2024-l7-lower-price/",
+      "title": "IM Motors launches 2024 L7 sedan with lower starting price ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkrqDRhHFZMplwCvyLdWC-Sz2QmQzfpZkQRw&s",
+      "image": "https://cnevpost.com/wp-content/uploads/2024/02/2024022605581440.jpg",
+      "source": "CnEVPost"
+    },
+    {
+      "url": "https://www.facebook.com/groups/1939836749567520/posts/2735996949951492/",
+      "title": "BMW's new IX SUV design faces criticism",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQA5oWVfWvYriJf267gSnBd4mvzLszR_oSn3Q&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=10165079899458054",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://carnewschina.com/2024/12/10/avatr-06-will-have-versions-with-and-without-lidar-and-side-view-cameras/",
+      "title": "Avatr 06 will have versions with and without Lidar and side ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuNi_Da-tg41OduswKKa9eahBF0daWrOrJyQ&s",
+      "image": "https://carnewschina.com/wp-content/uploads/2024/12/112324e71b611d53d43604d06545f9ae@79892-800x499.jpg",
+      "source": "Car News China"
+    },
+    {
+      "url": "https://autoleasing.fi/auto/xpeng-p7-awd-performance/",
+      "title": "XPENG P7+ AWD Performance - Nordea Autoleasing",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8JtzEdbZAmQn8pmATthOXypW-9ucSDuB1TA&s",
+      "image": "https://autoleasing.fi/wp-content/uploads/2026/08/MIDNIGHT-BLACK-SIVU-2.png",
+      "source": "Nordea Autoleasing"
+    },
+    {
+      "url": "https://avatr-auto.by/",
+      "title": "AVATR В БЕЛАРУСИ",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgqFf7CJ2WrR7wuFq-wuIkSb8QRBau4E0D7Q&s",
+      "image": "https://avatr-auto.by/webp/img/models/car-color_01.jpg.webp",
+      "source": "avatr-auto.by"
+    },
+    {
+      "url": "https://www.auto-in-china.com/hot-vehicles/avatr-11-ultra-electric-awd-new-vehicle-export-no-180-day-waiting-period/",
+      "title": "AVATR 11 Ultra Electric AWD| New Vehicle Export — No 180-Day ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmOClls4ar1f07aSiM_PSarWA1AyvGGGyWZg&s",
+      "image": "https://www.auto-in-china.com/candidate-image?path=2026/04/36a836fe37d72248da40e3d1350f07d8.png&width=640",
+      "source": "Auto in China"
+    },
+    {
+      "url": "https://www.carexpert.com.au/car-news/mobilize-reveals-subscription-based-limo",
+      "title": "Mobilize reveals subscription-based Limo | CarExpert",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdiWeWkDwnlEt2RJ6ngQl-qOOVePDhEpABnw&s",
+      "image": "https://images.carexpert.com.au/cms/v1/media/2021-08-mobilizelimo1.jpg",
+      "source": "CarExpert"
+    },
+    {
+      "url": "https://www.zeekr.eu/models/7gt",
+      "title": "All-new Zeekr 7GT",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpWSrbzIzKs2zcvJgEFleEaFMajPJtUcYAHg&s",
+      "image": "https://www.datocms-assets.com/128969/1766053259-cc1e_ext_3qf_onyxblack_rimb_longrange.png?auto=format,compress,enhance&q=65&w=1440",
+      "source": "Zeekr"
+    },
+    {
+      "url": "https://lehmanauto.en.made-in-china.com/product/hpBraASUvRkz/China-Avatr-06-New-MID-Size-Luxury-Sports-Electric-Sedan-Car-All-Versions-Available.html",
+      "title": "Avatr 06 New MID-Size Luxury Sports Electric Sedan Car All ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPLhOKW6A9AIrYeDn6wcAprtBEzhkKA38fTA&s",
+      "image": "https://image.made-in-china.com/2f0j00fozMueAyGdbO/Avatr-06-New-MID-Size-Luxury-Sports-Electric-Sedan-Car-All-Versions-Available.webp",
+      "source": "Chongqing Lehman Automobile Service Co., Ltd."
+    },
+    {
+      "url": "https://lum-auto.com/products/2025-avatr-12-mid-size-luxury-electric-sedan",
+      "title": "2025 Avatr 12 Mid-Size Luxury Electric Sedan",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuutcgvtFQDJJ7ww5ZNLj2nMEEQTQ10i-xPw&s",
+      "image": "https://lum-auto.com/cdn/shop/files/OnyxBlack.jpg?v=1753329808&width=1280",
+      "source": "LUM Auto"
+    },
+    {
+      "url": "https://www.bitauto.com/uk/news/100198570094.html",
+      "title": "Avatr 06 to be officially launched in April, offering six ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7CvaoLhy3RbUg4CNYAjoeDiblXPYpr6Y2Mw&s",
+      "image": "https://global-img.bitauto.com/usercenter/yhzx/20250302/980/w1200_yichecar_090134698044443.jpg.webp",
+      "source": "BitAuto"
+    },
+    {
+      "url": "https://www.graingermotorgroup.com/mg/electric-cars",
+      "title": "Electric Cars | MG | Grainger Motor Group",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmPKIeLRtuaqVKsNrlAiKy2-6J2dxx681F-g&s",
+      "image": "https://web21st.imgix.net/assets/images/new-vehicles/mg/mg-im5-2025-performance-black-pearl.png?w=1500",
+      "source": "Grainger Motor Group"
+    },
+    {
+      "url": "https://www.ayvens.com/en-lu/featured-vehicles/polestar-4-leasing-prices-and-specifications/",
+      "title": "Polestar 4 Leasing Prices and Specifications | Ayvens Luxembourg",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8POPxR0HaBXs0aP9P0aq1TvRjJQet8EjjpQ&s",
+      "image": "https://www.ayvens.com/-/media/leaseplan-digital/int/business/images/car-spotlight-pages/polestar/polestar-4/polestar_4_angle23_pc0004.webp?iar=0&rev=35d163ba69554b7f82df300bd25dd754&mw=480&io=transform:fill,width:480",
+      "source": "Ayvens"
+    },
+    {
+      "url": "https://guangcaiauto.com/export-car/im-motors-l6-2024/",
+      "title": "IM Motors L6 – GuangcaiAuto",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlU1Ypqpz5yXNQnkOdiLu8XT1jXjKf4g_2JA&s",
+      "image": "https://guangcaiauto.com/wp-content/uploads/2024/08/IM-Motors-L6-picture-9.webp",
+      "source": "GuangcaiAuto"
+    },
+    {
+      "url": "https://ev.com/news/hyundais-new-ioniq-v-starts-under-15000-with-650-km-of-range-in-china",
+      "title": "Hyundai's New Ioniq V Starts Under $15,000 With 650 km of ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTW9jaiuuPc9YBGFE_aaSUIVuXIhVblBaTUjw&s",
+      "image": "https://ev.com/_next/image?url=https://wp-blog.ev.com/wp-content/uploads/2026/11/polestar-featured-2.jpg&w=3840&q=75",
+      "source": "EV.com"
+    },
+    {
+      "url": "https://evkx.net/models/luxeed/s7/s7_rwd_100_kwh/",
+      "title": "Luxeed S7 RWD 100 kWh – Full Specs, Features, Range ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSM_tC1GeWaPqMNzg_mktlt3RvUCprW8TE1pg&s",
+      "image": "https://media.evkx.net/multimedia/models/luxeed/s7/s7_awd_100_kwh/main_4ee3b.webp",
+      "source": "EVKX.net"
+    },
+    {
+      "url": "https://thedriven.io/2026/11/22/xpengs-most-affordable-electric-suv-the-l03-approved-for-sale-in-australia/",
+      "title": "Xpeng L03 electric SUV approved for sale in Australia - The ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnTgOmwztcs0mOl1rGGQDKFKi2E7-iUhtASQ&s",
+      "image": "https://thedriven.io/wp-content/uploads/2026/07/PXL_20260628_015353334.jpeg",
+      "source": "The Driven"
+    },
+    {
+      "url": "https://www.drive.com.au/showrooms/mg/im5/aa4894c6c230c349/",
+      "title": "2025 MG IM5 Performance Sedan 4WD Specifications, Dimensions ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCCFkGXDm-PNmS5W1u_fm9FACGBJGRrMhkzw&s",
+      "image": "https://media.drive.com.au/obj/driveau/upload/vehicles/redbook/AUVMG__2025AECH/aaf28d0a-20fc-577a-a74e-5c98a5350000",
+      "source": "Drive"
+    },
+    {
+      "url": "https://www.avatr.com/en/07L",
+      "title": "AVATR Global | Intelligent Luxury EV Companion",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxUjlsCr7fs0ogD-rBfhIn9ImaBBeN7hW4cg&s",
+      "image": "https://static.avatr.com/pc-website/images/car07L/v3/pc/Black.png?v=v4",
+      "source": "AVATR Global | Intelligent Luxury EV Companion"
+    },
+    {
+      "url": "https://www.talenetauto.com/Product/C/CHANGAN/Changan_Automobile/Changan_UNI-V/174.html",
+      "title": "Changan UNI-V 2024 1.5T premium model - Talenet",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMRhCqk79V371Jf0xu9JLjOkCZLfeVEOvzoQ&s",
+      "image": "https://www.talenetauto.com/d/file/p/2024/03-20/31a2cb8aac3dcc1f93b3616397de68f8.webp",
+      "source": "China Car Export-Talenetauto"
+    },
+    {
+      "url": "https://www.immotors.com/global/l7_detail",
+      "title": "IM L7 Pure Electric High Performance Sedan",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT24-NBghJ9MLD92k0H9__xtCLqH8ZD2XBIPw&s",
+      "image": "https://im-cdn.immotors.com/capp/h5/cms/1708753191317im33md72nd.jpg",
+      "source": "www.immotors.com"
+    },
+    {
+      "url": "https://www.instagram.com/p/DeQyZ0JjSVV/",
+      "title": "🖤🔥 XPENG P7+ Black Edition — just the right amount of ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNwD5B6jmmCNa1eI-9fDt4mDgp1cl9xvex9w&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=4003920897197393915",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://fordreamauto.com/cars/zeekr-7x-2025/",
+      "title": "Zeekr 7X 2025 Electric Mid-Size SUV for Sale - FuDui Auto Dealer",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDZ4hqCJ5SgEE_4vIgK4IaCT-zf9zyeZrmDw&s",
+      "image": "https://fordreamauto.com/wp-content/uploads/2024/10/FuDuiAuto_Zeekr-7X-2024_001.png",
+      "source": "FuDui Auto Dealer"
+    },
+    {
+      "url": "https://chinaevpro.com/models/xpeng-g6",
+      "title": "XPeng G6 | China EV Pro",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNkMruLtymxOPPjYwIC-Ng-BpasXWt9sG2pg&s",
+      "image": "https://thzpihfbglhksxsimprj.supabase.co/storage/v1/object/public/model-images/optimized/v1/779830717020f2717076d0a49a2ec9f5b88895c94a00411aeaa22c78647ba450-800x600-png/w800.webp",
+      "source": "China EV Pro"
+    },
+    {
+      "url": "https://chejiahao.autohome.com.cn/info/26597077",
+      "title": "奇瑞9月卖出29.23万辆新能源又创新高！出口也加速了该不该等？_ ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzF60OU-M_AFWJ2uFCsnZ3UzuaPekyCWXycg&s",
+      "image": "https://cjh2.autoimg.cn/car2.autoimg.cn/cardfs/product/g34/M00/45/52/autohomecar__ChxpV2p-q2KAe-3MAB4oxaccxOU268.jpg?x_image_process=text/6ZGr5LuU5pKp6L2m/fontSize/12",
+      "source": "车家号- 汽车之家"
+    },
+    {
+      "url": "https://lum-auto.com/products/2025-zeekr-001",
+      "title": "2025 ZEEKR 001 Electric Sedan",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtGUSvweVxmXnYuj5TrheKSwBZ9SyKfdzNfw&s",
+      "image": "https://lum-auto.com/cdn/shop/files/20250205152708.png?v=1743052017&width=1426",
+      "source": "LUM Auto"
+    },
+    {
+      "url": "https://avatruae.com/models/avatr-12/",
+      "title": "AVATR 12 Gran Coupe UAE | Smart Mobility International",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgzqNxjeHT4vfyVUkmOrDmcQbv71eOzMViqA&s",
+      "image": "https://avatruae.com/wp-content/uploads/2024/10/AVATR12_black-scaled.png",
+      "source": "AVATR UAE"
+    },
+    {
+      "url": "https://www.oneshift.com/articles/car-reviews/im-5-luxury-(75-kwh)-review:-bringing-sexy-back-to-cat-a/",
+      "title": "IM 5 Luxury (75 kWh) Review: Bringing Sexy Back To Cat A ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWYkvRQVGMSHcaWSz-or3wszC8kbuhASzqJQ&s",
+      "image": "https://cdn.sanity.io/images/otg9j4oh/production-v3/507c76914b01c9bbbc1c5f8be70f06580bad0e2f-1000x667.png?w=1000&fit=max&auto=format",
+      "source": "OneShift"
+    },
+    {
+      "url": "https://www.carexpert.com.au/car-news/2026-zeekr-7x-black-special-edition-prices-new-model-y-rival-gets-blacked-out-look",
+      "title": "2026 Zeekr 7X Black Special Edition prices: New Model Y ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRa0k5FUcIXtbroswniGZg4yl7hKS_iUO2RNQ&s",
+      "image": "https://images.carexpert.com.au/resize/960/-/cms/v1/media/2026-03-2026-zeekr-7x-black-special-edition-6.jpg",
+      "source": "CarExpert"
+    },
+    {
+      "url": "https://pbdcar.en.made-in-china.com/product/eQupDZNxgFRm/China-Luxury-Byd-Yangwang-U7-270km-H-Sports-Car-Hybrid-and-Pure-Electric-4WD-EV-Car-Latest-Design-New-Energy-Vehicles-Super-Car.html",
+      "title": "Luxury Byd Yangwang U7 270km/H Sports Car Hybrid and Pure ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKpQ2tPBUDHcqN7GrAAb8wSZw69o2mX9Ifzg&s",
+      "image": "https://image.made-in-china.com/2f0j00YvzkUyZhCeui/Luxury-Byd-Yangwang-U7-270km-H-Sports-Car-Hybrid-and-Pure-Electric-4WD-EV-Car-Latest-Design-New-Energy-Vehicles-Super-Car.webp",
+      "source": "Chengdu Panbida Automobile Trading Co., Ltd."
+    },
+    {
+      "url": "https://www.alibaba.com/product-detail/AVATR-12-2026-Max-Rear-Drive_1601612773841.html",
+      "title": "AVATR 12 2026 Max Rear Drive Extended Range Edition Hybrid ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTMO-dWRxuSSBWyCBQtodZCVjxiBuzSBKVLg&s",
+      "image": "https://sc04.alicdn.com/kf/Hccaa2a0126824708ac20ff8fc3f567aby.jpg",
+      "source": "Alibaba.com"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=PG8kh-yAy-w",
+      "title": "MG IM5 100kWh Long Range Auto @FrasersCars - YouTube",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSerhV8J75rslXLV0Heth4wTD36dPrdP9hdmQ&s",
+      "image": "https://i.ytimg.com/vi/PG8kh-yAy-w/sddefault.jpg",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://www.stoneacre.co.uk/new-cars/hyundai/ioniq-6-n/n/478kw-84-kwh-4dr-auto",
+      "title": "New Hyundai IONIQ 6 N 478kW 84 kWh 4dr Auto for Sale",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIvccRpkSdFLk7_kqSkmCAcQll4fTsQWrdIQ&s",
+      "image": "https://assets.stoneacre.co.uk/9849013/Hyundai-Ioniq6N-Black-1250x750-(1).jpg",
+      "source": "Stoneacre"
+    },
+    {
+      "url": "https://www.zeekr.eu/001/sportedition",
+      "title": "Premium Electric Cars & Luxury SUVs | Zeekr",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlgoi0omZQ6dtBfJquKuuGtIJTOAGTFdQsEw&s",
+      "image": "https://www.datocms-assets.com/128969/1751467605-zeekr_001_sportedition_black_3-4_rear-1.jpg?auto=format,compress,enhance&q=65",
+      "source": "Zeekr"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "search_type": "all",
+    "recorded_at": "2026-12-02T15:20:17",
+    "query_sha256": "fc6d56bdd6867ed070a38e5135d7f72313cb5580ffab9b16a8f6cca5616fadef",
+    "source_path": "D:/ai game creat/ad-sentry/fixtures/eval_blind/holdout_public_ads/images/avatr_e06_colors.jpg",
+    "exact_matches": 0,
+    "visual_matches": 60,
+    "latency_s": 4.987
+  }
+}

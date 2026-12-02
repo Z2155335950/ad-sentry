@@ -1,0 +1,555 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://www.sedex.com/zh/knowledge-hub/news/sedex-供应链大奖获奖企业采访：伊利集团/",
+      "title": "Sedex 供应链大奖获奖企业采访：伊利集团- Sedex",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeG6sC0Roxy7lyL7plCmundVH54gY2m8Saig&s",
+      "image": "https://www.sedex.com/app/uploads/2026/06/图片3-1024x458.jpg",
+      "source": "Sedex"
+    },
+    {
+      "url": "https://www.yili.com/uploads/2026-06-02/5c36790b-23d1-4998-b56b-b4bd8bc2acac1780398361395.pdf",
+      "title": "Untitled",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTD8jatUfOAwPuVKrFyAAJVxoZoxG1EIzpsCg&s",
+      "image": "x-raw-image:///495052f9e283db0e05bd670b8558308aa505037d4bceb671187a2bb73521b843",
+      "source": "www.yili.com"
+    },
+    {
+      "url": "https://www.xjwytn.com/",
+      "title": "新疆旺源驼奶实业有限公司",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAmyUPRHurGV6H2nJAHa-qqSvevarM986u5A&s",
+      "image": "https://www.xjwytn.com/storage/upload/2024-05-13/1715584340_DwZP.png",
+      "source": "www.xjwytn.com"
+    },
+    {
+      "url": "https://www.yili.com/downloads/2023_Sustainability_Report_EN.pdf",
+      "title": "Sustainability Report",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUC-huKwU5T9BCwu9pdDYeCTAh4RSkC7u0lQ&s",
+      "image": "x-raw-image:///cd8e1718795f63bb57f4ecb236a77e93bdffc4f091087d3b82ece2f0dd86d880",
+      "source": "www.yili.com"
+    },
+    {
+      "url": "https://id.linkedin.com/in/axxel-faaza-zulkarnain",
+      "title": "Axxel Faaza Zulkarnain - Quality Control at Yili Group ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKwRl9sl-0MxB0Lq7h9jlk0s_jJh-4Ai6PSw&s",
+      "image": "https://media.licdn.com/dms/image/sync/v2/D5627AQGgW_egM4eLlw/articleshare-shrink_800/articleshare-shrink_800/0/1745326626356?e=2147483647&v=beta&t=mj4TLzSkv2vd87-Uv3RBbvXjTVgwfG0LNAoGbDOMdg8",
+      "source": "LinkedIn"
+    },
+    {
+      "url": "https://www.yili.com/uploads/downloads/2024_Sustainability_Report_EN.pdf",
+      "title": "1 Sustainability Report 2024",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsXiulOSS_14qCGO2FCzrLYi2USfOp-TQVyw&s",
+      "image": "x-raw-image:///117ddd9986ce9b9760da9a3280c268491da42a4290df87645d35633d31866ef8",
+      "source": "www.yili.com"
+    },
+    {
+      "url": "https://finance.sina.com.cn/wm/2026-05-28/doc-inhzmyen0110174.shtml",
+      "title": "数字品牌榜创始人仇勇：伊利以“在场”之名，与时代共创美好",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9Fm0JDM9BKhm4AWNmPV8s5V-2sLvzrTGR_A&s",
+      "image": "https://n.sinaimg.cn/spider20260528/200/w1080h720/20260528/fc81-abb8531c87f0c518f65bcec4184601df.jpg",
+      "source": "新浪财经"
+    },
+    {
+      "url": "https://mtz.china.com/touzi/2025/0915/190702.html",
+      "title": "ESG 潮流势不可挡，AOC 小艾电脑以铂金环保实力突破重围_中华网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDU71F_0tlq3LXgPRboy0eVJbkE59JXeMrQw&s",
+      "image": "https://techchina.nancai.net/2025/0915/92ec67c5c11ef9.png",
+      "source": "中华网"
+    },
+    {
+      "url": "https://www.umcare.cn/hqyl/shzr/kcxfzdt/kcxfzdt/",
+      "title": "可持续发展战略- 环球医疗",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEw1m-CsT40vmlQ_Pn1YLkiWVRsZzfPE5LXw&s",
+      "image": "https://www.umcare.cn/upload/resources/image/2025/12/16/91014.png",
+      "source": "环球医疗"
+    },
+    {
+      "url": "https://www.facebook.com/onlywashcan/posts/聯合國-sdgs-17項-永續發展目標-2015年聯合國通過sustainable-development-goals永續發展目標的簡稱包含以全球的社會問題為對/703096878502619/",
+      "title": "聯合國#SDGs 17項#永續發展目標】 2015年聯合國通過 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3J50G2DJGKgvemRJusBpiFHy7tjw4ii3fvQ&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=703091885169785",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://www.veolia.cn/zh/关于我们/我们的立世之本",
+      "title": "2025威立雅亚洲立世之本及可持续发展手册_跨页",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFFbp37wgSj-2grYRpBOFjD4roXTgAZ4JbTw&s",
+      "image": "https://www.veolia.cn/sites/g/files/dvc2661/files/styles/media/public/image/2024/09/Wheel Poster-SC.png.webp?itok=f_0uKkiM",
+      "source": "威立雅中国"
+    },
+    {
+      "url": "https://szb.northnews.cn/nmgrb/resfile/2026-09-08/06/nmgrb2026090806.pdf",
+      "title": "伊利集团再次荣获“中华慈善奖”：",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZFUlkO33Y0ansiJGk-mZsjXE1Z-8Llas-jA&s",
+      "image": "x-raw-image:///85ad95fc8ee0acccbf62849e9386b5930cc8377ae6f58b5832ac4474d359bf44",
+      "source": "szb.northnews.cn"
+    },
+    {
+      "url": "https://ctdsbepaper.hubeidaily.net/pc/content/202504/17/content_311636.html",
+      "title": "蒙牛总裁高飞：以绿色为纽带塑造具有全球影响力的可持续品牌形象 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbKdv-Oujs6z3iSRs8NDxGmVwwN9Zlpgi_fw&s",
+      "image": "https://ctdsbepaper.hubeidaily.net/pad/pic/202504/17/02ffb453-e280-4449-918b-297539427138.jpg.1",
+      "source": "楚天都市报- 湖北日报传媒集团"
+    },
+    {
+      "url": "https://www.vnet.com/esg.html",
+      "title": "世纪互联环境、社会与公司治理",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-km7zonljonIEahpl1-MUPZnci2tIMo_U5g&s",
+      "image": "https://www.vnet.com/upload/default/20260519/3cd5dc584298220cc06217acbb7ca367.png",
+      "source": "世纪互联"
+    },
+    {
+      "url": "https://cn.chinadaily.com.cn/a/202507/01/WS6863c598a3106af2b3c71f73.html",
+      "title": "AI向善成为内在驱动力腾讯发布2024年度可持续社会价值报告- 中国 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKYCPhhTxVYTiojEZdsh3SL2XRlJUclfoGyw&s",
+      "image": "https://img3.chinadaily.com.cn/images/202507/01/6863c68da3106af255abe3a1.png",
+      "source": "中国日报网"
+    },
+    {
+      "url": "https://jacobs-global.foleon.com/jacobs-annual-reports/2023-annual-report/protecting-our-planet",
+      "title": "Protecting our planet - 2023 Annual Report",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4cigxdJuPJkJ-fKg_WWa_AtopICSt7_TbIA&s",
+      "image": "https://assets.foleon.com/eu-central-1/de-uploads-7e3kk3/46746/sbo_circle_graphic_v2.8b73622bd000.jpg?ext=webp",
+      "source": "Foleon"
+    },
+    {
+      "url": "https://www.holdings.toppan.com/en/story/story6.html",
+      "title": "TOPPAN's Vision Beyond the SDGs: Fulfilling, Sustainable ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhLtrRYwtdsYtAFgJGUzPnsoNqhZylp-sQ4Q&s",
+      "image": "https://www.holdings.toppan.com/assets/en/img/story/story6/img_4.png",
+      "source": "TOPPAN"
+    },
+    {
+      "url": "http://www.zgylf.com/post/3499.html",
+      "title": "伊利股份发布《WISH2030美好宣言》 为地球的美好未来贡献力量 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpcaRgxJAsRNPPy0qBUp0HC6fT32Lh_EIFVg&s",
+      "image": "http://www.zgylf.com/zb_users/upload/2023/07/202307041688448248699811.png",
+      "source": "伊利"
+    },
+    {
+      "url": "https://www.etogruppe.com/zh/company-zh/sustainability.html",
+      "title": "可持续性发展- 公司- ETO GRUPPE",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0kwdt59rc_9APiPl6r7C6ZNHPZFuS5t3pbA&s",
+      "image": "https://www.etogruppe.com/images/Nachhaltigkeit/sustainable-development-goals-CN.jpg",
+      "source": "ETO Gruppe"
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S2666683926001409",
+      "title": "Strengthening international cooperation has a catalytic ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-jWw45aZcopkdMikZdLyJ4a-9BBVcwZu4QQ&s",
+      "image": "https://ars.els-cdn.com/content/image/1-s2.0-S2666683926001409-gr1.jpg",
+      "source": "ScienceDirect.com"
+    },
+    {
+      "url": "http://www.xinhuanet.com/ci/20250617/85ebc61456944a23b1824f5531a5fd96/c.html",
+      "title": "第三届零碳联盟暨低水足迹倡议联盟峰会”召开，锚定2050全产业链 ...",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRR5qx7ODpLXcpLcHi7Zdl__Ktv0IY3JzmHDw&s",
+      "image": "http://www.xinhuanet.com/ci/20250617/85ebc61456944a23b1824f5531a5fd96/2025061785ebc61456944a23b1824f5531a5fd96_202506175002ca5c64f140178aef1463fd4c4f72.jpeg",
+      "source": "新华网"
+    },
+    {
+      "url": "https://transportcapital.com/sustainability/",
+      "title": "ESG | Sustainability Report",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbrJNFsmMWbHiI9u2DRRLImQ5Y79XkB7mnpw&s",
+      "image": "https://transportcapital.com/wp-content/uploads/2025/05/ESG-wheel-SR2024.png",
+      "source": "Transport Capital"
+    },
+    {
+      "url": "https://zerowaterday.org/zwdp-water-walk-sign-and-data-point/",
+      "title": "ZWDP Water Walk Sign and Data Point - Zerowaterday",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQojZ1tC2EXx2bjQFa5KdUtD_SOMjv9iX6w1w&s",
+      "image": "https://zerowaterday.org/wp-content/uploads/2026/04/ww-sign.jpg",
+      "source": "Zero Water Day Partnership"
+    },
+    {
+      "url": "https://www.tpv-tech.com/duty.html",
+      "title": "冠捷科技",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRO5MqRUnnHcFsqY0dmnJF5UsZeMj6uXEDnvQ&s",
+      "image": "https://www.tpv-tech.com/images/img1A.png",
+      "source": "冠捷科技"
+    },
+    {
+      "url": "https://www.gov.scot/publications/wellbeing-economy-toolkit-supporting-place-based-economic-strategy-policy-development/pages/15/",
+      "title": "Annex B - Illustrative example of local wellbeing outcomes ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvhj6mJeFjOAshfYh8pobS9DRemnYW5P6fMQ&s",
+      "image": "https://www.gov.scot/binaries/content/gallery/publications/advice-and-guidance/2022/11/wellbeing-economy-toolkit-supporting-place-based-economic-strategy-policy-development/pages/15/SCT01220763321_g02.jpg",
+      "source": "The Scottish Government"
+    },
+    {
+      "url": "http://nmg.news.cn/zt/2023zt/index.htm",
+      "title": "世界奶业大会新闻发布会_新华网",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0BOxrmxGiEiqYiTsCAbgg4zFwivE3ItM80w&s",
+      "image": "http://nmg.news.cn/titlepic/112967/1129676003_1686123598881_title0h.png",
+      "source": "新华网内蒙古频道"
+    },
+    {
+      "url": "https://kakikofu.com/en/kakikofu_sdgs/",
+      "title": "Kakikofu's approach to SDGs | Kampo and Shinkyu Clinic Kakikofu",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLTbniSdlLlCHNP58H_yw3RB5FKeyLnrS7pQ&s",
+      "image": "https://kakikofu.com/wp-content/uploads/2023/07/SDGs_en.webp",
+      "source": "漢方鍼灸 和氣香風"
+    },
+    {
+      "url": "https://link.springer.com/article/10.1007/s11356-025-35885-8",
+      "title": "Unleashing the power of microalgae: a pioneering path to ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKix9IOK_Kfvf0P8WqQgdl-7EeWIiJqSPNpA&s",
+      "image": "https://media.springernature.com/lw1200/springer-static/image/art:10.1007/s11356-025-35885-8/MediaObjects/11356_2025_35885_Fig2_HTML.png",
+      "source": "Springer Nature"
+    },
+    {
+      "url": "https://www.danone.com.cn/group/danone-in-china",
+      "title": "达能中国| 达能",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhkQhOH9YPMTyDz0sA4yCpEpi_8qmrRRKZTA&s",
+      "image": "https://assets.digital4danone.com.cn/is/image/danonecn/2. DIJ_完整版?qlt=82&ts=1784485597945&dpr=off",
+      "source": "达能中国"
+    },
+    {
+      "url": "https://www.holdings.toppan.com/zh/story/story6.html",
+      "title": "比可持续发展目标先行一步，凸版对未来的愿景：实现&ldquo;丰富 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaziQVYkUdQE0yY_6F0V8Kx5TVHaVUPIobEw&s",
+      "image": "https://www.holdings.toppan.com/assets/zh/img/story/story6/img_4_zh.png",
+      "source": "TOPPAN"
+    },
+    {
+      "url": "https://www.ipsos.com/zh-cn/xiaofeizhebianlepinpaigaizenmegenshangzhe-12-daquanqiuqushizhideguanzhu",
+      "title": "消费者变了，品牌该怎么跟上？这12 大全球趋势值得关注| Ipsos",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVxBBJC1MCsCIy1yv6B-MgfbDlXeOIHstxdg&s",
+      "image": "https://www.ipsos.com/sites/default/files/inline-images/微信图片_20210312182129.png",
+      "source": "Ipsos"
+    },
+    {
+      "url": "http://www.brixplay.com/2010/11/blog-post_5502.html",
+      "title": "BrixPlay: BrixPlay 是什麼",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyt5g3PBShnu6tNZbFY9xjvIFFFUyJZmlx_Q&s",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiwqmbT2hLUQ_dRXrIcOUit9b4clNp0N_xbwKS2YGvOT1SgfWHTyV0EobY4lwRNuMJWIdsvTXF6WcSDyRLq08X5n7Q52oUknxjQ5pHai452aRazYjSKTpF2ijaDYiJirYRoIrx8-UX07uU/s1600/%E8%9E%A2%E5%B9%95%E5%BF%AB%E7%85%A7+2019-07-31+%E4%B8%8A%E5%8D%889.56.25.png",
+      "source": "BrixPlay"
+    },
+    {
+      "url": "https://b4si.net/2024/02/the-perils-of-social-washing-4-practical-tips-to-avoid-it/",
+      "title": "The perils of 'Social Washing': 4 practical tips to avoid it ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxieqeRlHVTZn0hP13L8IaEoMDYSEA2JfOBA&s",
+      "image": "https://b4si.net/wp-content/uploads/2024/02/CCI2021.png",
+      "source": "B4SI"
+    },
+    {
+      "url": "https://www.toyobo-global.com/",
+      "title": "TOYOBO",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCMlLm_7WMyLkM79fpGmlNV5Zhe3p6a7Pxeg&s",
+      "image": "https://www.toyobo-global.com/system/files/Top_Banner_Image/202312/EN_サステナブルビジョン_0.png",
+      "source": "www.toyobo-global.com"
+    },
+    {
+      "url": "https://www.chokam.com/product.php?id=45",
+      "title": "ESG披露☆--四川中和一锦企业管理咨询有限公司",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBxb7bwW3ApEtnEVC6O_dgY6D7c1uUZn1wfQ&s",
+      "image": "https://www.chokam.com/edit_file/image/20250817/20250817114208_24678.png",
+      "source": "四川中和一锦企业管理咨询有限公司"
+    },
+    {
+      "url": "https://bsahely.com/2018/09/14/who-9th-global-conference-on-health-promotion-sustainable-development-goals-and-good-governance/",
+      "title": "WHO: 9th Global Conference on Health Promotion, Sustainable ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRYMOHmwzFr93Y-Y0tl6vrcQBJi4ejYQPfmA&s",
+      "image": "https://i0.wp.com/bsahely.com/wp-content/uploads/2018/09/infographic_health_promotion.jpg?quality=89&ssl=1",
+      "source": "bsahely.com"
+    },
+    {
+      "url": "https://www.sohu.com/a/498445285_384507",
+      "title": "上海指数”首次发布计划2030年适用于全球1000座城市_搜狐网",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLeP3N0SQq6xgP6wHiyUYnTPMllEV1Az6Pvw&s",
+      "image": "https://p4.itc.cn/q_70/images03/20211101/2caac7a88c744e24be1bc097fe5bc7fd.png",
+      "source": "搜狐"
+    },
+    {
+      "url": "https://antiplasticpl.wixsite.com/tracyandjo/post/【與sdgs系列】ep-0人人都在談的世界潮流-聯合國永續發展目標",
+      "title": "與SDGs系列】Ep.0人人都在談的世界潮流—聯合國永續發展目標",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXgaxsf-V2BhgT7grROD5Gb3pB0j8qXUvsQQ&s",
+      "image": "https://static.wixstatic.com/media/47fd80_84af1063b402471a803619cb3a6ab2bd~mv2.jpg/v1/fill/w_2000,h_1500,al_c,q_90,usm_0.66_1.00_0.01/47fd80_84af1063b402471a803619cb3a6ab2bd~mv2.jpg",
+      "source": "Wix.com"
+    },
+    {
+      "url": "https://baike.baidu.com/item/可持续生态学/59963345",
+      "title": "可持续生态学_百度百科",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZJO3kdUyWrGjhJ5YZMi2EAdZhGaLrOq4XAA&s",
+      "image": "https://bkimg.cdn.bcebos.com/pic/a2cc7cd98d1001e939015ef75b5c6cec54e737d139b2?x-bce-process=image/resize,m_lfit,w_536,limit_1/quality,Q_70",
+      "source": "百度百科"
+    },
+    {
+      "url": "http://www.isscityclub.org/cn/h-nd-117.html",
+      "title": "城市可持续发展国际标准助力联合国可持续发展目标（SDGs）实现 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSi_8POAP27QgK9Pw3v0UigU4Jp5OZmRVepHg&s",
+      "image": "http://18311403.s21i.faiusr.com/2/ABUIABACGAAgh5jPigYohrmV3QYw8QU4rAM.jpg",
+      "source": "全球可持续发展标准化城市联盟"
+    },
+    {
+      "url": "https://link.springer.com/chapter/10.1007/978-3-031-58672-9_9",
+      "title": "Medicinal Plants in Europe and Africa: Looking Beyond ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ20ywCuC3uErbjPVRJix_O-4Xr8W3glek98A&s",
+      "image": "https://media.springernature.com/lw685/springer-static/image/chp:10.1007/978-3-031-58672-9_9/MediaObjects/600293_1_En_9_Fig1_HTML.png",
+      "source": "Springer Nature"
+    },
+    {
+      "url": "https://www.cyff-charity.org.tw/",
+      "title": "財團法人張榮發慈善基金會",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSewB12h1p5CADolp0WOJiq0CvKa9dO34q6CQ&s",
+      "image": "https://www.cyff-charity.org.tw/data/adv/202311/1699608451152609254.jpg",
+      "source": "www.cyff-charity.org.tw"
+    },
+    {
+      "url": "https://medwet.org/publications/wetlands-and-the-sdgs/",
+      "title": "Wetlands and the Sustainable Development Goals (SDGs) | MedWet",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSs2p129uhpBWxjnLECAlgzc4cBRVCbgjSAOQ&s",
+      "image": "https://medwet.org/wp-content/uploads/2018/07/wetlands-and-SDGs.png",
+      "source": "MedWet"
+    },
+    {
+      "url": "http://www.investorscn.com/2023/07/06/108704/",
+      "title": "践行负责任投资理念，越秀产业基金首发环境、社会及治理ESG报告 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROsYiWKL3FRuT8fKOzvPZgI6u81NBv9ajzgg&s",
+      "image": "http://www.investorscn.com/wp-content/uploads/2023/07/06/1688613295109171.png",
+      "source": "投资家"
+    },
+    {
+      "url": "https://www.yingkanglife.net/sustainablity",
+      "title": "盈康一生可持续发展-盈康一生官网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdRLEd210r5clEgCOegU3LEKteRAi47e82VQ&s",
+      "image": "https://www.yingkanglife.net/uploads/img_2_1_2_2b7ddd4495.jpg",
+      "source": "盈康一生"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=agzXn80ap0A",
+      "title": "Promote Health Promote SDGs (Shanghai Declartion 2016) - YouTube",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5O-GYP2BKi_mW_b580FOPPQuTASYpCt3nLQ&s",
+      "image": "https://i.ytimg.com/vi/agzXn80ap0A/maxresdefault.jpg",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://www.thenewslens.com/feature/2021-dbs/155802",
+      "title": "你有永續素養嗎？《永續素養大調查》全民公測中，星展銀行邀你 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNOgejszsT33RSupIV6DSuvJCwaflH8Z2VgA&s",
+      "image": "https://bucket-image.inkmaginecms.com/1/image/2024/07/e248e4b3-9c22-4db8-bd8a-92fc0c18955c.jpg",
+      "source": "關鍵評論網"
+    },
+    {
+      "url": "https://cn.traccsolution.com/客户案例/环境可持续/",
+      "title": "环境可持续发展TRACC驱动蒙牛乳业的战略",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKXQSZA-KCVjgaa41VIWhF_60qOs8TA6hSjA&s",
+      "image": "https://cn.traccsolution.com/wp-content/uploads/2021/11/Picture4-1024x717.png",
+      "source": "TRACC"
+    },
+    {
+      "url": "https://nextx.biz/sdgs-esg-difference-corporate-sustainability/",
+      "title": "SDGs ESG差別在哪？一次搞懂企業永續關鍵！解析SDGs指標與ESG策略",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfrtdYMrQMDzp84jAtLJM893zaiDqMHh9WKQ&s",
+      "image": "https://nextx.biz/wp-content/uploads/2025/11/SDGs-ESG差異_新創無界首圖.webp",
+      "source": "新創無界"
+    },
+    {
+      "url": "https://www.rgei.com/tag/asia-symbol/",
+      "title": "Asia Symbol Archives - RGE (Royal Golden Eagle) Group",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRF71LeNiqYy-seDWFGUHUj-JBTLCxyJetyjA&s",
+      "image": "https://www.rgei.com/wp-content/uploads/2024/04/Inside-RGE-Asia-Symbol-CSR-Report-Award-SDG-600x375.jpg",
+      "source": "RGEI"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12387910/",
+      "title": "Marine-Derived Collagen and Chitosan: Perspectives on ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSqHRivJohsZSShE_NkztyZESQHkIs0iK-lw&s",
+      "image": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/923e/12387910/55aee96aaece/marinedrugs-23-00318-g002.jpg",
+      "source": "PMC - NIH"
+    },
+    {
+      "url": "https://www.who.int/zh/health-topics/nutrition",
+      "title": "营养",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4GcwWiRaZik0M9vBoaqoM7Phl5bT-2mIiFw&s",
+      "image": "https://www.who.int/images/default-source/departments/nutrition/decade-of-action-on-nutrition/nutrition-decade-image-chinese.tmb-549v.jpg?Culture=zh&sfvrsn=c9246c4a_18",
+      "source": "www.who.int"
+    },
+    {
+      "url": "https://data.casearth.cn/thematic/",
+      "title": "CASEarth Thematic Data System",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8pEWHAawuqp1K67xHIQITeS3wn3tygz7yQQ&s",
+      "image": "http://data.casearth.cn/tadmin/profile/upload/2024/03/26/c9607f04-7d59-4c85-a098-d075e6ea3d95.png",
+      "source": "Data Sharing and Service Portal"
+    },
+    {
+      "url": "https://www.tandfonline.com/doi/full/10.1080/20964129.2022.2130093",
+      "title": "Full article: Integrated assessment of the supply–demand ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRLZbD1hy8d3ijFDf5Y0kTRqh0CZxXkayuOQ&s",
+      "image": "https://www.tandfonline.com/cms/asset/5055370c-d8b9-4a23-b2fb-6049b61c8d05/tehs_a_2130093_f0008_oc.jpg",
+      "source": "Taylor & Francis"
+    },
+    {
+      "url": "http://ydyl.china.com.cn/2026-10/19/content_118739750.shtml",
+      "title": "全球可持续发展数据产品（2025）》发布_中国网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMiyxdA_OF00Z2VH8HTJWvG6ELLy8WQRm5Ww&s",
+      "image": "http://images.china.cn/site1000/2026-10/19/118739750_7c8179ba-afcf-423c-9a74-f1e93c4f6100copy.png",
+      "source": "一带一路- 中国网"
+    },
+    {
+      "url": "https://openknowledge.fao.org/items/e9cce4a1-a799-4184-b220-5612ec8af7a0",
+      "title": "C 2021/7 - 《2022-31年战略框架》",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGCNxKDKINIElrBqdgLLlab1PdsoQ4Boh65g&s",
+      "image": "https://openknowledge.fao.org/server/api/core/bitstreams/14747240-315f-4e90-b5b6-9467e1606544/content",
+      "source": "FAO Knowledge Repository - Food and Agriculture Organization ..."
+    },
+    {
+      "url": "http://m.cnpharm.com/201901/10/c267776.html",
+      "title": "2018（第三届）APEC 国际大健康会议在京成功举办",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLjZrFe11Gd5rUqi1RjmfzuxoNaKPX9yuK2A&s",
+      "image": "http://m.cnpharm.com/pic/201901/10/249cdbef-2042-4156-80b5-deaf3e27adb7.png.2",
+      "source": "中国食品药品网"
+    },
+    {
+      "url": "https://sh.ccic.com/xwdt/yndt/art/2025/art_e870a1ab56454ea58ed72e3e644b2f5e.html",
+      "title": "2025年世界标准日祝词及海报，正式发布！",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPgWd7OJW_6mp1YwZAaNdlCYberVhxVf1JHQ&s",
+      "image": "https://sh.ccic.com/cms_files/filemanager/496710538/picture/202510/b81f35b932944fd68581b5452469a175.png",
+      "source": "中国检验认证集团上海有限公司"
+    },
+    {
+      "url": "https://textile-network.com/en/Business/CHT-Group-publishes-its-Sustainability-Report",
+      "title": "CHT Group publishes its Sustainability Report | textile network",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpA7hCGyCE_n027z6MZdSkQJlIJ-_Eli_w7A&s",
+      "image": "https://textile-network.com/var/app/storage/images/9/1/1/4/924119-1-eng-GB/SDG.jpeg",
+      "source": "textile network"
+    },
+    {
+      "url": "https://www.undp.org/zh/china/publications/zhongguochengshisdgjinzhanpinggubaogao-2020",
+      "title": "中国城市SDG进展评估报告(2020) | United Nations Development ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0MVI0ejyaIMb7-u0_1cKrQr4wwRAXFm3T5w&s",
+      "image": "https://www.undp.org/sites/g/files/zskgke326/files/styles/scaled_image_large/public/2022-06/Screenshot (99).png?itok=9fsnaJcm",
+      "source": "United Nations Development Programme"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "search_type": "all",
+    "recorded_at": "2026-12-02T15:22:04",
+    "query_sha256": "ca48be26b7efc380623fd998690dbb31159f55a03dfcf7a605a8da064d9f9316",
+    "source_path": "D:/ai game creat/ad-sentry/fixtures/eval_blind/holdout_public_ads/images/yili_wish2030.jpg",
+    "exact_matches": 0,
+    "visual_matches": 60,
+    "latency_s": 4.881
+  }
+}

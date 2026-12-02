@@ -1,0 +1,492 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://www.1stdibs.com/fashion/accessories/sunglasses/vintage-koln-optik-genuine-mo-708-horn-frame-light-pink-lenses-70s-w-germany/id-v_17520312/",
+      "title": "Vintage Köln Optik Genuine MO 708 Horn Frame Light Pink ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRA5irDq8kFWQgAptZ15cK70EdXolrttISrog&s",
+      "image": "https://a.1stdibscdn.com/vintage-koln-optik-genuine-mo-708-horn-frame-light-pink-lenses-70s-w-germany-for-sale/v_6123/v_175203121667914513275/v_17520312_1667914513453_bg_processed.jpg?width=768",
+      "source": "1stDibs"
+    },
+    {
+      "url": "https://hk.zoff.com/products/zj221g01",
+      "title": "Zoff SMART NIGHT&DAY 眼鏡",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFdGa8hbFIJJnlDBUWaMmYmbA_J3hLvs5yzw&s",
+      "image": "https://hk.zoff.com/cdn/shop/files/ZJ221G01-43A1_04_6c2327c0-cc90-431f-91fd-25fdc763b283_1800x1800.jpg?v=1695728342",
+      "source": "Zoff"
+    },
+    {
+      "url": "https://www.go-optic.com/blackfin-key-west-sunglasses-keywest/p/262573",
+      "title": "Blackfin Key West Sunglasses | FREE Shipping - Go-Optic.com",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRauUITNGNNXhLnAV2T9BVnVzSMM53QDCegWQ&s",
+      "image": "https://i1.go-optic.com/w1000|h800|f/BlackfinSun_KeyWest_548.jpg",
+      "source": "Go-Optic.com"
+    },
+    {
+      "url": "https://dita.com/en-pf/products/statesman-three?variant=44446671143145",
+      "title": "STATESMAN-THREE - DITA Eyewear Official",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS52yfBothPyCE2Z_Ojy8j43Ioi0hOJZW3jCw&s",
+      "image": "https://dita.com/cdn/shop/products/STATESMAN-THREE_DRX-2064-E-NVY-GLD-52_SIDE_1440x.jpg?v=1715119859",
+      "source": "Dita"
+    },
+    {
+      "url": "https://www.gucci.com/us/en/pr/women/accessories-for-women/eyewear-for-women/sunglasses-for-women/round-oval-sunglasses-for-women/geometric-frame-sunglasses-p-733348J07402323",
+      "title": "Geometric-frame sunglasses in dark brown | GUCCI® US",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDyIQXYQNbRHN_2hozQjK-DlZaQkEnkIJ8zQ&s",
+      "image": "https://media.gucci.com/style/DarkGray_Center_0_0_600x314/1664578023/733348_J0740_2323_001_100_0000_Light-geometric-frame-sunglasses.jpg",
+      "source": "Gucci"
+    },
+    {
+      "url": "https://shopcovry.com/products/hao-cacoa",
+      "title": "Hao Cacao Low Bridge Fit Glasses I COVRY",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9zW2FFPzuSUTVm3tFVGuBSoJn7lJY_SOZcA&s",
+      "image": "https://shopcovry.com/cdn/shop/files/hao-cacao-c.jpg?crop=center&height=1536&v=1770234526&width=1280",
+      "source": "COVRY"
+    },
+    {
+      "url": "https://www.ebay.com/itm/327416725059?itmmeta=01M5T0B6BHZB64JYWEMECJ3GTM&hash=item4c3b8ebe43:g:SBwAAeSwuipq2LSe&itmprp=enc:AQALAAAAwIdkaaggAE19TSc1mmmEqjmHrRXGOobqGu4WkkevAj57SZzUJd+p0hlP/Oen/rbmMUDdAasCpy3MSyKHhHT+IixmfwyFRaAB4JtZde1TGVN57aDT1cZmeitWVzF4xc8Wphs62sMDiOiDazxx7Kwi1HIIUGITE6D9+g7ViqfOi9Npsk41spR6nTtXD98/0fjIxVn8JfElQaz0mAqnEAMqSUsGScX67DhCzJBRd1XYuwnATYgRAF6BWm7lDu9LAA2BmA==|tkp:Bk9SR4bmrMCuaA",
+      "title": "Freudenhaus Goldie Oval Eyeglasses Brown Plastic Frame New ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0S6XXMtO4gCrhh7ULkE6vMkN7XTGJnAGt6Q&s",
+      "image": "https://i.ebayimg.com/images/g/8X4AAeSwKNJq2LSf/s-l1200.jpg",
+      "source": "eBay"
+    },
+    {
+      "url": "https://www.meta.com/ai-glasses/ray-ban-meta-audio/",
+      "title": "Ray-Ban Meta Audio - Bluetooth AI Glasses | Meta Store",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSctLe9FYnwd-6ackKuBpW8hWF9dgMBZm9B8A&s",
+      "image": "https://lookaside.fbsbx.com/elementpath/media/?media_id=1777995066877858&version=1789759754&transcode_extension=webp",
+      "source": "Meta"
+    },
+    {
+      "url": "https://safine.com.br/produto/oculos-de-grau-quadrado-preto-com-tartaruga-regina/",
+      "title": "Óculos de Grau Quadrado Preto com Tartaruga Regina - Safine ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTptrWm6HB0XUycdulWrAI_lcaq3RlEbrD6bA&s",
+      "image": "https://safine.com.br/wp-content/uploads/2022/11/safine_com_br-oculos-de-grau-quadrado-preto-com-tartaruga-regina-330x330.jpg",
+      "source": "Safine"
+    },
+    {
+      "url": "https://miaburton.com/en/eyeglasses/brunello-cucinelli/bc3019-1042",
+      "title": "Eyeglasses Brunello Cucinelli BC3019 - Mia Burton",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0pQfWHVEKIUg78UwWfd_xPhn7xfs315_Ajw&s",
+      "image": "https://images.miaburton.com/2026/brunello-cucinelli-bc3019-1042-img1.jpg",
+      "source": "Mia Burton"
+    },
+    {
+      "url": "https://www.lensmartonline.com/eyeglasses/frames/mavelle-rectangle-tortoiseshell-23084",
+      "title": "Mavelle - Rectangle Tortoiseshell Glasses for Men & Women ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQKW6itZtE_kFQ8MkwzC5JaNXOx5jbLZ6Gjg&s",
+      "image": "https://image.lensmartonline.com/product/2026-11-23/1795425963331466.jpg",
+      "source": "Lensmart"
+    },
+    {
+      "url": "https://hk.zoff.com/en/products/zc201g02_a?variant=53329101816122",
+      "title": "NIGHT＆DAY 太陽眼鏡",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ487IOihQh8QWV09mUxXZ7dbUTpgdZ_pGKBQ&s",
+      "image": "https://hk.zoff.com/cdn/shop/files/ZC201G02-43A2_02___63___1_1800x1800.jpg?v=1776384870",
+      "source": "Zoff"
+    },
+    {
+      "url": "https://www.ebay.com/itm/396681249864",
+      "title": "Gianni Po Special Ed GP2618 Eyewear 56-17-145 Black plastic ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvJ5Ztj3kNbOT4Cm03-Fu81t6yL8hQE9uYdA&s",
+      "image": "https://i.ebayimg.com/images/g/QUYAAOSwGsJoPIeC/s-l400.png",
+      "source": "eBay"
+    },
+    {
+      "url": "https://www.lenscrafters.com/lc-us/brunello-cucinelli/8056262760826",
+      "title": "Brunello Cucinelli BC3019 Eyeglasses | LensCrafters",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-52S6s8Um96B9aIJx__GiR8tRwBpifOvGww&s",
+      "image": "https://assets2.lenscrafters.com/prod-onecp-record-files/pieyewear/3a688e78-613a-4a8f-bcb0-b371002f0a8a/0BC3019__1042__P21__shad__qt.png?impolicy=LC_grey",
+      "source": "LensCrafters"
+    },
+    {
+      "url": "https://eco-eyewear.com/products/hollow-clip-on",
+      "title": "Hollow Clip-on – Eco Eyewear",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHPlq2N44SHAQNQfEmUSxv-eOUgvetRmklcg&s",
+      "image": "https://eco-eyewear.com/cdn/shop/files/HOLLOW_CPR_FC_1080x.jpg?v=1782302310",
+      "source": "Eco Eyewear"
+    },
+    {
+      "url": "https://www.oakley.com/en-us/product/W0OY3005",
+      "title": "Oakley Doting (Youth Fit) Eyeglasses with Satin Black Frame ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRz8jiFhkJerqQF33m8sH1R0tl8qiVJ-U90aQ&s",
+      "image": "https://assets2.oakley.com/prod-onecp-record-files/pieyewear/01b41477-2dc6-4ca1-882e-b36200c39c79/0OY3005__300501__P21__shad__qt.png?impolicy=OO_ratio&width=2000",
+      "source": "Oakley"
+    },
+    {
+      "url": "https://us.jins.com/products/jins-switch-flip-up-063",
+      "title": "JINS Switch Flip up 063",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_6B4PBKklQCHod-jxpV3tuj_EFi4qZP482w&s",
+      "image": "https://us.jins.com/cdn/shop/files/MUF-26S-063_86_04.jpg?v=1772403124",
+      "source": "JINS Eyewear"
+    },
+    {
+      "url": "https://clothbase.com/items/1e70a125_han-kjobenhavn-black-stable-sunglasses_han-kjobenhavn",
+      "title": "Han Kjobenhavn Black Stable Sunglasses Han Kjobenhavn",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROEgHiotCV3DFCLzkQypQscHf7cg2jZf0xig&s",
+      "image": "https://cdn.clothbase.com/uploads/9b00af49-0c83-464b-9faa-cfc05c24a679/191827M134011_3.jpg",
+      "source": "CLOTHBASE"
+    },
+    {
+      "url": "https://dita.com/products/khaysun",
+      "title": "KHAYSUN - DITA Eyewear Official",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTK4X47B_jQdU3IbMpfKJTvlE6onfDu0L0R-w&s",
+      "image": "https://dita.com/cdn/shop/files/KHAYSUN_DTX480-A-02_FRONT_1800x.jpg?v=1767911307",
+      "source": "Dita"
+    },
+    {
+      "url": "https://www.kraywoods.com/products/casper-browline-wood",
+      "title": "Casper Sunglasses | Browline Wood Sunglasses | Kraywoods",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRJGKU852kw0fLpBQeyD_gUi8vBKyD02Z4eA&s",
+      "image": "https://www.kraywoods.com/cdn/shop/files/Casper_Adjusted.jpg?v=1734396660",
+      "source": "Kraywoods"
+    },
+    {
+      "url": "https://www.hawkersco.com/us/sunglasses/carey---rose-gold-classic-rounded-ROCTR03.html",
+      "title": "Hawkers sunglasses CAREY - ROSE GOLD CLASSIC ROUNDED",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJwOmOCK1gOgH_cE3Hq1c3zYYLLIPKMdaJpg&s",
+      "image": "https://www.hawkersco.com/on/demandware.static/-/Sites-Master-Catalog-Sunglasses/default/dw9e9eeaae/images/ROCTR03/web/master/ROCTR03_LS3.jpg",
+      "source": "Hawkers"
+    },
+    {
+      "url": "https://us.jins.com/products/jins-switch-classic-u178-02",
+      "title": "Pink Round Glasses incl. $0 High Index Lenses with ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTx14422m7IBVNCR-9KQkg8VppQqbZ0N1jvQ&s",
+      "image": "http://us.jins.com/cdn/shop/products/MMF-17S-U178_02_02_1200x1200.jpg?v=1664212076",
+      "source": "JINS Eyewear"
+    },
+    {
+      "url": "https://www.blackfin.eu/en-us/product/5PR728S46C1024/BF728-KEY-WEST",
+      "title": "Eyeglasses Blackfin black/olive green | Blackfin Key west ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrpRko3X3jQxeE1NYXDHLNcUkXS15UoCTsNQ&s",
+      "image": "https://data.hc.blackfin.eu/data_products/5PR728S46C1858_t.jpg?v=1744636372.5842",
+      "source": "Blackfin"
+    },
+    {
+      "url": "https://kranc-optical.com/zh/products/8988789833968",
+      "title": "MYKITA / RAYMOND / 深棕色/条纹棕色/ 眼镜– KRANC OPTICAL",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRY2N7zjdKqbYvLqBCN_F_fYwnrxI5cDrCCzw&s",
+      "image": "https://kranc-optical.com/cdn/shop/files/mykita_raymond_c794_5.jpg?v=1724228950&width=1445",
+      "source": "KRANC OPTICAL"
+    },
+    {
+      "url": "https://eco-eyewear.com/products/maren-clip-on",
+      "title": "Maren Clip-on – Eco Eyewear",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKSgFGx1u8_jiGFGEPzTTktwNH0kaek22GGg&s",
+      "image": "https://eco-eyewear.com/cdn/shop/files/MAREN_GPKG_FC_1080x.jpg?v=1756115220",
+      "source": "Eco Eyewear"
+    },
+    {
+      "url": "https://saltoptics.com/products/madison-rdag",
+      "title": "Madison | Redwood Antique Gold – SALT. Optics",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7F30dSZx5qxjOqPIlLK0TXWBRcBuCRfZgMg&s",
+      "image": "http://saltoptics.com/cdn/shop/products/Madison_Sun_cpag_Front.png?v=1632342735",
+      "source": "SALT. Optics"
+    },
+    {
+      "url": "https://www.lenscrafters.com/lc-us/brunello-cucinelli/8056262086544",
+      "title": "Brunello Cucinelli BC3006 Eyeglasses | LensCrafters",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQm5Utg0zaJDa_gvUGSSHCdfgBk8cPhvshu3w&s",
+      "image": "https://assets2.lenscrafters.com/prod-onecp-record-files/pieyewear/91e257b6-54fc-46d5-b5bd-b363002ab884/0BC3006__1005__P21__shad__fr.png?impolicy=LC_grey&width=300",
+      "source": "LensCrafters"
+    },
+    {
+      "url": "https://www.sunglasshut.com/us/costa-del-mar/6s9108-97963957045",
+      "title": "Costa Aleta L (54 - 19) with Blue lenses and Grey frame ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtoAnnxH2J_8hjCWzyw2ZLjgSkcQ74rYZzPw&s",
+      "image": "https://assets2.sunglasshut.com/prod-onecp-record-files/pieyewear/889d6c3e-c21a-459a-ad03-b35d00e5ff7b/06S9108__910801__P21__noshad__qt.png",
+      "source": "Sunglass Hut"
+    },
+    {
+      "url": "https://giceyewear.com/products/r6045",
+      "title": "R6045 Tinted reading glasses – Genesis Sunglasses",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCdRjJR99Ez_nwB2INBngrBP8aSMC6Ph2sPg&s",
+      "image": "https://giceyewear.com/cdn/shop/products/R6045RED_1024x1024.jpg?v=1651866212",
+      "source": "Genesis Sunglasses"
+    },
+    {
+      "url": "https://aape.com/zh/products/aape-unisex-sunglasses-moonface-square-sunglasses-aapsxap21007r",
+      "title": "AAPE Moonface Square Sunglasses | Aape official website ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4OZMXYKunwJAlyBrNe997qB7VDd4_k_Fo_g&s",
+      "image": "https://aape.com/cdn/shop/files/AAPSXAP21007RGYX-pdp-1.jpg?v=1787220254&width=1500",
+      "source": "AAPE.COM"
+    },
+    {
+      "url": "https://www.etsy.com/listing/1340956190/blackfin-luxury-eyeglasses-oval-round",
+      "title": "Blackfin, Luxury Eyeglasses, Oval, Round, Frames, Pure ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiRlpOFniSd4Eb3wUmlEGcJD3McK_uR3RyYw&s",
+      "image": "https://i.etsystatic.com/14868929/r/il/c270f6/4380254240/il_340x270.4380254240_5b9c.jpg",
+      "source": "Etsy"
+    },
+    {
+      "url": "https://www.coolframes.com/glasses/prodesign-denmark/extrusion-3-eyeglasses.html",
+      "title": "EXTRUSION 3 Eyeglasses - Prodesign Denmark Authorized ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgq74jiBRA-Y1OEDJ-1m0knrRReu5seUTFYA&s",
+      "image": "https://www.coolframes.com/img/r/1600/cdn/media/original_photos/prodesign-denmark/514955_4740dc72-2893-432f-bde8-508ecdb1dee9.jpg.webp",
+      "source": "Cool Frames"
+    },
+    {
+      "url": "https://shop.wolf-optik.at/ROLF-TOPOLINO-130",
+      "title": "ROLF TOPOLINO 130, 928,00 €",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAVCmDTQ53bsB1TuAautpd1hdn_hKSDaX7Tw&s",
+      "image": "https://shop.wolf-optik.at/media/image/product/5800/sm/rolf-topolino-130~3.jpg",
+      "source": "wolf meister optik"
+    },
+    {
+      "url": "https://www.ebay.com/itm/195299689526",
+      "title": "EMPORIO ARMANI mod EA 4115 col 5802/1W sz 54/18 Eyeglasses ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvzzRsEQ1-z0hUI5WkySqjMFA3pjDeeXY3zA&s",
+      "image": "https://i.ebayimg.com/images/g/~oMAAOSwJDxjAdnf/s-l1200.jpg",
+      "source": "eBay"
+    },
+    {
+      "url": "https://www.eagleeyes.com/products/blair",
+      "title": "Women's Blue Light Blocking Sunglasses with UVA & UVB ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTa2_X6KCJ1vXNxZQhgUuuJvhoa3R0d_sIFrg&s",
+      "image": "https://www.eagleeyes.com/cdn/shop/products/BLAIR-CLR-AMBR-Hero-_81039_fe5622b9-aa7e-4abd-848a-d10e1e60a1c2_750x.jpg?v=1663883274",
+      "source": "Eagle Eyes Optics"
+    },
+    {
+      "url": "https://www.clarksoneyecare.com/shop/products/lo2608-tortoise-496-101708997",
+      "title": "Tortoise LO2608 Eyeglasses | Clarkson Eyecare",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwldoogrSV7JA6z2H0dMSv66Y_0xYqNhfK1Q&s",
+      "image": "https://images.ctfassets.net/pyp8qw75m305/4p0sUdkbgM2aSEOBcx6NCC/d74d054047ec8057d0aa33a2ec61ae93/qzslpk2q8bsog3894w0y4sbc4bn5ec92.jpg",
+      "source": "Clarkson Eyecare"
+    },
+    {
+      "url": "https://www.lowvisionsupply.com/products/acunis-fl-41-glasses-brown-acetate",
+      "title": "Eschenbach FL-41 Glasses – Brown Tortoise Frames for Light ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8a-uiv4wgmdyXwuDV60Itii7GGMz_jXP7CQ&s",
+      "image": "https://www.lowvisionsupply.com/cdn/shop/files/Acunis_FL-41_Acetate_Brown_Tortoise_25_1500x1500_b14e8066-0710-44ba-9601-2b48ba3840e9.png?v=1709754227&width=1500",
+      "source": "Low Vision Supply"
+    },
+    {
+      "url": "https://www.zennioptical.com/p/plastic-round-eyeglass-frames/P20205/P2020518",
+      "title": "Brown Round Glasses #P2020518 | Zenni Optical",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRB9-U2jUhLbykWWGzMtGPbMG3wIpjtQ-S0rA&s",
+      "image": "https://static.zennioptical.com/production/products/general/P2/02/P2020518-eyeglasses-tinted-view.jpg",
+      "source": "Zenni Optical"
+    },
+    {
+      "url": "https://advancedvision.ca/eyewear/rapp/big-albert/",
+      "title": "Rapp BIG ALBERT | Exclusive Eyewear in Hamilton",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6PrLRXBJ0c8jTiIjRVb5Ce8O13m1HXHYLQw&s",
+      "image": "https://advancedvision.ca/wp-content/uploads/2023/08/BIG-ALBERT-510-16759S-02.webp",
+      "source": "Advanced Vision Eyewear Boutique"
+    },
+    {
+      "url": "https://vogue-eyewear.com/en-us/products/0vo3987b-811",
+      "title": "Vogue VO3987B Eyeglasses with Brown Frame | Vogue® Eyewear US",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdsNE_AHmiBis6IcCP6d_YYkQQ5VRZ1Vh3ZA&s",
+      "image": "https://vogue-eyewear.com/cdn/shop/files/0VO3987B__811__P21__shad__qt_fb4dca07c81bda2b3f907878324ded1ceb610c5d10cf7c70431db4e0722e74e6.png?v=1793009380&width=1600",
+      "source": "Vogue Eyewear"
+    },
+    {
+      "url": "https://sunski.com/products/avila",
+      "title": "Avila Polarized Sunglasses",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-lIGhc-KQhbZqLPxQT_A_m8uXNuubISK4_w&s",
+      "image": "https://sunski.com/cdn/shop/files/SUN-AV-SRO-1_c45324ca-bd41-4763-8e55-9e3c0483b49c.jpg?v=1772497400&width=816",
+      "source": "Sunski"
+    },
+    {
+      "url": "https://glashbeam-store.com/?pid=60796811",
+      "title": "ayameアヤメ NEWOLDニューオールド/ BROWN TWOのメガネ 通販なら ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2wH-bAIcT5x0gKVWd_Vj1vuhXreqLJacEww&s",
+      "image": "https://img07.shop-pro.jp/PA01117/264/product/60796811.jpg?20130629212858",
+      "source": "ayameアヤメ,OLIVERPEOPLESオリバーピープルズ, A.D.S.R, EYEVAN ..."
+    },
+    {
+      "url": "https://www.samsclub.com/ip/fit-for-a-goddess-fgo018-sv-grey/15499206436",
+      "title": "Fit For a Goddess FGO018 Slate Cat Eye Shaped Eyeglasses ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNfA2rL-ksMW6rdmJ8EeVCuR1vgbP8KqwBqQ&s",
+      "image": "https://i5.samsclubimages.com/asr/a495529e-7d62-420d-8a49-5cedd602ad4b.764a76064a39a7436085cedede46e07e.jpeg",
+      "source": "Sam's Club"
+    },
+    {
+      "url": "https://www.thelinenvow.com/product/elie-tahari-fragrancegloves-round-acetate-sunglasses-toirtoiseclear/",
+      "title": "Elie Tahari Fragrance|Gloves-Round Acetate Sunglasses ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9E2NV2FFOzOVIzEQR7rQKtHHiFDdJTL4nJA&s",
+      "image": "https://www.thelinenvow.com/modeqaf/product_images/round_acetate_sunglasses_SKU7413919711369_1-scaled.webp",
+      "source": "The Linen Vow"
+    },
+    {
+      "url": "https://www.owndays.com/ph/en/products/SNP1003-N",
+      "title": "OWNDAYS | SUN SNP1003-N C1 | OWNDAYS - OPTICAL SHOP",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQa-zKbjEx755wMC-iBWtVAWCbAnMziVzSmRw&s",
+      "image": "https://www.owndays.com/storage/products/d091200c-08d5-4f59-b344-b583158074c7.webp",
+      "source": "owndays.com"
+    },
+    {
+      "url": "https://www.visiofactory.com/en/sunglasses/all-sunglasses/maui-jim-wailua-brown-maui-pure-h454-01-49-20-medium-polarized-gradient-mirror.html",
+      "title": "Sunglasses Maui Jim Wailua Brown Maui pure H454-01 49-20 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-3wT2jpaISLja3Z6kwNxlrFcooKWxvPjJtw&s",
+      "image": "https://cdn1.visiofactory.com/97795-medium/maui-jim-wailua-brown-maui-pure-h454-01-49-20-medium-polarized-gradient-mirror.jpg",
+      "source": "Visiofactory"
+    },
+    {
+      "url": "https://selecteyewear.com/products/prodesign-denmark-model-3661",
+      "title": "ProDesign Denmark Model 3661 Eyeglasses | Select Eyewear",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSn9XLhpSoFoygy1f-_k0998xMu0ngnJFfGYg&s",
+      "image": "http://selecteyewear.com/cdn/shop/files/315485.jpg?v=1764185361&width=2048",
+      "source": "Select Eyewear"
+    },
+    {
+      "url": "https://www.blackfin.eu/en-us/product/5PR765S49C542/BF765-CASEY",
+      "title": "Designer Women Glasses Autumn red/antique light pink ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZ5D1ewEqtuP3cGEF6p6WaaGC6n6JU14ETmA&s",
+      "image": "https://data.hc.blackfin.eu/data_products/5PR765S49C589_t.jpg?v=1710314061.6416",
+      "source": "Blackfin"
+    },
+    {
+      "url": "https://www.sunglasshut.com/us/costa-del-mar/6s9108-97963957052",
+      "title": "Costa Aleta L (54 - 19) with Grey lenses and Grey frame ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSk541eFpWmgSM6ymq_mWWZoPx3GulwacZd8Q&s",
+      "image": "https://assets2.sunglasshut.com/prod-onecp-record-files/pieyewear/c71ed62a-d702-4e8a-b5bf-b35d00e856ed/06S9108__910802__P21__shad__fr.png",
+      "source": "Sunglass Hut"
+    },
+    {
+      "url": "https://www.treespectacles.com/product-page/copia-di-vedra",
+      "title": "Vedra 2907 | TREE Spectacles",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVOQsir7bpHwJOrx1QBZEV9aTeCHEKBlTEFA&s",
+      "image": "https://static.wixstatic.com/media/d0876f_d2c6d4f7f8684fd9ab04cef8adbcfdbf~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
+      "source": "TREE Spectacles"
+    },
+    {
+      "url": "https://shinzotamura.com/products/namba-copper",
+      "title": "Namba Copper – Shinzo Tamura",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeEyrG6w0j3n0Ja_D_53yW42NZ7PRm3kh3Pw&s",
+      "image": "https://shinzotamura.com/cdn/shop/products/front_wscopy_ef7140b7-3cd0-46e1-8ae0-23d5896c50c8.png?v=1656532712&width=1080",
+      "source": "Shinzo Tamura"
+    },
+    {
+      "url": "https://www.costadelmar.com/en-us/optical/6A3010-8056597811132",
+      "title": "Costa Bimini Road 420 S (52-16) with Demo Lens lenses and ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQT-KdZIsx3k08bVx0QKccIrrxEeIZyXUbMcQ&s",
+      "image": "https://media.costadelmar.com/images/website/pdp/aug2023/6A3010_2_D.png",
+      "source": "Costa Sunglasses"
+    },
+    {
+      "url": "https://www.zennioptical.com/p/womens-stainless-steel-square-eyeglass-frames/32211/3221115",
+      "title": "Chocolate Square Glasses #3221115 | Zenni Optical",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuqW4j_W-IWiQKg03avL_26-e2JqTZr0VE8A&s",
+      "image": "https://static.zennioptical.com/production/products/general/32/21/3221115-eyeglasses-side-view.jpg",
+      "source": "Zenni Optical"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "search_type": "all",
+    "recorded_at": "2026-12-01T21:50:11",
+    "query_sha256": "f7ce76b8f4e3cdbc5f33ab6a8cbe10530aa12d95a41aa6fa0ea72b376b00db3f",
+    "source_path": "D:/ai game creat/ad-sentry/data/rehearsal_data/elements/07393ed53a713316075575872a6a462bf39d5b3bfa951998bf5fc6fa9b1b6d83/f00_person_01_e54e03.png",
+    "exact_matches": 0,
+    "visual_matches": 60,
+    "latency_s": 6.222
+  }
+}

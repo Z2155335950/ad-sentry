@@ -1,0 +1,528 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://liautoyerevan.am/en/l9-livis/",
+      "title": "L9 Livis - Li Auto Yerevan",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRm8-J0YU0JpLOBfF40LFb4uW5nn01cnBGOtQ&s",
+      "image": "https://zms.tbb.rip/webp/68a3e6b44070da62a79ff3699dfed13c.webp",
+      "source": "Li Auto Yerevan"
+    },
+    {
+      "url": "https://finance.yahoo.com/economy/articles/china-pv-retail-sales-fall-113943657.html",
+      "title": "China's PV retail sales fall by 20% in July",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvS9AT_KE591jGOQid8NH_DQKkefw4lhge-w&s",
+      "image": "https://s.yimg.com/lo/mysterio/api/0d6b320e83a20e7fa9e82ca4bf80b710002db234b7ec2b4b62573ba273cd28bf/lightyear_networkapi/resizefit_w1200;quality_80;format_webp/https://media.zenfs.com/en/just_auto_187/e00fe8b8a4fb89792359fc0678f9f368.jpg",
+      "source": "Yahoo Finance"
+    },
+    {
+      "url": "https://www.automotiveworld.com/news/li-auto-launches-all-new-l9-with-global-rollout-planned/",
+      "title": "Li Auto launches all-new L9 with global rollout planned ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrC89mjrCJp7P9aRnC-9vw_AioG5Inbe3Axg&s",
+      "image": "https://media.automotiveworld.com/app/uploads/2026/05/15120311/li-l9-2-scaled.jpg",
+      "source": "Automotive World"
+    },
+    {
+      "url": "https://www.bitauto.com/us/news/1001102135942.html",
+      "title": "AITO M8 Pure Electric Version: 100 kWh Battery, five/six ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQ3kbsvTKBxIEwZL-OGNb5GKFC9jwkWWwL4g&s",
+      "image": "https://global-img.bitauto.com/usercenter/yhzx/20250718/39/w1200_yichecar_282202603938172.jpg.webp",
+      "source": "BitAuto"
+    },
+    {
+      "url": "https://liautoofficial.by/2026/10/06/li-l9-flagship-crossover-belarus/",
+      "title": "Флагманский кроссовер Li L9 нового поколения официально ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLdlvLQR-u48YNrVG6Rr-MS9LBX0_gePcH9A&s",
+      "image": "https://liautoofficial.by/wp-content/uploads/2026/10/li_l9_new_by_01.jpg",
+      "source": "Официальный дистрибьютор автомобилей Li Auto в Беларуси"
+    },
+    {
+      "url": "https://chinaevpro.com/models/li-auto-l9",
+      "title": "Li Auto L9 | China EV Pro",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTn1PN3UcGfy0YyN2kRxGLFvf4BEK5YJVocIg&s",
+      "image": "https://thzpihfbglhksxsimprj.supabase.co/storage/v1/object/public/model-images/optimized/v1/f3ddf22b319206052ca671396f63fc6c29d8a5935debb623fab06c80b4548e89-800x600-png/w800.webp",
+      "source": "China EV Pro"
+    },
+    {
+      "url": "https://www.gneenev.com/product/electric-cars-ev/928.html",
+      "title": "Li Auto L9 Livis 2026",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_Op6yZ5T9oWVW_jcFL17gZ2Dbw5C_JVQuuw&s",
+      "image": "https://www.gneenev.com/d/images2/9.1/1_5(124).jpg",
+      "source": "topev"
+    },
+    {
+      "url": "https://www.instagram.com/p/Dbm_o2Ujj39/",
+      "title": "Li L9 Livis - Չորս արտահայտիչ գունային ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiIylBFiwbaTbuNjUffiD3TbaP7yD6R4CUvA&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3956129187727592948",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.tiktok.com/@catl_global/video/7642658047550098705",
+      "title": "Li Auto L9 Livis with CATL Freevoy Super Hybrid Battery — 41 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxjrZ2ZNwfENR1CHz-WoDT1-8IIu1tLimDvg&s",
+      "image": "https://www.tiktok.com/api/img/?itemId=7642658047550098705&location=0&aid=1988",
+      "source": "TikTok"
+    },
+    {
+      "url": "https://i.ifeng.com/c/8l5LSpvRlm3",
+      "title": "余承东宣布问界M8纯电版夜紫配色采用最前沿车漆工艺_凤凰网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQehD65KIlzBVPGKWRRAh4kLyV8g7Mm8K1X7g&s",
+      "image": "https://x0.ifengimg.com/res/2025/53AFC0F51E3D432629D7413DD0804548686FAD25_size73_w600_h338.jpg",
+      "source": "凤凰网"
+    },
+    {
+      "url": "https://m.jiemian.com/article/14472693.html",
+      "title": "2026头部车企大转向：从价格混战、爆款竞速，到比拼技术、矩阵 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkz8N5zHR6jVekTmibX6EyEvUdMmmaoYUkQQ&s",
+      "image": "https://img.jiemian.com/101/original/20260523/177948070225031600.png",
+      "source": "界面新闻"
+    },
+    {
+      "url": "https://www.unite.ai/saic-roewe-unveils-jiayue-07-suv-with-bytedance-doubao-ai-cockpit/",
+      "title": "SAIC ROEWE Unveils JIAYUE 07 SUV With ByteDance Doubao AI ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzT6e0OPzP8Hc3ou8L98iwKDU5uX81HHy0aQ&s",
+      "image": "https://www.unite.ai/wp-content/uploads/2026/09/saic-roewe-unveils-jiayue-07-suv-with-bytedance-doubao-ai-cockpit.jpg",
+      "source": "Unite.AI"
+    },
+    {
+      "url": "https://9de1d3817fbf60a7.en.made-in-china.com/product/ktQremVDachs/China-Li-L9-Luxury-Full-Size-5-Door-Crossover-Extened-Range-SUV-Electric-Car.html",
+      "title": "Li L9 Luxury Full-Size 5-Door Crossover Extened Range SUV ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJSSvu8UxZ8zu1Gd04jxhyGYBYPJnbKTgD6g&s",
+      "image": "https://image.made-in-china.com/229f0j00MTZfHWuEIlkU/-L9-mp4.webp",
+      "source": "Shandong Desheng Supply Chain Management Co., Ltd."
+    },
+    {
+      "url": "https://cnevpost.com/2026/05/18/li-auto-shares-plunge-hk-after-updated-l9-launch/",
+      "title": "Li Auto shares plunge in Hong Kong after updated L9 SUV ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRr6PypGfxaLcZ5xFIo2VNjAVxP_frX1Ja2GA&s",
+      "image": "https://cnevpost.com/wp-content/uploads/2026/05/2026051802403293.jpg",
+      "source": "CnEVPost"
+    },
+    {
+      "url": "https://d5mag.com/li-auto-launches-all-new-li-l9-its-first-flagship-suv-with-embodied-intelligence-technology/",
+      "title": "Li Auto Launches All-New Li L9, Its First Flagship SUV with ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRo1DpFa4s_IyK0ZbJbboB3Dk0somEXv4mIlA&s",
+      "image": "https://d5mag.com/wp-content/uploads/2026/05/TheAll-NewLiL9LiviseditioninPurplewithTitaniumGoldglidingeffortlesslyontheopenroad.jpg",
+      "source": "D5 Magazine"
+    },
+    {
+      "url": "https://www.gneenev.com/product/electric-cars-ev/762.html",
+      "title": "Voyah Taishan 2026",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWVEdOgfakO8zKJXaNrqwOHZOGMOmJV5GGDQ&s",
+      "image": "https://www.gneenev.com/d/images2/9.1/1_5(33).jpg",
+      "source": "topev"
+    },
+    {
+      "url": "https://news.mydrivers.com/1/1131/1131462.htm",
+      "title": "汽车博主试驾理想L9 Livis有感：开高端车容易不知不觉超速-快 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBzCyvT-EiVXRub0Mo4XPm4rZDwKlVOMEa6A&s",
+      "image": "https://img1.mydrivers.com/img/20260623/0bf2f5bc-5aa3-41bd-956a-e32f29085575.png",
+      "source": "快科技"
+    },
+    {
+      "url": "https://chinaevpro.com/models/aito-m8",
+      "title": "AITO M8 | China EV Pro",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtf3r_T9yvOFRhGeZ5tPNjUI5UDNzxsU65xQ&s",
+      "image": "https://thzpihfbglhksxsimprj.supabase.co/storage/v1/object/public/model-images/optimized/v1/1c2a03eb80a725a9eb91b6c272be6c8068859f8bdec45dbaff21814a22aae29f-800x600-png/w800.webp",
+      "source": "China EV Pro"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=OtmZDiyHe-s",
+      "title": "2026 LiAuto L9 Exterior and Interior Space Video - YouTube",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlJWpWKYmFrnWiPcEsFc3jYwaSqaY7vNBauA&s",
+      "image": "https://i.ytimg.com/vi/OtmZDiyHe-s/sddefault.jpg",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://www.instagram.com/p/DZDRgePGKB-/",
+      "title": "AITO M8 2025 Model MAX+ Trim🚀 2700km Accident free. 2026-01 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTV5tXmxbjT-R7f2qsK06x31lRh1ksS38z3eA&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3910045199974329507",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.carscoops.com/2025/03/only-four-ev-brands-are-profitable-and-two-of-them-might-surprise-you/",
+      "title": "Only Four EV Brands Are Profitable And Two Of Them Might ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAB_zErnErGkm1ckfCbmnIs1Jy9OSDVzXyEw&s",
+      "image": "https://www.carscoops.com/wp-content/uploads/2025/03/weqrfdcsx-.jpg",
+      "source": "CarScoops"
+    },
+    {
+      "url": "https://www.bitauto.com/us/news/1001100000000099246.html",
+      "title": "The all-series lineup from AITO is set to debut at the ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQL6MVtt4-kJKgipv0g2epY1TqsQwl56lUjQA&s",
+      "image": "https://global-img.bitauto.com/usercenter/yhzx/20250929/574/w1200_yichecar_913432457454724.jpg.webp",
+      "source": "www.bitauto.com"
+    },
+    {
+      "url": "https://finance.sina.com.cn/wm/2026-05-24/doc-inhyypeq4482185.shtml",
+      "title": "全新理想L9 Livis壁纸来了！每一款都多金_新浪财经",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3Q1dzzKwIR8vz8ujG1Kp_9sdnIAwpFD22OQ&s",
+      "image": "https://n.sinaimg.cn/spider20260524/600/w1080h1920/20260524/a384-6a64418841b78c23f161031726a37878.jpg",
+      "source": "新浪财经"
+    },
+    {
+      "url": "https://www.ixbt.com/news/2026/05/15/li-auto-l9-livis-ccs2.html",
+      "title": "Совершенно новый Li Auto L9 Livis приедет в Россию — с ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVFy-KSr19KhcQSVrVs3KvWYgI-Pdck464pw&s",
+      "image": "https://media.ixbt.com/fit-in/1600x/https://www.ixbt.com/img/n1/news/2026/4/5/347788319918545 copy_large.jpg",
+      "source": "iXBT.com"
+    },
+    {
+      "url": "https://kiwicar.en.made-in-china.com/product/QEGUsjZdfkYF/China-Lixiang-Used-Car-Li-L9-SUV-Luxury-Hybrid-Big-SUV-Lixiang-L9-PRO-Ultra-2024-4WD-Family-SUV.html",
+      "title": "Lixiang Used Car Li L9 SUV Luxury Hybrid Big SUV Lixiang L9 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5Nck_lifEnK5r33ZGhogugZ57rAmIJwhJSw&s",
+      "image": "https://image.made-in-china.com/2f0j00BiFoaWtksYrz/Lixiang-Used-Car-Li-L9-SUV-Luxury-Hybrid-Big-SUV-Lixiang-L9-PRO-Ultra-2024-4WD-Family-SUV.webp",
+      "source": "Shanghai Kiwi Auto Sales and Service Co., Ltd"
+    },
+    {
+      "url": "https://fordreamauto.com/cars/leapmotor-c16-2024/",
+      "title": "Leapmotor C16 2024 Electric Large SUV for Sale - FuDui Auto ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIR7HylolcoODoVwUjXES0cbzJhxYJd20AcA&s",
+      "image": "https://fordreamauto.com/wp-content/uploads/2024/07/FuDuiAuto_Leapmotor-C16-2024_001.png",
+      "source": "FuDui Auto Dealer"
+    },
+    {
+      "url": "https://qunmiu.com/1910.html",
+      "title": "定位AI 豪华六座旗舰SUV 魏牌V9X 正式亮相_新能源电动汽车",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSOPNRGp9TmfywIIjkzL9J8SfAt9mpU-RzkA&s",
+      "image": "https://image.bitautoimg.com/appimage-1920-w1/mapi/news/2026/03/10/4423a55788c14b5283e1e964cc83b47e.jpeg",
+      "source": "新能源电动汽车"
+    },
+    {
+      "url": "https://www.domkrat.by/cars/li-auto/l9/li-auto-l9-livis-plus-reev-73-kwh/",
+      "title": "Новый Li Auto L9 Livis Plus REEV 73 KWh купить у официальных ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_dyr2Tpr5_zUV6nutC-QjpAT7c2P-OaHDxg&s",
+      "image": "https://www.domkrat.by/upload/resize_cache/img_catalog/l9/870_544_2/Li_L9_2026_BY_004.jpg",
+      "source": "Domkrat.by"
+    },
+    {
+      "url": "https://www.alibaba.com/product-detail/Latest-Model-Lixiang-L9-Livis-Suv_1601809384849.html",
+      "title": "Latest Model Lixiang L9 Livis Suv Cars Supplier Price Long ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpHNVaPoABVPR7fXekZccVx5OHogidZECOWQ&s",
+      "image": "https://s.alicdn.com/@sc04/kf/H09a6605728ed4e1ab9e782344d259f5e0.jpg",
+      "source": "Alibaba.com"
+    },
+    {
+      "url": "https://news.qq.com/rain/a/20260902A0BTA200",
+      "title": "中国“豪华SUV”冠军变了：插混车升到第一，7个月销售出49134台",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8lSLjuuOeeCIss8lOAQE5DPGfzA7SB_eLsA&s",
+      "image": "https://inews.gtimg.com/news_bt/OsaVRGry-1MbZHPVP_d9DX0C1Nsjci7plavB8jPYD2WV8AA/641",
+      "source": "腾讯新闻"
+    },
+    {
+      "url": "https://www.cydao.com/18111.html",
+      "title": "理想汽车公开通勤NOA推送计划，旗舰车型MEGA定于12月发布| 超级 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRsOvuOAyKvxQwETiAVw0OdhLKR2va5H3qtw&s",
+      "image": "https://www.cydao.com/wp-content/uploads/2023/08/2023082506241496-800x585.jpg",
+      "source": "超级充电站"
+    },
+    {
+      "url": "https://automotionglobal.com/vehicles/leapmotor-c16/",
+      "title": "Leapmotor C16, export price and trims | Automotion Global",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCkmNCZGreAgx58BHl841CQtWBpQXAbD9vJQ&s",
+      "image": "https://automotionglobal.com/_next/image/?url=https://cdn.sanity.io/images/rpistipq/production/5341b7ef9c340591cdb42a0aca78653a4f4b93f5-1000x647.webp&w=1920&q=75",
+      "source": "Automotion Global"
+    },
+    {
+      "url": "https://www.evolutionmotors.uz/en/models/leapmotor/c16",
+      "title": "C16",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoI0V0cWdQS1kpEwsOatm_rmV3PqaQApB7FA&s",
+      "image": "https://www.evolutionmotors.uz/storage/catalog/models/2d6c1e82-aa7b-4773-91b2-692cbc34125d.webp?v=2026-07-30T16:25:19+05:00",
+      "source": "Evolution Motors"
+    },
+    {
+      "url": "https://carnewschina.com/2024/06/06/stellantis-backed-europe-bound-leapmotor-to-list-new-c16-suv-on-june-28/",
+      "title": "Stellantis backed Europe bound Leapmotor to list new C16 SUV ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROIDDC9q8HZZYte3L1QRo4Vafct6Wa4Yd2SQ&s",
+      "image": "https://carnewschina.com/wp-content/uploads/2024/06/1488x0_1_autohomecar__ChxoHmYmo1SAbQMhACH3fZvlvW8821.jpg",
+      "source": "Car News China"
+    },
+    {
+      "url": "https://www.cn-autocar.com/Lixiang-L9-Pro-Max-New-Energy-Vehicle-5door-6seats-PHEV-SUV-China-Car-pd559776858.html",
+      "title": "Lixiang L9 Pro Max New Energy Vehicle 5door-6seats PHEV SUV ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdzkMTiIRg6js-NQRb8RlP5M6qD_A1U5bfJg&s",
+      "image": "https://iqrorwxhrpmnll5p.ldycdn.com/cloud/llBpmKiolkSRpkpijqirjq/H60ff972da88645a183612dee2d710466T4.jpg",
+      "source": "Chengdu Zhongyi Tianchuang Technology Development Co., Ltd."
+    },
+    {
+      "url": "https://www.aastocks.com/tc/mobile/news.aspx?newsid=NOW.1526983&newstype=71&newssource=AAFN",
+      "title": "理想(02015.HK)5月交付逾3.33萬輛舉辦專場技術發佈會及發佈全新 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNmmW3CWK-l-963P6A_5Q5rVWW_GwyiD0Q1g&s",
+      "image": "https://plib.aastocks.com/aafnnews/image/medialib/20260601164615240_m.jpg",
+      "source": "AAstocks"
+    },
+    {
+      "url": "https://www.linkedin.com/posts/contemporary-amperex-technology-gmbh_li-auto-l9-livis-precision-cooling-uncompromised-activity-7463544190862262272-rsyo",
+      "title": "Li Auto L9 Livis: Precision Cooling, Uncompromised Speed ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaRv8ONyJTXptT9yTbqKtWTqxq4Opq9EFO4g&s",
+      "image": "https://media.licdn.com/dms/image/v2/D5605AQFUWoBoNMuJIg/feedshare-thumbnail_720_1280/B56Z5PLTlUHwA4-/0/1779444827836?e=2147483647&v=beta&t=iYe1n9yQMqnn-8jqGx41STi5WOWQOralJrxbE_oeF1o",
+      "source": "LinkedIn"
+    },
+    {
+      "url": "https://autonews.gasgoo.com/articles/news/the-9-series-suv-built-by-huawei-and-dongfeng-is-here-2048413956929036288",
+      "title": "The \"9-Series\" SUV Built by Huawei and Dongfeng, Is Here ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlzeSis45eIAoBesWHv3pVsrU6Z97Kdfif-A&s",
+      "image": "https://imagecn.gasgoo.com/moblogo/News/UEditor/image/20260424/6391265223682110971010258.png",
+      "source": "Gasgoo - 盖世汽车"
+    },
+    {
+      "url": "https://www.electrive.com/2024/07/01/leapmotor-launches-c16-three-row-suv-china/",
+      "title": "Leapmotor launches C16 three-row SUV in China - electrive.com",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1_hpfxXtkqxyZFsn8glviLB2SeD3rzd0Irg&s",
+      "image": "https://www.electrive.com/media/2024/07/leapmotor-c16-rear-three-quarter-1400x933.jpg.webp",
+      "source": "electrive.com"
+    },
+    {
+      "url": "https://timeline.sohu.com/news/XZHVyEvn0T",
+      "title": "15万级！上汽新车官宣：9月21日正式预售- 搜狐时间线",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTv7puKaZtK2O10xcWVfw4j50bQkflaO84tLw&s",
+      "image": "https://n1.itc.cn/img7/adapt/wb/sohulife/2026/09/13/178929293319457126_664_2000.JPEG",
+      "source": "时间线- 搜狐"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=TY_YC-uwCzU",
+      "title": "2025 LiAuto L9 PHEV 6-seater 1412km range under $59,000 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSr-Y1kSlOOJxqvrgUM0jK_H0sQZ16Q-weR6A&s",
+      "image": "https://i.ytimg.com/vi/TY_YC-uwCzU/maxresdefault.jpg",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://www.ev-route.com/en/news/epicland-x9-zadebiutuje-24-wrzesnia-dongfeng-i-huawei-celuja-w-aito-m9-oraz-li-l9",
+      "title": "The Epicland X9 will launch on September 24. Dongfeng and ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3EjlpnWE408goe6pWQp9OVkBzDqsZRVtWog&s",
+      "image": "https://api.ev-route.com/storage/news/2026-09/epicland-x9-zadebiutuje-24-wrze-nia-dongfeng-i-hu-1.webp",
+      "source": "Build the optimal travel route for your electric car"
+    },
+    {
+      "url": "https://www.alibaba.com/product-detail/Lixiang-L9-2022-Model-Car-Electric_1600630069124.html",
+      "title": "Lixiang L9 2022 Model Car Electric Vehicle from China for ONE",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTx1SaxBS2YGgS2hiBSklt0wl8g9JMdLTuWdw&s",
+      "image": "https://sc04.alicdn.com/kf/H795bf2cd22294819babe51b81839db77q.jpg",
+      "source": "Alibaba"
+    },
+    {
+      "url": "https://www.scmp.com/business/china-business/article/3354140/nio-slams-ev-price-wars-china-costs-surge-defying-cuts-rival-li-auto",
+      "title": "Nio slams EV price wars in China as costs surge, defying cuts ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgxSqGT19PUbDWilJBm2rDDzTR5Sc9rb7MJg&s",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/540x360/public/d8/images/canvas/2026/05/19/797b5afa-06db-4d32-bb0c-1782811a2ea5_489efce1.jpg?itok=n8YCHApa&v=1779201257",
+      "source": "South China Morning Post"
+    },
+    {
+      "url": "https://auto.news18a.com/news/pic/s252142_8.html?ina_from=chemizhijia",
+      "title": "未来的出行生活，被北京车展这8台车“剧透”完了图片锦集-网通社汽车",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbcFRte1wysCio_Yq92p3pQxwMKSwCs_7ksw&s",
+      "image": "https://img.news18a.com/site/other/202604/ina_17773585675133.jpeg!1200",
+      "source": "网通社汽车"
+    },
+    {
+      "url": "https://cnevpost.com/2025/08/19/huawei-to-launch-new-models-luxeed-aito-aug-25/",
+      "title": "Huawei to launch new models under Luxeed and Aito brands on ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6knpZvzP2idUHcmD162FzGDALAcDLi7t6Bg&s",
+      "image": "https://cnevpost.com/wp-content/uploads/2025/08/2025081902231851.jpg",
+      "source": "CnEVPost"
+    },
+    {
+      "url": "https://www.linkedin.com/posts/liauto_liauto-activity-7467163914368176128-ZLbX",
+      "title": "liauto | Li Auto",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0tGxEQ2MiKcYhrmFgTbnvm5pk_mkza1FWaw&s",
+      "image": "https://media.licdn.com/dms/image/v2/D5622AQH2LteHiXebYQ/feedshare-shrink_800/B56Z6CyAtUKMAg-/0/1780310609004?e=2147483647&v=beta&t=TPu8HhcCDLDZLitLdchmmxp55SKIJHn0k7QqyLQD2_4",
+      "source": "LinkedIn"
+    },
+    {
+      "url": "https://www.schumacherlincolnofdelray.com/",
+      "title": "Welcome to Schumacher Lincoln of Delray – Your Trusted Dealer",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0RS2J3_zHhrA_pCqW3yeXEN1uyl8sDbloLg&s",
+      "image": "https://pictures.dealer.com/l/lincolngroup/1234/5af68a051b8c4864bfbde2430e9f6026.jpg?impolicy=downsize_bkpt&w=520",
+      "source": "www.schumacherlincolnofdelray.com"
+    },
+    {
+      "url": "https://www.cadillac.com/",
+      "title": "Cadillac Luxury Vehicles | Sedans, SUVs, & Electric",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQvkyb-bGabXwWYnW8xSqUL0IYGcJnuQWxEA&s",
+      "image": "https://www.cadillac.com/content/dam/cadillac/na/us/english/index/home-page-refresh/mastheads/2027/aug/02-images/2027-cadillac-homepage-optiq-alt-scroller-s-25CAOPT93002_1_a.jpg?imwidth=1920",
+      "source": "www.cadillac.com"
+    },
+    {
+      "url": "https://k.sina.cn/article_3953476900_eba5452400102j0ws.html?from=finance",
+      "title": "网传零跑汽车被问询，销量好反而经不起查？|蔚来|小鹏汽车|蔚来 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4DYkby6w7qKVbb2EYl_gamJ_2xCT9NRJG3Q&s",
+      "image": "http://k.sinaimg.cn/n/sinakd20115/654/w704h750/20260617/0c88-3ee15486059cc30c41b532385125ab3a.png/w700d1q75cms.jpg",
+      "source": "新浪- 新浪网"
+    },
+    {
+      "url": "https://www.toyota.com/",
+      "title": "New Cars, Trucks, SUVs & Hybrids | Toyota Official Site",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBp8iTc5GxYcZh3h1rjN2-s9raP7BzLHqofQ&s",
+      "image": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:45bf8955-135f-4338-ae2f-3ae0c5b9f288/as/CRS_MY25_0015_V001-M.png",
+      "source": "www.toyota.com"
+    },
+    {
+      "url": "https://www.binance.com/en-AE/square/post/326081269536113",
+      "title": "2026 Leading Car Companies' Major Shift: From Price Wars ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQo23Q0lywk_a4LUuUOgrpdDPbGg-Eh2ldEaA&s",
+      "image": "https://public.bnbstatic.com/image/pgc/20260523/c7fb451a079341ecab774089df9b8730.jpg",
+      "source": "Binance"
+    },
+    {
+      "url": "https://ghlauto.com/sale-leapmotor-c16-china-ev-range-520km-intelligent-driving-pure-electric-suv-extended-range-hybrid-car-219.html",
+      "title": "Leapmotor C16 China EV Range 520km Intelligent Driving Pure ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJcIebIeNwiTKiiMaCm5b6Gjt5rdPhfUn7mw&s",
+      "image": "https://ghlauto.com/u_file/product/24_09_10/00378e6c78.jpg",
+      "source": "GHL Auto"
+    },
+    {
+      "url": "https://carnewschina.com/2025/08/23/september-car-in-august-huaweis-upcoming-pure-electric-aito-m8-sparks-controversy/",
+      "title": "September car\" in August: Huawei's upcoming pure-electric ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzsDDz3OFCJ4kVjqk4T0GyLGALpKkUgcat_Q&s",
+      "image": "https://carnewschina.com/wp-content/uploads/2025/08/e59bbee78987-251-e1755927613353.png",
+      "source": "Car News China"
+    },
+    {
+      "url": "https://www.facebook.com/groups/148932752281422/posts/1586747388499944/",
+      "title": "Extended-range hybrid 5-door SUV with 6 seats",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS91IutEciJNveOXDHOpypF6uAAuEFS7kuQAQ&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=184526331228387",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://www.bmwusa.com/certified-preowned/cpo-special-offers.html",
+      "title": "Explore Special Offers and Financing for Your Certified Pre ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFIqKrOJCg5FnwpIhwba9SHBGdTwf2H6FcnA&s",
+      "image": "https://www.bmwusa.com/content/dam/bmw/marketUS/common/certified-preowned/cpo-special-offers/2024/desktop/OFFER-1-2.49.png.bmwimg.small.png",
+      "source": "BMW USA"
+    },
+    {
+      "url": "https://chinaevpro.com/models/voyah-taishan",
+      "title": "Voyah Taishan | China EV Pro",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEfMBgPbcIHsu-B8gtP12OnKfeDK32It8s0A&s",
+      "image": "https://thzpihfbglhksxsimprj.supabase.co/storage/v1/object/public/model-images/optimized/v1/472c2115234ba7214412ed7d767dd81ea0ab5183ae0a807f75e7b59fa5e34475-800x600-png/w800.webp",
+      "source": "China EV Pro"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "search_type": "all",
+    "recorded_at": "2026-12-02T15:19:38",
+    "query_sha256": "ebde77110a769b2f209d43b76e4e71b3c9d1eafbfc5d85adcfa71505e8aad68b",
+    "source_path": "D:/ai game creat/ad-sentry/fixtures/eval_blind/holdout_public_ads/images/lixiang_l9_city_night.jpg",
+    "exact_matches": 0,
+    "visual_matches": 60,
+    "latency_s": 5.158
+  }
+}

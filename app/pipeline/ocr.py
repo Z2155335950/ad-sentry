@@ -65,15 +65,26 @@ class _Engine:
 class PaddleEngine(_Engine):
     name = "paddleocr"
 
-    def __init__(self, lang: str) -> None:
+    def __init__(self, lang: str, threads: int = 0) -> None:
         from paddleocr import PaddleOCR
 
         last_error: Exception | None = None
-        for kwargs in (
+        variants = []
+        if threads > 0:
+            variants.append(
+                {
+                    "use_angle_cls": True,
+                    "lang": lang,
+                    "show_log": False,
+                    "cpu_threads": threads,
+                }
+            )
+        variants += [
             {"use_angle_cls": True, "lang": lang, "show_log": False},
             {"use_angle_cls": True, "lang": lang},
             {"lang": lang},
-        ):
+        ]
+        for kwargs in variants:
             try:
                 self._ocr = PaddleOCR(**kwargs)
                 return
@@ -98,10 +109,14 @@ class PaddleEngine(_Engine):
 class RapidOcrEngine(_Engine):
     name = "rapidocr"
 
-    def __init__(self, lang: str) -> None:  # rapidocr 自带中英模型，lang 仅保留接口
+    # rapidocr 自带中英模型，lang 仅保留接口
+    def __init__(self, lang: str, threads: int = 0) -> None:
         from rapidocr_onnxruntime import RapidOCR
 
-        self._ocr = RapidOCR()
+        kwargs: dict[str, int] = {}
+        if threads > 0:
+            kwargs["intra_op_num_threads"] = threads
+        self._ocr = RapidOCR(**kwargs)
 
     def run(self, image_path: str) -> list[tuple[object, str, float]]:
         raw = self._ocr(image_path)
@@ -224,46 +239,117 @@ def _image_size(image_path: str) -> tuple[int, int]:
         return (0, 0)
 
 
-_engine: _Engine | None = None
-_engine_tried = False
-_engine_lock = threading.Lock()
-_run_lock = threading.Lock()
+_pool_lock = threading.Lock()
+_pool_idle: list[_Engine] = []
+_pool_sem: threading.BoundedSemaphore | None = None
+_pool_disabled = False
+_backend_failures: set[str] = set()
 
 
-def get_engine() -> _Engine | None:
-    global _engine, _engine_tried
+def _configured_concurrency() -> int:
+    try:
+        value = int(settings.ocr_concurrency)
+    except (TypeError, ValueError):
+        value = 1
+    return max(1, min(8, value))
+
+
+def _build_engine() -> _Engine | None:
     choice = (settings.ocr_engine or "auto").lower()
     if choice == "none":
         return None
-    with _engine_lock:
-        if _engine is not None or _engine_tried:
-            return _engine
-        order = ["paddle", "rapidocr"] if choice == "auto" else [choice]
-        for name in order:
-            try:
-                if name == "paddle":
-                    _engine = PaddleEngine(settings.ocr_lang)
-                elif name == "rapidocr":
-                    _engine = RapidOcrEngine(settings.ocr_lang)
-                else:
-                    logger.warning("未知 OCR_ENGINE=%s，忽略", name)
-                    continue
-                logger.info("OCR 引擎已加载: %s", _engine.name)
-                return _engine
-            except Exception as exc:
-                logger.warning("OCR 引擎 %s 不可用: %s", name, exc)
-        _engine_tried = True
-        return None
+    order = ["paddle", "rapidocr"] if choice == "auto" else [choice]
+    try:
+        threads = max(0, int(settings.ocr_intra_threads or 0))
+    except (TypeError, ValueError):
+        threads = 0
+    for name in order:
+        if name in _backend_failures:
+            continue
+        try:
+            if name == "paddle":
+                engine: _Engine = PaddleEngine(settings.ocr_lang, threads=threads)
+            elif name == "rapidocr":
+                engine = RapidOcrEngine(settings.ocr_lang, threads=threads)
+            else:
+                logger.warning("未知 OCR_ENGINE=%s，忽略", name)
+                continue
+            logger.info("OCR 引擎已加载: %s", engine.name)
+            return engine
+        except Exception as exc:
+            _backend_failures.add(name)
+            logger.warning("OCR 引擎 %s 不可用: %s", name, exc)
+    return None
+
+
+def _semaphore() -> threading.BoundedSemaphore:
+    global _pool_sem
+    with _pool_lock:
+        if _pool_sem is None:
+            _pool_sem = threading.BoundedSemaphore(_configured_concurrency())
+        return _pool_sem
+
+
+def _acquire_engine() -> _Engine | None:
+    """取一个引擎；最多 OCR_CONCURRENCY 个同时在用，用完归还池里复用。"""
+    global _pool_disabled
+    sem = _semaphore()
+    sem.acquire()
+    with _pool_lock:
+        if _pool_idle:
+            return _pool_idle.pop()
+        if _pool_disabled:
+            sem.release()
+            return None
+        engine = _build_engine()
+        if engine is None:
+            _pool_disabled = True
+            sem.release()
+            return None
+        return engine
+
+
+def _release_engine(engine: _Engine) -> None:
+    with _pool_lock:
+        _pool_idle.append(engine)
+    _semaphore().release()
+
+
+def _reset_pool() -> None:
+    """丢弃池内引擎与失败标记；仅供测试与配置热重载。"""
+    global _pool_sem, _pool_disabled
+    with _pool_lock:
+        _pool_idle.clear()
+        _pool_sem = None
+        _pool_disabled = False
+        _backend_failures.clear()
+
+
+def warmup() -> None:
+    """预建并发数量的引擎，避免首批任务各自承担模型加载。"""
+    if (settings.ocr_engine or "auto").lower() == "none":
+        return
+    engines: list[_Engine] = []
+    for _ in range(_configured_concurrency()):
+        engine = _build_engine()
+        if engine is None:
+            break
+        engines.append(engine)
+    if not engines:
+        return
+    with _pool_lock:
+        _pool_idle.extend(engines)
 
 
 def ocr_image(image_path: str | Path, engine: _Engine | None = None) -> OcrResult:
-    engine = engine or get_engine()
-    if engine is None:
-        return OcrResult(status="unavailable", engine=None, error="未找到可用的 OCR 引擎")
+    borrowed = engine is None
+    if borrowed:
+        engine = _acquire_engine()
+        if engine is None:
+            return OcrResult(status="unavailable", engine=None, error="未找到可用的 OCR 引擎")
     started = time.perf_counter()
     try:
-        with _run_lock:
-            raw_items = engine.run(str(image_path))
+        raw_items = engine.run(str(image_path))
     except Exception as exc:
         logger.exception("OCR 失败 %s", image_path)
         return OcrResult(
@@ -272,6 +358,9 @@ def ocr_image(image_path: str | Path, engine: _Engine | None = None) -> OcrResul
             elapsed_ms=int((time.perf_counter() - started) * 1000),
             error=str(exc)[:300],
         )
+    finally:
+        if borrowed:
+            _release_engine(engine)
 
     width, height = _image_size(str(image_path))
     lines = [

@@ -1,36 +1,27 @@
 {% extends "base_instrument.html" %}
 {% block title %}复核 · {{ category_label }} · 素材哨兵{% endblock %}
 
-{% block topbar %}
-{% set media_label = "视频" if asset and asset.media_type == "video" else "图片" %}
-<div class="statusbar">
-  <div class="shell statusbar-inner" aria-label="复核状态">
-    <a class="brandmark" href="/" aria-label="回到检测台">
-      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-        <rect x="3.5" y="3.5" width="17" height="17" rx="4" stroke="currentColor" stroke-width="1.5"/>
-        <circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.5"/>
-        <path d="M12 6v2M12 16v2M6 12h2M16 12h2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-      </svg>
-    </a>
-    <span class="vsep" aria-hidden="true"></span>
-    <div class="sfield">
-      <span class="slabel">素材</span>
-      <span class="svalue mono">{{ asset.sha256[:10] if asset else "—" }}</span>
-    </div>
-    <div class="sfield">
-      <span class="slabel">状态</span>
-      <span class="svalue" id="strip-status">{{ review_status_label }}</span>
-    </div>
-    <div class="sfield">
-      <span class="slabel">总等级</span>
-      <span class="svalue mono levelmark lv-{{ finding.level }}">{{ finding.level }}</span>
-    </div>
-    {% if asset %}
-    <a class="btn" href="/assets/{{ asset.id }}/elements" title="查看元素拆分与逐元素反查">元素拆分</a>
-    {% endif %}
-    <a class="btn strip-btn" href="/" title="回到检测台上传素材并重新检测">重新检测</a>
-  </div>
+{% set level_labels = {"P0": "高风险", "P1": "高风险", "P2": "中风险", "P3": "待确认"} %}
+{% set level_risk = {"P0": "high", "P1": "high", "P2": "medium", "P3": "review"} %}
+{% block statusfields %}
+<div class="sfield">
+  <span class="slabel">素材</span>
+  <span class="svalue mono">{{ asset.sha256[:10] if asset else "—" }}</span>
 </div>
+<div class="sfield">
+  <span class="slabel">状态</span>
+  <span class="svalue" id="strip-status">{{ review_status_label }}</span>
+</div>
+<div class="sfield">
+  <span class="slabel">结论</span>
+  <span class="svalue levelmark lv-{{ finding.level }}">{{ level_labels.get(finding.level, finding.level) }}</span>
+</div>
+{% endblock %}
+{% block statusactions %}
+{% if asset %}
+<a class="btn" href="/assets/{{ asset.id }}/elements" title="查看元素拆分与逐元素反查">元素拆分</a>
+{% endif %}
+<a class="btn" href="/" title="回到检测台上传素材并重新检测">重新检测</a>
 {% endblock %}
 
 {% block head %}
@@ -142,8 +133,9 @@
       <section class="panel signal lv-{{ finding.level }}" aria-labelledby="signal-title">
         <header class="signal-head">
           <div class="signal-title">
-            <span class="signal-level mono">{{ finding.level }}</span>
+            <span class="risk-badge risk-{{ level_risk.get(finding.level, 'review') }}">{{ level_labels.get(finding.level, finding.level) }}</span>
             <h2 class="signal-cat" id="signal-title">{{ category_label }}</h2>
+            <span class="meta mono">{{ finding.level }}</span>
           </div>
         </header>
         <div class="signal-body">

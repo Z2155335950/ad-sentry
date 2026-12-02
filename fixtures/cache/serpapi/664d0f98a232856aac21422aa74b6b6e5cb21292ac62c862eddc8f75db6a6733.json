@@ -1,0 +1,402 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://www.perfectdiary.com/",
+      "title": "Perfect Diary | Makeup and Cosmetics – Perfect Diary Official",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREsdnMHcV_DFVaKAkRsN104itiRsOEaeLmFw&s",
+      "image": "https://www.perfectdiary.com/cdn/shop/files/pc_c2c29636-21a2-41ae-a458-61915d253771_1400x.png?v=1795420653",
+      "source": "www.perfectdiary.com"
+    },
+    {
+      "url": "https://omakase-tokyo.com/products/perfect-diary-animal-eyeshadow-palette",
+      "title": "PERFECT DIARY Animal Eyeshadow Palette – Omakase Tokyo",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4KG0RtgLd1u8uq6Cw-sjfKU5tYpEz_myzWA&s",
+      "image": "https://omakase-tokyo.com/cdn/shop/files/Gold-Photoroom.jpg?v=1738956634&width=1214",
+      "source": "Omakase Tokyo"
+    },
+    {
+      "url": "https://www.tesolife.com/zh/400000366661.html",
+      "title": "PERFECT DIARY EXPLORER EYESHADOW #15 - TESOLIFE特搜商城",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlA7tgTM0C-14Tf_c0Y75Pwm0nRf9k0CQW6A&s",
+      "image": "https://www.tesolife.com/zh/pub/media/catalog/product/6/9/6941311531538.jpg",
+      "source": "Tesolife 特搜商城"
+    },
+    {
+      "url": "https://www.yesstyle.com/en/perfect-diary-explorer-eyeshadow-palette-tiger-02-tiger-14g/info.html/pid.1128990444",
+      "title": "PERFECT DIARY - Explorer Eyeshadow Palette - Tiger ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKupEpoqKiAQ4XroApc8P5sGonUYLOyp35UQ&s",
+      "image": "https://d1flfk77wl2xk4.cloudfront.net/Assets/27/762/XL_p0208576227.jpeg",
+      "source": "YesStyle"
+    },
+    {
+      "url": "https://www.amazon.co.jp/-/en/PERFECT-DIARY-Eyeshadow-Adhesion-Included/dp/B0D4LHTJM5",
+      "title": "Amazon.co.jp: Perfect Diary Green Animal Eye Shadow Palette ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeghY-coWvNdOMRkCEpKQlrDbH8Oq4LxHQgg&s",
+      "image": "https://m.media-amazon.com/images/I/71UCvZxn1WL._AC_UF894,1000_QL80_.jpg",
+      "source": "www.amazon.co.jp"
+    },
+    {
+      "url": "https://www.skincupid.us/products/explorer-eyeshadow",
+      "title": "PERFECT DIARY Explorer Eyeshadow Palette – Skin Cupid",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1q8deNOHdhwLgzz0tmH72UNBOgcepED7MCA&s",
+      "image": "https://www.skincupid.us/cdn/shop/files/ExplorerEyeshadow.png?v=1787677547",
+      "source": "Skin Cupid"
+    },
+    {
+      "url": "https://www.ebay.com/itm/116351049780",
+      "title": "PERFECT DIARY Animal Eyeshadow Palette (1.2g x 12 colors ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAUvpkTG8TDq6BtW_5WZcOq8Pk4IMrnSFEbg&s",
+      "image": "https://i.ebayimg.com/images/g/3pkAAOSwladnBabI/s-l1200.jpg",
+      "source": "eBay"
+    },
+    {
+      "url": "https://www.dealmoon.com/en/product/-explorer-eyeshadow-palette-15-leopard/6741561",
+      "title": "Perfect Diary 完美日记 Explorer Eyeshadow Palette 15 Leopard ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXQ6zUL-vu3SbU53UubjQKz9RiRKx7wfIrVQ&s",
+      "image": "https://imgcache.dealmoon.com/thumbimg.dealmoon.com/dealmoon/6a8/ebd/ef5/4cea2a9cea5a1720cc49a4a.jpg_600_0_3_016b.jpg",
+      "source": "Dealmoon"
+    },
+    {
+      "url": "https://chicdecent.com/products/new-perfect-diary-highly-pigmented-explorer-eyeshadow-palette-red-fox-rabbit-chic-decent-beauty",
+      "title": "Perfect Diary Highly Pigmented Explorer Eyeshadow Palette ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWcitmpz3irzo5YW1LSfMnI8ATKeCb9zik1w&s",
+      "image": "https://chicdecent.com/cdn/shop/files/new-perfect-diary-highly-pigmented-explorer-eyeshadow-palette-red-fox-rabbit-chic-decent-beauty_6.jpg?v=1744762287",
+      "source": "Chic Decent"
+    },
+    {
+      "url": "https://www.amazon.co.jp/-/en/PERFECT-DIARY-Perfect-Eyeshadow-Palette/dp/B0F9WHCY3S",
+      "title": "Amazon.co.jp: PERFECT DIARY Perfect Diary Animal Eyeshadow ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVoHTim9s7G3IT8KeRHe3Az_jpYJO93n9AxA&s",
+      "image": "https://m.media-amazon.com/images/I/71721HiU9DL._AC_UF350,350_QL80_.jpg",
+      "source": "www.amazon.co.jp"
+    },
+    {
+      "url": "https://www.cutehart.com/products/perfect-diary-explorer-twelve-color-eyeshadow-palette-10-fancy-carp-完美日记探险家十二色眼影盘-10锦鲤盘-14g",
+      "title": "Perfect Diary Explorer Twelve Color Eyeshadow Palette 10 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJz5b1uQP8LDiGtxTkH85WUtYA9a2KlmXpFQ&s",
+      "image": "https://www.cutehart.com/cdn/shop/products/20220110-162509_1080x_0754b6f8-dca8-445d-b6b7-879852374e70.webp?v=1678785169",
+      "source": "CuteHart"
+    },
+    {
+      "url": "https://pgmall.my/p/1026/4330",
+      "title": "Perfect Diary Eye Set Eyeshadow Palette+Eyeliner | PGMall",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnYrztfmnBpqS7uD9ZhBUHnl1tWrHNCCep9Q&s",
+      "image": "https://cdn.pgmall.my/image/cache/catalog/seller_store/store29078/product/65633a2099e74sg-11134201-22120-4fhpm9kfeskvb1-600x600.jpeg",
+      "source": "PGMall"
+    },
+    {
+      "url": "https://www.instagram.com/perfectdiary_us/",
+      "title": "Perfect Diary USA (@perfectdiary_us) • Instagram photos and ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRO8KGeWj4I_oMRcvXH1U95ctiPA_30xWv90g&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3280289821872185817",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.lookhealthystore.com/products/perfect-diary-eye-shadow-palette-cruelty-free-12-shades-t2284",
+      "title": "Perfect Diary X Discovery 12 Colors Eyeshadow Palette ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4CaYLBSYJ6N9daNytwZ6CymC6j-LI_DtQmw&s",
+      "image": "https://www.lookhealthystore.com/cdn/shop/products/SKU-02-1.jpg?v=1710346695&width=1080",
+      "source": "LookHealthyStore"
+    },
+    {
+      "url": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=p0704264021866",
+      "title": "官方授權經銷》Perfect Diary 完美日記探險家十二色眼影15 野豹 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQkSowG0xfDiAqUteYNsIR8zZYu6Rtjiw5QQ&s",
+      "image": "https://photo.s3.com.tw/YA/S00017216/20230915120818487_750_0_80.jpg",
+      "source": "Yahoo購物中心"
+    },
+    {
+      "url": "https://cbeautymall.com/products/perfect-diary-lunar-new-year-limited-edition-golden-tiger-ink-cat-eyeshadow-palette",
+      "title": "PERFECT DIARY Golden Tiger & Ink Cat Eyeshadow Palette ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQskMiKEZude8ctSo84mVHpKLuWJHLqr7zylg&s",
+      "image": "https://cbeautymall.com/cdn/shop/files/5_fae54ebc-812c-4623-afe1-45936baef61d_160x160_crop_center.png?v=1735200786",
+      "source": "CbeautyMall.com"
+    },
+    {
+      "url": "https://www.yami.com/us/en/b/perfect-diary/5521",
+      "title": "PERFECT DIARY - Yami",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7gLwX_HjkVUIbhDFUYuCEc0QKBTmFhMSPSg&s",
+      "image": "https://cdn.yamibuy.net/item/dce8c4668ecbe4876db3b68a2ac31b90_465x465.webp",
+      "source": "Yami"
+    },
+    {
+      "url": "https://www.instagram.com/p/DRULmBgCZSo/",
+      "title": "🐾Perfect Diary's iconic Animal Eyeshadow Palettes are now ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrXdIDc6qlUiikb7NKETTXkLnDpKbcBXJiIQ&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3770689765570633960",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.yesstyle.com/en/perfect-diary-explorer-eyeshadow-palette-cat-09-cat-14g/info.html/pid.1128990445",
+      "title": "PERFECT DIARY - Explorer Eyeshadow Palette - Cat | YesStyle",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXWvLvIzAEKCOA6SzXiPwMe_LYMiZzRd7PCw&s",
+      "image": "https://d1flfk77wl2xk4.cloudfront.net/Assets/28/762/l_p0208576228.jpeg",
+      "source": "YesStyle"
+    },
+    {
+      "url": "https://delilahcosmetics.com/blogs/news/the-secret-animal-ingredients-in-your-makeup",
+      "title": "The Secret Animal Ingredients in Your Makeup – delilah Cosmetics",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSynJi0pU0Agpx35EBAShVQA3k08U0bsn6PKg&s",
+      "image": "http://delilahcosmetics.com/cdn/shop/articles/DELILAH_BLOGPOST_2_FEB_The_Secret_Animal_Ingredients_in_Your_Makeup_19cbfa1c-4028-463d-b0c1-4845383787f9.jpg?v=1752758960",
+      "source": "delilah Cosmetics"
+    },
+    {
+      "url": "https://www.amazon.co.jp/-/en/Perfect-Animal-Palette-Popular-Glitter/dp/B0DBLLPZCJ",
+      "title": "Amazon.co.jp: Perfect Diary [Cool Blue] Animal Eye Shadow ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTNi4rWJSoyAOPx04R0td5yjnL5mzntJ3UTw&s",
+      "image": "https://m.media-amazon.com/images/I/71VbkVdqM+L._AC_UF894,1000_QL80_.jpg",
+      "source": "www.amazon.co.jp"
+    },
+    {
+      "url": "https://www.reddit.com/r/OliveMUA/comments/1pwbmgu/do_you_think_perfect_diarys_explorer_palette/",
+      "title": "Do you think Perfect Diary's Explorer Palette would work on ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwvMB35YZ0xdCIwFt1Y7Blv80BrV7cYdvUVQ&s",
+      "image": "https://preview.redd.it/do-you-think-perfect-diarys-explorer-palette-would-work-on-v0-rv2yzez8gl9g1.jpg?width=640&crop=smart&auto=webp&s=ff816111907eeafb3a47dd09e355dccaf6c119d2",
+      "source": "Reddit"
+    },
+    {
+      "url": "https://cheetah.org/uk/2024/09/11/unleashing-beauty-with-purpose-the-cheetah-collection-by-chantecaille/",
+      "title": "Beauty with Purpose: The Cheetah Collection by Chantecaill",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtAsRIQue9Xzdajk_r5R8qu_JwPcLubpBJxQ&s",
+      "image": "https://cheetah.org/uk/wp-content/uploads/sites/6/2024/09/Makeup-collection-from-Canva.png",
+      "source": "Cheetah Conservation Fund"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=Spw4b4TVJCI",
+      "title": "Perfect Diary X Discovery Leopard Awakening Eyeshadow ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAVhvwucB6fTHp-2p5jl4Uy2BiUGAAAPNFwg&s",
+      "image": "https://i.ytimg.com/vi/Spw4b4TVJCI/maxresdefault.jpg",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://girlstyle.com/sg/article/62503/perfect-diary-s-eyeshadow-palettes-are-inspired-by-animal-eyes-free-shipping-to-singapore",
+      "title": "Perfect Diary's Eyeshadow Palettes Are Inspired By Animal Eyes",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTO9-8X3GudxSgXVT48WSVUTEuedohXdIS_Pw&s",
+      "image": "https://images-sg.girlstyle.com/wp-content/uploads/2020/05/Perfect-Diary-Explorer-animal-eyeshadow-palette-8.jpg",
+      "source": "girlstyle.com"
+    },
+    {
+      "url": "https://www.pinterest.com/pin/tiger-love--23573598042633963/",
+      "title": "Lavera Beauty Ad: Lion & Zebra Eyeliner Collection by ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSl7o80O9R1QK61GXNIlO34rIr7nht0_Ygjdw&s",
+      "image": "https://i.pinimg.com/736x/7d/0c/6d/7d0c6d85c22c4c4ea1b6211021df7dba.jpg",
+      "source": "Pinterest"
+    },
+    {
+      "url": "https://www.perfectdiary.com/collections/eyes",
+      "title": "Eye Makeup | Eyeshadow & Mascara – Perfect Diary Official",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRx1Yxq3i8BptJBa6UHSpz8oqFGyL1iBkCbwQ&s",
+      "image": "https://www.perfectdiary.com/cdn/shop/files/b46d32ef82bb9ca00b5f6c21146b27b1_900x.png?v=1795678674",
+      "source": "Perfect Diary"
+    },
+    {
+      "url": "https://www.facebook.com/DiscoveryChannelIndiaOfficial/posts/hello-pet-lovers-to-turn-your-aww-into-awe-discovery-channel-has-teamed-up-with-/2926400040753225/",
+      "title": "Hello, pet lovers! To turn your aww into awe, @Discovery ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHm331Fcjjjfh53VFDtguXu45jCQw3EoWHFg&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=2926390317420864",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://www.posterux.com/products/posterux-001878",
+      "title": "Big Cat Eyes Poster – Lion Tiger Leopard | Posterux",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBbkcHFCGz6bqFasDGmjI1bg1x98eniDRa6w&s",
+      "image": "http://www.posterux.com/cdn/shop/files/posterux.0001878.png?v=1789279437",
+      "source": "Posterux"
+    },
+    {
+      "url": "https://www.yesstyle.com/en/perfect-diary-explorer-eyeshadow-palette-tiger-and-cat-19-tiger-and/info.html/pid.1134196289",
+      "title": "PERFECT DIARY - Explorer Eyeshadow Palette - Tiger And ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpjYYYB6DB6uiuJ_Q9wiKVQlVnNSqOY5I_Pw&s",
+      "image": "https://d1flfk77wl2xk4.cloudfront.net/Assets/62/635/l_p0217763562.jpg",
+      "source": "YesStyle"
+    },
+    {
+      "url": "https://www.lookhealthystore.com/collections/perfect-diary",
+      "title": "Perfect Diary Cosmetics - makeup product for face, eyes ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLMf_oizwm4bFEuCDccS9QCIuVJUOyk-Mskw&s",
+      "image": "https://www.lookhealthystore.com/cdn/shop/files/T5258.jpg?v=1759140713&width=2000",
+      "source": "LookHealthyStore"
+    },
+    {
+      "url": "https://shopee.tw/Perfect-Diary完美日記野豹系列🐆-秋冬妝容-煙燻妝-跩酷跩酷🖤-i.70519716.19763618736",
+      "title": "Perfect Diary完美日記野豹系列🐆 秋冬妝容煙燻妝跩酷跩酷 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNZ9y7ORbrQERQRRJyWZql8aKXj8cFN2kAkw&s",
+      "image": "https://down-tw.img.susercontent.com/file/tw-11134207-23020-m36pf86w8gnv97",
+      "source": "蝦皮購物"
+    },
+    {
+      "url": "https://cbeautymall.com/products/perfect-diary-butterfly-snow-leopard-eyeshadow-palette",
+      "title": "PERFECT DIARY Butterfly & Snow Leopard Eyeshadow Palette ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUAu1qrWnulKH_8chFvjIFn7yUpmtsDGiFDQ&s",
+      "image": "http://cbeautymall.com/cdn/shop/files/42e78b1dc0e8d98b74897a7dd81df23e_af10b3d3-d146-43f4-9187-ad32da98b63a.jpg?v=1746688448",
+      "source": "CbeautyMall.com"
+    },
+    {
+      "url": "https://www.nwf.org/",
+      "title": "National Wildlife Federation",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZQCAWkKn3C2rVKfCIc9f32_Vp3yCS1VIpxg&s",
+      "image": "https://www.nwf.org/-/media/NEW-WEBSITE/Announcements/Lightbox/2611010_YE_giving-tuesday_lighbox.jpg",
+      "source": "www.nwf.org"
+    },
+    {
+      "url": "https://www.maccosmetics.com/products/smoke-ice-eye-shadow-duo",
+      "title": "Smoke + Ice Special-Edition Eye Shadow Duo Set| MAC Cosmetics",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDgybEvMntmU0D7bjDwp6jthgeR1YYgPhy8Q&s",
+      "image": "https://www.maccosmetics.com/cdn/shop/files/mc_sku_SB6Q01_3000x3000_1.png?format=webp&v=1796059593&width=2000",
+      "source": "MAC Cosmetics"
+    },
+    {
+      "url": "https://nationalzoo.si.edu/",
+      "title": "Smithsonian's National Zoo and Conservation Biology Institute",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlNhKf2USKH-yAMVVq2-rHX2tRnosalIhyTw&s",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/wide/public/2026-11/20261117-2026.11.17_Cheetah_cub first exam_r5ii_BJK.00_16_54_05.Still001-001BK.jpg?h=e7bb65ee&itok=AJdz_V0Y",
+      "source": "nationalzoo.si.edu"
+    },
+    {
+      "url": "https://www.facebook.com/perfectdiarybeautyph/",
+      "title": "Perfect Diary PH (@perfectdiarybeautyph) • Facebook",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0gwv1IdmKsjdBEoJGO1_dpLf3SX5lyLNrOg&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=321062037606983",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=PZA8zBQQmSo",
+      "title": "Perfect Diary Eyeshadow Palettes Review (Puppy, Giant Panda ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRs0mxeZYvstSgAvEl4jZ8zbGBPdMwcBu70yw&s",
+      "image": "https://i.ytimg.com/vi/PZA8zBQQmSo/sddefault.jpg",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://macolala.com/products/explorer-eyeshadow-palette-02-tiger-1-20085727",
+      "title": "Explorer Eyeshadow Palette 02 Tiger – Macolala",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYs1wHNC8C7w4OFBFLgevK-EGgXpKi5wzdLw&s",
+      "image": "http://macolala.com/cdn/shop/files/1_02_42742bb4-2d64-4555-99af-ca0954e1c61a.jpg?v=1745805467",
+      "source": "Macolala"
+    },
+    {
+      "url": "https://baike.baidu.com/en/item/Perfect Diary/1420069",
+      "title": "Perfect Diary（a new-generation professional beauty brand ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSp1V9VIm_uDWRW7_cfN82IAoAr_jGwQA0X5w&s",
+      "image": "https://gbaike-image.cdn.bcebos.com/7aec54e736d12f2eb9385d61ec95c2628535e5ddc220/7aec54e736d12f2eb9385d61ec95c2628535e5ddc220_url?x-bce-process=image/format,f_auto/resize,m_lfit,w_400,limit_1",
+      "source": "baike.baidu.com"
+    },
+    {
+      "url": "https://www.tiktok.com/@bishuwish/photo/7673187733950549279",
+      "title": "P.Louise really created an entire cheetah-print beauty ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_S8ZW-cpk_6bSVp0dLwJgN-GJOy0Ksp_wXA&s",
+      "image": "https://www.tiktok.com/api/img/?itemId=7673187733950549279&location=3&aid=1988&index=0",
+      "source": "TikTok"
+    },
+    {
+      "url": "https://www.yslbeautyus.com/",
+      "title": "Cyber Monday | 30% Off Sitewide & Exclusive Gifting | YSL Beauty",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfUpxTUEvx7pZenii_iNhjWYCTZaP-0G4hkg&s",
+      "image": "https://www.yslbeautyus.com/dw/image/v2/AANG_PRD/on/demandware.static/-/Sites-ysl-us-Library/default/dw754c4b39/images/homepage/2026/holiday/MOBILE-HP_cyber-monday.webp?sw=430&sh=538&sm=cut&sfrm=jpg&q=85",
+      "source": "www.yslbeautyus.com"
+    },
+    {
+      "url": "https://www.brookfieldzoo.org/visit",
+      "title": "Visit | Brookfield Zoo Chicago",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhkxS33DaQzyF0Z3PA9Y5O--j3F0kOoo0PSA&s",
+      "image": "https://www.brookfieldzoo.org/cache/assets/y4b3fp715dyu/106U0NjlLkMYdZ77BsdQmG/81d9586c5d5f88cd10e2cbcccd25387b/c469d5ff785f5673e6903db468d91949a67c2125.jpg?fm=jpg&fl=progressive",
+      "source": "Brookfield Zoo"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "search_type": "all",
+    "recorded_at": "2026-12-02T15:20:39",
+    "query_sha256": "664d0f98a232856aac21422aa74b6b6e5cb21292ac62c862eddc8f75db6a6733",
+    "source_path": "D:/ai game creat/ad-sentry/fixtures/eval_blind/holdout_public_ads/images/perfectdiary_leopard_lip.jpg",
+    "exact_matches": 0,
+    "visual_matches": 60,
+    "latency_s": 6.482
+  }
+}

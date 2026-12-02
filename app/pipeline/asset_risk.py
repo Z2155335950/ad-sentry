@@ -64,14 +64,6 @@ COVERAGE_LABELS = {
     "trademark": "商标权（OCR 词表）",
     "ad_compliance": "广告合规（OCR 词表）",
 }
-ELEMENT_UNCHECKED_LABELS = {
-    "copyright": "元素级著作权",
-    "trademark": "元素级商标权",
-    "portrait": "元素肖像",
-    "ad_compliance": "元素合规",
-    "font": "字体",
-}
-
 
 def _max_level(levels: list[str]) -> str:
     valid = [level for level in levels if level in LEVEL_SCORES]

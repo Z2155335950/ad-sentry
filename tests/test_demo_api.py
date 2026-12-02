@@ -92,6 +92,28 @@ def test_csv_export_contains_required_columns_and_sources(monkeypatch):
         assert "干扰1.png" in single.content.decode("utf-8-sig")
 
 
+def test_holdout_replay_page(monkeypatch):
+    with _client(monkeypatch) as client:
+        index = client.get("/demo")
+        assert index.status_code == 200
+        assert "打开 30 张回放" in index.text
+
+        response = client.get("/demo/holdout")
+        assert response.status_code == 200
+        assert "一次看完 30 张素材的检测结果" in response.text
+        assert "avatr_07_kv_person.jpg" in response.text
+        assert "/demo/holdout/thumb/0" in response.text
+        assert "公开品牌官网留出集" in response.text
+
+
+def test_holdout_real_intake(monkeypatch):
+    with _client(monkeypatch) as client:
+        page = client.get("/demo/replay30")
+        assert page.status_code == 200
+        assert "开始批量检测" in page.text
+        assert "/api/upload/batch" in page.text
+
+
 def test_demo_disabled_returns_404(monkeypatch):
     monkeypatch.setattr(settings, "demo_mode", False)
     monkeypatch.setattr(settings, "worker_in_app", False)

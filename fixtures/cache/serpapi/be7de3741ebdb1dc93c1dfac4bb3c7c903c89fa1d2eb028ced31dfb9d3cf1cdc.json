@@ -1,0 +1,511 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://m.adquan.com/case2/detail-365060",
+      "title": "京东重阳节：家，会为爱改变2次| 广告门",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3SFPf4NwEbr3rk37yMDmF6OQ42zrFnG0atA&s",
+      "image": "https://oss.adquan.com/uploads_img/1793086771454799.webp",
+      "source": "广告门"
+    },
+    {
+      "url": "https://www.amazon.com/Hypershell-Ultra-Exoskeleton-Hiking-Effort/dp/B0GTQP7N9T",
+      "title": "Amazon.com: Hypershell X Ultra S Exoskeleton for Walking ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfFQBpNoEOnFSnXwZZWmAEtNuMiKc2__ZVrw&s",
+      "image": "https://m.media-amazon.com/images/I/71sw71bcpnL._AC_UF894,1000_QL80_.jpg",
+      "source": "Amazon.com"
+    },
+    {
+      "url": "https://guangtao.taobao.com/product-f3339f12615de9687202b16148722fd868e1e9de8b90486fff9ef8704a09b749.html",
+      "title": "Powrknee膝动力外骨骼-Powrknee膝动力外骨骼促销价格、Powrknee ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZvJy5ITGpnLw8WB1PrKj923iGWWwT3ixCuQ&s",
+      "image": "https://g-search1.alicdn.com/img/bao/uploaded/i4/i4/3190518239/O1CN01fpknsh2AjWLO2nAl9_!!3190518239.jpg",
+      "source": "淘宝逛一逛"
+    },
+    {
+      "url": "https://www.ebay.com/itm/376591179431",
+      "title": "Robotic Legs – VIGX Kenqing Ant-H1 Exoskeleton Robot Dual ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQHqAIDEX1FyL_Gn3t48lMZQonDYFj176HWg&s",
+      "image": "https://i.ebayimg.com/images/g/HMwAAeSwEGFoqAVm/s-l400.png",
+      "source": "eBay"
+    },
+    {
+      "url": "https://post.m.smzdm.com/p/awwdleop/",
+      "title": "一万六的\"机械腿\"火进景区：先别急着买，租两小时就明白了_其他 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNvl2DHeHL6Xf5I1y0c_ZhnUFQ1IhFKmk4Cw&s",
+      "image": "https://a.zdmimg.com/202611/20/6affb7c75a6141486.png_e600.jpg",
+      "source": "什么值得买"
+    },
+    {
+      "url": "https://www.amazon.com/Hypershell-Exoskeleton-Intelligent-Activities-Batteries/dp/B0GJDFN7WT",
+      "title": "Amazon.com: Hypershell X Ultra Exoskeleton, Leg Strength ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRO-zmXkt6gGIAtZsUCge2tQ6gojwDpZiedBQ&s",
+      "image": "https://m.media-amazon.com/images/I/61Pcs3pKVtL._AC_UF894,1000_QL80_.jpg",
+      "source": "Amazon.com"
+    },
+    {
+      "url": "https://www.alibaba.com/product-detail/AI-Powered-Wearable-Exoskeleton-Robot-for_1601919584933.html",
+      "title": "AI Powered Wearable Exoskeleton Robot for Hiking Walking ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6dSpzmhkQHv6HKZ2Agy2WKR0-5pvADXd-cQ&s",
+      "image": "https://sc04.alicdn.com/kf/H208562601eca45b887572a51af4bbe0bh.jpg",
+      "source": "Alibaba"
+    },
+    {
+      "url": "https://www.dealmoon.com/guide/1013041",
+      "title": "现实版死亡搁浅装备上线！》Hypershell X Pro 机械腿深度测评 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEnfrXDmoiayvZ8dY3b4q61Ru618J5nGZMEw&s",
+      "image": "https://imgcache.dealmoon.com/fsvrugccache.dealmoon.com/us2511/ugc/cb8/c12/d31/bb8900ae798a7fc22598d93x1920x1440x2880.jpeg_1080_0_3_3ca6.jpeg",
+      "source": "Dealmoon"
+    },
+    {
+      "url": "https://www.oddgifts.com/products/powered-walking-exoskeleton",
+      "title": "Powered Walking Exoskeleton | AI Outdoor Leg Assist ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgXdbLBKtHNETVss87ff1lPWIUTEl97b3kxQ&s",
+      "image": "http://www.oddgifts.com/cdn/shop/files/powered-walking-exoskeleton.jpg?v=1792706467",
+      "source": "OddGifts.com"
+    },
+    {
+      "url": "https://www.instagram.com/p/Dc0HknBjduZ/",
+      "title": "🚀 Move further. Move smarter. Feel the difference. The ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5oJcWqvs8hNonkS25HgxxQWWluuTzjaZn9w&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3977837654540378552",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://agade-exoskeletons.com/en/agadexo-lowback/",
+      "title": "Agadexo Lowback | Esoscheletri Agade",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9HIraIHy_IawhpO4ISNQndVDa5988tsi-Lg&s",
+      "image": "https://agade-exoskeletons.com/wp-content/uploads/2025/12/Immagini-per-caratteristiche-03.png",
+      "source": "Agade"
+    },
+    {
+      "url": "https://work-gloves-factory.en.made-in-china.com/product/HroRXPJvCVhS/China-Powered-Robotic-Legs-Knee-Lower-Limb-Support-Soft-Rehabilitation-Exoskeleton-Robot-for-Walking.html",
+      "title": "Powered Robotic Legs Knee Lower Limb Support Soft ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRiTEnHYRalErtWMxV36bte8nX_vlDpdDsDgA&s",
+      "image": "https://image.made-in-china.com/155f0j00yjFMCVPlQnbR/Wearable-Electronic-Motors-Powered-Ai-Best-Walking-Exoskeleton-Equipment-Robot-for-Sports-Elderly.jpg",
+      "source": "Qingdao Fillsense Technology Co., Ltd"
+    },
+    {
+      "url": "https://www.reddit.com/r/WaltDisneyWorld/comments/1w6d35b/leg_exoskeletons_for_walking_in_parks/",
+      "title": "Leg Exoskeletons for Walking In Parks : r/WaltDisneyWorld",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIUauD2dW1Mkw95i7zY0k3e6HIAaSVpEVR8w&s",
+      "image": "https://i.redd.it/17tw969o5cnh1.jpeg",
+      "source": "Reddit"
+    },
+    {
+      "url": "https://guangtao.taobao.com/product-a2ae91c089a901edbd9093679b4a08d89579a93de825a6edbc2d449d21ca110d.html",
+      "title": "智能登山助力机器人-智能登山助力机器人促销价格、智能登山助力 ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwc33YOFDD3vPAHrheOzCjhyp7xNAc8kSG8A&s",
+      "image": "https://g-search3.alicdn.com/img/bao/uploaded/i4/i4/105617029/O1CN01tKMXi7N9RrK1chua_!!105617029.jpg_360x360q90.jpg_.webp",
+      "source": "淘宝逛一逛"
+    },
+    {
+      "url": "https://www.alibaba.com/product-detail/Hypershell-Knee-Exoskeleton-Lower-Limb-Mobility_1601892000270.html?mark=google_shopping&pcy=gb_en",
+      "title": "Hypershell Knee Exoskeleton Lower Limb Mobility Gear for ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS27Jac5wYp79B98IVFyNozkcCG0-qZtzQ5dA&s",
+      "image": "https://sc04.alicdn.com/kf/Hbe34f66f23bd4cf39b9d87dee7bd00d2a.jpg",
+      "source": "Alibaba.com"
+    },
+    {
+      "url": "https://exoskeletonreport.com/product/angel-suit-h10/",
+      "title": "Angel Suit H10 - Exoskeleton Report",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTth5n2j3eY7aJizV4PxUD21HCahSCVSY_M0A&s",
+      "image": "https://exoskeletonreport.com/wp-content/uploads/2025/12/Angel-Robotics-Angel-Suit-H10-application-1.jpeg",
+      "source": "Exoskeleton Report"
+    },
+    {
+      "url": "https://vigx.ai/products/ant-h1-pro-walking-assist-robot",
+      "title": "VIGX Ant-H1 Pro AI-Powered Wearable Exoskeleton Walking ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXR3tPZCB9sdrhUb-Fq4XAgytnel6ZAVr8rA&s",
+      "image": "https://vigx.ai/cdn/shop/files/H1_PRO_21.png?v=1762164860&width=750",
+      "source": "VIGX"
+    },
+    {
+      "url": "https://cagierhomecare.com/product/smart-walking-aid-exoskeleton/",
+      "title": "Smart Walking Aid Exoskeleton | 60% Power Assist Technology ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhdCtWGCXxv6KMAcYZvMMuHvOob1gUAt3AGA&s",
+      "image": "https://cagierhomecare.com/wp-content/uploads/2026/04/compress-Smart-Walking-Aid-Exoskeleton-60-Power-Assist-Technology-01.jpg",
+      "source": "Cagier Homecare"
+    },
+    {
+      "url": "https://timeline.sohu.com/news/OD8lxH7I4v",
+      "title": "上万块的机械外骨骼，真的能让你机械飞升吗？ - 搜狐时间线",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCo_D3ssfLDY8im2XvqFixGn43AFp14Cm1Lw&s",
+      "image": "https://n1.itc.cn/img7/adapt/wb/sohulife/2026/11/11/179432672329157051_664_2000.PNG",
+      "source": "时间线- 搜狐"
+    },
+    {
+      "url": "https://www.angel-robotics.com/en/products/angel-suit/h10",
+      "title": "ANGEL SUIT H10 | Angel Robotics",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjPxlwG1znvzMACwNZuEuoL4uapoiLTI2fpQ&s",
+      "image": "https://www.angel-robotics.com/images/products/angel-suit/h10/application-4.jpg",
+      "source": "www.angel-robotics.com"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DYj7PBYOwKj/",
+      "title": "So I tried the all new Hypershell x Ultra S exoskeleton ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1AFcPp0qSPh32FCZKwuMsG37ESHbYxHTRfA&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3901222219249549987",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://pingce.ifeng.com/c/8tHtcj3Zhje",
+      "title": "极壳科技发布Hypershell X Ultra S外骨骼：搭载端到端AI运动控制 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiTAZqkeuczjGGzUBEjERbGp2HNggd-qRzTw&s",
+      "image": "https://x0.ifengimg.com/ucms/2026_21/1C4030A3CD8D37A8586C94022019F783FEC8E720_size69_w1265_h843.jpg",
+      "source": "凤凰网评测"
+    },
+    {
+      "url": "https://work-gloves-factory.en.made-in-china.com/product/HplrFRzCCbWg/China-Electronic-Leg-Support-Ai-Robot-Device-Walking-Running-Assist-Sports-Exoskeleton.html",
+      "title": "Electronic Leg Support Ai Robot Device Walking Running ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSElkMsNqNx8PLOnBMrVFM38hlooeVv300KvA&s",
+      "image": "https://image.made-in-china.com/365f3j00ejJZSMClDKqA/Electronic-Leg-Support-Ai-Robot-Device-Walking-Running-Assist-Sports-Exoskeleton.webp",
+      "source": "Qingdao Fillsense Technology Co., Ltd"
+    },
+    {
+      "url": "https://gizmodo.com/let-ai-do-the-heavy-lifting-with-the-400-off-hypershell-x-pro-exoskeleton-hiking-just-got-easier-and-cheaper-2000776453",
+      "title": "Let AI Do the Heavy Lifting With the $400-Off Hypershell X ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUwsCuOtEtfZOl9s4eFYUXEnec4O_D3Wlcaw&s",
+      "image": "https://gizmodo.com/app/uploads/2026/06/Hypershell-X-Pro-Exoskeleton.jpg",
+      "source": "Gizmodo"
+    },
+    {
+      "url": "https://www.amazon.com/clp/B0FWKGGVWV",
+      "title": "Amazon.com: Wearable Bionic Power Exoskeleton for Walking",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3xyOjzNGCoT41Nh4yT2G-yskW5i_J7uXWyQ&s",
+      "image": "https://m.media-amazon.com/images/I/71sw71bcpnL._AC_UL450_SY450_QL70_.jpg",
+      "source": "Amazon.com"
+    },
+    {
+      "url": "https://www.alibaba.com/countrysearch/CN/production-operative.html",
+      "title": "Production Operative China Trade,Buy China Direct From ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgkagXF08uBb-OkRYAUfHFARt3S85_rWDq0g&s",
+      "image": "https://s.alicdn.com/@sc04/kf/Ha9c7cf17f2614a8bb2c2859380281401N/Latest-Products-2026-Wearable-Leg-Exoskeleton-AI-Robot-for-Elderly-Walking-Assistance-Device-Exoskeleton-for-Hiking.jpg",
+      "source": "Alibaba.com"
+    },
+    {
+      "url": "https://www.erste-hilfe-verbandskasten.at/Powerlifting-De-Una-Sola-Punta-Competition-De-13-Mm-100-Cuero-402829/",
+      "title": "Cinturón De Powerlifting LiftingLarge Cinturón De ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-_zNsbUOUagxpTLPhjREjRKYpoREOGhD4Fg&s",
+      "image": "https://i.ebayimg.com/images/g/PKQAAeSwwS5qj4Ah/s-l1200.webp",
+      "source": "erste-hilfe-verbandskasten.at"
+    },
+    {
+      "url": "https://store.futex.hk/en/products/vigx-ant-h1-pro",
+      "title": "VIGX Ant-H1 Pro Walking Assist Robot │FUTEX STORE",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-MH2oUBRbvnux1YTyeWrGSXRpNY8TCdlyPw&s",
+      "image": "https://img.shoplineapp.com/media/image_clips/6ab10c5612394e4d6e5c0e01/original.jpg?1789987925=&owner_id=607508801e7ce400584a34bf",
+      "source": "FUTEX Store - Futex Corporation Limited"
+    },
+    {
+      "url": "https://www.tomsguide.com/wellness/fitness/ending-soon-save-up-to-usd300-on-hypershells-exoskeletons",
+      "title": "Ending soon! Save up to $300 on Hypershell's exoskeletons ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTi12vzVyQs3KzWS9-dGEtmqRnzxXvbCXtdPg&s",
+      "image": "https://cdn.mos.cms.futurecdn.net/ZvyJuakrRpWuj8hEdyRWx4-1200-80.jpg",
+      "source": "Tom's Guide"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=e3QV9HDmGpU",
+      "title": "I Just Tried an EXOSKELETON from Hypershell! - YouTube",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqMaVTl_sBoAlPJ4AGQ-I1fSII39-Zo5_IFQ&s",
+      "image": "https://i.ytimg.com/vi/e3QV9HDmGpU/maxresdefault.jpg",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://guangtao.taobao.com/product-426ce320e9235edb84b74704c578fa452dc73392219c301d985624877e6b0e42.html",
+      "title": "极壳外骨骼租赁-极壳外骨骼租赁促销价格、极壳外骨骼租赁品牌- 淘宝",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPJCyGgTOCkrFYk30MXhJ2JQLMCP7-1gMGVA&s",
+      "image": "https://g-search1.alicdn.com/img/bao/uploaded/i4/i1/2208694904508/O1CN01ZOv3nE1jAicDsLLwj_!!2208694904508.jpg_360x360q90.jpg_.webp",
+      "source": "淘宝逛一逛"
+    },
+    {
+      "url": "https://sourcing.hktdc.com/en/Product-Detail/HIking-Walking-Assist-Robot-1Z03LL000",
+      "title": "HIking & Walking Assist Robot | Wearable Technologies ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSePMur9b4HDm3oGiPhX5sIKauqPv-5Yv5Z5Q&s",
+      "image": "https://sourcing-media.hktdc.com/product-original/HIking-20-20Walking-20Assist-20Robot/2b6800d2369a4da3ad8077ea950fc3d5",
+      "source": "HKTDC Sourcing"
+    },
+    {
+      "url": "https://exoskeletonreport.com/product/pi-sport-assist-robot-exoskeleton/",
+      "title": "Π (Pi) Sports Assist - Exoskeleton Report",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNy_kK2j-rJsGRJRCNtM_CQWtvOB9rSMD8gA&s",
+      "image": "https://exoskeletonreport.com/wp-content/uploads/2024/12/VIGX-Pi-with-person-Luban-Exo-2024-Exoskeleton-Catalog.jpg",
+      "source": "Exoskeleton Report"
+    },
+    {
+      "url": "https://sg.hypershell.tech/pages/exoskeleton-101-beginners-guide",
+      "title": "Exoskeleton 101 - The Science Behind Exoskeletons ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbUtdKIKMsG8kaw3aWw0pwyKbwHDwzzMhkWA&s",
+      "image": "https://sg.hypershell.tech/cdn/shop/files/preview_images/850ef6a1cc6749b097fe05635b76a836.thumbnail.0000000000.jpg?v=1784627715",
+      "source": "Hypershell SG"
+    },
+    {
+      "url": "https://www.instagram.com/p/Dex_uBRiMv6/",
+      "title": "More to explore. Less effort along the way. 🌿 Up stone ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFOZwsVYwyR4S2EsJ4mouNS6fISvL6b5KfgQ&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=4013267998367528452",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.leikeji.com/article/79300",
+      "title": "外骨骼要普及了？航墨IRMO们IFA整大活：一遍轻便化一边AI化- 雷科技",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBR6KRKz8VkRUTiTAMP9Ufx1VYI1QJsO_ISA&s",
+      "image": "https://img.leikeji.com/resource/img/edc740575dca4899833939b6098a8cc0.webp",
+      "source": "雷科技"
+    },
+    {
+      "url": "https://www.aliexpress.com/i/1005010626068070.html",
+      "title": "Mammoth man electric mountain climbing stairs exoskeleton AI ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsbJTanaJsYKyzj_NOx-_tBZaiOVM915RIRQ&s",
+      "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sbf26f53a088a4a5e9fbe80d7a38b2f743.jpg",
+      "source": "AliExpress"
+    },
+    {
+      "url": "https://biz.chosun.com/en/en-industry/2026/03/29/Q2JZR3HWXJATJCSXXCXRVU7DA4/",
+      "title": "Wearable robot boosts hiking ease in South Korea but sparks ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdR_g3-oVqydJAO296engXfhL4SGrg7kUeUQ&s",
+      "image": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosunbiz/GJKJ3WLHZZGSLKF44XZJLIMKOI.gif",
+      "source": "Chosunbiz"
+    },
+    {
+      "url": "https://www.theverge.com/report/624358/exoskeletons-hypershell-ces-test-pro-x-skip-robotics-arcteryx-mogo",
+      "title": "I wore a one-horsepower exoskeleton to the world's biggest ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcwxLU2GobeZSvKtvBXkeP3zHIueg70ghjJA&s",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/1vpavic_20250225__0728.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge"
+    },
+    {
+      "url": "https://event.itri.org/CES2025/tech_detail/6/",
+      "title": "HipBO - Industrial Technology Research Institute CES",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHTEnV4BeeSC6K345pzP5VQ2jTLtUhUJ0SyQ&s",
+      "image": "https://event.itri.org/CES2025/uploads/tech_showcase_photo/photo/12/thumb_2x_image_741edd.jpg",
+      "source": "Industrial Technology Research Institute CES"
+    },
+    {
+      "url": "https://www.nature.com/articles/s42256-024-00894-8",
+      "title": "Soft robotic shorts improve outdoor walking efficiency in ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWRw09RELLWsJfGhVeza-DQpR-x3Z5f04kOw&s",
+      "image": "https://media.springernature.com/full/springer-static/image/art:10.1038/s42256-024-00894-8/MediaObjects/42256_2024_894_Fig1_HTML.png",
+      "source": "Nature"
+    },
+    {
+      "url": "https://www.exosquelettescanada.com/en/products/hypershellpro",
+      "title": "Hypershell – Exoskeleton for walking assistance",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEJKDz3ibr0Vqdarl87DotH8ZVsTHAfjHutw&s",
+      "image": "https://framerusercontent.com/images/GpICxVfm05Qu6fvnkSz4zgShc.png?width=1080&height=1350",
+      "source": "Exosquelettes Canada"
+    },
+    {
+      "url": "https://link.springer.com/article/10.1186/s12877-018-0921-1",
+      "title": "A wearable hip-assist robot reduces the cardiopulmonary ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1847vevp-eKM_cjG4Ju7CoA_Pp06nfNGcLA&s",
+      "image": "https://media.springernature.com/lw1200/springer-static/image/art:10.1186/s12877-018-0921-1/MediaObjects/12877_2018_921_Fig1_HTML.png",
+      "source": "Springer Nature"
+    },
+    {
+      "url": "https://spinit.store/products/carbonstride",
+      "title": "CarbonStride Mobility Exoskeleton - SPINIT",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcUov32coKr1yeP8N2kHTMZJMYRIehX5sX2w&s",
+      "image": "https://spinit.store/cdn/shop/files/Untitled_Project_12.png?v=1733692691&width=725",
+      "source": "SPINIT"
+    },
+    {
+      "url": "https://www.shortlist.com/tech/running-up-that-hill-with-robot-legs-i-took-the-new-hypershell-x-exoskeleton-hiking-aids-for-a-test-drive-up-londons-most-picturesque-peak",
+      "title": "Running up that hill (with robot legs): I took the new ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkua_WhOcQJ_RjFijSOxziTHGb-ZrjWv6F6g&s",
+      "image": "https://cdn.mos.cms.futurecdn.net/WtQbuPinK8wJTnYR5Z8HYP.jpg",
+      "source": "Shortlist"
+    },
+    {
+      "url": "https://www.evolt.eu/products/exoskeleton-vigx-pi-plus",
+      "title": "VIGX π Plus Exoskeleton – eVolt.eu",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR037f7xQLBm-u3O_5Rfg4kgtw0l80JCesCsg&s",
+      "image": "https://www.evolt.eu/cdn/shop/files/Eksoskelet-VIGX-P-PLUS-eVolt_31.webp?v=1770140817&width=1426",
+      "source": "eVolt.eu"
+    },
+    {
+      "url": "https://tidenews.com.cn/video_detail.html?id=3082879",
+      "title": "上下山让膝盖减压很轻松，记者在黄山体验外骨骼登山“神器”",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyNy0-O_WdPoks7U9QX1cZQv6STgrsas61rQ&s",
+      "image": "https://meizi-chao-pub.8531.cn/1905159170973405186_1280px.jpg?width=1280&height=853",
+      "source": "潮新闻"
+    },
+    {
+      "url": "https://work-gloves-factory.en.made-in-china.com/product/WYqpaguKhMkV/China-Ai-Powered-Robotic-Legs-Exoskeleton-for-Walking-Hiking-Cycling-Sports.html",
+      "title": "Ai Powered Robotic Legs Exoskeleton for Walking Hiking ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQ1NMjSBT0DuzyCGouAC4MGkehj7LwKe8pxw&s",
+      "image": "https://image.made-in-china.com/2f0j00BntvuloKkMqC/Ai-Powered-Robotic-Legs-Exoskeleton-for-Walking-Hiking-Cycling-Sports.webp",
+      "source": "Qingdao Fillsense Technology Co., Ltd"
+    },
+    {
+      "url": "https://www.jd.com/xinghao/91925b7d48e53deea27d.html",
+      "title": "骨骼没闭合型号规格- 京东",
+      "match_type": "similar",
+      "domain_kind": "official",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzN2JHGS8ugHUxZkNYODL8oMJB-xfnFZ-GCA&s",
+      "image": "https://img12.360buyimg.com/n1/jfs/t1/533705/2/18358/123344/6ad0d680F21ac7868/0083320320241136.jpg",
+      "source": "www.jd.com",
+      "note": "品牌官网域名（京东）"
+    },
+    {
+      "url": "https://store.alpwalk.com/",
+      "title": "AlpWalk Official Store | AI-Powered Hip Assistive Exoskeletons",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKQLJXEL_ytiUnEo7tvVdmRbOkWkgiUUnMug&s",
+      "image": "https://store.alpwalk.com/cdn/shop/files/Move_with_U_fcde256b-b3e0-400a-bbd3-5098431bb5e8.webp?v=1791792110&width=3020",
+      "source": "AlpWalk"
+    },
+    {
+      "url": "https://www.instagram.com/p/DeOPnN9y6lz/",
+      "title": "Viralไว้เล่า 🤔WHAT เดินเท่ากันแต่ขาสั่นน้อยกว่าเพื่อน! มี ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvHNS5hy3V-2Fo0NJKHxHPehvGWOLGWITpww&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=4003205784531609971",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.evolt.eu/products/exoskeleton-vigx-ant-h1-pro",
+      "title": "VIGX Ant-H1 Pro – Smart Exoskeleton for Easier Movement ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcFOmpgavot_ZOSNYQ-UQxJksr0_G1It9vSQ&s",
+      "image": "https://www.evolt.eu/cdn/shop/files/Eksoskelet-VIGX-ANT-H1-PRO-eVolt_8.webp?v=1770140230&width=1426",
+      "source": "eVolt.eu"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=RIxdDLbZ_as",
+      "title": "How to Wear the Z1 for Optimal Support - YouTube",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0zKT8tcbrDb1oGgjUErWdfYWxLV4kSDNk0w&s",
+      "image": "https://i.ytimg.com/vi/RIxdDLbZ_as/maxresdefault.jpg",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://www.cnet.com/deals/hypershell-exoskeleton-black-friday-deals/",
+      "title": "Save Up to $300 Off Walking Exoskeletons With Hypershell's ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVWlPWpidaaA6i4b8ck5H4_a3sqDMleI6a5A&s",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Hypershell-Max-S-Exoskeleton-on-a-purple-background.jpg",
+      "source": "CNET"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1m6dFBnE1A/",
+      "title": "8000元的机械外骨骼，真实体验怎么样？【值不值得买第727期】_哔 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTygiCUkPQXydp1m2hUksVP8UA35LFMvTHSrQ&s",
+      "image": "https://i1.hdslb.com/bfs/archive/087dfd564fc0ed22758120ace128bf81a5e43485.jpg@375w_210h_1c",
+      "source": "Bilibili"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "search_type": "all",
+    "recorded_at": "2026-12-01T22:03:29",
+    "query_sha256": "be7de3741ebdb1dc93c1dfac4bb3c7c903c89fa1d2eb028ced31dfb9d3cf1cdc",
+    "source_path": "D:/ai game creat/ad-sentry/data/rehearsal_data/elements/59c3d912637aa692626d6d684c8ee33a184e7c56f000d8dbba8931484b9b32a3/f00_product_00_8412a7.png",
+    "exact_matches": 0,
+    "visual_matches": 58,
+    "latency_s": 6.913
+  }
+}

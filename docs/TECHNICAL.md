@@ -26,7 +26,9 @@ Laplacian 清晰度优先）→ `ocr`（逐帧）。
 
 - **ffmpeg**：优先系统安装，其次 `imageio-ffmpeg` 自带二进制。
 - **OCR**：`OCR_ENGINE=auto` 依次尝试 PaddleOCR、rapidocr-onnxruntime（同一套 PP-OCR 模型），
-  都不可用时该信号降级为 `unavailable`，不阻塞任务。
+  都不可用时该信号降级为 `unavailable`，不阻塞任务。OCR 走引擎池：`OCR_CONCURRENCY`
+  （默认 4）个独立实例并发，每个实例 `OCR_INTRA_THREADS=2` 个 ONNX 线程；池满时排队，
+  实例用完归还复用。`OCR_CONCURRENCY=1` 回到串行。
 - **ASR**：faster-whisper `small` / `int8` / CPU。首次运行会下载权重到 `ASR_MODEL_DIR`
   （默认 `./data/models`），模型端点默认 `https://hf-mirror.com`，可改 `HF_ENDPOINT`。
 - **帧预算**：`MAX_FRAMES=12`；场景阈值 `SCENE_THRESHOLD=27`、`SCENE_MIN_LEN=15`。
@@ -67,6 +69,16 @@ Laplacian 清晰度优先）→ `ocr`（逐帧）。
   客户端超时失败（仍计费），把超时独立为 `SERPAPI_TIMEOUT=20` 后补录成功。
   项目累计消耗 39 次、剩余 211（含 exact 15 次）。回放不联网；
   元素级未录制裁剪图返回不可用。
+- **网页端图搜 provider 与 key 记忆**：右上角「图搜」面板调用
+  `GET/PUT /api/settings/image-search`，设置写在 `data/image_search_settings.json`
+  （`IMAGE_SEARCH_SETTINGS_FILE`，不入库）；GET 只返回 `configured` 与末四位掩码。
+  可选 `auto / local_library / serpapi / google / baidu_qianfan / baidu_image_search`；
+  网页设置优先于 `.env` 的 `IMAGE_SEARCH_PROVIDER`，对新任务生效。`base.image_search_provider()`
+  统一读取；SerpAPI / Google Vision 的 key 读取顺序为网页设置 → `.env`。
+  `baidu_qianfan` 走 `qianfan.baidubce.com/v2/tools/image_general`（全网，按次计费）；
+  `baidu_image_search` 走百度智能云 OAuth + `image-search/v1/search`，检索的是自建图库，
+  没有入库图片时结果为空，结果必须带 URL 才会成为证据。Yandex 官方 Cloud Search API
+  只提供文本搜索，没有以图搜图端点，面板中保留但禁用。
 - **品牌官网域名族**：`app/tools/brand_domains.py` 复用 `logo_text.SEED_BRANDS`
   的别名（OCR / 元素标签 / Lens guess 都能命中），再补常见品牌的官网根域；
   `chagee.us`、`vn.chagee.com`、`global.chagee.com` 与真值 `chagee.com` 视为同族。
@@ -228,22 +240,25 @@ Laplacian 清晰度优先）→ `ocr`（逐帧）。
   产品框内找最大的 `product` 实例替换（`_product_refine`，只替换不新增）；模型缺失
   自动跳过。17 条代理集：产品命中 4→6、整体召回 54.4%→56.3%、精确 47.1%→48.3%，
   p50 +1.5s。CLIP 打分对预处理失败的框保留占位，保证分数与框一一对应。
-- **逐元素检索**：`ELEMENT_SEARCH_STRATEGY=fast`（默认 live）时，job 同步链路只做
-  整图反查 + 拆分并标 `pending`；整图 ORB 归属与关键元素补搜由 job 完成后的
-  `workers/postprocess.py` 后台执行（`POSTPROCESS_WORKERS`），元素页轮询刷新。
-  `element` 策略则对每个裁剪图单独调用生效 provider。`local_library` 用 pHash
-  匹配本地图库，汉明距离换算成相似度（`1 - distance / 64`）；`google` 走 Vision
-  `WEB_DETECTION`，按 full / partial / page / similar 映射相似度。命中写 `ElementMatch`，
-  含来源 URL、域名类型、匹配类型、相似度。mock 模式没有元素级 fixture，如实返回
-  `unavailable`，不伪造命中。
+- **逐元素检索**：默认 `manual`（live）——job 同步链路做整图反查 + 拆分并标 `pending`；
+  `workers/postprocess.py` 后台只做 ORB 归属，不再自动发起元素外部搜索；未归属的关键元素
+  标 `manual`（待人工补搜），文字/水印/背景标 `not_searched`。元素页显示「建议补搜 N 个」
+  （product → person → logo、未归属、面积限制，`ELEMENT_SUGGEST_MAX`）和最近一小时已发起
+  搜索次数（`SERPAPI_HOURLY_LIMIT` 仅提示）；补搜建议/勾选元素走带 `element_ids` 的
+  `POST /api/assets/{id}/elements/search`，执行前由前端确认预计次数，搜索后重算汇总结论。
+  `fast` 策略保留自动补搜未归属关键元素最多 `ELEMENT_FAST_TARGETED=2` 个；`element` 策略
+  对每个裁剪图单独调用生效 provider。`local_library` 用 pHash 匹配本地图库，汉明距离换算成
+  相似度（`1 - distance / 64`）；`google` 走 Vision `WEB_DETECTION`，按 full / partial /
+  page / similar 映射相似度。命中写 `ElementMatch`，含来源 URL、域名类型、匹配类型、相似度。
+  mock 模式没有元素级 fixture，如实返回 `unavailable`，不伪造命中。
 - **人工修正**：`/assets/{id}/elements` 支持拖框新增、卡片内改类型 / 坐标 / 标签、删除；
   勾选两个以上元素可合并（union bbox + GrabCut 贴边 + 重搜），卡片「拆分」可拖框从现有
   元素拆出新元素；`source=manual` / `manual:merge` / `manual:split` 的元素不会被「重新拆分」
   覆盖。删除与重新拆分都是两段确认，不依赖浏览器 `confirm` 弹窗。
 - **接口**：`GET /api/assets/{id}/elements`、`POST /api/assets/{id}/elements`、
   `POST /api/assets/{id}/elements/merge`、`POST /api/assets/{id}/elements/rebuild`、
-  `POST /api/assets/{id}/elements/search`、`PATCH /api/elements/{id}`、
-  `DELETE /api/elements/{id}`、`POST /api/elements/{id}/split`、
+  `POST /api/assets/{id}/elements/search`（manual 模式需 body `{"element_ids": [...]}`）、
+  `PATCH /api/elements/{id}`、`DELETE /api/elements/{id}`、`POST /api/elements/{id}/split`、
   `POST /api/elements/{id}/search`；裁剪图、透明抠图、所在帧与 ORB 匹配连线图分别走
   `GET /api/elements/{id}/crop`、`GET /api/elements/{id}/cutout`、
   `GET /api/elements/{id}/frame`、`GET /api/elements/{id}/match-visual?url=...`。
@@ -395,15 +410,18 @@ Laplacian 清晰度优先）→ `ocr`（逐帧）。
   元素ID/汇总结论/主要依据/未检查项/结论完整/人工定级/复核人/复核时间/复核备注）。
   有元素时逐元素导出风险；没有元素时用汇总结论或 Finding 摘要；失败项给一行「失败」。
   CSV 只导出已有结果，不在请求里重新拆分。
-- **并发**：`WORKER_CONCURRENCY=2`（默认）在 app 内起 2 个 worker 循环；
+- **并发**：`WORKER_CONCURRENCY=4`（默认）在 app 内起 4 个 worker 循环；
   `claim_next_job` 改为带 `WHERE status='queued'` 的条件更新，多 worker 不会抢到同一任务；
-  SQLite 连接增加 `busy_timeout=5000`。OCR 引擎有全局锁（paddle 非线程安全），OCR 阶段
-  仍串行，拆分 / 检索 / 写库与另一张图的 OCR 重叠执行。拆进程部署可把
+  OCR 按 `OCR_CONCURRENCY=4` 起引擎池（每实例 2 线程），4 路 worker 可以喂满 4 个 OCR 槽。
+  SQLite 连接 `busy_timeout=15000`；`process_job` 用 `expire_on_commit=False`，避免抽取期间
+  读事务在写回时升级撞上 `database is locked`。拆进程部署可把
   `WORKER_IN_APP=false` 后起多个 `python -m app.workers.run`，认领逻辑同样安全。
 - **实测**：`make batch-check` 启动临时 uvicorn（独立 SQLite，真实 OCR/拆分，工具层 mock），
   一次提交 50 张仓库素材：**总时长 135.86s**（目标 ≤180s）、单张 p50 4.98s / p90 7.5s、
   50 完成 0 失败、批量 CSV 307 行；报告写 `batch_report.md` / `batch_report.json`（本地产物）。
-  这是 in-app 2 并发；`--mode process --workers 2` 可复测多进程部署。
+  2026-12-02 并发复测（SerpAPI 缓存回放 + 真实 OCR/拆分，`ELEMENT_SEARCH_STRATEGY=element`）：
+  30 张留出集 **87.6s**（改前 239.7s）、p50 9.6s / p90 22.7s、0 失败；53 张 **162.3s**、
+  p50 10.3s / p90 17.3s、0 失败。live 反查仍受 SerpAPI 额度限制。
 - **限制**：批量只做「上传—检测—汇总—导出」，不做跨批次去重；批次记录本身不随 TTL
   清理（体积很小，保留用于对账）；素材被 TTL 清理后失败项只能重新上传。
 
@@ -427,8 +445,8 @@ Laplacian 清晰度优先）→ `ocr`（逐帧）。
 - **Verifier**：只对 `0.4 ≤ confidence < 0.7` 的版权图像 / logo 信号做一次二次检索——
   bbox 外扩 20%（无 bbox 退化为整帧）→ 裁剪 → 2× 放大 → 同工具重搜。置信提升才合并，
   并把这一步写进证据。单素材最多 `VERIFIER_MAX_CALLS` 次。
-- **消融开关**：`ABLATION_VERIFIER`、`ABLATION_PLANNER`（关闭后不做帧预算裁剪）、
-  `BASELINE_VLM_ONLY`（只由评测脚本读取）。
+- **消融开关**：`ABLATION_VERIFIER`、`ABLATION_PLANNER`（关闭后不做帧预算裁剪）。
+  VLM 基线由 `app/eval/run_eval.py` 直接调用 `app/agent/vlm_baseline.py`，不受环境变量控制。
 - **评测集**：`fixtures/eval.jsonl`，20 条（6 条植入 + 14 条干净，含对抗样本 `clean_bike`）。
   植入用例覆盖 logo、商标词、版权图像、公众人物四类；clean 用例覆盖通用文案与 AI 人像。
   它只服务 fixture replay：与 mock 同源，用来验证管线接线，不是模型质量基准。

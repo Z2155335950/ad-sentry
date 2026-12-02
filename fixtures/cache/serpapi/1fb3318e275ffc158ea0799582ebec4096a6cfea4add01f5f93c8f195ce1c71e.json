@@ -1,0 +1,447 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://clothing.taobao.com/topic/kuzi_54/6442baaf035035c993a2b3e2a3600a9d.html",
+      "title": "美国Jeep滑雪服套装| 防水加厚滑雪服男女通用长裤套装_裤子_淘宝 ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWfaN5xbwdBy4KnKfmM1KJO7yeecVob9WQ7g&s",
+      "image": "https://img.alicdn.com/imgextra/i3/2980713340/O1CN01glppy81aXlycHo11A_!!2980713340.jpg",
+      "source": "淘宝服装网- Taobao"
+    },
+    {
+      "url": "https://www.instagram.com/p/DfB3JYJmuyN/",
+      "title": "DESCENTE 品牌代言人陳偉霆上身RWSB PLUS 專業單板滑雪服，以 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJrHV2-Qff-vx2AWtwHjaquMGMLwKcylwPGQ&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=4017734702722203782",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.tradeinn.com/motardinn/en/oakley-latitude-arc-full-zip-sweatshirt/140223343/p",
+      "title": "Oakley Latitude Arc full zip sweatshirt Orange | Motardinn",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTmAgi8oDVwm_Mkq9jWDRmpyClOVf8u7RqPQ&s",
+      "image": "https://www.tradeinn.com/f/14022/140223343_5/oakley-latitude-arc-full-zip-sweatshirt.webp",
+      "source": "Tradeinn"
+    },
+    {
+      "url": "https://www.amazon.co.jp/-/en/COSPLEE-Snowboard-Protection-Waterproof-Abrasion-resistant/dp/B0DGPTGJQ7",
+      "title": "Amazon.co.jp: COSPLEE Snowboard Wear, Top and Bottom Set ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSM3i78trNofEe58ApXMUBEAiVZlf5-x2wWkw&s",
+      "image": "https://m.media-amazon.com/images/I/61Onf4iYMBL._AC_SY350_QL65_.jpg",
+      "source": "www.amazon.co.jp"
+    },
+    {
+      "url": "https://gonggarsports.com/products/gonggar-s-unisex-hooded-hard-shell-jacket",
+      "title": "GONGGAR-S - Unisex 8K Waterproof Hard Shell Jacket – GONGGAR ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuSW0hZ9FXf74iF4l_ls_Xqox8agJtXd_Ouw&s",
+      "image": "https://gonggarsports.com/cdn/shop/files/15_d129e833-acc3-4dbb-ab79-82d9c16f864e.png?v=1770967036&width=1946",
+      "source": "gonggar sports"
+    },
+    {
+      "url": "https://www.swedemount.com/en/article/freeride-jacket-w/A128812_101A752/",
+      "title": "Freeride Jacket W | Jackets | Women | Swedemount",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQojBGfqpAN_OVlm6cqB0nqkIFOEWcWZYTA9w&s",
+      "image": "https://dzngc9xlm-res.cloudinary.com/dzngc9xlm/image/upload/t_ModelImage_Ecom/q_auto:good,w_600,f_auto/v1749740303/t2llysk0vrz84p2fcrnz.jpg",
+      "source": "Swedemount"
+    },
+    {
+      "url": "https://snowoutfit.com/products/pro-3l-freeride-snow-jacket-unisex-searipe",
+      "title": "Pro 3L Freeride Snow Jacket – Unisex | Searipe – snowoutfit",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNLuh0G11stRMthWJtgFM-8TqtToHmPE-kew&s",
+      "image": "https://snowoutfit.com/cdn/shop/files/73608689cd96da2cbf8cc48f0a9db58e.jpg?v=1793006196&width=1946",
+      "source": "Snowoutfit"
+    },
+    {
+      "url": "https://www.montecwear.com/oracle-ski-jacket-men-burned-orange-light-grey-black",
+      "title": "Montec Oracle Ski Jacket Men Burned Orange/Light Grey/Black ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEDt2PzjLpljFCu5R6Sv4XoiRE7O6CAPmibQ&s",
+      "image": "https://www.montecwear.com/images/H4160_02_88d0903d9ea34c41847263d135b6751b.jpg?w=1000",
+      "source": "Montec"
+    },
+    {
+      "url": "https://www.picture-organic-clothing.com/en-us/products/mvt0529-naikoon-jkt",
+      "title": "NAIKOON JKT – Picture",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTC2wTUbV_mPcC3yBdMU-lrviGPmG6eQHtafQ&s",
+      "image": "https://www.picture-organic-clothing.com/cdn/shop/files/MVT0529_A_01_fa981318-1f8e-4106-9ed8-ba9012d9ae7f.png?v=1781774834&width=1920",
+      "source": "Picture Organic Clothing"
+    },
+    {
+      "url": "https://www.hellyhansen.com/en_us/alpha-30-jacket-65927?color=634505",
+      "title": "Men's Alpha Ski Jacket 4.0 | Helly Hansen US",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxrmnURfGVvgnRCiqX9SRzSfYxRCa8vuX2fw&s",
+      "image": "https://www.hellyhansen.com/media/catalog/product/6/5/65927_303-1-onbody2.jpg?height=900&auto=webp&format=pjpg",
+      "source": "Helly Hansen"
+    },
+    {
+      "url": "https://www.montecwear.com/oracle-ski-outfit-men-burned-orange-light-grey-black",
+      "title": "Montec Oracle/Dozer Ski Outfit Men Burned Orange/Light Grey ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQx0odAFlj2iVoHVbTWA-WIvybJluSmfj1YXQ&s",
+      "image": "https://www.montecwear.com/images/H4160_03_a8c904ba789b40dfada18f55a9ebc00a.jpg",
+      "source": "Montec"
+    },
+    {
+      "url": "https://nobaday.com/products/max-dark-orange-snow-jacket",
+      "title": "Nobaday Men's MaxExtreme Pro 3L Waterproof Snow Jacket – NOBADAY",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7u9TxZLqUQtbjnW7l2Xl_9YD6XYFkkLmMdg&s",
+      "image": "http://nobaday.com/cdn/shop/files/nobaday-mens-maxextreme-pro-3l-orange-snow-jacket-front-view.jpg?v=1786600870",
+      "source": "NOBADAY.com"
+    },
+    {
+      "url": "https://orage.com/products/men-s-mtn-x-spurr-3l-jacket-juniper-p11011-y161?variant=41561410469934",
+      "title": "Men's MTN-X Spurr 3L Jacket – Orage outerwear",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5UaN-_HAjMlv5XVJZpalRxeg_sPUZgePH8w&s",
+      "image": "https://orage.com/cdn/shop/files/P11011_E214_3.jpg?v=1758203440&width=3840",
+      "source": "Orage"
+    },
+    {
+      "url": "https://us.oneill.com/products/2500048-7019-gtx-psycho-tech-jacket",
+      "title": "Gtx Psycho Tech Jacket - Caramel | O'Neill",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvC4MR8hpFqLPrMZBxEDWOn_F-PGpUkfHyZA&s",
+      "image": "https://us.oneill.com/cdn/shop/files/2500048_7019_f.png?v=1698172890&width=1440",
+      "source": "O'Neill"
+    },
+    {
+      "url": "https://snowoutfit.com/products/pro-3l-freeride-snow-jacket-unisex-searipe?variant=42498035581025&country=RO&currency=RON",
+      "title": "Pro 3L Freeride Snow Jacket – Unisex | Searipe – snowoutfit",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTW0q98E_Jv-9TYBHlKavh5uhcWrCEstm4Xsg&s",
+      "image": "https://snowoutfit.com/cdn/shop/files/75d7f14f48413083be7bd9611c3d2b05.png?v=1793005733&width=1946",
+      "source": "Snowoutfit"
+    },
+    {
+      "url": "https://www.urbanoutfitters.com/shop/oakley-latitude-arc-jacket",
+      "title": "Oakley Latitude Arc Jacket | Urban Outfitters",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBNm1PnDFvu-CCm_9IdMPw8EjBBURr0eTlwA&s",
+      "image": "https://images.urbndata.com/is/image/UrbanOutfitters/87665717_080_d?$xlarge$&fit=constrain&qlt=80&wid=640",
+      "source": "Urban Outfitters"
+    },
+    {
+      "url": "https://aetherapparel.com/products/altitude-snow-shell-autumn-orange",
+      "title": "Altitude Snow Shell 2.0 - Autumn Orange",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVs-LDqFtJ91ie220nhCM2jGZMEHUYy0kBdg&s",
+      "image": "https://cdn.shopify.com/s/files/1/0218/9988/files/m_altitude_ao_06.jpg?v=1697743128",
+      "source": "AETHER Apparel"
+    },
+    {
+      "url": "https://www.rossignol.com/us-en/womens-proclivity-3l-shell-ski-jacket-RLPWJ10100.html",
+      "title": "Women's Proclivity 3L Shell Ski Jacket | Ski jackets | Rossignol",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0I9JCJgIjCIRDHkrjV_enzNswrTEOfCT9KQ&s",
+      "image": "https://www.rossignol.com/dw/image/v2/BJJZ_PRD/on/demandware.static/-/Sites-rossignol-catalog/default/dw4663890a/images/large/RLPWJ10100_72DPI_99_v00.jpg?sw=1200&sh=1200",
+      "source": "Rossignol"
+    },
+    {
+      "url": "https://phenixski.com/products/esm26ot21",
+      "title": "Explorer Jacket",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS901M3OV5P024xT5mkMEJY2p5oH6_eZyMJXg&s",
+      "image": "https://phenixski.com/cdn/shop/files/esm26ot21-sp_ka_11b70098-8f78-4e87-8edd-60e1824b695d_1500x.jpg?v=1789981149",
+      "source": "PHENIX"
+    },
+    {
+      "url": "https://www.snowverb.com/products/mens-snowverb-alpine-ranger-colorblock-anorak-snowboard-jacket",
+      "title": "Mens Snowverb Alpine Ranger Colorblock Anorak Reflective ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRONbtz0TQq7XXrMAL5faloLi1t45-zfnxIXw&s",
+      "image": "https://www.snowverb.com/cdn/shop/products/19A0450.jpg?v=1757656137",
+      "source": "Snowverb"
+    },
+    {
+      "url": "https://www.on.com/en-de/products/storm-jacket-loewe-1me1211/mens/orange-apparel-1ME12110663",
+      "title": "Men's Storm Jacket LOEWE | Orange | On Germany",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkkx90t14n3HifLL1b-Yc4Xm03F3tGN5aNYg&s",
+      "image": "https://images.ctfassets.net/hnk2vsx53n6l/5VztGzFIlZmwmMsb36wzgN/8c6a76e65bbe18f0d1f667aea69922af/d11e0aad0bb8582913287a1e06adf02517068562.png",
+      "source": "On Running"
+    },
+    {
+      "url": "https://nordblanc.com/en-ro/products/men-s-yellow-ski-jacket-wildlife-zlo",
+      "title": "Men's ski jacket WILDLIFE yellow | NORDBLANC",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMOxXwXloedXd5pOmaDEBpd9hhXFtbjvzclw&s",
+      "image": "https://nordblanc.com/cdn/shop/files/8295_ZLO_2A.webp?v=1781019323&width=1333",
+      "source": "Nordblanc"
+    },
+    {
+      "url": "https://www.mammut.com/us/en/products/1010-33040-2290/eiger-free-pro-hs-hooded-jacket-women",
+      "title": "Eiger Free Pro HS Hooded Jacket Women | Mammut",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_fH8VPMB_hi-B-HLVvZ6qIWPjyOgX0RbwLQ&s",
+      "image": "https://static.mammut.com/cdn-cgi/image/width=4096,quality=50,f=auto,metadata=none/master/1010-33040-2290_mod-side-grey_329507.jpg",
+      "source": "Mammut"
+    },
+    {
+      "url": "https://pioneercampgear.com/products/mens-event-3l-hardshell-jacket-with-recco-powder-skirt-xhw423002re",
+      "title": "Men's eVent 3L Hardshell Jacket with RECCO & Powder Skirt ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3up4V5cKrg3-uF7Ndp1vCUhjl7blhRfYktg&s",
+      "image": "https://pioneercampgear.com/cdn/shop/files/06_6c6d4e34-446c-442b-b87b-4c2c428f00fd.webp?v=1787817352&width=1946",
+      "source": "pioneer camp"
+    },
+    {
+      "url": "https://snowears.com/collections/shell-jackets/products/litan-traceline-3l-baggy-snow-jacket-unisex?_pos=18&_fid=7737ae46d&_ss=c&variant=51456814055588",
+      "title": "Colorblock Ivory Wine Baggy Style SKi Jacket | Litan – Snowears",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROJ2BkCE9FnmCB8NzXgNLWkAofamDFHi2dEA&s",
+      "image": "https://snowears.com/cdn/shop/files/litan-traceline-3l-baggy-snow-jacket-unisex-7704032.png?v=1790477909&width=1090",
+      "source": "Snowears"
+    },
+    {
+      "url": "https://www.mountainhardwear.com/p/mens-sky-ridge-gore-tex-jacket-2077171_S.html?dwvar_2077171__S_color=640",
+      "title": "Men's Sky Ridge™ GORE-TEX Jacket | Mountain Hardwear",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTY2ZD5Xi5xsDOyqsOFSzz0EXbDOTFLbGeyKA&s",
+      "image": "https://media.mountainhardwear.com/i/mountainhardwear/2077171_640_a2_om?w=768&h=806&fmt=auto",
+      "source": "Mountain Hardwear"
+    },
+    {
+      "url": "https://capelin-crew.com/products/alpha-unisex-3l-shell-snowboard-jacket-orange",
+      "title": "Alpha Unisex 3L Shell Snowboard Jacket – CAPELIN CREW",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcxjTbuzgMltIeGtkDWgcs3dsz7XUelogx6g&s",
+      "image": "https://capelin-crew.com/cdn/shop/files/preview_images/f7ea90bacdd64061a3edde056978eba2.thumbnail.0000000000.jpg?v=1732694491&width=1946",
+      "source": "capelin crew"
+    },
+    {
+      "url": "https://www.peakperformance.com/us/product/m-alpine-gore-tex-3l-pants-g80500.html?color=67187&size=25094",
+      "title": "Alpine GORE-TEX C-Knit™ 3L Shell Pants Men | Peak Performance",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPiFa3pPEyGAL9jdaF5IbpJAt3wA9JIUI-Vg&s",
+      "image": "https://www.peakperformance.com/us/media/catalog/product/cache/47a61cd39417a8407e88c1f76cc311d9/article_images/G80500040/G80500040_2be348a1c98b7d5b2f8368441955c1ea.jpg?optimize=low&format=pjpg&auto=webp&width=1440&crop=3:4",
+      "source": "Peak Performance"
+    },
+    {
+      "url": "https://skis.com/product/49757/obermeyer-mens-fall-line-jacket",
+      "title": "Obermeyer Men's Fall Line Jacket | Skis.com",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5qMPEDCU8BDjRju8hsZC35mk6N2sODckjjw&s",
+      "image": "https://skis.com/files/store/items/md/f/w/fw2526_obermeyer_mensfalllinejacket_basalt_3.jpg",
+      "source": "Skis.com"
+    },
+    {
+      "url": "https://www.rossignol.com/us-en/mens-proclivity-athlete-ski-jacket-RLOMJ36350.html",
+      "title": "MEN'S PROCLIVITY ATHLETE SKI JACKET | Outlet | Rossignol",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSc1Ii7UaOx0Q1Sib7VuXedbDMDPb8-kulV_w&s",
+      "image": "https://www.rossignol.com/dw/image/v2/BJJZ_PRD/on/demandware.static/-/Sites-rossignol-catalog/default/dw7b8dd21b/images/large/RLOMJ36350_72DPI_02_v00.jpg?sw=1200&sh=1200",
+      "source": "Rossignol"
+    },
+    {
+      "url": "https://www.spyder.com/products/mens-perfect-shell-jacket-cloud",
+      "title": "Men's Perfect 3L Shell Jacket – Cloud | Shell Ski Jacket ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeeiOMtFjIjvsMNmNU8AB_d5yjVNuWJCuvsg&s",
+      "image": "http://www.spyder.com/cdn/shop/files/38SA093610_CLOUD_FL-5.jpg?v=1793916514&width=2048",
+      "source": "Spyder"
+    },
+    {
+      "url": "https://www.mammut.com/us/en/products/1010-33020-2290/eiger-free-advanced-hs-hooded-jacket-women",
+      "title": "Eiger Free Advanced HS Hooded Jacket Women | Mammut",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrSqhFQn_UKUEhGDAe-giw1rp34dVEO7AK5w&s",
+      "image": "https://static.mammut.com/cdn-cgi/image/width=4096,quality=85,f=auto,metadata=none/master/1010-33020-2290_mod-main-grey_328763.jpg",
+      "source": "Mammut"
+    },
+    {
+      "url": "https://orage.com/products/men-s-mtn-x-spurr-3l-jacket-juniper-p11011-y161?variant=41561410306094",
+      "title": "Men's MTN-X Spurr 3L Jacket – Orage outerwear",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXdgz0qnKZ3xwIOzrivajStuxMeIFLk7o93w&s",
+      "image": "https://orage.com/cdn/shop/files/P11011_S_Y161_17.jpg?v=1784827143&width=500",
+      "source": "Orage"
+    },
+    {
+      "url": "https://www.evo.com/products/219438-686-gore-tex-skyline-shell-jacket-women-s",
+      "title": "686 GORE-TEX Skyline Shell Jacket - Women's – evo",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2E40zRMQKcEYtcIOypXd7s2QRVqRBkRaO7A&s",
+      "image": "https://www.evo.com/cdn/shop/files/product-image-1007129.jpg?v=1767729510&width=720",
+      "source": "Evo"
+    },
+    {
+      "url": "https://bouldergear.com/products/axel-jacket",
+      "title": "Axel Jacket – Boulder Gear",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDvvwq_7OFPSmkZa-Cpqw9sdOk8XFZdEFg3Q&s",
+      "image": "https://bouldergear.com/cdn/shop/files/2907R_697_P_1.jpg?v=1786459921&width=4495",
+      "source": "Boulder Gear"
+    },
+    {
+      "url": "https://nobaday.com/products/womens-maxextreme-pro-zip-up-3l-snow-jacket",
+      "title": "Nobaday Women's MaxExtreme Pro 3L Waterproof Snow Jacket ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_HiG7f3MWCrCG1KXJNjFzVsTY24Z-XRLu3A&s",
+      "image": "https://nobaday.com/cdn/shop/files/nobaday-womens-maxextreme-pro-3l-orange-jacket-side-view.jpg?v=1787899788&width=3840",
+      "source": "NOBADAY.com"
+    },
+    {
+      "url": "https://18east.co/products/tyro-hooded-shell-t-h-orange-c-k-orange-black",
+      "title": "TYRO HOODED SHELL - T.H. ORANGE / C.K. ORANGE / BLACK WATER ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQl_E9QnWpkUhBEH2v2wYBKiWJzguEJYIOzrQ&s",
+      "image": "http://18east.co/cdn/shop/files/TyroShell-1.jpg?v=1793857199",
+      "source": "18 East"
+    },
+    {
+      "url": "https://nordblanc.com/en-hu/products/men-s-yellow-ski-jacket-rime-zlo",
+      "title": "Men's ski jacket RIME yellow | NORDBLANC",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRq5UKCHYGWzR1sr_AWxcIlfx_v1rAiwB6uAA&s",
+      "image": "https://nordblanc.com/cdn/shop/files/7924_ZLO_1.webp?v=1785267749&width=1500",
+      "source": "Nordblanc"
+    },
+    {
+      "url": "https://www.volcom.com/products/volcom-mens-l-gore-tex-jacket-burnt-orange",
+      "title": "Men's L Gore-Tex Jacket - Volcom",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTD64a0d--RnJGWml99D0ILWk2zSoo32jtoFA&s",
+      "image": "https://www.volcom.com/cdn/shop/files/G0652653_BOG_A_25.jpg?v=1786793399&width=800",
+      "source": "Volcom"
+    },
+    {
+      "url": "https://www.instagram.com/p/C1WshySPZI7/",
+      "title": "与迪桑特品牌代言人陈伟霆 一起， 凌越而起，为雪季蓄力！",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQg5dmluwWHysvEPHjXCoPD1sNDEELcafPE4g&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=4015430006629656235",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.sivasdescalzo.com/us/p/m-nrg-nocta-tch-jkt-hd-fd2160-247",
+      "title": "Nike Drake NOCTA x L'ART NRG Tech Men's Jacket in Yellow ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYyRQdWe-tBY94RTb1wcN1C-OoGACp7Wggtw&s",
+      "image": "https://media.sivasdescalzo.com/media/catalog/product/F/D/FD2160-247_sivasdescalzo-Nike-M_NRG_NOCTA_TCH_JKT_HD-1714144759-1.jpg?width=1920&quality=72&optimize=high&format=auto",
+      "source": "SVD"
+    },
+    {
+      "url": "https://www.oakley.com/en-au/product/FOA405420",
+      "title": "Oakley Latitude Arc Jacket in Ginger | Oakley® AU",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkOJEt0L2KD_-YYJo7qdEvGt3Y35NdOfiPsg&s",
+      "image": "https://assets2.oakley.com/prod-onecp-record-files/piafa/69796847-306c-498a-aa35-b37b0106e637/FOA405420__52C_omqt1.png?impolicy=OO_herosm",
+      "source": "Oakley"
+    },
+    {
+      "url": "https://www.lasportivausa.com/products/supercouloir-gtx-pro-jacket-mens",
+      "title": "La Sportiva Men's Supercouloir GTX Pro Jacket",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGGIUtuMdNHDpJaqYQ-AB4mMX9zDe5xF8XzA&s",
+      "image": "http://www.lasportivausa.com/cdn/shop/files/ZAMJ104_K00Y00_Supercouloir_GTX_Pro_Jkt_M_Black_Yellow_1_7085742c-b056-465c-9d2e-5ccde02b8ef9.jpg?v=1775582954",
+      "source": "La Sportiva"
+    },
+    {
+      "url": "https://www.snowshred.com/products/mens-full-functional-soft-shell-snow-jacket?variant=43479820075267",
+      "title": "Men's Full Functional Soft Shell Snow Jacket – Snowshred",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRN0efkKI-v06KreuhLnePmc3IVxvmVJF1rjg&s",
+      "image": "https://www.snowshred.com/cdn/shop/products/2_e070ff7e-ba8d-4289-b5ab-9001e0eb599b.jpg?v=1667202029&width=3840",
+      "source": "Snowshred"
+    },
+    {
+      "url": "https://www.ortovox.com/us-en/women/mountainwear/jackets-vests/softshell-jackets/mesola-jacket-w/4251877759942",
+      "title": "MESOLA JACKET W | autumn leaves | XL | 4251877759942",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRba1iSg9DCwlGjF4BLh8zELRFiDzfX6MAqZA&s",
+      "image": "https://www.ortovox.com/media/67/5d/89/1769762952/70830-mesola-jacket-d-01-jpg-3774682c8d7c27c3764291dfa67e60a7.webp",
+      "source": "ortovox"
+    },
+    {
+      "url": "https://www.farfetch.com/shopping/men/moncler-grenoble-hooded-ski-jacket-item-39501580.aspx",
+      "title": "Moncler Grenoble Hooded Ski Jacket | Orange | FARFETCH",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTQ-Z-WxWW-Chw9OxetVH0UbQTY_Z0djh1Xg&s",
+      "image": "https://cdn-images.farfetch-contents.com/39/50/15/80/39501580_73014657_600.jpg",
+      "source": "Farfetch"
+    },
+    {
+      "url": "https://www.tenson.com/global/arlin-jacket-men-dark-orange-465018449-253",
+      "title": "Arlin Jacket Men | Dark Orange | Tenson",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQyvpb-FGlTe_urtGXmYNPZ9oN9isZBDU0YA&s",
+      "image": "https://www.tenson.com/_next/image?url=https://tenson.centracdn.net/client/dynamic/images/443_1b746d2c0f_465018449-253_arlin_jacket_m_7-1350x0.jpg&w=3840&q=70&dpl=dpl_FGiGBiYq9BZNWsAMDVgVBh8r5KjM",
+      "source": "Tenson"
+    },
+    {
+      "url": "https://www.craftsportswear.com/global/pro-hydro-jacket-3-m-cara-1915133-558000",
+      "title": "PRO Hydro Jacket 3 M | Orange | Craft Sportswear",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxbJzao80GIN6_sB-GwHjULvR208t7seqq2Q&s",
+      "image": "https://www.craftsportswear.com/_next/image?url=https://craftsportswear.centracdn.net/client/dynamic/images/4030_062a00d519-1915133-558000_pro-hydro-jacket-3-m_closeup_8-1350x0.jpg&w=3840&q=70",
+      "source": "Craft Sportswear"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "search_type": "all",
+    "recorded_at": "2026-12-01T21:48:21",
+    "query_sha256": "1fb3318e275ffc158ea0799582ebec4096a6cfea4add01f5f93c8f195ce1c71e",
+    "source_path": "D:/ai game creat/ad-sentry/data/rehearsal_data/elements/e97435bd78c13d6b7f83d3d87309d832b4a2dd3ed07f500f5ce49597b3d3499e/f00_person_00_a2f77e.png",
+    "exact_matches": 0,
+    "visual_matches": 60,
+    "latency_s": 7.507
+  }
+}

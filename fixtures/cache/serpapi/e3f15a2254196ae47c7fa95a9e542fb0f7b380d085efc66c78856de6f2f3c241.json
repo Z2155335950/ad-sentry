@@ -1,0 +1,546 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://www.instagram.com/p/DgGQkq8AMLL/",
+      "title": "One man. One line. One very patient conversation with the lake",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFBXEZRilAZOhql2XnLQCcB7Y-Uhi5FHMxoA&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=4012141494849739577",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.instagram.com/p/DW88kohAkh0/",
+      "title": "Ravindra Sarovar lake at any time of the year is the most ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRk3JrgIjE_xcM770zwXs2Co6GttyCfrJZ6oA&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3872235249975099139",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://us.trip.com/moments/detail/guangzhou-152-156261022/",
+      "title": "Half-Day Tour of Luhu Park, Guangzhou: Lakeside Boardwalk ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSutfR7gW2WzGOcEdV3KwA0lpYMisVjIlDc0A&s",
+      "image": "https://ak-d.tripcdn.com/images/1mi2312000ubycrugAD76_W_400_0_R5_Q90.jpg?proc=resize/m_z,w_375,h_0;format/f_webp,9C2E",
+      "source": "Trip.com"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Pond_-_Hanoi_Botanical_Garden_-_Hanoi,_Vietnam_-_DSC03590.JPG",
+      "title": "File:Pond - Hanoi Botanical Garden - Hanoi, Vietnam ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYWWzpY8hG75hcC1Xpvg9ZIH9m9QtZm4qXnA&s",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Pond_-_Hanoi_Botanical_Garden_-_Hanoi,_Vietnam_-_DSC03590.JPG/3840px-Pond_-_Hanoi_Botanical_Garden_-_Hanoi,_Vietnam_-_DSC03590.JPG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+      "source": "Wikimedia Commons - Wikimedia.org"
+    },
+    {
+      "url": "https://www.sohu.com/a/647882995_573351",
+      "title": "速速收藏！深圳4大野餐宝藏地，告别人挤人！_搜狐网",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBqU4U_JCO9es6AEH-x4XId6DW5r0jPTqvyg&s",
+      "image": "https://p1.itc.cn/images01/20230301/a61c94072eda47afa2d6a3b39de537f6.jpeg",
+      "source": "搜狐"
+    },
+    {
+      "url": "https://www.instagram.com/p/DZW5nl1k7v9/",
+      "title": "Darwin #darwin #australia #northernterritory #landscape ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJpPsJ0_daSyNwGbFifIAwHzGtN10q4Q99CQ&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3915569623773214939",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://huacheng.gz-cmc.com/pages/2025/01/17/SF13242999fc02cddb97b74bb1a9c667.html",
+      "title": "广州新玩法｜城市中心的“世外桃源”，千年水乡“小洲村”艺术活化",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGZUfo3cXGd7kwK0BxVGeF-iYH4GT07eVs3w&s",
+      "image": "https://oss.gz-cmc.com/pgcr/root/huacheng/upload/news/image/2025/01/17/e612cb89014b45baa6d1502f4d0e55da.jpg?x-oss-process=style/content",
+      "source": "广州日报"
+    },
+    {
+      "url": "https://blog.pinecone.tw/kids-park/1538/",
+      "title": "台南公園推薦｜15 個親子特色公園，從大船滑索玩到山坡泰山溜索 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHWNc0KjXTPtx_tzYLOGsuJ5fWk1DPPdSkGA&s",
+      "image": "https://blog.pinecone.tw/wp-content/uploads/2026/09/02_台南公園裡的生態與老樹路線：不只是遊戲場.webp",
+      "source": "松果設計"
+    },
+    {
+      "url": "https://apextraveller.com/士林-雙溪河濱公園-散步/",
+      "title": "士林雙溪河濱公園散步- 時空旅人",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXdFdNvM93CRVb4o-vpdA6sefFnFr2VdU8yg&s",
+      "image": "http://apextraveller.com/wp-content/uploads/2026/08/20260827054438_0_383d72.jpg",
+      "source": "時空旅人-"
+    },
+    {
+      "url": "https://us.trip.com/moments/detail/shenzhen-26-145605916/",
+      "title": "Maybe only those on the same wavelength would enjoy this ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSE7YGlOFG-Rf9icBV9ySrRTqbVTAQET6ZLyg&s",
+      "image": "https://ak-d.tripcdn.com/images/1mi0e12000shtbo7mB0E9.jpg?proc=resize/m_z,w_375,h_0;format/f_webp,9C2E",
+      "source": "Trip.com"
+    },
+    {
+      "url": "https://chinesebanyan.wordpress.com/2011/11/02/chinese-banyan/",
+      "title": "榕樹的美髯Chinese Banyan's Graceful aerial roots – Chinese ...",
+      "match_type": "similar",
+      "domain_kind": "blog",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyaoDaqXo40Ys3VF0E5r1qaIapVHsUj5HN9A&s",
+      "image": "https://chinesebanyan.wordpress.com/wp-content/uploads/2013/05/201111-e7b4b0e89189e6a695-e58fa4e6a8b9e781a3e4bb94e585ace59c92-2012-0628-dsc05715.jpg",
+      "source": "Chinese Banyan - WordPress.com"
+    },
+    {
+      "url": "https://www.facebook.com/ExcelPhoto/posts/come-join-us-for-a-touch-try-for-rich-gr-iv-hdf-experience-it-hands-on-and-see-w/1455725029896421/",
+      "title": "Come join us for a touch & try for Rich GR IV HDF ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT46ReDLlMocxj7wd7zganuIUi0FYLeb0lbVQ&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=8019055091503809",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://www.huitu.com/photo/show/20240724/133019579212.html",
+      "title": "榕树林图片素材下载-植物花草素材下的树木图片素材-汇图网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWdWqyuiqHnD2X2zvJaU0IQ_tYT8CUJRJVfg&s",
+      "image": "https://pic.huitu.com/res/20240724/347437_20240724133019579212_1.jpg",
+      "source": "汇图"
+    },
+    {
+      "url": "https://www.qzwb.com/gb/content/2026-06/26/content_9238237.htm",
+      "title": "古榕泉州城最从容的居住者：一木成林半城绿荫-泉州网|泉州晚报社 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFgjZmV91P0ZEsE8hHuDkY1iVC8xLr605_jg&s",
+      "image": "https://m.qzwb.com/gb/img/2026-06/26/9238237_f20e7af1-1f7b-44c4-a5a6-2b76f15e8982_batchwm.jpg.2",
+      "source": "泉州网"
+    },
+    {
+      "url": "https://www.facebook.com/dingfong6658/posts/榕樹氣根生長型態的多樣性在高雄中央公園第一到第三張是同一棵人為協助生長當氣根生長長度達到接觸地面時會持續生長深入地面下開始茁壯變成類似莖的粗根從原本的呼吸根轉變/551347587011474/",
+      "title": "榕樹氣根生長型態的多樣性，在高雄中央公園。 第一到第三張是 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRybU9VMYgruSHBIrJwVauJ_LW2WOoTBYWbew&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=551339440345622",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://zhongce.sina.com.cn/interface/article/view/64703/",
+      "title": "关于家乡，你能用一张照片介绍它吗？_原创_新浪众测",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfXu8-t_QvPigLiywwGg-cCQCdyW_RT07YKg&s",
+      "image": "https://zhongces3.sina.com.cn/product/20201005/4e0bea3c1bd4560d6f7da557eade2cd5.jpeg",
+      "source": "新浪众测"
+    },
+    {
+      "url": "https://www.adguider.com/case?id=7754cf70e328430a95242e775ecb1f8d",
+      "title": "LV，为老广拍了一支小片|图文,短视频|广告营销案例【ADGuider ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrUQWva0tdlEnfdfk6PyUiCw6Q9fwCqox6bg&s",
+      "image": "http://cdn.adguider.com/codespace/product/2026-11-26/pic/32ae899ad27e2c0fd59c52fdca56c646.gif",
+      "source": "ADGuider"
+    },
+    {
+      "url": "https://www.instagram.com/p/DcBgScBhUvZ/?__d=undefined",
+      "title": "Somewhere between the city and silence. 🌿 in West Coast Park",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuxi7-98R4mM6cUjVGdk93Q0jfay4Si9OsXw&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3963591151591967705",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.threads.com/@jhengsiao_18",
+      "title": "潘政孝(@jhengsiao_18) • Threads, Say more",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSd1EoMsHoBpjxZNPTjn0uy4cFfkrOdJP3bWQ&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/threads/DZCzVTfk5bU/4/image.jpg",
+      "source": "Threads"
+    },
+    {
+      "url": "https://www.huitu.com/newmedia/detail/20141219/131255159904.html",
+      "title": "榕树图片素材-新媒体用图设计素材下载-汇图网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPHuNOSZVaj3t8cDOSE7YazT9DDGuOrAstbQ&s",
+      "image": "https://picn.huitu.com/pic/20181005/20181005202133584900_0.jpg",
+      "source": "汇图网"
+    },
+    {
+      "url": "https://www.nthcc.gov.tw/C3_5/list/4222/25/++++",
+      "title": "南投縣政府文化局",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRr9EwJ53sD2kGFNzYydrfvEdyT0bJFLvza2A&s",
+      "image": "https://www.nthcc.gov.tw/Uploads/userfile/C3_5/2021-08-26_1626542577.jpg",
+      "source": "南投縣政府文化局"
+    },
+    {
+      "url": "https://us.trip.com/moments/detail/guangzhou-152-146870025/",
+      "title": "Xiaogang Park Free Family Outing for Kids! The Ultimate ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCj0hNrhqlOIYAbzRF2KbwtW9FlVNTY5GO8Q&s",
+      "image": "https://ak-d.tripcdn.com/images/1mi4c12000st9etlm8D3C.jpg?proc=resize/m_z,w_375,h_0;format/f_webp,9C2E",
+      "source": "Trip.com"
+    },
+    {
+      "url": "https://www.alltrails.com/en-gb/trail/thailand/bangkok-metropolitan/seri-thai-park-small-loop",
+      "title": "Seri Thai Park Small Loop, Bangkok (Metropolitan Region ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSybkMQIwOXurGXVvV3CuHFfwUuvErdJ6KITg&s",
+      "image": "https://images.alltrails.com/eyJidWNrZXQiOiJhc3NldHMuYWxsdHJhaWxzLmNvbSIsImtleSI6InVwbG9hZHMvcGhvdG8vaW1hZ2UvMTIwNTQ5MDgzLzc5MzAwNTllOTA4Zjk5NjcwM2RiNTk3MGY0NjM1YjI0LmpwZyIsImVkaXRzIjp7InRvRm9ybWF0Ijoid2VicCIsInJlc2l6ZSI6eyJ3aWR0aCI6IjUwMCIsImhlaWdodCI6IjUwMCIsImZpdCI6Imluc2lkZSJ9LCJyb3RhdGUiOm51bGwsImpwZWciOnsidHJlbGxpc1F1YW50aXNhdGlvbiI6dHJ1ZSwib3ZlcnNob290RGVyaW5naW5nIjp0cnVlLCJvcHRpbWlzZVNjYW5zIjp0cnVlLCJxdWFudGlzYXRpb25UYWJsZSI6M319fQ==",
+      "source": "AllTrails"
+    },
+    {
+      "url": "https://www.shutterstock.com/image-photo/single-bench-creating-peaceful-tranquil-space-1473628058",
+      "title": "Single Bench Creating Peaceful Tranquil Space Stock Photo ...",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDDrcMOWDUPPP7MuwjM3m_SgnoCV3sJaKmDQ&s",
+      "image": "https://www.shutterstock.com/image-photo/relaxing-nature-park-city-place-260nw-722481514.jpg",
+      "source": "Shutterstock"
+    },
+    {
+      "url": "https://www.flickr.com/photos/cs_wu/38525655715",
+      "title": "DC05940a--闊葉榕,板根,氣生根,支柱根,台灣大學傅園,台北市,大安 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBw0AG2sVHdOCRyGqPxnbYy9Kj4CgsniSfkg&s",
+      "image": "https://live.staticflickr.com/4682/38525655715_9d339fcafa_c.jpg",
+      "source": "Flickr"
+    },
+    {
+      "url": "https://news.qq.com/rain/a/20231101A078EN00",
+      "title": "深圳IMAGE | 湖光山色间的碧道之美：探寻西丽湖畔的自然意境",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFe55JNXS3MUFDkAHePlZwtH9J1XrQANUmyg&s",
+      "image": "https://inews.gtimg.com/om_bt/O_MJ6fFveGfaC8Nbh04BPBJHeTie4UzL2YXAfym4T0e5YAA/1000",
+      "source": "腾讯新闻"
+    },
+    {
+      "url": "https://www.gz.gov.cn/zt/lmgzssst/content/post_9543469.html",
+      "title": "榕树垂髯，百鸟喧啾- 广州市人民政府门户网站",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8ib3FJImMJNnu3JHFjO4WEuNVnwvszTYAlw&s",
+      "image": "https://www.gz.gov.cn/img/1/1147/1147932/9543469.png",
+      "source": "广州市人民政府"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Ficus_elastica_-_Hanoi_Botanical_Garden_-_Hanoi,_Vietnam_-_DSC03559.JPG",
+      "title": "File:Ficus elastica - Hanoi Botanical Garden - Hanoi ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToeT4CiuQ7VJ_o3bZ0keZiSJ5DBIHo5ZhNpQ&s",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Ficus_elastica_-_Hanoi_Botanical_Garden_-_Hanoi,_Vietnam_-_DSC03559.JPG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "source": "Wikimedia Commons - Wikimedia.org"
+    },
+    {
+      "url": "https://gotravellingworld.com/zhanjiang-tourism/",
+      "title": "湛江旅遊】想去湛江度假?看這份攻略就夠了- Go Travelling World",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUGf9cHpA1P8S8hPVYsptqwdW9roxyzler_g&s",
+      "image": "https://gotravellingworld.com/wp-content/uploads/2025/12/1764655762-1.jpg",
+      "source": "Go Travelling World - 環球旅行"
+    },
+    {
+      "url": "https://www.pexels.com/video/tranquil-stroll-through-leafy-chinese-park-pathway-36291987/",
+      "title": "Tranquil Stroll Through Leafy Chinese Park Pathway Free ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6W3Ud_yXMeWY9R733Oho1kS1-KNxvRjTUYQ&s",
+      "image": "https://images.pexels.com/videos/36284050/ancient-chinese-buildings-authentic-life-in-china-china-city-lifestyle-china-cultural-places-36284050.jpeg?cs=tinysrgb&dpr=1&w=500",
+      "source": "Pexels"
+    },
+    {
+      "url": "https://www.lambsearsandhoney.com/hidden-hong-kong-nan-lian-garden/",
+      "title": "Hidden Hong Kong - the Nan Lian Garden",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRHr5eTY3agZMDAHEyTKHvdmQCeAe32PrAmg&s",
+      "image": "https://www.lambsearsandhoney.com/wp-content/uploads/2016/04/untitled-0803.jpg",
+      "source": "Lambs Ears and Honey"
+    },
+    {
+      "url": "https://zh-yue.wikipedia.org/wiki/垂葉榕",
+      "title": "垂葉榕- 維基百科，自由嘅百科全書",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-McLdvu5IVTZX0wM7v-UtAM-ZirczHK8ALQ&s",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/LeoiZauJung.jpg/330px-LeoiZauJung.jpg?utm_source=zh-yue.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "source": "維基百科"
+    },
+    {
+      "url": "https://www.nparks.gov.sg/florafaunaweb/flora/2/9/2910",
+      "title": "NParks | Ficus kurzii King",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBWiJGc869x9DgHIxQHG6ciljEYbvOUNOAfg&s",
+      "image": "https://www.nparks.gov.sg/-/media/ffw/protected/flora/2/9/2910/ficus-kurzii_jessica_teo-(4)_lowres.jpg",
+      "source": "National Parks Board (NParks)"
+    },
+    {
+      "url": "https://www.istockphoto.com/photos/big-ficus-tree",
+      "title": "310+ Big Ficus Tree Stock Photos and Royalty-Free Pictures ...",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrOjMATRVpELd3snRc-nGsR2LieWPw7I3ohg&s",
+      "image": "https://media.istockphoto.com/id/2170986529/photo/close-up-image-of-indian-banyan-tree-aerial-roots-growing-downwards-lake-front-lumpini-park.jpg?s=612x612&w=0&k=20&c=q3rNCKYq-g7XJiByD-UMmggFkspuRfXDrVPrig-7FNw=",
+      "source": "iStock"
+    },
+    {
+      "url": "https://oglobo.globo.com/rio/design-rio/retombamento-pode-revitalizar-campo-de-santana-16737666",
+      "title": "Retombamento pode revitalizar Campo de Santana - Jornal O Globo",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRirqR0BkL4yu8KkAR7dVq1-POkcChfdWZ9lw&s",
+      "image": "https://ogimg.infoglobo.com.br/in/16737665-d9a-d09/FT1086A/2015-825879516-2015061732728.jpg_20150703.jpg",
+      "source": "O GLOBO"
+    },
+    {
+      "url": "https://www.flickr.com/groups/elementsroots/pool/",
+      "title": "Roots: Whistler Mountain Bike Park Elements of Perfection ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToDB1RMfukJ3HyMUH6UzGxDBW3c5YEJx8YRA&s",
+      "image": "https://live.staticflickr.com/7365/15931318054_329acf9df2_z.jpg",
+      "source": "Flickr"
+    },
+    {
+      "url": "https://vocus.cc/article/695d73f3fd89780001e68d1d",
+      "title": "台語推廣的困境｜台灣文化鬥陣",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTW4RjwXdZKVvQbgSRN9pffEn5ZW6V9iuathg&s",
+      "image": "https://img.vocus.cc/vNxyMOTKrfd_gZrBhztqYbH9RdbT3pKf3v3vJpd9gMw/w:1200/f:webp/plain/https://images.vocus.cc/f410e449-cc5a-47d0-87d3-b0200b02b4de.png",
+      "source": "方格子"
+    },
+    {
+      "url": "https://www.sohu.com/a/558112762_121106875",
+      "title": "深圳人民公园，回回回回来了！_搜狐网",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8ASN-wd_36RLZTBUJvSZCQOQdaiXSYJg_pg&s",
+      "image": "https://p1.itc.cn/q_70/images03/20220617/0a14da0969c540b380a6f09c7d080f49.png",
+      "source": "搜狐"
+    },
+    {
+      "url": "https://www.huitu.com/photo/show/20191228/235415696060.html",
+      "title": "老榕树图片素材下载-植物花草素材下的树木图片素材-汇图网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTNyEtI0YxWvdkmRRcWdl8aY8lrvnUYyf1TA&s",
+      "image": "https://pic.huitu.com/res/20191228/470096_20191228235415696060_1.jpg",
+      "source": "汇图网"
+    },
+    {
+      "url": "https://blog.udn.com/kaolinchan/192585171",
+      "title": "秋日小健行-4(碧潭、和美山步道)-5(松溪瀑布) - 清泉小棧- udn部落格",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsGTLyUf-nEqjUi_RyOmQ_VwsIFFLq44HUoQ&s",
+      "image": "https://g.udn.com.tw/upfiles/B_KA/kaolinchan/PSN_PHOTO/279/f_29824279_1.jpg",
+      "source": "Udn部落格"
+    },
+    {
+      "url": "https://seniorka-z-plecakiem.pl/w-poszukiwaniu-zieleni-w-bangkoku/",
+      "title": "Zieleń w Bangkoku, dom tekowy, klongi i Loi Krathong",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5o3Etn0HXl4AguEeXxOi5O8nmBaFvwLXOVQ&s",
+      "image": "https://seniorka-z-plecakiem.pl/wp-content/uploads/2019/01/Bangkok-Chatuchak-park-25.jpg",
+      "source": "SENIORKA Z PLECAKIEM"
+    },
+    {
+      "url": "https://livingnomads.com/2023/03/what-to-do-in-singapore-botanic-gardens/burmese-banyan-trees-at-singapore-botanic-gardens/",
+      "title": "Burmese Banyan trees at Singapore Botanic Gardens - Living + ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNnJ6u34gdempacb6PV-H3pfJOD75EoxL6NA&s",
+      "image": "https://cdn.livingnomads.com/2023/03/01/Burmese-Banyan-trees-at-Singapore-Botanic-Gardens-.jpg",
+      "source": "Living + Nomads"
+    },
+    {
+      "url": "https://wataiwan.org/press.php?category=6&post=55",
+      "title": "何黛雯︱活出場所與地方的創造-感知場所精靈| 台灣女建築家學會",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTuMC9LQBeEgdO7llDSXJLgHsL5ftvuu4AoA&s",
+      "image": "https://wataiwan.org/_upload/image/press/large/9735f76be665a9f8.jpg",
+      "source": "台灣女建築家學會"
+    },
+    {
+      "url": "https://www.instagram.com/p/DXJHGwEFRJ4/",
+      "title": "🌳 今日香港樹木：細葉榕| Today's Hong Kong Tree: Chinese ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPiiYwPmAKrlUlD89Obl5mJCED-Qzgq4h6hA&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3875660051361633221",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://hiking.biji.co/index.php?q=news&act=info&id=20952",
+      "title": "雲林】這座自然庭園很詩人:大埤鄉三秀園- 健行筆記",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSJfV9yICZaOUoIrHX9nGHvnTJCRPqYhGlug&s",
+      "image": "https://cdntwrunning.biji.co/800_36f52e9259d7875588c592a3020d699f.jpg",
+      "source": "健行筆記"
+    },
+    {
+      "url": "https://www.businesstoday.com.tw/article/category/183031/post/202609090066/",
+      "title": "秋遊！園林散策- 今周刊",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVd2e8t7wqlL_fyeHWTsA7jUbqciPbMs3H_w&s",
+      "image": "https://s3-ap-northeast-1.amazonaws.com/lazybusiness/data/Flower$2_245/黑傑克/外稿/20211001/20211004/20211005/20211006/20211008/20211012/1295/20211014/20211015/20211018/20211019/1296/20211021/20211022/20211025/1297/20211028/20211029/20211102/20211103/1299/20211115/1300/20211122/1302/20211202/1303/20211209/1304/20211217/1305/1306/20220104/1312/20220211/1316/1317/20220317/1321/20220418/1322/1326/20220519/1331/20220627/1334/20220715/1336/1337/20220809/2019財富管理/2020財富管理/2021財富管理/1340/1341/202209/1342/20220913/1344/1345/1346/20221011/202211/1354/202212/1359/202301/1360/1361-1362/1363/1364/202302/1366/1367/1368/202303/1372/202304/1376/20230503/202405/1431/1440/1450/202410/1455/202411/202412/202504/1480/1481/202505/1484/1485/202506/1489/202507/1493/1494/202508/1496/1497/1498/1499/1500/202509/1501/1502/1503/202510/1507/1508/202511/1511/1512/202512/1515/1516/1517/1518/202601/1523/1537/202606/1545/202608/1550/202609/1551/139-3.jpg",
+      "source": "今周刊"
+    },
+    {
+      "url": "https://cleantechnica.com/2026/01/01/2025-highlight-guangzhou-shows-a-potential-future-of-clean-city-living/",
+      "title": "2025 Highlight: Guangzhou Shows a Potential Future of Clean ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgLHfhXNLRQXpogCUM0knfvpu0a4yaP0LWRA&s",
+      "image": "https://cleantechnica.com/wp-content/uploads/2026/01/PXL_20251116_004109875-scaled.jpg",
+      "source": "CleanTechnica"
+    },
+    {
+      "url": "https://www.threads.com/@stu6309/post/DQA8cMsiAKI/推一下全國盆栽展雅石展這次全國盆栽展有兩個展區分別是溪州公園萬景藝苑展期到10月26日溪州公園免收門票萬景藝苑及附設滑森樂園門票200逛完彰化行彰南展區歡迎來溪",
+      "title": "推一下全國盆栽展、雅石展這次全國盆栽展有兩個展區￼ 分別是 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwebeNDzmWK7Q0tEz6Gibmxda5rppupME6Hg&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/threads/DQA8cMsiAKI/11/image.jpg",
+      "source": "Threads"
+    },
+    {
+      "url": "https://us.trip.com/moments/detail/guangzhou-152-143857722/",
+      "title": "Guangzhou Little White House, Liuhua Lake Check-in Guide ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRUPxSwVAjx1LXBfK28sUwIU6hY1iXnIGAFQ&s",
+      "image": "https://ak-d.tripcdn.com/images/1mi4912000s0xw3z44958.jpg?proc=resize/m_z,w_375,h_0;format/f_webp,9C2E",
+      "source": "Trip.com"
+    },
+    {
+      "url": "https://fj.sina.cn/hulitoutiao/2026-09-18/detail-inisfiii0183612.d.html?pos=76",
+      "title": "湖里这条线路串起公园、步道、非遗展馆，遛娃健身两不误→_手机 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTF9Nmw-NLE-vaeP4ug5BadLb1AoQ6fsyzUkQ&s",
+      "image": "http://n.sinaimg.cn/fj/crawl/631/w550h881/20260918/55fd-ac3bda804735ff5a7cdacbec53273665.jpg",
+      "source": "新浪福建- 手机新浪网"
+    },
+    {
+      "url": "https://www.greening.gov.hk/sc/greening-landscape/landscape-corner/index_id_58.html",
+      "title": "绿化- 园境阁(58)",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhmAW6dKRLmKEb0yAJsystUIqTePzvSr3OeA&s",
+      "image": "https://www.greening.gov.hk/filemanager/greening/gallery/58/WEB - Victoria Park - ANI_ANI2024-HDR-Pano.jpg",
+      "source": "Greening"
+    },
+    {
+      "url": "https://wapbaike.baidu.com/tashuo/browse/content?id=12a05361796794d3133412b8",
+      "title": "南宁南湖公园——广西游（3）_百科TA说",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_utjSu0rADE0mxBYPI0axpPrYFkrBJELx3w&s",
+      "image": "https://bkimg.cdn.bcebos.com/pic/8694a4c27d1ed21b0ef4552bc122cac451da80cb91e3?x-bce-process=image/format,f_auto",
+      "source": "百度百科"
+    },
+    {
+      "url": "https://oglobo.globo.com/rio/parques-espacos-publicos-que-sao-cara-do-rio-11054539",
+      "title": "Parques e espaços públicos que são a cara do Rio - Jornal O ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkszEoxB_OKAW5f7NOSPTq_sXIvwZ66NvSRg&s",
+      "image": "https://ogimg.infoglobo.com.br/in/11054526-e75-d2c/FT1086A/760/2013-671551502-2013121142738.jpg_20131211.jpg?posicaoFoto2",
+      "source": "O GLOBO"
+    },
+    {
+      "url": "https://www.facebook.com/vietnamtouristcantho/posts/hà-nội-những-ngày-gần-vào-thu-tự-nhiên-thấy-màu-xanh-cũng-dịu-dàng-hơn-một-chút-/1635980318314718/",
+      "title": "Hà Nội vào thu với màu xanh dịu dàng trên phố và mặt hồ",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkUvc1unr26-Jy9J7dqYXJ-QMIdfvXZMdi7A&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1635979901648093",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://www.magnific.com/videos/banyan-tree",
+      "title": "Banyan tree Videos - HD and 4K to download | Magnific",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPd38snjSssFv3_f2Aa6o4VQp_bgrJNzGwaQ&s",
+      "image": "https://videocdn.cdnpk.net/videos/b54796d4-f75d-57f8-b723-df6fa41a4c86/horizontal/thumbnails/large.jpg?semt=ais_hybrid&item_id=6229030&w=740&q=80",
+      "source": "Magnific"
+    },
+    {
+      "url": "http://www.cnr.cn/gd/dishidongtai/20220401/t20220401_525782570.shtml",
+      "title": "又逢植树季广州今年已义务种植树木5.7万株_央广网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGI8-_1XZqc6W-HLm3iytNt6Dhnf7_dQ2dwA&s",
+      "image": "https://mediabluk.cnr.cn/img/cnr/CNRCDP/2022/0401/52e8df35878ac164877124451991209311.jpg?auth=dec7c420f095cf9858bfaa64f0306467",
+      "source": "央广网"
+    },
+    {
+      "url": "https://www.shutterstock.com/zh/image-photo/shenzhen-china-november-12-2025-majestic-2707519639",
+      "title": "中国深圳— 2025年11月12日：在阳光明媚的热带公园环境中，壮观的 ...",
+      "match_type": "similar",
+      "domain_kind": "stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRso91xDrmfYeK-UpDnoOFeZRR8-3DdnOAtUA&s",
+      "image": "https://www.shutterstock.com/image-photo/shenzhen-china-november-12-2025-600w-2707519639.jpg",
+      "source": "Shutterstock"
+    },
+    {
+      "url": "https://aaling.pixnet.net/blog/posts/8002226023",
+      "title": "高雄鳳山．衛武營都會公園| ~蘋果愛玩耍~ | 休閒旅遊分享| 痞客 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcYSDmZjev8-6ni3hqm8_Dy6dIzeNmSZfh7Q&s",
+      "image": "https://pimg.1px.tw/aaling/1316740924-2569624307.jpg",
+      "source": "蘋果愛玩耍- 痞客邦"
+    },
+    {
+      "url": "https://www.tripadvisor.com/Attraction_Review-g297417-d3467840-Reviews-Qijiang_Park-Zhongshan_Guangdong.html",
+      "title": "Qijiang Park - All You SHOULD Know Before Going 2026 (with ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWhMmLq8VFldsvcpdt-TmCHuytrJYwjdyWUw&s",
+      "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2e/34/08/ed/caption.jpg?w=900&h=500&s=1",
+      "source": "Tripadvisor"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "search_type": "all",
+    "recorded_at": "2026-12-01T21:50:49",
+    "query_sha256": "e3f15a2254196ae47c7fa95a9e542fb0f7b380d085efc66c78856de6f2f3c241",
+    "source_path": "D:/ai game creat/ad-sentry/fixtures/eval_blind/digitaling_public_ads/images/digitaling_09.png",
+    "exact_matches": 0,
+    "visual_matches": 60,
+    "latency_s": 8.991
+  }
+}

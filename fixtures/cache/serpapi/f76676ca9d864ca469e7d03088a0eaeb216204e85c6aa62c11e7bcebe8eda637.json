@@ -1,0 +1,555 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://liautoyerevan.am/en/l9-livis/",
+      "title": "L9 Livis - Li Auto Yerevan",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVHOuV1xdTKlroUI2dbaBnMFH76JiEEpSpUA&s",
+      "image": "https://zms.tbb.rip/webp/bfbe6e2b51fd1ca8b93ca052b75ee0c7.webp",
+      "source": "Li Auto Yerevan"
+    },
+    {
+      "url": "https://www.caiwennews.com/article/1446858.shtml",
+      "title": "理想全新L9正式上市，双版本布局45.98万元~50.98万元- 财闻网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcuCUqIkvDBFDhQFEG4AGMt7PynmesH0BX9g&s",
+      "image": "https://images.caiwennews.com/images/news/20260515_fde9db984d684897aec60ba1a31c9242.jpg",
+      "source": "财闻网"
+    },
+    {
+      "url": "https://lixiang.by/li-l9/",
+      "title": "Купить LiXiang L9 в Минске | Цена на ЛиСян Л9 (L9 Ultra/L9 Pro)",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThbrSS1HQVnbbgjUz6s_i750MyPmyEitR2WA&s",
+      "image": "https://lixiang.by/wp-content/uploads/2026/11/全线控底盘.jpg",
+      "source": "lixiang by"
+    },
+    {
+      "url": "https://www.ifanr.com/1666069",
+      "title": "理想L9 Livis 限时48.98 万元起！线控转向全系标配，内饰全面 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhxmJ5IKN160uCTr1OoJM6ej3z2T44j2JY-w&s",
+      "image": "https://s3.ifanr.com/wp-content/uploads/2026/05/gdlgfl.jpeg!720",
+      "source": "爱范儿"
+    },
+    {
+      "url": "https://www.globalchinaev.com/post/li-auto-i9-large-electric-suv-breaks-huaweis-drag-coefficient-record-ahead-of-debut",
+      "title": "Li Auto i9 large electric SUV breaks Huawei's drag ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYGvQJHTvO-09g0ghNWw5SNQGEbYVJQ2OnwA&s",
+      "image": "https://d4lckxzvtz1ll.cloudfront.net/articles/2026/li-auto-l9-uae/0000-1788758523124.png",
+      "source": "GlobalChinaEV"
+    },
+    {
+      "url": "https://finance.sina.com.cn/tech/digi/2026-04-24/doc-inhvqfhh8073617.shtml",
+      "title": "预售价55.98 万元、5 月15 日上市即交付，全新理想L9 Livis 正式 ...",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRajVHYkMx2fFVq_IcccakF7xJTuYSn3gf8rA&s",
+      "image": "http://n.sinaimg.cn/spider20260424/724/w1440h884/20260424/c070-5cf103ec16de39ad37330090d2d0693f.png",
+      "source": "新浪财经"
+    },
+    {
+      "url": "https://post.m.smzdm.com/p/a6zwr2lg/",
+      "title": "理想一季度亏23亿，却手握943亿现金：二季度业绩8月26日公布 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVyiA2Ww-DygHG1T3ACWxLev0LK0CyyFNBiA&s",
+      "image": "https://a.zdmimg.com/202609/09/6aa108e7918ee7256.jpg_e600.jpg",
+      "source": "什么值得买"
+    },
+    {
+      "url": "https://www.instagram.com/p/DZIAfKbCKJP/",
+      "title": "All-new Li L9 Livis 💸$99,000",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyVA14psM3byNK_xkED-VAjgHr7B1PdKu3dw&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3911377678244052949",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://zecar.com/reviews/xpeng-gx-flagship-suv-revealed",
+      "title": "Xpeng Reveals GX Flagship SUV As It Pivots Beyond Pure Electric",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGcGTdUkT0M56O5_s5ap6xTVhOrzcfF8_nWw&s",
+      "image": "https://zecar.com/_next/image?url=https://cdn.sanity.io/images/o5m1ex7g/production/e49eec1049106a424efd73d9a64a5431855405fa-3000x2000.webp&w=2048&q=75",
+      "source": "Zecar"
+    },
+    {
+      "url": "https://www.bitauto.com/article/1003109755867/",
+      "title": "预售55.98万,理想L9 Livis靠啥坐稳家用旗舰？ | BitAuto",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqsoOWxgoTbG1frpKodwy4TrYIbd9_jBlmNg&s",
+      "image": "https://global-img.bitauto.com/usercenter/yhzx/20260507/25/w1200_yichecar_814927402539587.jpg.webp",
+      "source": "www.bitauto.com"
+    },
+    {
+      "url": "https://news.qq.com/rain/a/20260524A09CHJ00",
+      "title": "UWB给汽车“去痘印”，只是它最不值一提的能力",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbSnu6XIiS5JikJ_iz6CACbsQr5F4mDC86Uw&s",
+      "image": "https://inews.gtimg.com/om_bt/OrbgJujtZwFelnB8ONtDcHuf7_kOLQ3bHKi5nIQbwPD9QAA/1000",
+      "source": "QQ"
+    },
+    {
+      "url": "https://medium.com/@nico.d/li-auto-l9-livis-the-tech-forward-family-suv-raising-the-bar-in-china-7c6eaed85aaa",
+      "title": "Li Auto L9 Livis: The Tech‑Forward Family SUV Raising the ...",
+      "match_type": "similar",
+      "domain_kind": "blog",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZTiIxU3QkUbULjnCQvUUoIa8wzIkJWqN70A&s",
+      "image": "https://miro.medium.com/v2/resize:fit:1400/1*TFBiUJGSMjmKlKixsK3v3Q.jpeg",
+      "source": "Medium"
+    },
+    {
+      "url": "https://www.xpeng.com/bh/gx.html",
+      "title": "XPENG GX — Premium Electric SUV",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdMHh9zCFa5MDLOooeSxJewyBSBuCMGfh7UQ&s",
+      "image": "https://www.xpeng.com/bh/assets/images/gx/pic_20260412171627_75272.jpg",
+      "source": "XPENG"
+    },
+    {
+      "url": "https://chejiahao.autohome.com.cn/info/26877106",
+      "title": "家庭旗舰SUV！鸿蒙智行问界新M8上市价37.98万起_车家号_汽车之家",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkYfKulaAOpM7NO5FPEGmHtNm8B6iIJ7jC7g&s",
+      "image": "https://www2.autoimg.cn/chejiahaodfs/g34/M05/4E/BD/400x400_0_f42_autohomecar__ChxpWGr3P_SAPNwnABAn23Aa-to459.png",
+      "source": "车家号- 汽车之家"
+    },
+    {
+      "url": "https://www.rokaycar.com/li-auto-l9-livis-from-mobile-home-to-embodied-intelligence-flagship.html",
+      "title": "Li Auto L9 Livis: From Mobile Home to Embodied Intelligence ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSojTpxJIm1eo1d5Itv2hHxKHenLPIbLT843g&s",
+      "image": "https://img.yfisher.com/m0/1778750725770-1400x1050autohomecarchxpv2npgaabrw9adlztjj43dm046/jpg100-t3-scale100.webp",
+      "source": "ROKAY CAR"
+    },
+    {
+      "url": "https://www.lixiang-russia.com/news/novyj-lixiang-l9-livis-2026-aktivnoe-shassi-eksportnaya-versiya-i-perspektivy-v-rossii/",
+      "title": "Lixiang L9 Livis 2026: старт продаж, технологии и будущее ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4VYXwR05PZ5w-w2jGAJzDhPZ_uuQRLjryDQ&s",
+      "image": "https://www.lixiang-russia.com/wp-content/uploads/start-l9-02-1024x576.webp",
+      "source": "Lixiang Авто"
+    },
+    {
+      "url": "https://cnevpost.com/2026/02/05/xpeng-previews-new-suv-gx/",
+      "title": "Xpeng previews Range Rover-like new 6-seat SUV GX - CnEVPost",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9s3ljDKgXi0Sdx3EMGE5hT2ybWBnE0yepjQ&s",
+      "image": "https://cnevpost.com/wp-content/uploads/2026/02/2026020509474268.jpg",
+      "source": "CnEVPost"
+    },
+    {
+      "url": "https://www.facebook.com/ZHYTAuto/videos/meet-the-all-new-xpeng-gxthe-ultimate-flagship-suv-standard-active-rear-wheel-st/985757947917918/",
+      "title": "XPeng GX Flagship SUV: 1585km Range, Zero-Gravity Seats ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSu5kgfzuItYDaoMK5kmISfa1RGbMoCqMQxCQ&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=985757947917918&get_thumbnail=1",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://news.qq.com/rain/a/20260515A0859C00",
+      "title": "全面升级静态体验理想L9 Livis",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-CXaaJok1_HPPj7ehamgXCgXjErhPiFW9hQ&s",
+      "image": "https://inews.gtimg.com/om_bt/O3Tvy2xtHekxuUAK1Nmk3kclYWXbeqsLUbu8EQAoh9cz0AA/641",
+      "source": "QQ News - 腾讯新闻"
+    },
+    {
+      "url": "https://www.liauto.com/",
+      "title": "Li Auto | Premium Smart Electric Vehicles (REV) | Official Site",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlFHg03EWNtyn8uzobv4_4skbtoillmGYN9g&s",
+      "image": "https://lilibrary-public.liauto.com/lilibrary/20260917/a34bd2e7-d915-45ce-a642-47a6cb7c9174.png",
+      "source": "www.liauto.com"
+    },
+    {
+      "url": "https://timeline.sohu.com/news/hFphYSROBk",
+      "title": "空间最大的国产SUV怎么选？2026大空间选车指南- 搜狐时间线",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa1ksPvaj7pf39ulg6LsiiKfZGufSnzFK_1w&s",
+      "image": "https://n1.itc.cn/img7/adapt/wb/sohulife/2026/11/16/179481942762459359_664_2000.JPEG",
+      "source": "搜狐新闻时间线"
+    },
+    {
+      "url": "https://www.gneenev.com/product/electric-cars-ev/928.html",
+      "title": "Li Auto L9 Livis 2026",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_Op6yZ5T9oWVW_jcFL17gZ2Dbw5C_JVQuuw&s",
+      "image": "https://www.gneenev.com/d/images2/9.1/1_5(124).jpg",
+      "source": "topev"
+    },
+    {
+      "url": "https://www.bitauto.com/article/1003110516430/",
+      "title": "与蔚来ES9悬架对比视频引争议理想为何这么急？ | BitAuto",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQD2uhiq-HNESlfCM8b3uWmthO-vcgcN3yvng&s",
+      "image": "https://global-img.bitauto.com/yhzx/20260605/287/066022528761481.jpg",
+      "source": "BitAuto"
+    },
+    {
+      "url": "https://www.edmunds.com/lincoln/nautilus/2024/",
+      "title": "2024 Lincoln Nautilus Prices, Reviews, and Pictures | Edmunds",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKvchzr6Mi5HMBTVnwvYDO_9loSJyxy2qbhA&s",
+      "image": "https://media.ed.edmunds-media.com/lincoln/nautilus/2024/oem/2024_lincoln_nautilus_4dr-suv_black-label_fq_oem_3_1600.jpg",
+      "source": "Edmunds"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=mNG6b-ZJvuc",
+      "title": "NIO ONVO L90 The Most ADVANCED Family Car on Earth!? - YouTube",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRisfFcaBmrgYXD7F7c00Ke5xcgh4ncWoMuMA&s",
+      "image": "https://i.ytimg.com/vi/mNG6b-ZJvuc/maxresdefault.jpg",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://www.kbb.com/lincoln/nautilus/",
+      "title": "2027 Lincoln Nautilus Price, Reviews, Pictures & More ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBjC2thaPfroH3ctycjJlMlniCRcfjv6DXRg&s",
+      "image": "https://file.kelleybluebookimages.com/kbb/base/house/2027/2027-Lincoln-Nautilus-Side_LINCNAU2703_640x480.jpg",
+      "source": "Kelley Blue Book"
+    },
+    {
+      "url": "https://zhuanlan.zhihu.com/p/2039752903720703022",
+      "title": "蛰伏四年后，45.98 万的全新一代理想L9 能再造爆款吗？ - 知乎",
+      "match_type": "similar",
+      "domain_kind": "blog",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqUXHAIvYoY7tFeh4ESfNyaRvf0YkehJ39_A&s",
+      "image": "https://picx.zhimg.com/v2-4a1afcf9669eb8b6cd070efb14296e03_1440w.jpg",
+      "source": "知乎专栏"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=rXrg6rZBBPk",
+      "title": "2026 Li Auto L9 Livis REV 6-Seater | 1650km Range Luxury SUV ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIIOo4jTsb912MFSsMkEFp5LiOkqUXM4xZxQ&s",
+      "image": "https://i.ytimg.com/vi/rXrg6rZBBPk/maxresdefault.jpg",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://www.instagram.com/p/DUZlXFbE2go/",
+      "title": "The All-New Li L9 At Li Auto, our design philosophy is to ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgWbgA-PauyAT1ZU2d71jaiHMjbLUT6vRS3g&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3826247333819165790",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://theknockturnal.com/2025-lincoln-navigator-a-legacy-of-american-luxury-re-imagined-for-a-new-era/",
+      "title": "2025 Lincoln Navigator: A Legacy of American Luxury, Re ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdBuy_I4xDVFd5ZUVz7ktNuViYdcEjjoO1Aw&s",
+      "image": "https://i0.wp.com/theknockturnal.com/wp-content/uploads/2025/04/2025-Lincoln-Navigator-Black-Label_Sunrise-Copper_05.jpg?fit=2560,1920&quality=89&ssl=1",
+      "source": "The Knockturnal"
+    },
+    {
+      "url": "https://share-m.kakamobi.com/m.toutiao.kakamobi.com/detail/?id=3541844",
+      "title": "从机械到电子：全新理想L9线控转向与线控制动核心技术解读",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkboyxZwG90lMY2VGrydxWa31n05EP8K6FUQ&s",
+      "image": "https://toutiao.mc-cdn.cn/toutiao-image/2026/05/17/08/40de3dcdd81a4319a606361a8abe3612.jpg!jpg",
+      "source": "share-m.kakamobi.com"
+    },
+    {
+      "url": "https://www.motortrend.com/news/lincoln-navigator-l-2026-suvoty",
+      "title": "The New Lincoln Navigator Is a Beauty, but Is It the Luxury ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbHy7FIIFnCHzfrog7aC42fQW0WBqaZGomIQ&s",
+      "image": "https://hips.hearstapps.com/mtg-prod/690bf149d0c0c90002b8537d/022-2025-lincoln-navigator-l.jpg",
+      "source": "MotorTrend"
+    },
+    {
+      "url": "https://chejiahao.m.autohome.com.cn/info/25657737",
+      "title": "主动悬挂测试罗生门：理想的800V和蔚来的48V主动悬架到底谁更强_ ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRx5utbFLpjCBeWrtsfcHnXci5KaJvnrWirZw&s",
+      "image": "https://img3.autoimg.cn/chejiahaodfs/g34/M0B/C2/3B/400x400_0_f42_autohomecar__ChtpWGonx5GAS51vAA7pObk4AQU130.jpg",
+      "source": "车家号- 汽车之家"
+    },
+    {
+      "url": "https://www.autoevolution.com/news/bmw-x7-revealed-as-iperformance-concept-ahead-of-frankfurt-120237.html",
+      "title": "BMW X7 Revealed as iPerformance Concept Ahead of Frankfurt ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9ceY_4Z0y_l3pEufL4JMiIsXDacmh5qVhEg&s",
+      "image": "https://s1.cdn.autoevolution.com/images/news/gallery/bmw-x7-revealed-as-iperformance-concept-ahead-of-frankfurt_10.jpeg",
+      "source": "autoevolution"
+    },
+    {
+      "url": "https://www.lincoln.com.pr/en/suvs-luxury/navigator/",
+      "title": "Navigator | Premium SUV | Lincoln PR",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBxv2C2z4O_xzVk5rYFuuUys4lOTHhRyx7Xg&s",
+      "image": "https://www.lincoln.com.pr/content/dam/na/lincoln/en_pr/nameplate/navigator/2026/carousel/lincoln-puerto-rico-navigator-premium-suv-v6-engine-440hp-power.jpg",
+      "source": "Lincoln Puerto Rico"
+    },
+    {
+      "url": "https://premiumchinacars.com/models/li-auto-l9",
+      "title": "Li Auto L9: European order profile | Premium China Cars",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSj0lK57iKPAbD2a_Ec0eAOG2ISUx0Zcd6bxw&s",
+      "image": "https://premiumchinacars.com/cars/li-auto-l9.webp",
+      "source": "Premium China Cars"
+    },
+    {
+      "url": "https://grassrootsmotorsports.com/new-cars/2023-aviator/",
+      "title": "2023 Lincoln Aviator: New car reviews | Grassroots Motorsports",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAX5SFf-lC2QZJjg9FM-8MQ_FKsaAxSCfsCA&s",
+      "image": "https://s3.us-east-2.amazonaws.com/prod.mm.com/uploads/2022/08/03/1659553788_2020-lincoln-aviator7_mmthumb.jpg",
+      "source": "Grassroots Motorsports"
+    },
+    {
+      "url": "https://carnewschina.com/2026/05/15/byd-and-huawei-show-off-three-wheel-driving-systems-in-chinas-suv-tech-war/",
+      "title": "BYD and Huawei show off three‑wheel driving systems in ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-ZzBzwo2k63t5w7DkVSf8S4u1mega3k3Dew&s",
+      "image": "https://carnewschina.com/wp-content/uploads/2026/05/e9b8bfe89299e699bae8a18ce997aee7958cm9e58f8ae696b9e7a88be8b1b9e79bb8e585b3e69687e7aba0e993bee68ea5-1-800x437.png",
+      "source": "Car News China"
+    },
+    {
+      "url": "https://post.m.smzdm.com/p/aomvpk4n/",
+      "title": "谢苗在两辆理想上打太极，车主却吐槽细碎颠簸：L9 Livis三轮悬架 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSF6LRoYThwAkzdx-VK_TiWoboyeupytllhRg&s",
+      "image": "https://a.zdmimg.com/202610/02/6abf3536d90f82003.jpg_fo742.jpg",
+      "source": "什么值得买"
+    },
+    {
+      "url": "https://www.bitauto.com/article/1003104519345/",
+      "title": "销量持续上涨，极氪9X重塑新能源豪华旗舰SUV新标准| BitAuto",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUdgr_kjnP1gFyLEF5Wo2G81woITPF2At0Lg&s",
+      "image": "https://global-img.bitauto.com/yhzx/20251020/28/095054302895944.jpg",
+      "source": "BitAuto"
+    },
+    {
+      "url": "https://www.motorauthority.com/news/1141432_2024-lincoln-aviator-price",
+      "title": "2024 Lincoln Aviator loses plug-in hybrid powertrain",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlJkZZemZo44SNl9uT9rpYRCnyi6EI_Suluw&s",
+      "image": "https://cimg0.ibsrv.net/ibimg/hgm/1920x1080-1/100/905/2024-lincoln-aviator_100905424.jpg",
+      "source": "Motor Authority"
+    },
+    {
+      "url": "https://www.bentleymotors.com/en.html",
+      "title": "Official Bentley Motors | The Art of Handcrafted Luxury and ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXwJi60A_KI1ircp18GfJi30raMB86GhQWBQ&s",
+      "image": "https://www.bentleymotors.com/content/dam/bm/websites/bmcom/bentleymotors-com/homepage/torcal/Option 2 Homepage Main.jpg",
+      "source": "www.bentleymotors.com"
+    },
+    {
+      "url": "https://www.liauto.com/L9",
+      "title": "Li Auto | Premium Smart Electric Vehicles (REV) | Official Site",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpdEXoB05mIPfwxqKFX0v-bAx9s0Df-OhCGQ&s",
+      "image": "https://lilibrary-public.liauto.com/lilibrary/20260617/6c7f1218-e337-49f2-82d9-3257ef670cd5.jpg",
+      "source": "Li Auto | Premium Smart Electric Vehicles (REV) | Official Site"
+    },
+    {
+      "url": "https://www.forbes.com/sites/kbrauer/2024/08/15/2025-lincoln-navigator-preview-innovative-luxury-and-technology/",
+      "title": "2025 Lincoln Navigator Preview: Innovative Luxury And Technology",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpMx8LgBCiQc7wv_F9S-QuQL2IgAYUNFQ72Q&s",
+      "image": "https://imageio.forbes.com/specials-images/imageserve/66be9834f91aa05942a4e613/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
+      "source": "Forbes"
+    },
+    {
+      "url": "https://www.cadillac.com/electric-life",
+      "title": "Cadillac Electric Life: Learn About EV Life | Cadillac",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnD7Z1liusF7tKwQ_nPp1sU2h_RRs2PXu-HQ&s",
+      "image": "https://www.cadillac.com/content/dam/cadillac/na/us/english/index/ev-life/overview/01-images/26-cadillac-ev-life-overview-ev-advantages-1200x800-gm1n02700.jpg?imwidth=1920",
+      "source": "Cadillac"
+    },
+    {
+      "url": "https://www.southgatelincoln.com/2024-lincoln-nautilus.htm",
+      "title": "2024 Lincoln Nautilus | Southgate Lincoln, MI",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQe263ji7fG5jV18Icfpy8Fx6VHgFcy634qDA&s",
+      "image": "https://pictures.dealer.com/q/queensboulevardlincolnfd/0911/86e7a5eca19e915d09aa487bdc786232x.jpg",
+      "source": "Southgate Lincoln"
+    },
+    {
+      "url": "https://www.facebook.com/drivingenthusiast/posts/hyundai-palisade-is-ready-for-off-roading-new-xrt-pro-variant-now-on-sale-in-aus/1502129411721196/",
+      "title": "Hyundai Palisade is ready for off-roading! New XRT Pro ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDVUcrvOK7bUv5iHwwJoskCLBStJQzfoEBdw&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1502127445054726",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://www.lincoln.com.pr/en/suvs-luxury/aviator/",
+      "title": "Aviator | 3-Row Luxury SUV | Lincoln PR",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTR7OPASPxwHDa2t83WYq6E3zRr-DWasoHnmQ&s",
+      "image": "https://www.lincoln.com.pr/content/dam/na/lincoln/en_pr/nameplate/aviator/2026/carousel/lincoln-puerto-rico-aviator-luxury-suv-v6-engine-power.webp",
+      "source": "Lincoln Puerto Rico"
+    },
+    {
+      "url": "https://www.nissanusa.com/owners/connect.html",
+      "title": "Discover NissanConnect Services",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBHeOAmjd2tSMgrwVDbXN00zfkKWGxWNfl4A&s",
+      "image": "https://www.nissanusa.com/content/dam/Nissan/us/nissanconnect/site-simplification/overview/pfa/nissanconnect-services-d-v1.jpg",
+      "source": "Nissan USA"
+    },
+    {
+      "url": "https://www.huffineskiamckinney.com/",
+      "title": "New & Used Kia Dealership in McKinney, TX | Huffines Kia ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLA_4TCSVRFQC_OJreXZc9S1jL2YXipAaTxw&s",
+      "image": "https://d2v1gjawtegg5z.cloudfront.net/uploads/files/002/212/910/original/2027-kia-telluride-hev.jpg?1786718235",
+      "source": "www.huffineskiamckinney.com"
+    },
+    {
+      "url": "https://www.jclewislincolnsavannah.com/guide-to-buying-a-used-lincoln.html",
+      "title": "The Ultimate Guide to Buying a Used Lincoln: Everything You ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRO7lpKTiK57mjrKS9KBniLjKQPw4oCG1kAzw&s",
+      "image": "https://res.cloudinary.com/driverseat/image/upload/q_auto,dpr_auto,f_auto,c_scale,w_1536/vzcseb236j7qbh9q0qj6",
+      "source": "J.C. Lewis Lincoln"
+    },
+    {
+      "url": "https://www.jeep.com/wagoneer-s.html",
+      "title": "2025 Jeep® Wagoneer S - The Ultimate All-Electric SUV",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFX8aFFXsw0XIUqTaBp-_RkpsqGDhkHPkpXA&s",
+      "image": "https://www.jeep.com/content/dam/fca-brands/na/jeep/en_us/2025/wagoneer-s/gallery/desktop/my25-wagoneer-s-gallery-01-v3-desktop.jpg",
+      "source": "Jeep"
+    },
+    {
+      "url": "https://www.caranddriver.com/rankings/best-suvs/lincoln",
+      "title": "Lincoln SUVs and Crossovers, Tested and Rated",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNPe5OKGn1VjY8KBmI3Y5O7ug81gWqYA34sg&s",
+      "image": "https://hips.hearstapps.com/hmg-prod/images/cb0bb60f-2fa2-4f46-9509-1332b63630af.jpg?crop=0.776xw:0.654xh;0.14xw,0.265xh&resize=400:*",
+      "source": "Car and Driver"
+    },
+    {
+      "url": "https://www.southhillslincolnofpittsburgh.com/2024-lincoln-nautilus.htm",
+      "title": "2024 Lincoln Nautilus | South Hills Lincoln, Inc.",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRw95Q273qShhgrnRVBdTB8hdnLebYpY_TJ7A&s",
+      "image": "https://pictures.dealer.com/h/highlandparklincolnfd/0890/e6d32dae636ff33a0b2cd8e9787539e2x.jpg?impolicy=downsize_bkpt&w=410",
+      "source": "South Hills Lincoln"
+    },
+    {
+      "url": "https://www.forbes.com/sites/kbrauer/2024/03/14/test-driving-the-all-new-2024-lincoln-nautilus/",
+      "title": "Test Driving The All-New 2024 Lincoln Nautilus",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSElfmrBu18sqNF_qfqbes1n1VBLXtsukiwyw&s",
+      "image": "https://specials-images.forbesimg.com/imageserve/65ee1a913b5f61d525a846fc/2024-Lincoln-Black-Label-Nautilus/960x0.jpg?fit=scale",
+      "source": "Forbes"
+    },
+    {
+      "url": "https://www.shoplakeviewford.com/new/2025-lincoln-aviator.htm",
+      "title": "2025 Lincoln Aviator | Lakeview Ford-Lincoln Inc.",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcS0MmFxmtj7IsLk-xj_Y7srkrhM1pD7RKVQ&s",
+      "image": "https://pictures.dealer.com/l/lakeviewbattlecreekfordfd/1234/f5f80014178544ba90152c7a85bdd640.jpeg?impolicy=downsize_bkpt&w=380",
+      "source": "Lakeview Ford"
+    },
+    {
+      "url": "https://www.instagram.com/p/DcQgZsin1Uv/",
+      "title": "REVEALED: All-New Genesis GV90 SUV! Genesis has officially ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTakP0IuK1OLHBNh1FRaKEKwed2jmgxy67v3w&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3967813732702070725",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.topspeed.com/lincoln-aviator-luxury-suvs-consider/",
+      "title": "The Lincoln Aviator Starts At $57,000; Here Are Other Luxury ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMrjXD9AyaeXBggOP-M_u_R33Yut03DNMtyw&s",
+      "image": "https://static0.topspeedimages.com/wordpress/wp-content/uploads/2024/09/lincoln-aviator-black-label_cenote-green_01.jpg?w=1600&h=900&fit=crop",
+      "source": "Top Speed"
+    },
+    {
+      "url": "https://www.motorevcar.com/products/",
+      "title": "PRODUCTS-Qingdao Sino Technology and development Co., Ltd.",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKBXDgSbfNRUFZ79InWdRIJYRBJPq4usDdwQ&s",
+      "image": "https://www.motorevcar.com/uploadfiles/site/img/20250903/68b7f85f312d6.jpg",
+      "source": "Qingdao Sino Technology and development Co., Ltd."
+    },
+    {
+      "url": "https://evsofchina.com/models/li-auto-l9",
+      "title": "Li Auto L9 Specs, Range & Photos | EVs of China",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmsmjtYSUfW0w8CgqXsiEiOPG6Hg3P0fgdyg&s",
+      "image": "https://evsofchina.com/images/vehicles/li-auto-l9-official-8.webp",
+      "source": "EVs of China"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "search_type": "all",
+    "recorded_at": "2026-12-02T15:19:53",
+    "query_sha256": "f76676ca9d864ca469e7d03088a0eaeb216204e85c6aa62c11e7bcebe8eda637",
+    "source_path": "D:/ai game creat/ad-sentry/fixtures/eval_blind/holdout_public_ads/images/lixiang_l9_forest.jpg",
+    "exact_matches": 0,
+    "visual_matches": 60,
+    "latency_s": 7.799
+  }
+}

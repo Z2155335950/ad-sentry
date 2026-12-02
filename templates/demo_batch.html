@@ -1,6 +1,7 @@
 {% extends "base.html" %}
 {% block title %}演示 · {{ scenario.title }}{% endblock %}
 {% block content %}
+{% set level_labels = {"P0": "高风险", "P1": "高风险", "P2": "中风险", "P3": "待确认"} %}
 <header class="dossier-head">
   <div class="row tight" style="justify-content: space-between">
     <p class="eyebrow" style="margin: 0">演示回放 · {{ scenario.id }}</p>
@@ -14,11 +15,11 @@
   <p class="dossier-sub">预期结果 · {{ scenario.expected }}</p>
 </header>
 
-<div class="stat-strip" style="margin-top: 0; border-top: 0">
+<div class="stat-strip">
   <div><span class="n">{{ batch.assets }}</span><span class="k">素材</span></div>
   <div><span class="n">{{ batch.findings }}</span><span class="k">信号</span></div>
-  <div><span class="n">{{ batch.totals.P0 }}</span><span class="k">P0</span></div>
-  <div><span class="n">{{ batch.totals.P1 }}</span><span class="k">P1</span></div>
+  <div><span class="n">{{ batch.totals.P0 + batch.totals.P1 }}</span><span class="k">高风险</span></div>
+  <div><span class="n">{{ batch.totals.P2 }}</span><span class="k">中风险</span></div>
   <div><span class="n">{{ batch.needs_action }}</span><span class="k">需处理</span></div>
 </div>
 
@@ -52,7 +53,7 @@
           </td>
           <td>
             {% if row.top_level %}
-            <span class="level {{ row.top_level }}">{{ row.top_level }}</span>
+            <span class="level {{ row.top_level }}" title="{{ row.top_level }}">{{ level_labels.get(row.top_level, row.top_level) }}</span>
             {% else %}
             <span class="tag ok">通过</span>
             {% endif %}

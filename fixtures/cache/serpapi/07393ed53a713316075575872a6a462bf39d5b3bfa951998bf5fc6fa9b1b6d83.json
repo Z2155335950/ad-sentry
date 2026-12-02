@@ -1,0 +1,546 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://cnmobile.prnasia.com/story/556794-1.shtml",
+      "title": "迪桑特发布人物主题短片《追雪山的人》 透过逐雪者的雪山故事 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcR158QqMH9iS-UYH7wl5xFxt4vldgqozqkA&s",
+      "image": "https://mmx.prnasia.com/media/MS2037697/20261117064803EST_image_6.jpg?id=OA3084710&p=medium600",
+      "source": "美通社"
+    },
+    {
+      "url": "https://api.socialbeta.com/campaign/29039",
+      "title": "迪桑特记录那些「追雪山的人」 · SocialBeta",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLFTzVoa5S-LUnCdNO1Tq3vmnQx9xAr3gl0A&s",
+      "image": "https://socialbeta.oss-cn-hangzhou.aliyuncs.com/upload/198246-I21DM9Iq3duNICyO.jpg",
+      "source": "SocialBeta"
+    },
+    {
+      "url": "https://x.com/Jiji88Adriann/status/2120890852860174446",
+      "title": "ガブリエル on X: \"#陳偉霆 Cr：迪桑特DESCENTE微博。2026/11/12 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQg4rFHB-t-HOSKO2HM_h4wTbx3IZKxsMKlBA&s",
+      "image": "https://pbs.twimg.com/media/HW7qu7wbUAAJeQi?format=webp&name=large",
+      "source": "X"
+    },
+    {
+      "url": "https://guangtao.taobao.com/product-560ee68986ef94168d3c717182de2687a492c06d50b6dfcace8d05919d6b07ec.html",
+      "title": "伯希和Polartec外套-伯希和Polartec外套促销价格、伯希和 ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2CsXsQ5PFchVJr0ErhPFRINcD1uidrXn2rQ&s",
+      "image": "https://g-search3.alicdn.com/img/bao/uploaded/i4/i4/2221399259783/O1CN01vAxMtkJAh2G2vH2e_!!2221399259783.jpg_360x360q90.jpg_.webp",
+      "source": "淘宝逛一逛"
+    },
+    {
+      "url": "http://m.chinagrazia.com/article/187092.html",
+      "title": "迪桑特发布人物主题短片《追雪山的人》 透过逐雪者的雪山故事 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgYRhljo6uvSBKQI6R3XgIaaqK9HThlhWflw&s",
+      "image": "http://img.cdn.chinagrazia.com/uploadfile/2026/1121/yxkzl20261121124452.jpg",
+      "source": "m.chinagrazia.com"
+    },
+    {
+      "url": "https://www.facebook.com/eddiepengsg/posts/descente-广告图-eddiepeng-彭于晏/897692168587224/",
+      "title": "Descente 广告图#EddiePeng #彭于晏",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWHj4tvuwxvk4gTOt0lziplRCC3O9WJrvLng&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=897692145253893",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://www.thequalityedit.com/articles/arcteryx-ski-snowboard-review",
+      "title": "Arc'teryx Ski & Snowboard Gear Review (2025) | The Quality Edit",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkZUeONllu2apsaNO7Yya8ESvM52q5C8_jyQ&s",
+      "image": "https://cdn.prod.website-files.com/5ebb1b2c07f0f111e4ac241c/67a9f1aa6d46f30a5010825b_hero.jpg",
+      "source": "The Quality Edit"
+    },
+    {
+      "url": "https://wiki.smzdm.com/p/jzmog95/",
+      "title": "诺诗兰（NORTHLAND）【飓风】GORETEX男女冲锋衣徒步F水F风登山服 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFc979OvGvLUa64ptJ2LdIhVbiFT585f1gSg&s",
+      "image": "https://a.zdmimg.com/202512/07/6934b84afde342511.jpg_e600.jpg",
+      "source": "商品百科- 什么值得买"
+    },
+    {
+      "url": "https://www.alibaba.com/product-detail/Polartec-Alpha-Direct-Fleece-Autumn-Unisex_1601598878167.html",
+      "title": "Polartec Alpha Direct Fleece Autumn Unisex Jacket for Warmth",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5ZHCD3oPBF6BcgVb4ZWyf0YXGgnmJ7MACzA&s",
+      "image": "https://sc04.alicdn.com/kf/H9af8291393a640b5b03bff8fcac046d10.png",
+      "source": "Alibaba"
+    },
+    {
+      "url": "https://www.tomorrow-city.com/zh-CN/news-center?rkey=20261117ZH99974&filter=27204",
+      "title": "新闻中心",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTam4JhlYmek8NCzan_45ZjGsMsmq-IHunx5Q&s",
+      "image": "https://mmx.prnewswire.com/media/MS2037697/20261117064803EST_image_6.jpg?id=OA3084710",
+      "source": "Tomorrow City·Shanghai"
+    },
+    {
+      "url": "https://www.mountainhardwear.jp/shop/pages/bigday.aspx",
+      "title": "BIG DAY│マウンテンハードウェア(Mountain Hardwear)公式通販 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTP2uMPTyO4-tUcBMdD_de2f4i8dcrpTNu-ag&s",
+      "image": "https://www.mountainhardwear.jp/img/usr/freepage/bigday/img/12-18_BigDay_T6.webp",
+      "source": "マウンテンハードウェア"
+    },
+    {
+      "url": "https://www.montecwear.com/oracle-ski-outfit-men-burned-orange-black",
+      "title": "Montec Oracle/Dozer Ski Outfit Men Burned Orange/Black ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkG-GxYJ0hg6eiiXYf8aTIxmB7ryZ0qHmIag&s",
+      "image": "https://og-images.ridestore.org/product/montec/us/oracle-ski-outfit-men-burned-orange-black/b217177bfe6e64f4.jpg",
+      "source": "Montec"
+    },
+    {
+      "url": "http://travel.sina.com.cn/china/2016-08-05/1715333723.shtml?from=wap",
+      "title": "CAMEL骆驼携范冰冰佟大为发布全新升级冲锋衣_新浪旅游_新浪网",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7kdhFl0U6_TyiX_elm_Eo-HcAkKokoVKyTQ&s",
+      "image": "http://i0.sinaimg.cn/travel/2016/0805/U11604P704DT20160805171512.png",
+      "source": "新浪旅游"
+    },
+    {
+      "url": "https://search.kakaku.com/スキーウェア パンツ ミズノスキーウェア/",
+      "title": "スキーウェア パンツ ミズノスキーウェア」の人気商品一覧・価格 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5ZTb3f81zSy2PM8Coyv1bNASDm8f5i786SA&s",
+      "image": "https://tshop.r10s.jp/sportsshop-you/cabinet/imgrc0179493738.jpg?fitin=300:300",
+      "source": "価格.com - キーワード検索で商品を探す"
+    },
+    {
+      "url": "https://www.pinterest.com/pin/309059593152509600/",
+      "title": "李敏鎬代言演繹戶外型男風(EIDER) | ,.*♤﹝哇! 小宛報報 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaR0B9BOu5XkXF-YXyUUqiVLUbLs4-rjwHGg&s",
+      "image": "https://i.pinimg.com/736x/7b/7c/d7/7b7cd7faf3a92d6fb40f6faec60daaae.jpg",
+      "source": "Pinterest"
+    },
+    {
+      "url": "https://www.mammut.com/us/en/products/1010-33030-2290/eiger-free-pro-hs-hooded-jacket-men",
+      "title": "Eiger Free Pro HS Hooded Jacket Men | Mammut",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfBmum-4gFyOJX2KnzQGk2yTidgnD4SnsnWA&s",
+      "image": "https://static.mammut.com/cdn-cgi/image/width=4096,quality=50,f=auto,metadata=none/master/1010-33030-2290_out-grey_329476.jpg",
+      "source": "Mammut"
+    },
+    {
+      "url": "https://www.mountainhardwear.com/p/mens-boundary-ridge-gore-tex-bib-2043301.html",
+      "title": "Men's Boundary Ridge™ GORE-TEX® Bib | Mountain Hardwear",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1oZoNijEsvwgFrHR-jZ0HlVOARTHWWeC1_A&s",
+      "image": "https://media.mountainhardwear.com/i/mountainhardwear/2043301_009_a8_om?w=768&h=806&fmt=auto",
+      "source": "Mountain Hardwear"
+    },
+    {
+      "url": "https://wiki.smzdm.com/p/61ym1jd/",
+      "title": "VOZAPOW徒步登山运动眼镜户外骑行登雪山防风沙虫护目偏光炫彩 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMbc4eN_OZt_uQKO4wWVefBPg-CfduOiaMNA&s",
+      "image": "https://y.zdmimg.com/202603/18/69ba9f114853d1445.jpg",
+      "source": "百科- 什么值得买"
+    },
+    {
+      "url": "https://aliexpress.ru/item/1_317004933.html",
+      "title": "Куртка Hurricane 3.0 NORTHLAND Gore-Tex 3L Для Мужчин ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6phEkUUl_V5-_scpEPrNkJzUkpZccHvF1QQ&s",
+      "image": "https://st.aestatic.net/items-img-21/1/K/A/L/366edda3fb6a919719a7c8d94c63a0ec.jpg",
+      "source": "AliExpress"
+    },
+    {
+      "url": "https://www.montecwear.com/arch-snowboard-outfit-men-orange-black-92180",
+      "title": "Montec Arch/Arch 25 Snowboard Outfit Men Orange/Black ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYP7zvcZ16AFox1Tf_Aa8BLU5b5041829dNg&s",
+      "image": "https://og-images.ridestore.org/product/montec/us/arch-snowboard-outfit-men-orange-black-92180/f7767740d6c808fa.jpg",
+      "source": "Montec"
+    },
+    {
+      "url": "https://zhuanlan.zhihu.com/p/7208573585",
+      "title": "扒一扒奥地利第一户外运动品牌Northland诺诗兰是如何炼成的？ - 知乎",
+      "match_type": "similar",
+      "domain_kind": "blog",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJv0BHF1u2ifrBsGmTQZhTZepCbkMl_iWssA&s",
+      "image": "https://pic4.zhimg.com/v2-bc5a3976fd6d5a996953ff819433ca47_1440w.jpg",
+      "source": "知乎专栏"
+    },
+    {
+      "url": "https://m.newsen.com/news_view.php?uid=201108010923051001",
+      "title": "원빈 뭘 입어도 눈에 띄네 “함께 등산하고파”[포토엔] - 뉴스엔",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRk20sKDDD3RrL_wjHBwsLiZPXUAo5zDxwhvw&s",
+      "image": "https://photo.newsen.com/news_photo/2011/08/01/201108010923051001_1.jpg",
+      "source": "뉴스엔"
+    },
+    {
+      "url": "https://www.danezon.com/product/beams-x-arcteryx-theta-ar-jacket/",
+      "title": "BEAMS × Arc'teryx Theta AR Jacket – 30% Off | Shop Today",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZC8Fq-50XubpmUaqPwWN0dVl6P_gRbvf_Kg&s",
+      "image": "https://www.danezon.com/wp-content/uploads/2026/09/Arcteryx-x-BEAMS-2026-Theta-AR-Jacket.webp",
+      "source": "Danezon"
+    },
+    {
+      "url": "https://www.backcountry.com/backcountry-nst-freeride-3l-shell-bib-mens",
+      "title": "Backcountry NST Freeride 3L Shell Bib - Men's - Clothing",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTswLnfs4rlz9L0LEIKE3KY6RwHLKU0gAa2nQ&s",
+      "image": "https://www.backcountry.com/images/items/1200/BCC/BCCZ2LP/BLAKOD_D3.jpg",
+      "source": "Backcountry"
+    },
+    {
+      "url": "https://www.decathlon.com.hk/en-HK/p/men-s-waterproof-hiking-jacket-mh500-red-quechua-8930221.html",
+      "title": "Men's Waterproof Hiking Jacket - MH500 - Red",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFMk5x2ut9EgkSOuaUo4Gyd1EU8qDydvhttg&s",
+      "image": "https://contents.mediadecathlon.com/p2815171/k$3b229289379ad08fcd5e6e7c6bbf736e/men-s-waterproof-hiking-jacket-mh500-red-quechua-8930221.jpg?f=1920x0&format=auto",
+      "source": "Decathlon HK"
+    },
+    {
+      "url": "https://www.mammut.com/us/en/products/1010-33040-2290/eiger-free-pro-hs-hooded-jacket-women",
+      "title": "Eiger Free Pro HS Hooded Jacket Women",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvBeqvHjbENQpQNf6CYicIfH3DNyNwG6ljhA&s",
+      "image": "https://static.mammut.com/cdn-cgi/image/width=4096,quality=50,f=auto,metadata=none/master/1010-33040-2290_out-grey_329508.jpg",
+      "source": "Mammut"
+    },
+    {
+      "url": "https://zhuanlan.zhihu.com/p/523858669",
+      "title": "扒一扒国产实用户外运动品牌探路者TOREAD 到底怎么样？ - 知乎",
+      "match_type": "similar",
+      "domain_kind": "blog",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRi9v-lcEjszevbxOeRlRaxXA3J1QXyN5kneA&s",
+      "image": "https://pic4.zhimg.com/v2-a65765cc9e8718f05026f80e473a2f75_1440w.jpg",
+      "source": "知乎专栏"
+    },
+    {
+      "url": "https://www.decathlon.ie/p/men-s-waterproof-mountain-walking-jacket-mh500/301681/c71m8502098",
+      "title": "Men's waterproof mountain walking jacket MH500 | Decathlon",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTD5lLTy3ONFGpnBxBgGECXjS3R1b_fp-8lZQ&s",
+      "image": "https://contents.mediadecathlon.com/p2198822/k$b3e432fa998d61c7b96b936ae3b1ed01/picture.jpg",
+      "source": "Decathlon.ie"
+    },
+    {
+      "url": "https://www.asiae.co.kr/article/2012090608450331030",
+      "title": "레드페이스' 노스페이스 짝퉁 아니라니깐\"",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS84Zi8wsncC-0YYq9Xr8_0UrUSnuPT4MwgBA&s",
+      "image": "https://cphoto.asiae.co.kr/listimglink/1/2012090514364087463_1.jpg",
+      "source": "아시아경제"
+    },
+    {
+      "url": "https://www.sportsbasement.com/products/boundary-ridge-gore-tex-jacket",
+      "title": "Men's Boundary Ridge Gore-Tex Jacket – Sports Basement",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgsdr7m4_69x6PpaTidGVsRXeovNTdqcb9sw&s",
+      "image": "https://www.sportsbasement.com/cdn/shop/files/100269926.859.RawCarnelianBlack.6.png?crop=center&height=800&v=1753373371&width=800",
+      "source": "Sports Basement"
+    },
+    {
+      "url": "https://www.rossignol.com/us-en/womens-proclivity-athlete-ski-bib-RLOWP32407.html",
+      "title": "WOMEN'S PROCLIVITY ATHLETE SKI BIB - TAN",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4xjjNDsw2QuAfvEDTj7Gwvtm3qU35tRXVkA&s",
+      "image": "https://www.rossignol.com/dw/image/v2/BJJZ_PRD/on/demandware.static/-/Sites-rossignol-catalog/default/dw21a3c4a3/images/large/RLOWP32407_72DPI_02_v00.jpg?sw=1200&sh=1200",
+      "source": "Rossignol"
+    },
+    {
+      "url": "https://www.donga.com/news/amp/all/20160906/80166699/1",
+      "title": "패션정보] 써스데이 아일랜드, 가을여신 설리와 함께한 화보 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIQuFLIp--vi4IAJko94byizVQP72Tvc1IRw&s",
+      "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2016/09/06/80166685.3.jpg",
+      "source": "동아일보"
+    },
+    {
+      "url": "https://arcteryx.co.nz/collections/mens-ski-snowboard-accessories",
+      "title": "Men's Skiing Jacket & Snowboarding Clothes - Arc'teryx New ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxg7MsIKeKO2KNmtsgikYQ1b3VTZ5fqo7RjA&s",
+      "image": "https://arcteryx.co.nz/cdn/shop/files/Mens_Touring.jpg?v=1747203825&width=533",
+      "source": "Arc'teryx New-Zealand"
+    },
+    {
+      "url": "https://www.facebook.com/kdrama61/posts/բոլոր-սիրահարները-բացահայտվում-ենպարզվում-է-որ-park-shin-hye-ը-և-li-jon-sok-ը-նո/1572402619708514/",
+      "title": "Բոլոր սիրահարները բացահայտվում ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3MGDbkrawHGVAOtX91dOMe6GX7fN_JXP2fA&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1572400026375440",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://www.backcountry.com/backcountry-cottonwoods-lt-xpore-3l-bibs-mens",
+      "title": "BGA Cottonwoods LT Xpore 3L Bibs - Men's",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSr7YHQ0N1uhlFrC0dXGbIQwuI2vvvXOooAcw&s",
+      "image": "https://www.backcountry.com/images/items/large/BCC/BCCZ376/BOOROMBLA_D10.jpg",
+      "source": "Backcountry"
+    },
+    {
+      "url": "https://hiking.biji.co/index.php?q=news&act=info&id=2736",
+      "title": "活動】BLACK YAK強勢登台GoHiking獨家引進- 健行筆記",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYQnMoioQmjSkzENr88ibEa115pxgw7Wx_Nw&s",
+      "image": "https://cdntwrunning.biji.co/800_340fb1cd2b2a9d77b373d6f275f529d6.jpg",
+      "source": "健行筆記"
+    },
+    {
+      "url": "https://www.instagram.com/p/DdjbwGXgcYe/",
+      "title": "ARC'TERYX x BEAMS “KOYO Collection” 2026 — • Theta AR Jacket ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVpes2eyd0XkolmjpOpoYKMTI4WC8WN1fMrA&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3991155391773176989",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.beyondnordic.com/en/product/bn001-hiking-pants-mens-burnt-orange",
+      "title": "Men's BN001 Hiking Pants Burnt Orange – Bestseller - Beyond ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsQQs2S5YZSOkSSGEfasnFF3tN8pJlLdt-Jw&s",
+      "image": "https://www.beyondnordic.com/_next/image?url=https://beyondnordic.centracdn.net/client/dynamic/images/33_dca99701aa-bn001-m-burnt-full.jpg&w=1920&q=75",
+      "source": "Beyond Nordic"
+    },
+    {
+      "url": "https://www.etnews.com/20140902000197",
+      "title": "레드페이스, \"추석 선물 준비하셨죠?\" - 전자신문",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLjeAY1yyWAHXhH1bP6Zknvl73VvomMlNLpQ&s",
+      "image": "https://img.etnews.com/news/article/2014/09/02/article_02113257520826.jpg",
+      "source": "전자신문"
+    },
+    {
+      "url": "https://lipeanoutdoor.com/product/camping-jacket-waterproof-down-filled-skiing-suitshiking-jacket-mountain-wearsnowboarding-jacket/",
+      "title": "Mountain Expedition Suit 8000m RDS 850fp Goose Down Suits ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnKoyYEnC-RdHVyr62-VjF0uHlO6q6heDJcQ&s",
+      "image": "https://cdn-ilcmjah.nitrocdn.com/JZhUnWiElWOZratIoovQiwdQvpUKlfMP/assets/images/optimized/lipeanoutdoor.com/wp-content/uploads/2023/10/H7dbb5d7d176840bfa4380d796e03c75ed.png",
+      "source": "Lipean Outdoor"
+    },
+    {
+      "url": "https://zhik.com/us/flame-red-ofs800-jacket.html",
+      "title": "Zhik OFS800 Jacket Flame Red - Weatherproof & Durable",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS18DOguApVrmtPGjWP-VTjVzxBNjh-mE_UJQ&s",
+      "image": "https://zhik.com/media/catalog/product/j/k/jkt-0860-u-frd_grid_web_5.jpg?auto=webp&format=pjpg&fit=cover",
+      "source": "Zhik"
+    },
+    {
+      "url": "https://www.ebay.com/itm/116152713952",
+      "title": "J Lindeberg Men's AERIAL BLOCKED PRO SKI JACKET ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTauSiZTKabt51s1bFFE5Skaw62sEvA0wpBRQ&s",
+      "image": "https://i.ebayimg.com/00/s/NzIwWDU0MA==/z/zX4AAOSwd9BmIp9k/$_57.JPG?set_id=8800005007",
+      "source": "eBay"
+    },
+    {
+      "url": "https://www.montecwear.com/doom-ski-jacket-men-burned-orange-black",
+      "title": "Montec Doom Ski Jacket Men Burned Orange/Black | Montecwear.com",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZ7etBgZM5ZGf0MPl5znNoE1uJnwaQlej4sw&s",
+      "image": "https://www.montecwear.com/images/H3371_04_m3ij81W.jpg?w=375",
+      "source": "Montec"
+    },
+    {
+      "url": "https://www.andwander.com/look-2025aw.html",
+      "title": "and wander 2025 AUTUMN WINTER COLLECTION | and wander ONLINE ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYS-fuF0zbGPD28PLNXQ79DDbh5KPT1FpnWw&s",
+      "image": "https://www.andwander.com/on/demandware.static/-/Sites-ANDWANDER-Library/ja_JP/images/collection/2025aw/look/style3.jpg",
+      "source": "and wander"
+    },
+    {
+      "url": "http://sqhcfy.com/NewsDetail.aspx?id=65",
+      "title": "轻装，轻量化，重装，重型装备，各自的区别-狮泉河冲锋衣-四川 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjqtpfqrA-hSTjFKJ-1Xy39UWxfYQoZ13_wA&s",
+      "image": "http://sqhcfy.com/upload/Pa23a797ebda04833acb569a08a8fe8e0.jpg",
+      "source": "四川成都专注于冲锋衣防寒服的团购、批发、定制"
+    },
+    {
+      "url": "https://wiki.smzdm.com/p/qj3nyy0/",
+      "title": "KAILAS凯乐石MONT X全天候硬壳冲锋衣GORE-TEX 3L防水户外登山服 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0Szj8hGJ8TkhDq6wH-ZfsqF4vze6DQmxRNQ&s",
+      "image": "https://qny.smzdm.com/202502/10/67a93fed47fde5258.jpg",
+      "source": "百科- 什么值得买"
+    },
+    {
+      "url": "https://www.decathlon.com.hk/en-HK/p/kid-s-waterproof-hiking-jacket-mh500-brown-quechua-8931778.html",
+      "title": "Kid's Waterproof Hiking Jacket - MH500 - Brown",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS99t7Q7FjC4mIS8bUCJoAGtOPiDS0F8siwFw&s",
+      "image": "https://contents.mediadecathlon.com/p2815388/k$e2cbd99da43dc19b5cf06e94c5095d20/kid-s-waterproof-hiking-jacket-mh500-brown-quechua-8931778.jpg?f=1920x0&format=auto",
+      "source": "Decathlon HK"
+    },
+    {
+      "url": "https://exile.space/collections/welem",
+      "title": "WELEM | Design & Quality | EXILE SPACE",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzb8UNrFdQWn53qMaQDPzx53mCLSryh76oeA&s",
+      "image": "https://exile.space/cdn/shop/files/welem-3l-afterglow-snow-jacket-orange-8458151.jpg?v=1787284093&width=533",
+      "source": "Exile Space"
+    },
+    {
+      "url": "http://www.dailycnc.com/news/articleView.html?idxno=53011",
+      "title": "밀레, 2016년형 라쉬날 재킷 선보여 < 식품유통 < 산업경제 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbK5tRFBr2WMINeD-AkGlNnFE-johxcuNUuw&s",
+      "image": "https://cdn.dailycnc.com/news/photo/201602/53011_161900_2151.JPG",
+      "source": "소비자경제"
+    },
+    {
+      "url": "https://www.instagram.com/p/CreusLqBWhS/",
+      "title": "❌SOLDOUT❌The North face DYNO SERIES Trekking pants No ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvXzo04XLM26jrecMdn0BEs_tyFCZOAFgF2A&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3089111734368340644",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.fzdzw.com/tyyp/show.php?itemid=4665268217160212964",
+      "title": "雪纺棉感加厚防水三合一羽绒内胆冲锋衣8911羽绒内胆· 服装定制网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4fccorF5ep4wrQj1jJef8m1I4hwKEM7laGQ&s",
+      "image": "https://bucket-fzdzw-goods.oss-cn-chengdu.aliyuncs.com/mall/fzdzw/products/46919/normal/5129560.jpg",
+      "source": "服装定制"
+    },
+    {
+      "url": "http://www.trendsgroup.com.cn/2025/1231/229456.shtml",
+      "title": "安德玛户外EXPEDITION登山线：开启“主动降噪”，实现感官归零_ ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJyzkK7bJbf-kUF7Mslt4HWshLsaNfKsNx1w&s",
+      "image": "http://upload.trends.com.cn/2026/0616/1781592428429.jpg",
+      "source": "时尚集团"
+    },
+    {
+      "url": "https://www.ortovox.com/us-en/men/mountainwear/pants-shorts/hardshell-pants/3l-ravine-shell-pants-m/4251877759546",
+      "title": "3L RAVINE SHELL PANTS M | wild herbs | XXL | 4251877759546",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQj0PbBg7wsCReJQMW0ZY3LEumqfs8NsO2tpg&s",
+      "image": "https://www.ortovox.com/media/0b/5c/60/1769762935/70861-3l-ravine-shell-pants-m-01-jpg-377468bc35a7c22b84a1786e85ff8945.webp",
+      "source": "ortovox"
+    },
+    {
+      "url": "https://www.mountainhardwear.com/p/womens-boundary-ridge-gore-tex-bib-2043211_S.html",
+      "title": "Women's Boundary Ridge™ GORE-TEX Bib | Mountain Hardwear",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTB1gZsilj066JAREV0oMQS8myoQlB3R_VGJw&s",
+      "image": "https://media.mountainhardwear.com/i/mountainhardwear/2043211_615_ht1_om?w=768&h=806&fmt=auto",
+      "source": "Mountain Hardwear"
+    },
+    {
+      "url": "https://www.facebook.com/RevolutionRace/posts/a-little-more-altitude-a-little-less-attitude-whisper-jacket-men-autumn-rvrc-gp/2356751624459903/",
+      "title": "Whisper jacket men autumn and rvrc gp pro pants rusty orange",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSE1uQqv-BaXGO5zLla3vFmX77JNrEmLL9bA&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=2356751527793246",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://www.peakperformance.com/ie/vertical-pro",
+      "title": "Vertical Pro | Peak Performance",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIzYB4WEscwFyokODOK9p3rbpaqcihHnaLVA&s",
+      "image": "https://admin-emea.peakperformance.com/media/wysiwyg/Vertical.jpg",
+      "source": "Peak Performance"
+    },
+    {
+      "url": "https://snowbuyer.com/products/antspro-explorer-3l-shell-snow-jacket",
+      "title": "ANTS PRO Explorer 3L Waterproof Snow Suit | Ski Snowboard ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXdhxQ4_fTizl1RYlOi05PHROGBJpyPdvxjg&s",
+      "image": "http://snowbuyer.com/cdn/shop/files/O1CN01bYdALp1zdbP1E05pL__2214061666737.webp?v=1776441666",
+      "source": "SnowBuyer.com"
+    },
+    {
+      "url": "https://www.amazon.com/stores/KAILAS/page/4D5A618D-F159-4CDD-B26B-520404694F61",
+      "title": "Amazon.com: KAILAS: Women's Jacket & Fleece",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8TZARXbCu-zh1q51W8dnNAm26KH9zDEVjwg&s",
+      "image": "https://m.media-amazon.com/images/I/71Lj4zPyLFL.jpg",
+      "source": "Amazon.com"
+    },
+    {
+      "url": "https://lundhags.com/eu/campaign-winterpants",
+      "title": "Campaign - Winterpants | Lundhags",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVGLyVEcuHpaGSVYF6Us-XSQpjmjNIJ2Ea3g&s",
+      "image": "https://brav-cms.imgix.net/lundhags/fd6bfe7a90e8798a9382f2b5a8ee7fb970d11e23-1600x2000.jpg?auto=format&fit=max&w=3840&q=75",
+      "source": "Lundhags"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "search_type": "all",
+    "recorded_at": "2026-12-01T21:49:49",
+    "query_sha256": "07393ed53a713316075575872a6a462bf39d5b3bfa951998bf5fc6fa9b1b6d83",
+    "source_path": "D:/ai game creat/ad-sentry/fixtures/eval_blind/digitaling_public_ads/images/digitaling_04.jpg",
+    "exact_matches": 0,
+    "visual_matches": 60,
+    "latency_s": 8.299
+  }
+}

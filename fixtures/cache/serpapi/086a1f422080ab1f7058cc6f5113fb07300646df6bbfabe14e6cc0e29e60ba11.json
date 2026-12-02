@@ -1,0 +1,502 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://www.sina.cn/news/detail/5364516649960517.html",
+      "title": "把空间设计搬进雪里，她在二世谷的第十五个雪季|于画画|迪桑特 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMYZZn7gbZ0D4s7CgAeVi4vjWIOsGgiSpLRg&s",
+      "image": "http://wx4.sinaimg.cn/middle/006JlM0Ogy1iizj9oah1sj32bc334hdx.jpg",
+      "source": "新浪"
+    },
+    {
+      "url": "https://ar.shein.com/Balabala-BalaOne-2pcs-Girls-Waterproof-Warm-Outfit-Set-Unisex-Tween-Girl-Autumn-Winter-p-223819009.html",
+      "title": "Balabala BalaOne 2pcs Girls Waterproof & Warm Outfit Set ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPoNixBIOfUEcjHZntbG_59_UEe7Pfsr-bCw&s",
+      "image": "https://img.ltwebstatic.com/v4/j/spmp/2025/10/17/b4/17606816690c73eec24b3d487db9d5d188bfe18f37_thumbnail_405x552_thumbnail_720x.jpg",
+      "source": "SHEIN"
+    },
+    {
+      "url": "https://www.vectorofficial.com/products/glacielle-jacket-pink",
+      "title": "Glacielle Jacket – Vector Official",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbsSCLoMfqbk3JRfUnO3u_3A8RBX9pW5Tnpg&s",
+      "image": "https://www.vectorofficial.com/cdn/shop/files/1_3_b58a834b-3651-402c-b492-3b7715fc442b.jpg?v=1761703474&width=1946",
+      "source": "Vector Official"
+    },
+    {
+      "url": "https://www.instagram.com/p/DVqXFcuDJLl/",
+      "title": "Catch me doing 5mph on a green slope⛷️ in Méribel, Rhone ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVBawHQp_IDps4-7RKBCOZONw-o6NHSV8WCQ&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=4031489493824679390",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://socialbeta.com/campaign/29039",
+      "title": "迪桑特记录那些「追雪山的人」｜SocialBeta",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLFTzVoa5S-LUnCdNO1Tq3vmnQx9xAr3gl0A&s",
+      "image": "https://socialbeta.oss-cn-hangzhou.aliyuncs.com/upload/198246-I21DM9Iq3duNICyO.jpg",
+      "source": "SocialBeta"
+    },
+    {
+      "url": "https://guangtao.taobao.com/product-fb631dad7f17091746d22b959ee1ce10f2e19a99bb01960459b457d0381303d0.html",
+      "title": "迪桑特双板滑雪服-迪桑特双板滑雪服促销价格、迪桑特双板滑雪服 ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7mi_TNqrKZEhmjl2bEnJpw0rbppGBJ-h82A&s",
+      "image": "https://g-search2.alicdn.com/img/bao/uploaded/i4/i3/3299471109/O1CN01VVsu9xbzPmI32pKq_!!4611686018427383557-0-item_pic.jpg",
+      "source": "淘宝逛一逛"
+    },
+    {
+      "url": "https://vecvec.com/collections/women",
+      "title": "Women's Ski Wear, Outfits & Snow Apparel | VECVEC",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVG3IX2hnlNNW4s6nTpxbX8aaxaQ1TDljCeQ&s",
+      "image": "https://vecvec.com/cdn/shop/files/17_2x-8_8d5b0c2e-a969-43cb-9181-410ebb63c3df.png?v=1784281804&width=1000",
+      "source": "VECVEC"
+    },
+    {
+      "url": "https://api.socialbeta.com/campaign/29039",
+      "title": "迪桑特记录那些「追雪山的人」 · SocialBeta",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5aQdkdqBGiTVSL9MXtTlFOHv0iqV8BHA8Ag&s",
+      "image": "https://socialbeta.oss-cn-hangzhou.aliyuncs.com/upload/198246-8v4Coa3chakawTwJ.jpg",
+      "source": "SocialBeta"
+    },
+    {
+      "url": "https://us.shein.com/VECTOR-MOTION-Aeris-3L-Padded-Ski-Suit-Unisex-Waterproof-Abrasion-Resistant-Breathable-Stretchy-For-Single-Double-Board-Outdoor-Skiing-Winter-Sports-p-327986205.html?mallCode=1&pageListType=4&detailBusinessFrom=0-1_327986205|0-2",
+      "title": "VECTOR MOTION Aeris 3L Padded Ski Suit, Unisex, Waterproof ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvn_Mrrya_TmxzjM2GB-iDQNgS2lnJk4f4Cw&s",
+      "image": "https://img.ltwebstatic.com/v4/j/spmp/2025/12/11/0f/17654320544a31542218a5d9d8c58b3ba4d3bda109_thumbnail_750x999.webp",
+      "source": "Shein - SHEIN USA"
+    },
+    {
+      "url": "https://vecvec.com/products/3l-slim-fit-quilted-ski-jacket",
+      "title": "Gelato 3L SORONA® Insulated Ski Jacket",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoghw1FUQ4Lj4Oo-_ZnfPBVZ4WpsD4OP5xWw&s",
+      "image": "https://vecvec.com/cdn/shop/files/01-__02.jpg?v=1784546178&width=3840",
+      "source": "VECVEC"
+    },
+    {
+      "url": "https://nanend.com/products/butterfly-shadow-series-womens-slim-fit-3l-waterproof-insulated-ski-suit-set?variant=48951208673382&country=SA&currency=SAR",
+      "title": "NANEND Butterfly Shadow Women's Slim 3L Ski Suit - 21,780mm",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXZOQ2itcwntQ88EgmgW9Gv_gOUhMKz0wefQ&s",
+      "image": "https://nanend.com/cdn/shop/files/O1CN01Csh2o8oMhHB1bRwF__2314574045__01.webp?v=1790414420&width=1946",
+      "source": "nanend"
+    },
+    {
+      "url": "https://www.cosmopolitancn.com/cosmo/detail/52572",
+      "title": "迪桑特发布人物主题短片《追雪山的人》 透过逐雪者的雪山故事 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkFJj2Il0g3yKnW3F0f7jALVL48nTCOMQYsw&s",
+      "image": "https://www.cosmopolitancn.com/media/images/20261119/a22e918e-2220-454f-8ae9-1d6742a1d06b.jpg",
+      "source": "时尚COSMO"
+    },
+    {
+      "url": "https://kr.dhgate.com/product/skiing-suits-2026-new-winter-women-ski-jumpsuits/1134794230.html",
+      "title": "스키 복 2026 새로운 겨울 여성 스키 점프 슈트 방풍 방수 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8ZlFrJH7syACTD0Tzi9UTWfbCKyFhKxTO6Q&s",
+      "image": "https://img4.dhresource.com/webp/m/0x0/f3/albu/bw/s/11/b89fffcf-9726-4c3a-b243-7ecf7f081ab0.jpg",
+      "source": "DHgate"
+    },
+    {
+      "url": "https://www.chillcarve.com/products/eclipse-3l-snow-jacket-pants",
+      "title": "Eclipse 3L Snow Jackets & Pants – ChillCarve",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKP5N-li37U-0kmQqkdIMAlg-EvnILaqhWfQ&s",
+      "image": "https://www.chillcarve.com/cdn/shop/files/Eclipse-female-38.jpg?v=1785214774&width=200",
+      "source": "ChillCarve"
+    },
+    {
+      "url": "https://m.shein.com/Balabala-BalaOne-2pcs-Girls-Waterproof-Warm-Outfit-Set-Unisex-Tween-Girl-Autumn-Winter-p-223819009.html",
+      "title": "Balabala BalaOne 2pcs Girls Waterproof & Warm Outfit Set ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTd76Gw5nTlAyipUUlN9VoxyGWBCEqk3mhQSg&s",
+      "image": "https://img.ltwebstatic.com/v4/j/spmp/2025/10/17/b4/17606816690c73eec24b3d487db9d5d188bfe18f37_thumbnail_750x999.jpg",
+      "source": "Shein"
+    },
+    {
+      "url": "https://cnmobile.prnasia.com/story/556794-1.shtml",
+      "title": "迪桑特发布人物主题短片《追雪山的人》 透过逐雪者的雪山故事 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzr99W5bxojxyBkC38r32PtJ4xw2BphbBkYA&s",
+      "image": "https://mmx.prnasia.com/media/MS2037691/20261117064803EST_image_5.jpg?id=OA3084706&p=medium600",
+      "source": "美通社"
+    },
+    {
+      "url": "https://borderlinestore.ca/collections/brand-bcg",
+      "title": "BCG Official Canada | Ski & Snowboard Wear – Borderline Outdoor",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLJBJCYZJxvbqkGD_ZYVDVMeaaneXewtiu7A&s",
+      "image": "https://borderlinestore.ca/cdn/shop/files/bcg-pink-navy-bibs-01.jpg?v=1791415391&width=1000",
+      "source": "Borderline Outdoor"
+    },
+    {
+      "url": "https://tw.carousell.com/滑雪吊帶褲/q/",
+      "title": "滑雪吊帶褲出售| 旋轉拍賣Taiwan",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStCoM4k-_341wVxYFey_3G7ps9zDZ-QsoPWA&s",
+      "image": "https://media.karousell.com/media/photos/products/2026/11/17/_1794928384_27369ed6_thumbnail.jpg",
+      "source": "旋轉拍賣"
+    },
+    {
+      "url": "https://snowoutfit.com/products/3l-vivid-stretch-insulated-ski-jacket-womens-searipe",
+      "title": "3L Vivid Stretch Insulated Ski Jacket - Women's | Searipe ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpuW1dZLPWhGOg2-bDP2VT_BnuTi8T_7jaTQ&s",
+      "image": "https://snowoutfit.com/cdn/shop/files/233_f102da6a-1ebb-4c14-ae99-826d1600f10c.png?v=1762332038&width=750",
+      "source": "Snowoutfit"
+    },
+    {
+      "url": "https://www.instagram.com/p/C3Fnr-hCoL6/",
+      "title": "DESCENTE：充滿勇敢無畏的精神🏂🏻 𝗗𝗘𝗦𝗜𝗚𝗡 𝗧𝗛𝗔𝗧 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRp7k2QtroaeNMVMuP2dLO96qw6soOr20uX7w&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=4037153096591296564",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.halfdays.com/en-ca/products/lawrence-jacket-2-0-bisou",
+      "title": "Lawrence Jacket - Cropped - Bisou | Halfdays",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbG9647u1DUWFVwrNCxzMVLq0Ht-DcMeJG0g&s",
+      "image": "https://www.halfdays.com/cdn/shop/files/HalfdaysW26_Lookbook_212.png?v=1792446127&width=1100",
+      "source": "Halfdays"
+    },
+    {
+      "url": "https://www.ricosnowboutique.ca/collections/bcg",
+      "title": "BCG Official - Stylish & Functional Ski Gear – Rico's Snow ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFDskyvAupXPipEr58Vi4Ye4kgSxqrhRepkA&s",
+      "image": "https://www.ricosnowboutique.ca/cdn/shop/files/6d4141dac01817a4b03e13128193cdfb_360x.png?v=1768356775",
+      "source": "Rico's Snow Boutique"
+    },
+    {
+      "url": "https://nanend.com/products/prismatic-series-3l-hard-shell-ski-suit-set-womens",
+      "title": "Prismatic Series 3L Hard Shell Ski Suit Set – Women's – NANEND",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQY3hEhwAnqF1u9UWshYlE4EyArX-TyFRZRPg&s",
+      "image": "https://nanend.com/cdn/shop/files/O1CN01uLNPpw6XHcH1bRwi__4611686018427386077-54-magicpenx.webp?v=1792850302&width=3200",
+      "source": "nanend"
+    },
+    {
+      "url": "https://www.halfdays.com/products/murphy-ski-suit-bisou-short",
+      "title": "Murphy Ski Suit - Bisou - Short | Halfdays",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDWgF8OffbYXhReyYAH2BHsKn2UIovdwR-rQ&s",
+      "image": "https://www.halfdays.com/cdn/shop/files/HalfdaysW26_Lookbook_372.png?v=1792450171&width=1100",
+      "source": "Halfdays"
+    },
+    {
+      "url": "https://www.snowfits.com/products/nis-3l-pastel-colorblock-ski-jacket-unisex",
+      "title": "NIS 3L Pastel Colorblock Ski Jacket - Unisex – SnowFits",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4AQv8ZMKLKELw7Vi9udUNUDcXt_yQtk4e2g&s",
+      "image": "https://www.snowfits.com/cdn/shop/files/03_5copy.avif?v=1789309838&width=2600",
+      "source": "SnowFits"
+    },
+    {
+      "url": "https://www.shoponpickle.com/product/dfc8d2cd-c8b0-11ef-9c07-35bec186da3b",
+      "title": "Cordova Cordova Light Pink Ski Suit - Rent | Pickle",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSvgvCHgIrc4STUp3ZhIdoGK_eXZ5oVhFewg&s",
+      "image": "https://dnlc2p0nyuqvz.cloudfront.net/productImages/d633fc59-0c50-464c-bf5b-87d3a627fbf1",
+      "source": "Pickle"
+    },
+    {
+      "url": "https://capelin-crew.com/products/lavi-womens-ski-jacket-pink",
+      "title": "Lavi Women's Ski Jacket – CAPELIN CREW",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRW_y1vpJluDxEuL5Uh3oWzrkJtyd6HCFGR1A&s",
+      "image": "https://capelin-crew.com/cdn/shop/files/42.png?v=1775703415&width=300",
+      "source": "capelin crew"
+    },
+    {
+      "url": "https://www.moncler.com/en-fr/women/grenoble/ski-jackets/n-white-L20981A00020597MO036.html",
+      "title": "White Laplance GORE-TEX® Shearling-Trimmed Hooded Insulated ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5htTS3cwGFvvTNlauHmQ72JQK_xEDDtuESA&s",
+      "image": "https://moncler-cdn.thron.com/api/v1/content-delivery/shares/dpx6uv/contents/L20981A00020597MO036_1/image/L20981A00020597MO036_1",
+      "source": "Moncler"
+    },
+    {
+      "url": "https://www.net-a-porter.com/en-us/shop/product/moncler-grenoble/sport/outerwear/chanavey-hooded-gore-tex-down-ski-jacket/1647597352219789",
+      "title": "MONCLER GRENOBLE Chanavey hooded GORE-TEX down ski jacket ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWz2rRjpDKB72Mb_Ft2mbBzRKVTEP6KF63Qg&s",
+      "image": "https://www.net-a-porter.com/variants/images/1647597352219789/ou/w2000_q60.jpg",
+      "source": "Net-a-Porter"
+    },
+    {
+      "url": "https://sports.tom.com/202610/4401852023.html",
+      "title": "京东11.11燃冬滑雪季开启BURTON50周年雪板、固定器新品限量首发_ ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPLUc23bGj8DbTpb9ZgPtW5iGn9QlCRlQsEw&s",
+      "image": "https://imgs.tom.com/whyz/202610//4401852023/CONTENT12077844fa6e3adc.jpg",
+      "source": "TOM体育"
+    },
+    {
+      "url": "https://www.sohu.com/a/514544715_128117",
+      "title": "杨颖滑雪大会路透氛围感十足_搜狐网",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzUcgrxOCSjgJ0xZGkddj9GmMjvZZOzx797w&s",
+      "image": "https://p3.itc.cn/images01/20220105/2ca872beeb4040339e108e2b2acc7682.jpeg",
+      "source": "搜狐"
+    },
+    {
+      "url": "https://www.ellis-brigham.com/descente-womens-welded-down-jacket-319030910",
+      "title": "Descente Welded Down Jacket",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzu9tgU-OoKwddoEivhS6dB5lRX-aKLX7wpw&s",
+      "image": "https://a.storyblok.com/f/274961/4a326652e2/319030910_model_ellisbrigham_02.jpg/m/1800x2520/filters:format(jpeg)",
+      "source": "Ellis Brigham"
+    },
+    {
+      "url": "https://www.instagram.com/p/DGVz5aeoznP/",
+      "title": "HEXTAK | Actress Yixuan Zeng Chinese actress Zeng Yixuan ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzz7ETKDyJt_oJUrmKBl9CHIYdAz57-ij8aQ&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=4031489497498816820",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://snowears.com/products/bcg-sakura-gradient-bow-ski-jacket-womens",
+      "title": "BCG Sakura Gradient Bow Ski Jacket - Women's | Snowears",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxRYLEJ88m8X2Gq3uxSQ-IZ4cf6xRUjMuh6Q&s",
+      "image": "https://snowears.com/cdn/shop/files/23_1fa62402-adb5-4462-ac0b-bc9eac1d028f.png?v=1759880102",
+      "source": "Snowears"
+    },
+    {
+      "url": "https://www.m-shop.sk/Lyziarske-rukavice-NUTZ-Ski-SuperRebel-STRIEBORNA-TOP-AKCIA-d254397_131738003.htm",
+      "title": "Druhy | Lyžiarske rukavice NUTZ Ski SuperRebel - STRIEBORNÁ ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqdxn-lUN3ncwS3wo_aUz8dFTAktSgHpB2kg&s",
+      "image": "http://www.m-shop.sk/fotky16560/fotos/2025/2572069_superrebelski0746.jpg",
+      "source": "M-shop"
+    },
+    {
+      "url": "https://www.aliexpress.com/item/1005010024974283.html",
+      "title": "KUFUN Ski Wear Outfits Waterproof Thickened Snowboard ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ44gdLcF8zbSWP66LyVwDcHo8pb6mbNEKdlg&s",
+      "image": "https://ae-pic-a1.aliexpress-media.com/kf/S6e1644303ff346cfbdc5d4e2b566182cd.jpg_960x960.jpg",
+      "source": "AliExpress"
+    },
+    {
+      "url": "https://vecvec.com/",
+      "title": "VECVEC | Stylish Ski Jackets, Snow Pants & Skiwear",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2PRGlvYPnar2r1WudYe3epa_aMZMzI1sGUA&s",
+      "image": "https://vecvec.com/cdn/shop/files/Part02-6_f86281da-c3a2-4b85-be32-1f8a485766a3.webp?v=1790132190&width=1600",
+      "source": "vecvec.com"
+    },
+    {
+      "url": "https://www.moncler.com/en-us/women/grenoble/ski-pants/n-white-L20982G000065985N036M.html",
+      "title": "White Fringe-Trimmed Ski Suit - Ski Pants for Women ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfYnR4SoK1EQg6yYYGHNPtsD7W6eZj8d9KdA&s",
+      "image": "https://moncler-cdn.thron.com/api/v1/content-delivery/shares/dpx6uv/contents/L20982G000065985N036_1/image/fringe-trimmed-ski-suit-women-white-moncler-0.jpg?w=1300&q_auto=highest",
+      "source": "Moncler"
+    },
+    {
+      "url": "https://www.lattaalv.com/en-us/products/latta-alv-coronation-ⅴ-stylish-exquisite-thermos-cup",
+      "title": "LATTA ALV Coronation Ⅴ Stylish exquisite thermos cup",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrIgoGVGoO91tAEo1yq0r1beFAkGQZSRPVTA&s",
+      "image": "https://www.lattaalv.com/cdn/shop/files/03_6c946cde-8e56-45dd-bd8f-d29bad7e26ce.jpg?v=1783087265&width=2880",
+      "source": "LATTA ALV"
+    },
+    {
+      "url": "https://www.vectorofficial.com/products/womens-aeris-3l-insulated-jumpsuit-berry-pink",
+      "title": "Women's Aeris 3L Insulated Jumpsuit – Vector Official",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmi0h49MGuhRa-T1haJEUjT2DjZWVPh-AhiQ&s",
+      "image": "https://www.vectorofficial.com/cdn/shop/files/41_c25c7101-06fd-474e-9f28-cdf84e705f76.jpg?v=1759136733&width=1946",
+      "source": "Vector Official"
+    },
+    {
+      "url": "https://hypebeast.cn/2026/11/descentekids",
+      "title": "迪桑特儿童发布2026 滑雪系列| Hypebeast",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSarfzUtm65vPuaViGfFdZz0_zOX2L2Pnt11g&s",
+      "image": "https://image-cdn.hypb.st/https://cn.hypebeast.com/files/2026/11/03/图2：迪桑特儿童SKY滑雪服-scaled.jpg?q=90&w=800&cbr=1&fit=max",
+      "source": "Hypebeast"
+    },
+    {
+      "url": "https://www.shoponpickle.com/product/76a1a782-cbc2-11f0-8607-070e4df2fc83",
+      "title": "Bo+Tee Oh Polly Pink Ski Set. Jacket & Pants - Rent | Pickle",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDYndJbNLNN4Y1eTJNMOnLuSAi6bvsKVQCqA&s",
+      "image": "https://dnlc2p0nyuqvz.cloudfront.net/productImages/57e0691d-544d-41ca-a2b0-9be2c40cc40a",
+      "source": "Pickle"
+    },
+    {
+      "url": "https://www.jd.com/tupian/131850ad367689d3c6a5.html",
+      "title": "双板滑雪服女套装图片- 京东",
+      "match_type": "similar",
+      "domain_kind": "official",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBJi3iLZeOx3s7P1Uz3kma2kiIvDvQxkh11w&s",
+      "image": "https://img12.360buyimg.com/n1/jfs/t1/377250/34/12863/170046/693fc1a2F2d2a43b0/fe0d13a279a5c2ce.jpg",
+      "source": "www.jd.com",
+      "note": "品牌官网域名（京东）"
+    },
+    {
+      "url": "https://www.facebook.com/zhaojinmaivn/posts/250415-tôi-như-ánh-dương-rực-rỡhôm-nay-hi-quang-đi-trượt-tuyết-cưng-xỉu-triệu_ki/1243086150613493/",
+      "title": "Hi Quang đi trượt tuyết khiến fan cưng xỉu",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7jQ2_L-YZubXRMf1ngesWoVV1ueAYtzpS2w&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1243085957280179",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://www.elle.com.hk/fashion/moncler-grenoble-2022-fw-collection",
+      "title": "ELLE.com.hk 時尚女性每天必讀潮流資訊| ELLE HK",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJxBXhwEQ6YtKz0qywCW57FvwkPC6FKsE8gg&s",
+      "image": "https://api.elle.com.hk/var/site/storage/images/5/0/2/9/38189205-1-chi-HK/collage3mm.jpg",
+      "source": "ELLE HK"
+    },
+    {
+      "url": "https://techwearofficial.com/products/ski-wear-icecream-gradient-color-snow-suit-unisex",
+      "title": "Ski Wear Icecream Gradient Color Snow Suit -Unisex ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnesbN-qBjkF059orI6NUn84TmcrlQBwJ65w&s",
+      "image": "https://techwearofficial.com/cdn/shop/files/Ski-Wear-Icecream-Gradient-Color-Snow-Suit_6.jpg?v=1734750763&width=1500",
+      "source": "Techwear Official"
+    },
+    {
+      "url": "https://www.aliexpress.com/w/wholesale-bib-ski-pants.html",
+      "title": "Bib ski pants-AliExpress",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtA1HqRhMA6PoWKr1ynk_ZHPQ79mHwyFHDqw&s",
+      "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sd078aaeb9cc345be842c53c15a07f125Q.jpg",
+      "source": "AliExpress"
+    },
+    {
+      "url": "https://www.lyst.com/it-it/abbigliamento/colmar-giacca-da-sci-bitessuto-colore-millenial-taglia/",
+      "title": "Giacca Da Sci Bitessuto, Colore Millenial, Taglia di Colmar in ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRC0GXhK4OehnHY1UZVyhaW4HkioLU8yR064w&s",
+      "image": "https://cdna.lystit.com/1040/1300/n/photos/colmar/b425c5ea/colmar-pink-Giacca-Da-Sci-Bitessuto-Colore-Millenial-Taglia.jpeg",
+      "source": "Lyst"
+    },
+    {
+      "url": "https://www.highsnobiety.com/p/moncler-grenoble-fw22-collection/",
+      "title": "Moncler Grenoble Gets Tech-Heavy for FW22",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTypacvoeDgfhPELgPHyFEqKfYcfKseA0ENJQ&s",
+      "image": "https://www.highsnobiety.com/static-assets/dato/1670494721-moncler-grenoble-fw22-4.jpg",
+      "source": "Highsnobiety"
+    },
+    {
+      "url": "https://capelin-crew.com/products/zevan-womens-snowboard-jacket-pink",
+      "title": "Zevan Women's Snowboard Jacket – CAPELIN CREW",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvtMWqbPsUFjkr-mLQHfIzwXMtxNH5fRMGuA&s",
+      "image": "https://capelin-crew.com/cdn/shop/files/zevan-snowboard-jacket-pink-walk.jpg?v=1785555022&width=800",
+      "source": "capelin crew"
+    },
+    {
+      "url": "https://www.air-force.com/sport-ski-wear/ski-women/ski-jackets.html?p=4",
+      "title": "Order Ski Jackets for Women Online",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6iQAQnL4EVoAYRy1FZSgvi-a4V5fwAL1M8w&s",
+      "image": "https://www.air-force.com/media/catalog/product/cache/25d41fa3056bf8d06f588bdc7e759cd6/a/i/airforce-sport_14_groot_1_1.jpeg",
+      "source": "AIRFORCE"
+    },
+    {
+      "url": "https://thepuristonline.com/2022/12/elevated-style/",
+      "title": "Moncler Grenoble launches its latest collection High Performance",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0t0GAa8TXGJbUW9CIx4PBQaiUXbWeCwKNSg&s",
+      "image": "https://thepuristonline.com/wp-content/uploads/2022/12/MONCLER-GRENOBLE-FW22_ON-MODELS-IMAGE_5-scaled-e1670434727872-640x800.jpg",
+      "source": "The Purist"
+    },
+    {
+      "url": "https://post.m.smzdm.com/p/a3rlk6pd/",
+      "title": "雪场战袍！ISEE MIGGA寒武纪耀影黑套装实测，科技与颜值双 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3sIbrrVBUatCqmEblGTeNiL82xZhtCbga9Q&s",
+      "image": "https://am.zdmimg.com/202512/09/69379462f549e9836.jpg_e1080.jpg",
+      "source": "post.m.smzdm.com"
+    },
+    {
+      "url": "https://www.winterevent-shop.pl/kurtka-narciarska-damska-colmar-shaping-white-tulle-pink",
+      "title": "Kurtka narciarska damska Colmar Shaping White-Tulle Pink ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsdo3pyYkxw8SDgVsUu-NE4q5LaHMoVXxzWA&s",
+      "image": "https://www.winterevent-shop.pl/userdata/public/gfx/42118/Kurtka-narciarska-damska-Colmar-Shaping-White-Tulle-Pink.jpg",
+      "source": "Winterevent Shop"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "search_type": "all",
+    "recorded_at": "2026-12-01T21:49:11",
+    "query_sha256": "086a1f422080ab1f7058cc6f5113fb07300646df6bbfabe14e6cc0e29e60ba11",
+    "source_path": "D:/ai game creat/ad-sentry/fixtures/eval_blind/digitaling_public_ads/images/digitaling_03.jpg",
+    "exact_matches": 0,
+    "visual_matches": 60,
+    "latency_s": 7.459
+  }
+}
