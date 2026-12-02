@@ -100,7 +100,7 @@ digitaling-import:
 	$(PYTHON) scripts/import_blind_customer.py --images-dir fixtures/eval_blind/digitaling_public_ads/images --manifest fixtures/eval_blind/digitaling_public_ads/manifest.jsonl --preannotation fixtures/eval_blind/digitaling_public_ads/preannotation.json --sheet fixtures/eval_blind/digitaling_public_ads/annotation.md --id-prefix digitaling --source "digitaling public case page" --license "public case page; internal evaluation only" --sheet-title "公开案例图标注表"
 
 eval-blind-digitaling:
-	$(PYTHON) -m app.eval.blind --manifest fixtures/eval_blind/digitaling_public_ads/manifest.jsonl --report-prefix eval_blind_digitaling_report
+	$(PYTHON) -m app.eval.blind --manifest fixtures/eval_blind/digitaling_public_ads/manifest_reviewed.jsonl --report-prefix eval_blind_digitaling_report
 
 # 留出集检索覆盖评测（30 张公开品牌官网图；--record 会消耗 30 次 SerpAPI 额度）
 eval-holdout:

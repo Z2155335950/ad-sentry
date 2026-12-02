@@ -15,7 +15,7 @@ from app.agent import ablation, verifier
 from app.config import settings
 from app.models import Asset, MediaType
 from app.pipeline import extract, ffmpeg, fuse
-from app.tools import base, celebrity, logo, music, policy, trademark, websearch
+from app.tools import base, celebrity, claims, logo, music, policy, trademark, websearch
 from app.tools import signals as signal_builder
 
 logger = logging.getLogger(__name__)
@@ -145,6 +145,10 @@ def _run_trademark(
     )
 
 
+def _run_ad_claim(extraction: dict) -> list[dict]:
+    return claims.claim_signals(extraction.get("frames") or [])
+
+
 def _run_policy(extraction: dict) -> list[dict]:
     ocr_text = (extraction.get("ocr") or {}).get("text") or ""
     asr_text = (extraction.get("asr") or {}).get("text") or ""
@@ -215,6 +219,10 @@ def run(
     if enabled("trademark_text"):
         _notify(on_stage, "trademark")
         signals.extend(_run_trademark(extraction, catalog))
+
+    if enabled("ad_claim"):
+        _notify(on_stage, "ad_claim")
+        signals.extend(_run_ad_claim(extraction))
 
     if enabled("music"):
         _notify(on_stage, "bgm")

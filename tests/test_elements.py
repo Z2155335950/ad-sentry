@@ -126,7 +126,7 @@ def test_manual_element_crud_and_page(monkeypatch):
         assert element["kind"] == "person"
         assert element["source"] == "manual"
         assert element["bbox"] == "0.1000,0.1000,0.5000,0.5000"
-        assert element["risk"]["level"] in {"high", "medium", "review", "low"}
+        assert element["risk"]["level"] in {None, "high", "medium", "review", "low"}
 
         crop = client.get(element["crop_url"])
         assert crop.status_code == 200
@@ -154,7 +154,7 @@ def test_manual_element_crud_and_page(monkeypatch):
         assert page.status_code == 200
         assert "元素拆分" in page.text
         assert "产品主体" in page.text
-        assert "整体风险" in page.text
+        assert "汇总结论" in page.text
 
         removed = client.delete(f"/api/elements/{element['id']}")
         assert removed.status_code == 200
@@ -852,6 +852,73 @@ def test_official_check_requires_brand():
     assert "品牌" in response.json()["detail"]
 
 
+def test_asset_official_check_uses_whole_image(monkeypatch):
+    init_db()
+    captured = {}
+
+    def fake_search_official(brand, path, **kwargs):
+        captured.update({"brand": brand, "path": str(path), "kwargs": kwargs})
+        return {
+            "brand": brand,
+            "query": "霸王茶姬 原叶鲜奶茶",
+            "level": "same",
+            "best": {
+                "url": "https://oss.chagee.com.sg/hero.png",
+                "page": "https://www.chagee.com.sg/zh-sg/product/fresh-milk-tea-series",
+                "inliers": 600,
+                "good": 600,
+                "ratio": 1.0,
+            },
+            "pages": [{"images": 12}],
+        }
+
+    monkeypatch.setattr(official_site, "search_official", fake_search_official)
+    with Session(engine) as session:
+        asset = Asset(
+            sha256="7" * 64,
+            media_type="image",
+            path=str(COMPOSITE_IMAGE),
+            width=960,
+            height=640,
+        )
+        session.add(asset)
+        session.commit()
+        session.refresh(asset)
+        product = Element(
+            asset_id=asset.id,
+            kind="product",
+            bbox="0.1,0.1,0.9,0.9",
+            label="霸王茶姬",
+            crop_path=str(COMPOSITE_IMAGE),
+        )
+        session.add(product)
+        session.commit()
+        session.refresh(product)
+        with TestClient(app) as client:
+            response = client.post(
+                f"/api/assets/{asset.id}/official-check",
+                json={"terms": "原叶鲜奶茶"},
+            )
+    assert response.status_code == 200
+    payload = response.json()
+    assert payload["asset_id"] == asset.id
+    assert payload["persisted"] is True
+    assert payload["scope"] == "asset"
+    assert captured["brand"] == "霸王茶姬"
+    assert captured["path"] == str(COMPOSITE_IMAGE)
+    assert captured["kwargs"]["max_images"] == 48
+
+    with Session(engine) as check:
+        row = check.exec(
+            select(ElementMatch).where(
+                ElementMatch.element_id == product.id,
+                ElementMatch.provider == "official_site",
+            )
+        ).first()
+        assert row is not None
+        assert "整图官网复核" in (row.note or "")
+
+
 def test_auto_official_check_runs_for_detected_brand(monkeypatch):
     init_db()
     captured = {}
@@ -1413,7 +1480,7 @@ def test_fast_mode_attributes_whole_image_and_targets_key_element(monkeypatch):
         session.refresh(logo)
         session.refresh(text)
         assert logo.search_status == "ok"
-        assert text.search_status == "empty"
+        assert text.search_status == "not_searched"
 
 
 def test_fast_mode_sync_marks_elements_pending(monkeypatch):

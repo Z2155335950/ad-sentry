@@ -21,9 +21,13 @@ class MediaType(StrEnum):
 class Category(StrEnum):
     logo = "logo"
     copyright_image = "copyright_image"
+    # celebrity 同时承载「肖像/人脸」与「识别出的公众人物」：前者 P2，后者 P1。
+    # 保持历史键名，是为了复用已有评测真值与缓存；展示层统一叫「肖像权」。
     celebrity = "celebrity"
     bgm = "bgm"
     trademark_text = "trademark_text"
+    # 广告合规：绝对化用语、医疗功效等离线词表命中，不是侵权判定。
+    ad_claim = "ad_claim"
     policy = "policy"
     ai_generated = "ai_generated"
     font = "font"
@@ -33,9 +37,10 @@ class Category(StrEnum):
 CATEGORY_LABELS: dict[str, str] = {
     Category.logo.value: "商标标识",
     Category.copyright_image.value: "版权图像",
-    Category.celebrity.value: "公众人物",
+    Category.celebrity.value: "肖像权",
     Category.bgm.value: "背景音乐",
     Category.trademark_text.value: "商标词与文案",
+    Category.ad_claim.value: "广告合规",
     Category.policy.value: "平台政策",
     Category.ai_generated.value: "AI 生成",
     Category.font.value: "字体",

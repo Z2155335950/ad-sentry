@@ -160,6 +160,9 @@ class Settings(BaseSettings):
     logo_clip_threads: int = 0
     # 拉丁词模糊匹配的最小长度：短词（bike/nike）只允许精确匹配，避免误报
     trademark_fuzzy_min_len: int = 6
+    # 广告合规离线词表：内置绝对化用语/医疗功效/平台禁词；可用 JSON 追加，
+    # 格式 [{"term": "...", "severity": "hard|soft", "note": "..."}]。
+    claims_lexicon: str = ""
     policy_top_k: int = 3
     # 自动产出提示的 BM25 阈值；直接检索（评测/演示查询）可显式放宽
     policy_min_score: float = 8.0

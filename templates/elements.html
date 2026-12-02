@@ -64,6 +64,7 @@
   .stage-toolbar select { flex: 1; min-width: 140px; font-size: 12px; }
   .stage-toolbar .btn { flex: none; }
   .element-col { min-width: 0; }
+  .element-toolbar { display: flex; justify-content: flex-end; padding: 10px 12px 0; }
   .element-list { display: flex; flex-direction: column; gap: 12px; padding: 12px; }
   .el-card {
     border: 1px solid var(--line); border-radius: var(--r); background: var(--surface);
@@ -119,6 +120,11 @@
   .risk-medium { background: rgba(199, 119, 0, 0.12); color: var(--p1); }
   .risk-review { background: rgba(106, 106, 100, 0.12); color: var(--ink-2); }
   .risk-low { background: rgba(15, 118, 110, 0.10); color: var(--p2); }
+  .risk-unchecked { background: rgba(106, 106, 100, 0.08); color: var(--ink-2);
+    border: 1px dashed var(--line); }
+  .risk-rights { margin-top: 8px; font-size: 12px; }
+  .risk-right { display: flex; gap: 6px; align-items: baseline; padding: 2px 0; }
+  .risk-right .el-note { margin: 0; }
   .el-card.risk-high { border-left: 3px solid var(--p0); }
   .el-card.risk-medium { border-left: 3px solid var(--p1); }
   .el-card.risk-review { border-left: 3px solid var(--ink-2); }
@@ -183,6 +189,16 @@
 
 <section class="panel risk-summary" id="risk-summary" aria-live="polite"></section>
 
+<details class="panel el-edit" id="asset-official" aria-label="整图官网复核">
+  <summary>整图官网复核（文本检索 + ORB）</summary>
+  <div class="edit-grid">
+    <label><span>品牌（留空自动识别）</span><input id="asset-brand" placeholder="如 蒙牛 / 伊利"></label>
+    <label><span>活动 / 产品词（可留空）</span><input id="asset-terms" placeholder="如图上的标题、产品名"></label>
+    <button class="btn" id="asset-official-btn" type="button">整图官网复核</button>
+  </div>
+  <div class="el-note" id="asset-official-result"></div>
+</details>
+
 {% if metadata_summary %}
 <section class="panel meta-strip" aria-label="元信息线索">
   <span class="risk-badge risk-low">元信息</span>
@@ -228,6 +244,9 @@
       <h2>元素与来源</h2>
       <span class="meta" id="element-count">{{ elements|length }} 个</span>
     </header>
+    <div class="element-toolbar">
+      <button class="btn" id="compact-toggle" type="button">显示全部元素</button>
+    </div>
     <div class="element-list" id="element-list"></div>
   </section>
 </div>
@@ -247,18 +266,25 @@
   const STATUS_LABELS = {
     pending: "待检索", ok: "已检索", empty: "未命中",
     unavailable: "不可用", off: "已关闭", error: "检索失败", whole: "整图级",
+    not_searched: "未检查",
   };
   const OUTLINE_LABELS = {
     grabcut: "自动轮廓", contour: "自动轮廓",
     "grabcut-inverse": "透明背景", rect: "矩形边界",
   };
-  const RISK_LABELS = { high: "高", medium: "中", review: "待确认", low: "低" };
-  const RISK_ORDER = { high: 0, medium: 1, review: 2, low: 3 };
+  const RISK_LABELS = { high: "高", medium: "中", review: "待确认", low: "低", unchecked: "未检查" };
+  const RISK_ORDER = { high: 0, medium: 1, review: 2, low: 3, unchecked: 4 };
+  const RIGHT_LABELS = {
+    portrait: "肖像权", copyright: "著作权", trademark: "商标权",
+    ad_compliance: "广告合规", appearance: "外观设计", font: "字体",
+  };
   const CHAIN_LABELS = {
     image_search: "图搜", watermark: "水印", logo: "logo / 商标",
-    celebrity: "人物", trademark_text: "商标词", copyright_image: "版权图",
-    policy: "平台政策", ai_generated: "AI 生成", license: "授权",
+    celebrity: "肖像", trademark_text: "商标词", copyright_image: "版权图",
+    ad_claim: "广告合规", policy: "平台政策", ai_generated: "AI 生成", license: "授权",
   };
+  // 精简视图默认只展示主元素；文字/装饰折叠，避免一屏十几个框
+  const PRIMARY_KINDS = new Set(["product", "person", "logo", "background", "watermark"]);
   const state = {
     elements: INITIAL_ELEMENTS,
     risk: INITIAL_RISK,
@@ -266,6 +292,7 @@
     selectedId: null,
     selectedIds: new Set(),
     splitSourceId: null,
+    compact: true,
   };
 
   const stage = document.getElementById("stage");
@@ -295,23 +322,51 @@
       return;
     }
     box.hidden = false;
+    const level = summary.level || "unchecked";
     const main = el("div", "risk-summary-main");
-    main.append(el("span", "risk-badge risk-" + (summary.level || "low"),
-      summary.label || "—"));
-    main.append(el("span", null, "整体风险"));
+    main.append(el("span", "risk-badge risk-" + level,
+      summary.label || RISK_LABELS[level] || "未检查"));
+    main.append(el("span", null, "汇总结论"));
     main.append(el("span", "meta",
       `${summary.elements || 0} 个元素 · ${summary.unique_sources || 0} 个独立来源 · `
       + `${summary.with_source || 0}/${summary.elements || 0} 个有可点来源`));
     box.append(main);
 
+    if (summary.verdict) {
+      box.append(el("div", "top", summary.verdict));
+    }
+    if (summary.reasons && summary.reasons.length) {
+      box.append(el("div", "top", "主要依据：" + summary.reasons.slice(0, 3).join("；")));
+    }
+    if (summary.unchecked && summary.unchecked.length) {
+      box.append(el("div", "top", "未检查：" + summary.unchecked.slice(0, 5).join("；")));
+    }
+    if (summary.capability_gaps && summary.capability_gaps.length) {
+      box.append(el("div", "top",
+        "能力边界：" + summary.capability_gaps.join("、") + " 暂不支持自动检测"));
+    }
+
     const counts = el("div", "counts");
-    for (const level of ["high", "medium", "review", "low"]) {
+    for (const key of ["high", "medium", "review", "low", "unchecked"]) {
       const chip = el("span", "count");
-      chip.append(el("span", "risk-badge risk-" + level, RISK_LABELS[level]));
-      chip.append(el("span", null, String((summary.counts || {})[level] || 0)));
+      chip.append(el("span", "risk-badge risk-" + key, RISK_LABELS[key]));
+      chip.append(el("span", null, String((summary.counts || {})[key] || 0)));
       counts.append(chip);
     }
     box.append(counts);
+
+    if (summary.rights && summary.rights.length) {
+      const rights = el("div", "counts");
+      for (const right of summary.rights) {
+        const chip = el("span", "count");
+        const rightLevel = right.level || (right.state === "unchecked" ? "unchecked" : "low");
+        chip.append(el("span", "risk-badge risk-" + rightLevel,
+          (right.label || RIGHT_LABELS[right.right] || right.right) + " · "
+          + (RISK_LABELS[rightLevel] || rightLevel)));
+        rights.append(chip);
+      }
+      box.append(rights);
+    }
 
     if (summary.top && summary.top.length) {
       const top = el("div", "top");
@@ -343,6 +398,10 @@
     if (card) card.scrollIntoView({ block: "nearest", behavior: "smooth" });
   }
 
+  function visibleElement(item) {
+    return !state.compact || PRIMARY_KINDS.has(item.kind);
+  }
+
   function renderBoxes() {
     overlay.replaceChildren();
     const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
@@ -350,7 +409,7 @@
     svg.setAttribute("viewBox", "0 0 100 100");
     svg.setAttribute("preserveAspectRatio", "none");
     overlay.append(svg);
-    for (const item of state.elements) {
+    for (const item of state.elements.filter(visibleElement)) {
       if (item.frame_index !== 0) continue;
       const selected = item.id === state.selectedId ? " selected" : "";
       const points = item.outline && Array.isArray(item.outline.points)
@@ -546,9 +605,10 @@
   }
 
   function card(item) {
-    const risk = item.risk || { level: "low", label: "低" };
+    const risk = item.risk || { level: null, label: "未检查", rights: [] };
+    const riskLevel = risk.level || "unchecked";
     const article = el("article",
-      "el-card risk-" + (risk.level || "low")
+      "el-card risk-" + riskLevel
       + (item.id === state.selectedId ? " selected" : ""));
     article.dataset.id = item.id;
 
@@ -579,8 +639,8 @@
     if (item.label) leftText.append(el("div", "el-label", item.label));
     left.append(check, leftText);
     head.append(left);
-    head.append(el("span", "risk-badge risk-" + (risk.level || "low"),
-      risk.label || RISK_LABELS[risk.level] || "—"));
+    head.append(el("span", "risk-badge risk-" + riskLevel,
+      risk.label || RISK_LABELS[riskLevel] || "未检查"));
     head.append(el("span", "el-meta", STATUS_LABELS[item.search_status] || item.search_status));
     main.append(head);
 
@@ -596,7 +656,31 @@
     meta.append(el("span", null, "来源 " + item.source));
     main.append(meta);
     if (item.search_note) main.append(el("div", "el-note", item.search_note));
-    if (risk.reasons && risk.reasons.length) {
+    if (risk.unchecked && risk.unchecked.length) {
+      main.append(el("div", "el-note", "含未检查：" + risk.unchecked.join("、")));
+    }
+    if (risk.rights && risk.rights.length) {
+      const box = el("div", "risk-rights");
+      const notApplicable = [];
+      for (const right of risk.rights) {
+        if (right.state === "not_applicable") {
+          notApplicable.push(right.label || RIGHT_LABELS[right.right] || right.right);
+          continue;
+        }
+        const row = el("div", "risk-right");
+        const rightLevel = right.level || (right.state === "unchecked" ? "unchecked" : "low");
+        row.append(el("span", "risk-badge risk-" + rightLevel,
+          RISK_LABELS[rightLevel] || rightLevel));
+        row.append(el("span", null,
+          (right.label || RIGHT_LABELS[right.right] || right.right)
+          + (right.detail ? "：" + right.detail : "")));
+        box.append(row);
+      }
+      if (notApplicable.length) {
+        box.append(el("div", "el-note", "不涉及：" + notApplicable.join("、")));
+      }
+      main.append(box);
+    } else if (risk.reasons && risk.reasons.length) {
       const reasons = el("ul", "risk-reasons");
       for (const reason of risk.reasons.slice(0, 3)) reasons.append(el("li", null, reason));
       main.append(reasons);
@@ -707,21 +791,31 @@
 
   function renderCards() {
     list.replaceChildren();
-    if (!state.elements.length) {
+    const visible = state.elements.filter(visibleElement);
+    const hidden = state.elements.length - visible.length;
+    if (!visible.length) {
       const empty = el("div", "empty-state");
       empty.append(el("p", null, "还没有拆出元素。"));
       empty.append(el("p", null, "点「框选新增」在图上拖一个框，或点「重新拆分」。"));
+      if (hidden) empty.append(el("p", null, "另有 " + hidden + " 个文字/装饰元素已折叠。"));
       list.append(empty);
     } else {
-      const ordered = [...state.elements].sort((left, right) => {
+      const ordered = [...visible].sort((left, right) => {
         const leftRisk = RISK_ORDER[left.risk && left.risk.level] ?? 9;
         const rightRisk = RISK_ORDER[right.risk && right.risk.level] ?? 9;
         return leftRisk - rightRisk || (left.id || 0) - (right.id || 0);
       });
       for (const item of ordered) list.append(card(item));
+      if (hidden) {
+        list.append(el("div", "el-note",
+          "已折叠 " + hidden + " 个文字/装饰元素；点「显示全部元素」查看。"));
+      }
     }
-    countEl.textContent = state.elements.length + " 个";
-    stripCount.textContent = String(state.elements.length);
+    countEl.textContent = (state.compact ? visible.length + " / " + state.elements.length
+      : state.elements.length) + " 个";
+    stripCount.textContent = state.compact
+      ? visible.length + "/" + state.elements.length
+      : String(state.elements.length);
     renderSummary(state.risk);
   }
 
@@ -779,6 +873,15 @@
   document.getElementById("search-all-btn").addEventListener("click", () => {
     runAction(`/api/assets/${ASSET_ID}/elements/search`, { method: "POST" }, "逐元素检索中…");
   });
+  const compactBtn = document.getElementById("compact-toggle");
+  if (compactBtn) {
+    compactBtn.addEventListener("click", () => {
+      state.compact = !state.compact;
+      compactBtn.textContent = state.compact ? "显示全部元素" : "精简视图";
+      renderBoxes();
+      renderCards();
+    });
+  }
 
   let drag = null;
   function point(event) {
@@ -851,6 +954,75 @@
 
   renderBoxes();
   renderCards();
+
+  (function wireAssetOfficial() {
+    const btn = document.getElementById("asset-official-btn");
+    if (!btn) return;
+    const brandInput = document.getElementById("asset-brand");
+    const termsInput = document.getElementById("asset-terms");
+    const result = document.getElementById("asset-official-result");
+    btn.addEventListener("click", async () => {
+      btn.disabled = true;
+      result.textContent = "复核中…（首次实时检索可能 20–40s）";
+      try {
+        const response = await fetch(`/api/assets/${ASSET_ID}/official-check`, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            brand: brandInput.value.trim(),
+            terms: termsInput.value.trim(),
+          }),
+        });
+        const data = await response.json();
+        if (!response.ok) throw new Error(data.detail || "整图官网复核失败");
+        result.replaceChildren();
+        if (data.error) {
+          result.append(el("div", null, data.error));
+          return;
+        }
+        const best = data.best || {};
+        const pages = data.pages || [];
+        const levelText = { same: "同图", partial: "部分同图", none: "未命中" }[data.level] || "—";
+        result.append(el("div", null,
+          (data.brand || "") + " · " + (data.query || "") + " · " + levelText
+          + "，内点 " + (best.inliers || 0) + "/" + (best.good || 0)));
+        const imageCount = pages.reduce((sum, page) => sum + (page.images || 0), 0);
+        result.append(el("div", null, "官网页 " + pages.length + " 个，抽图 " + imageCount + " 张"));
+        if (best.page) {
+          const href = safeHref(best.page);
+          if (href) {
+            const link = el("a", null, "官网页面：" + best.page);
+            link.href = href;
+            link.target = "_blank";
+            link.rel = "noopener";
+            result.append(link);
+          } else {
+            result.append(el("div", null, "官网页面：" + best.page));
+          }
+        }
+        if (best.url) {
+          const imageHref = safeHref(best.url);
+          if (imageHref) {
+            const link = el("a", null, "命中图片：" + best.url);
+            link.href = imageHref;
+            link.target = "_blank";
+            link.rel = "noopener";
+            result.append(link);
+          }
+        }
+        if (data.persisted) {
+          setStatus("整图官网复核：" + levelText + "，内点 " + (best.inliers || 0)
+            + "/" + (best.good || 0) + "，已写入来源列表");
+          await refresh();
+          return;
+        }
+      } catch (err) {
+        result.textContent = err.message || String(err);
+      } finally {
+        btn.disabled = false;
+      }
+    });
+  })();
 
   // 快速模式：元素级来源在 job 完成后后台补齐，页面轮询到 pending 清零再刷新
   (function pollPendingElements() {

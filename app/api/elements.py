@@ -17,7 +17,7 @@ from app.api.review import DISCLAIMER
 from app.config import settings
 from app.db import get_session
 from app.models import ELEMENT_KIND_LABELS, Asset, Element, ElementOutline
-from app.pipeline import element_risk, elements, extract, official_check
+from app.pipeline import asset_risk, elements, extract, official_check
 from app.tools import brand_domains, features, fetch, official_site
 from app.workers import postprocess
 
@@ -58,7 +58,7 @@ def _summary(session: Session, asset: Asset, items: list[Element]) -> dict:
         "search_mode": elements.element_search_mode(),
         "search_hint": elements.search_mode_hint(),
         "count": len(items),
-        "risk_summary": element_risk.assess_asset(session, asset.id, items),
+        "risk_summary": asset_risk.assess_summary(session, asset.id, elements=items),
         "elements": _payloads(session, items),
     }
 
@@ -80,7 +80,7 @@ def element_page(
         {
             "asset": asset,
             "elements": _payloads(session, items),
-            "risk_summary": element_risk.assess_asset(session, asset.id, items),
+            "risk_summary": asset_risk.assess_summary(session, asset.id, elements=items),
             "kind_labels": ELEMENT_KIND_LABELS,
             "search_mode": elements.element_search_mode(),
             "search_hint": elements.search_mode_hint(),
@@ -301,8 +301,72 @@ def official_check_endpoint(
         unscoped=True,
         allow_live=settings.official_site_allow_live,
         max_pages=5,
-        max_images=16,
+        max_images=48,
     )
+
+
+@router.post("/api/assets/{asset_id}/official-check")
+def asset_official_check_endpoint(
+    asset_id: int,
+    payload: OfficialCheckIn,
+    session: Session = Depends(get_session),
+):
+    """整图官网复核：用源图而不是元素裁剪做文本检索 + ORB。
+
+    元素级复核适合单产品/logo 裁剪；合成海报的官方 KV 往往是整图，
+    元素裁剪特征不足时，用整图兜底。品牌留空时从元素标签推断。
+    """
+    asset = _asset_or_404(session, asset_id)
+    if asset.media_type != "image":
+        raise HTTPException(status_code=400, detail="整图官网复核只支持图片物料")
+    items = _ensure(session, asset)
+    brand = official_check.normalize_brand((payload.brand or "").strip())
+    if not brand:
+        for item in items:
+            brand = official_check.normalize_brand(
+                official_check.detect_brand(session, item)
+            )
+            if brand:
+                break
+    if not brand:
+        raise HTTPException(
+            status_code=400,
+            detail="未识别出品牌；请在「品牌」里填写（如 霸王茶姬 / CHAGEE）",
+        )
+    if brand not in brand_domains.BRAND_DOMAINS:
+        raise HTTPException(
+            status_code=400,
+            detail=f"品牌「{brand}」没有收录官网域名，暂不能做文本检索",
+        )
+    target = official_check._primary_element(items)
+    if target is None:
+        raise HTTPException(status_code=400, detail="素材还没有元素，无法做整图官网复核")
+    terms = (payload.terms or "").strip()
+    query_override = None
+    engine = "google"
+    unscoped = True
+    if not terms and not settings.official_site_allow_live:
+        cached = official_site.cached_query_for_brand(brand)
+        if cached:
+            query_override = cached["query"]
+            engine = cached["engine"]
+            unscoped = bool(cached["unscoped"])
+    result = official_check.run(
+        session,
+        target,
+        asset.path,
+        brand=brand,
+        terms=terms,
+        engine=engine,
+        unscoped=unscoped,
+        query_override=query_override,
+        allow_live=settings.official_site_allow_live,
+        max_pages=5,
+        max_images=48,
+        scope="asset",
+    )
+    result["asset_id"] = asset.id
+    return result
 
 
 @router.get("/api/assets/{asset_id}/export.csv")
@@ -317,6 +381,7 @@ def export_elements_csv(
     metadata_text = metadata.get("summary") or "未检测到元信息"
     buffer = io.StringIO()
     writer = csv.writer(buffer, lineterminator="\n")
+    summary = asset_risk.assess_summary(session, asset.id, elements=items)
     writer.writerow(
         [
             "文件名",
@@ -328,8 +393,14 @@ def export_elements_csv(
             "元信息线索",
             "bbox",
             "元素ID",
+            "汇总结论",
+            "主要依据",
+            "未检查项",
+            "结论完整",
         ]
     )
+    summary_reasons = "；".join(summary.get("reasons") or [])
+    summary_unchecked = "；".join(summary.get("unchecked") or [])
     filename = Path(asset.path).name
     for element in items:
         payload = elements.element_payload(session, element)
@@ -355,6 +426,10 @@ def export_elements_csv(
                 metadata_text,
                 payload["bbox"],
                 element.id,
+                summary.get("label", ""),
+                summary_reasons,
+                summary_unchecked,
+                "是" if summary.get("complete") else "否",
             ]
         )
     body = "﻿" + buffer.getvalue()

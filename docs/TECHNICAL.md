@@ -88,7 +88,11 @@ Laplacian 清晰度优先）→ `ocr`（逐帧）。
   均部分同图），花 11 次文本额度；浏览器 UA、48 张抽图、6MB 页面体积已设为产品默认。
   元素页已接入手动入口「官网复核」：`POST /api/elements/{id}/official-check`
   接收 `brand`/`terms`（品牌可留空，从元素与同素材标签推断），默认
-  `OFFICIAL_SITE_ALLOW_LIVE=false` 只回放文本查询。命中 same/partial 时写入
+  `OFFICIAL_SITE_ALLOW_LIVE=false` 只回放文本查询。2026-12-02 新增整图入口
+  `POST /api/assets/{id}/official-check`：用源图而不是元素裁剪，品牌留空从元素
+  标签推断，`max_images=48`、`scope=asset`；离线回放时词留空会自动用该品牌
+  已缓存的文本查询。元素页对应「整图官网复核」面板。
+  命中 same/partial 时写入
   `ElementMatch`（`provider=official_site`、`domain_kind=official`、full 0.90 /
   partial 0.80，note 含 ORB 内点与命中图片），重跑先删旧行；风险链对 official
   单独定为**中风险**（「来源为品牌官网，确认是否为本品牌授权素材」），来源进入
@@ -136,6 +140,13 @@ Laplacian 清晰度优先）→ `ocr`（逐帧）。
   分配为装饰 / 其他元素；GrabCut 失败时用 Otsu + 距离变换 + 分水岭兜底；inpaint 背景；
   本地 Haar 人脸 / 全身级联补人物；工具层 logo 信号的 bbox 转成 logo 元素；OCR 行按水印
   关键词或商标词表分成水印 / logo / 文字。结果写 `Element`，裁剪图落 `data/elements/<sha256>/`。
+- **输出清理（2026-12-02）**：`cleanup_auto_elements` 在落库后、检索前清理自动元素：
+  品牌锁定区 >25% 的 logo 用 OCR 行框修正（无对应行则删除）、装饰 >60% 面积删除、
+  文字 <0.05% 面积删除、同类型 IoU >0.80 去重、类型上限沿用 `KIND_LIMITS`
+  （product2 / background1 / person4 / logo3 / watermark4 / text6 / decoration4）；
+  `ensure_for_asset` /
+  `build_for_job` 用 per-asset 锁避免元素页与 worker 双拆。元素页默认精简视图，
+  只展示产品/人物/logo/背景/水印，文字/装饰折叠并可一键展开。
 - **HOG 行人提案**：`element_person_hog`（默认开启）在人物候选之外跑 OpenCV HOG 行人检测
   （无模型、离线）。门控：SVM 权重 ≥`ELEMENT_PERSON_HOG_MIN_WEIGHT`（0.5）、框内至少
   50% 落在前景 mask、与已有人物框 IoU ≤0.3，单帧最多 4 个。17 条代理集：person 命中
@@ -228,20 +239,47 @@ Laplacian 清晰度优先）→ `ocr`（逐帧）。
 - **性能**：GrabCut 在 `ELEMENT_CUTOUT_MAX_SIDE=640` 上跑；复合图拆分实测 0.79s；
   本地检索不联网。live 元素检索每个元素一次 Vision 调用，单图默认最多 12 个元素，
   成本仍在单素材预算内。
-- **风险评级**：`pipeline/element_risk.py` 把图搜命中、关联 Finding、水印文本与授权台账
-  合成 `{level, reasons, chains, sources, action}`。图库 full/partial ≥0.80、非图库
-  full/partial ≥0.85 → 高；图库 page 或相似度 ≥0.60、非图库 page/similar ≥0.60 → 中；
-  其余 → 低。高/中必须至少一条可点来源 URL，否则降为“待确认”。授权过期/超范围升一级，
-  有效授权只加证据不降级。类型链路按元素 kind 限制（logo Finding 只作用于 logo 元素，
-  人物只作用于 person），避免整图 Finding 扩散到所有元素。资产级汇总给出计数、独立来源数、
-  Top 风险元素，并取元素最高级。
+- **风险评级（按权利类型）**：`pipeline/element_risk.py` 不再给元素拍一个总分，而是逐权利
+  输出 `{right, state, level, detail, sources}`：肖像权、著作权、商标权、广告合规、外观设计、
+  字体。元素类型只决定适用哪些权利（产品→著作权/外观；人物→肖像/著作权；logo→商标/著作权；
+  文字→商标/合规/字体）；人脸框落在哪个元素里，哪个元素就生成肖像链，不要求先拆成人物。
+  每个权利独立定级：图库 full/partial ≥0.80、非图库 full/partial ≥0.85 → 高；图库 page 或
+  相似度 ≥0.60、非图库 page/similar ≥0.60 → 中；仅视觉相似 → 待确认。高/中必须带可点 URL
+  （肖像、广告合规、授权这类本地证据除外）。授权过期/超范围按元素类别升级对应权利。
+  没有 bbox 的资产级 Finding 不再挂到元素，统一交给汇总层。元素总级取已检查权利的最高级；
+  全部未检查时显示「未检查」而不是低风险。外观设计/字体当前没有检测能力，如实标未检查。
 - **CSV**：`GET /api/assets/{id}/export.csv` 输出文件名、风险等级、可疑元素、来源链接、
-  相似度、判定依据、元信息线索、bbox、元素ID；无来源时写“未找到公开来源”。
+  相似度、判定依据、元信息线索、bbox、元素ID，以及汇总结论、主要依据、未检查项、结论完整；
+  无来源时写“未找到公开来源”。
 - **限制**：拆分是启发式组合，不是语义分割；多对象能拆成独立连通域，但类别分配（产品/装饰/其他）
   仍是规则，复杂合成图会漏拆或框偏，需要人工框选/合并/拆分。真实合成广告的 mask IoU 与召回
   尚未盲测；本地图库只匹配已登记条目，现场未知图片必须切真实图搜。千问 VL 提案只给粗框，
   不保证坐标精度与跨次稳定性，上线前需按代理集录制样例核验召回/精确，不能把模型返回的
   类型直接当作最终结论。
+
+## 汇总风险与覆盖状态
+
+`pipeline/asset_risk.py` 在元素证据之上给素材级结论（高/中/待确认/低 + 未检查），
+飞书卡片、元素页顶部、批次页与 CSV 都以它为准；元素页的逐元素权利矩阵只作为证据。
+
+- **证据去重**：同一来源 URL 只算一次，元素再多也不放大；同一 URL 若已由图搜 Finding
+  覆盖，元素命中不再重复计入。Finding 按 `review_status` 跳过已驳回项。
+- **硬规则定级**：高 = 图库同图/识别出公众人物/带注册号的商标词/授权明确过期；
+  中 = 公开网络同图/普通人脸/广告合规硬词/BGM；待确认 = 仅视觉相似、无 URL 的水印线索、
+  或结论不完整；低 = 所有已检查权利均无证据且覆盖完整。
+- **覆盖状态**：整图反查、人脸检测、OCR 词表分别记录是否真实运行。关键权利没查时结论
+  至少「待确认」，不允许“没查完就报低”。`TOOLS_MODE=mock` 与 `DEMO_MODE=true` 属于
+  fixture 回放，不计为已检查；本地 pHash 图库 / demo-live 等真实运行才算。
+- **未识别品牌**：logo 元素没有对应商标 Finding、也不来自 OCR 品牌行时，如实标
+  「未识别出品牌」并把汇总结论抬到至少「待确认」，不静默当低风险。
+- **结果落库**：job 完成与后台元素来源完成后各写一条 `Detection(tool='asset_risk')`；
+  卡片、批次页、CSV 读取最新一条，元素页现场重算。批次页按汇总结论统计素材数，
+  不再按 Finding 条数。
+- **广告合规**：`tools/claims.py` 离线词表（绝对化用语、医疗功效、平台禁词，可用
+  `CLAIMS_LEXICON` 追加 JSON）按 OCR 行匹配，命中词带 bbox 挂到文字元素；hard→P2、
+  soft→P3，不出现「侵权」措辞。
+- **肖像权**：任何人脸固定 P2，识别出具体公众人物升级 P1；两者都归到 celebrity 类别
+  （展示名「肖像权」），元素按人脸框包含关系挂载，不要求先拆成人物。
 
 ## 词表、logo 与政策 RAG
 
@@ -284,7 +322,7 @@ Laplacian 清晰度优先）→ `ocr`（逐帧）。
   类型不支持、空文件、超过 `MAX_UPLOAD_MB` 的文件也会保留一行并写「失败」，不中断整批。
 - **接口**：`POST /api/upload/batch`（多文件字段 `files`，单次上限 `BATCH_MAX_FILES=100`）
   → `batch_id`；`GET /api/batch/{id}` 一次查询 jobs/findings/elements 三张表后按素材分组，
-  返回逐项状态、P0–P3 计数、元素数与进度；`POST /api/batch/{id}/retry` 把失败任务重新排队
+  返回逐项状态、汇总结论计数（高/中/待确认/低/未检查）、元素数与进度；`POST /api/batch/{id}/retry` 把失败任务重新排队
   （素材文件已被 TTL 清理时跳过并写明原因）；`GET /api/batch/{id}/export.csv` 导出批量 CSV。
 - **页面**：`/batch` 多选上传，`/batch/{id}` 轮询进度、按「需处理 P0/P1 / P2 / 通过 / 失败」
   筛选、跳元素页、导出 CSV、重试失败项；上传页保留「批量上传」入口。

@@ -37,8 +37,8 @@ from app.models import (
     Job,
     JobStatus,
 )
+from app.pipeline import asset_risk, extract
 from app.pipeline import elements as elements_pipeline
-from app.pipeline import extract
 from app.pipeline.ingest import UnsupportedMedia, store_asset
 
 BASE_DIR = Path(__file__).resolve().parents[2]
@@ -197,6 +197,30 @@ async def upload_batch(
     }
 
 
+def _backfill_summaries(
+    session: Session,
+    items: list[BatchItem],
+    jobs: dict[int, Job],
+    summaries: dict[int, dict],
+) -> None:
+    """旧任务没有落过汇总结论时补算一次，保证批次页与元素页口径一致。"""
+    for item in items:
+        if item.asset_id is None or item.asset_id in summaries or item.job_id is None:
+            continue
+        job = jobs.get(item.job_id)
+        if job is None or job.status != JobStatus.done.value:
+            continue
+        asset = session.get(Asset, item.asset_id)
+        if asset is None:
+            continue
+        try:
+            summary = asset_risk.assess_summary(session, asset.id)
+            asset_risk.store_summary(session, asset, job.id, summary)
+        except Exception:  # 汇总失败时保留 Finding 兜底，不影响批次页
+            continue
+        summaries[asset.id] = summary
+
+
 @router.get("/api/batch/{batch_id}")
 def batch_status(batch_id: int, session: Session = Depends(get_session)):
     batch = _batch_or_404(session, batch_id)
@@ -211,10 +235,12 @@ def batch_status(batch_id: int, session: Session = Depends(get_session)):
     asset_ids = sorted({item.asset_id for item in items if item.asset_id is not None})
     findings_by_asset = _findings_by_asset(session, asset_ids)
     element_counts = _element_counts(session, asset_ids)
+    summaries = asset_risk.latest_summaries(session, asset_ids)
+    _backfill_summaries(session, items, jobs, summaries)
 
     payload: list[dict] = []
     progress = {"queued": 0, "running": 0, "done": 0, "failed": 0}
-    totals = {level: 0 for level in LEVELS}
+    totals = {"high": 0, "medium": 0, "review": 0, "low": 0, "unchecked": 0}
     needs_action = 0
 
     for item in items:
@@ -237,10 +263,22 @@ def batch_status(batch_id: int, session: Session = Depends(get_session)):
         counts = {level: 0 for level in LEVELS}
         for finding in findings:
             counts[finding.level] = counts.get(finding.level, 0) + 1
-            totals[finding.level] = totals.get(finding.level, 0) + 1
-        top = _top_level(findings)
-        if status == JobStatus.done.value and top in {"P0", "P1"}:
-            needs_action += 1
+        summary = summaries.get(item.asset_id) if item.asset_id else None
+        if status == JobStatus.done.value and summary is not None:
+            summary_level = summary.get("level") or "review"
+            top = {"high": "P0", "medium": "P2", "review": "P3", "low": None}.get(
+                summary_level
+            )
+            if summary_level == "high":
+                needs_action += 1
+        else:
+            summary_level = None
+            top = _top_level(findings)
+            if status == JobStatus.done.value and top in {"P0", "P1"}:
+                needs_action += 1
+        if status == JobStatus.done.value:
+            key = summary_level or ("high" if top in {"P0", "P1"} else "low")
+            totals[key] = totals.get(key, 0) + 1
 
         payload.append(
             {
@@ -255,6 +293,13 @@ def batch_status(batch_id: int, session: Session = Depends(get_session)):
                 "counts": counts,
                 "finding_count": len(findings),
                 "element_count": element_counts.get(item.asset_id, 0) if item.asset_id else 0,
+                "summary_level": summary_level,
+                "summary_label": (summary or {}).get("label"),
+                "verdict": (summary or {}).get("verdict"),
+                "reasons": (summary or {}).get("reasons", [])[:2],
+                "complete": (summary or {}).get("complete"),
+                "unchecked": (summary or {}).get("unchecked", [])[:3],
+                "unchecked_count": len((summary or {}).get("unchecked") or []),
                 "started_at": _iso(job.started_at) if job else None,
                 "finished_at": _iso(job.finished_at) if job else None,
             }
@@ -348,6 +393,10 @@ def export_batch_csv(batch_id: int, session: Session = Depends(get_session)):
             "元信息线索",
             "bbox",
             "元素ID",
+            "汇总结论",
+            "主要依据",
+            "未检查项",
+            "结论完整",
         ]
     )
 
@@ -358,15 +407,32 @@ def export_batch_csv(batch_id: int, session: Session = Depends(get_session)):
         )
         metadata_text = _metadata_text(asset)
         job = session.get(Job, item.job_id) if item.job_id else None
+        summary = (
+            asset_risk.latest_summary(session, asset.id) if asset is not None else None
+        )
+        summary_label = (summary or {}).get("label", "")
+        summary_reasons = "；".join((summary or {}).get("reasons") or [])
+        summary_unchecked = "；".join((summary or {}).get("unchecked") or [])
+        summary_complete = (
+            ("是" if summary.get("complete") else "否") if summary else ""
+        )
 
         if asset is None or job is None:
             writer.writerow(
-                [filename, "失败", "", "", "", item.error or "任务不存在", metadata_text, "", ""]
+                [
+                    filename, "失败", "", "", "", item.error or "任务不存在",
+                    metadata_text, "", "", summary_label, summary_reasons,
+                    summary_unchecked, summary_complete,
+                ]
             )
             continue
         if job.status == JobStatus.failed.value:
             writer.writerow(
-                [filename, "失败", "", "", "", job.error or "任务失败", metadata_text, "", ""]
+                [
+                    filename, "失败", "", "", "", job.error or "任务失败",
+                    metadata_text, "", "", summary_label, summary_reasons,
+                    summary_unchecked, summary_complete,
+                ]
             )
             continue
 
@@ -401,6 +467,10 @@ def export_batch_csv(batch_id: int, session: Session = Depends(get_session)):
                         metadata_text,
                         payload["bbox"],
                         element.id,
+                        summary_label,
+                        summary_reasons,
+                        summary_unchecked,
+                        summary_complete,
                     ]
                 )
             continue
@@ -408,6 +478,35 @@ def export_batch_csv(batch_id: int, session: Session = Depends(get_session)):
         findings = list(
             session.exec(select(Finding).where(Finding.asset_id == asset.id)).all()
         )
+        if summary is not None:
+            source = (summary.get("sources") or ["未找到公开来源"])[0]
+            right_label = next(
+                (
+                    right.get("label")
+                    for right in summary.get("rights") or []
+                    if right.get("level")
+                ),
+                "汇总结论",
+            )
+            writer.writerow(
+                [
+                    filename,
+                    summary_label or "—",
+                    right_label,
+                    source,
+                    "",
+                    summary_reasons or "；".join(summary.get("reasons") or []),
+                    metadata_text,
+                    "",
+                    "",
+                    summary_label,
+                    summary_reasons,
+                    summary_unchecked,
+                    summary_complete,
+                ]
+            )
+            continue
+
         if findings:
             top = min(
                 findings, key=lambda finding: LEVEL_ORDER.get(finding.level, 9)
@@ -424,12 +523,20 @@ def export_batch_csv(batch_id: int, session: Session = Depends(get_session)):
                     metadata_text,
                     "",
                     "",
+                    summary_label,
+                    summary_reasons,
+                    summary_unchecked,
+                    summary_complete,
                 ]
             )
             continue
 
         writer.writerow(
-            [filename, "通过", "未发现风险信号", "未找到公开来源", "", "", metadata_text, "", ""]
+            [
+                filename, "通过", "未发现风险信号", "未找到公开来源", "", "",
+                metadata_text, "", "", summary_label, summary_reasons,
+                summary_unchecked, summary_complete,
+            ]
         )
 
     body = "﻿" + buffer.getvalue()

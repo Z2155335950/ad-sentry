@@ -25,7 +25,7 @@ from app.models import (
     ReviewStatus,
     utcnow,
 )
-from app.pipeline import detect, elements, extract, fuse, metadata, prefetch
+from app.pipeline import asset_risk, detect, elements, extract, fuse, metadata, prefetch
 from app.tools import websearch
 from app.tools.base import ToolRuntime
 from app.workers import postprocess
@@ -250,6 +250,14 @@ def process_job(job_id: int) -> None:
             job.finished_at = utcnow()
             session.add(job)
             session.commit()
+
+            # 素材级汇总结论：元素证据+资产级 Finding 去重后给一个结论，
+            # 卡片/批次/CSV 都以它为准；后台补搜完成后由 postprocess 重算。
+            try:
+                summary = asset_risk.assess_summary(session, asset.id)
+                asset_risk.store_summary(session, asset, job.id, summary)
+            except Exception:  # 汇总失败不拖垮主任务，页面会现场重算
+                logger.warning("job %s 汇总风险失败", job_id, exc_info=True)
 
             # 快速模式的元素级来源在卡片可用后后台补齐（元素页轮询刷新）
             postprocess.schedule(asset.id, job.id)

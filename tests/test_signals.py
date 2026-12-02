@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from app.tools import base, signals
+from app.tools import base, claims, signals
 
 
 def _result(matches: list[dict]) -> base.ToolResult:
@@ -85,3 +85,27 @@ def test_official_only_full_image_search_is_review():
     )
     assert len(out) == 1
     assert out[0]["level"] == "P3"
+
+
+def test_ad_claim_hard_term_is_p2_with_bbox():
+    out = claims.claim_signals(
+        [
+            {
+                "timestamp": 0.0,
+                "ocr": [{"text": "国家级品质，行业领先", "bbox": "0.1,0.1,0.5,0.2"}],
+            }
+        ]
+    )
+    by_term = {item["dedupe_key"]: item for item in out}
+    assert by_term["ad_claim:国家级"]["level"] == "P2"
+    assert by_term["ad_claim:国家级"]["category"] == "ad_claim"
+    assert any(ev["kind"] == "bbox" for ev in by_term["ad_claim:国家级"]["evidence"])
+    assert by_term["ad_claim:领先"]["level"] == "P3"
+
+
+def test_ad_claim_skips_ordinal_and_short_terms():
+    assert claims.find_terms("第一季度上新") == []
+    out = claims.claim_signals(
+        [{"timestamp": 0.0, "ocr": [{"text": "第一季度上新", "bbox": "0,0,1,1"}]}]
+    )
+    assert out == []

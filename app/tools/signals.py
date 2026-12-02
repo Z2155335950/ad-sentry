@@ -125,7 +125,7 @@ def celebrity_signals(result: base.ToolResult, *, frame: dict) -> list[dict]:
                 "category": "celebrity",
                 "level": "P1",
                 "confidence": confidence,
-                "suggestion": f"疑似出现公众人物「{name}」，需确认肖像授权与使用范围。",
+                "suggestion": f"疑似出现公众人物「{name}」，肖像授权与使用范围需确认。",
                 "dedupe_key": f"celebrity:{name}",
                 "evidence": evidence,
             }
@@ -168,7 +168,7 @@ def face_present_signals(result: base.ToolResult, *, frame: dict) -> list[dict]:
             "level": "P2",
             "confidence": None,
             "suggestion": (
-                "画面出现人脸，请确认肖像授权与使用范围；"
+                "画面出现人脸，涉及肖像权，请确认肖像授权与使用范围；"
                 "若为 AI 生成人脸，按平台要求标注。"
             ),
             "dedupe_key": "celebrity:face_present",

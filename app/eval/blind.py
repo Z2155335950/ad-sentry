@@ -425,6 +425,11 @@ def main(argv: list[str] | None = None) -> int:
         _warmup_ocr()
     results = [run_case(case, use_ocr=not args.no_ocr) for case in cases]
     summary = summarize(results, cases)
+    if not summary["truth_elements"]:
+        print(
+            "警告：manifest 没有元素真值，召回/精确恒为 0；"
+            "请改用带标注的 manifest（如 manifest_reviewed.jsonl）。"
+        )
     report_md, report_json = write_reports(
         summary,
         results,

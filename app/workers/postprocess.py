@@ -16,7 +16,7 @@ from sqlmodel import Session, select
 from app.config import settings
 from app.db import engine
 from app.models import Asset, Element
-from app.pipeline import elements
+from app.pipeline import asset_risk, elements
 from app.tools.base import ToolRuntime
 
 logger = logging.getLogger(__name__)
@@ -66,6 +66,14 @@ def run(asset_id: int, job_id: int | None = None) -> None:
             elements.run_fast_element_search(
                 session, pending, runtime, asset=asset
             )
+            # 元素来源补齐后重算汇总结论，卡片/批次读到的是最新版本
+            try:
+                summary = asset_risk.assess_summary(session, asset.id)
+                asset_risk.store_summary(session, asset, job_id, summary)
+            except Exception:  # 汇总失败不影响元素结果
+                logger.warning(
+                    "后台元素来源完成后汇总失败 asset=%s", asset_id, exc_info=True
+                )
             logger.info(
                 "后台元素来源完成 asset=%s pending=%d", asset_id, len(pending)
             )

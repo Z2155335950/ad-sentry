@@ -47,10 +47,11 @@
     </div>
   </section>
 
-  <nav class="batch-filters" aria-label="按等级筛选">
+  <nav class="batch-filters" aria-label="按汇总结论筛选">
     <button class="btn filter" type="button" data-filter="all" aria-pressed="true">全部</button>
-    <button class="btn filter" type="button" data-filter="action" aria-pressed="false">需处理 P0/P1</button>
-    <button class="btn filter" type="button" data-filter="P2" aria-pressed="false">P2</button>
+    <button class="btn filter" type="button" data-filter="action" aria-pressed="false">需处理（高）</button>
+    <button class="btn filter" type="button" data-filter="medium" aria-pressed="false">中风险</button>
+    <button class="btn filter" type="button" data-filter="review" aria-pressed="false">待确认 / 未检查</button>
     <button class="btn filter" type="button" data-filter="pass" aria-pressed="false">通过 / 低</button>
     <button class="btn filter" type="button" data-filter="failed" aria-pressed="false">失败</button>
   </nav>
@@ -62,16 +63,14 @@
           <tr>
             <th>素材</th>
             <th>状态</th>
-            <th>最高等级</th>
-            <th class="num">P0</th>
-            <th class="num">P1</th>
-            <th class="num">P2</th>
-            <th class="num">P3</th>
+            <th>汇总结论</th>
+            <th>主要依据</th>
+            <th>未检查</th>
             <th>元素</th>
           </tr>
         </thead>
         <tbody id="rows">
-          <tr><td colspan="8" class="batch-empty">加载中…</td></tr>
+          <tr><td colspan="6" class="batch-empty">加载中…</td></tr>
         </tbody>
       </table>
     </div>
@@ -103,6 +102,7 @@
   .batch-table tbody tr:first-child td { border-top: 0; }
   .batch-table .num { text-align: right; font-family: var(--mono); font-variant-numeric: tabular-nums; }
   .batch-name { font-weight: 580; overflow-wrap: anywhere; }
+  .batch-reason { max-width: 360px; color: var(--ink-2); overflow-wrap: anywhere; }
   .batch-sub { margin-top: 2px; font-size: 12px; color: var(--ink-2); }
   .batch-sub.err { color: var(--p0); }
   .level-badge { display: inline-block; padding: 1px 6px; border: 1px solid var(--line);
@@ -111,6 +111,11 @@
   .level-badge.P1 { color: var(--p1); border-color: var(--p1); }
   .level-badge.P2 { color: var(--p2); border-color: var(--p2); }
   .level-badge.P3 { color: var(--p3); border-color: var(--p3); }
+  .level-badge.high { color: var(--p0); border-color: var(--p0); }
+  .level-badge.medium { color: var(--p1); border-color: var(--p1); }
+  .level-badge.review { color: var(--ink-2); border-color: var(--line); }
+  .level-badge.low { color: var(--p2); border-color: var(--p2); }
+  .level-badge.unchecked { color: var(--ink-2); border-style: dashed; }
   .tag-ok { display: inline-block; padding: 1px 6px; border: 1px solid var(--line);
     border-radius: 3px; font-size: 12px; color: var(--ink-2); }
   .batch-empty { padding: 24px 12px; text-align: center; color: var(--ink-2); }
@@ -131,9 +136,21 @@
 
   const STATUS_LABELS = { queued: "排队中", running: "处理中", done: "完成", failed: "失败" };
   const STAGE_LABELS = { extract: "解析素材", tools: "识别信号", elements: "元素拆分", fuse: "汇总证据" };
+  const SUMMARY_LABELS = {
+    high: "高风险", medium: "中风险", review: "待确认", low: "低风险", unchecked: "未检查",
+  };
+  const SUMMARY_ORDER = ["high", "medium", "review", "low", "unchecked"];
   let currentFilter = "all";
   let lastData = null;
   let timer = null;
+
+  function summaryLevel(row) {
+    if (row.summary_level) return row.summary_level;
+    if (row.top_level === "P0" || row.top_level === "P1") return "high";
+    if (row.top_level === "P2") return "medium";
+    if (row.top_level === "P3") return "review";
+    return row.status === "done" ? "low" : null;
+  }
 
   function stageText(stage) {
     if (!stage) return "处理中";
@@ -152,9 +169,12 @@
   function rowMatches(row, filter) {
     if (filter === "all") return true;
     if (filter === "failed") return row.status === "failed";
-    if (filter === "action") return row.top_level === "P0" || row.top_level === "P1";
-    if (filter === "P2") return row.top_level === "P2";
-    if (filter === "pass") return !row.top_level || row.top_level === "P3";
+    if (row.status !== "done") return false;
+    const level = summaryLevel(row);
+    if (filter === "action") return level === "high";
+    if (filter === "medium") return level === "medium";
+    if (filter === "review") return level === "review" || level === "unchecked" || !level;
+    if (filter === "pass") return level === "low";
     return true;
   }
 
@@ -184,23 +204,39 @@
     }
     tr.append(statusCell);
 
+    const level = summaryLevel(row);
     const levelCell = el("td");
-    if (row.status === "done" || row.status === "running") {
-      if (row.top_level) {
-        levelCell.append(el("span", "level-badge " + row.top_level, row.top_level));
-      } else if (row.status === "done") {
-        levelCell.append(el("span", "tag-ok", "通过"));
+    if (row.status === "done") {
+      if (level) {
+        levelCell.append(el("span", "level-badge " + level,
+          row.summary_label || SUMMARY_LABELS[level] || level));
+        if (row.complete === false) {
+          levelCell.append(el("div", "batch-sub", "结论不完整"));
+        }
       } else {
-        levelCell.textContent = "—";
+        levelCell.append(el("span", "tag-ok", "通过"));
       }
+    } else if (row.status === "running") {
+      levelCell.textContent = "—";
     } else {
       levelCell.textContent = "—";
     }
     tr.append(levelCell);
 
-    for (const level of ["P0", "P1", "P2", "P3"]) {
-      tr.append(el("td", "num", String(row.counts[level] || 0)));
+    const reasonCell = el("td", "batch-reason");
+    const reasons = row.reasons || [];
+    reasonCell.textContent = reasons.length ? reasons.join("；") : (row.verdict || "—");
+    tr.append(reasonCell);
+
+    const uncheckedCell = el("td", "batch-reason");
+    const unchecked = row.unchecked || [];
+    if (unchecked.length) {
+      uncheckedCell.textContent = unchecked.join("；")
+        + (row.unchecked_count > unchecked.length ? " 等 " + row.unchecked_count + " 项" : "");
+    } else {
+      uncheckedCell.textContent = "—";
     }
+    tr.append(uncheckedCell);
 
     const elementCell = el("td");
     if (row.asset_id && row.element_count > 0) {
@@ -228,9 +264,9 @@
     stripStatus.textContent = finished < total ? "检测中 " + finished + "/" + total : "已完成";
 
     statsEl.replaceChildren();
-    for (const level of ["P0", "P1", "P2", "P3"]) {
+    for (const level of SUMMARY_ORDER) {
       const cell = el("span");
-      cell.append(level + " ");
+      cell.append((SUMMARY_LABELS[level] || level) + " ");
       cell.append(el("b", null, String(totals[level] || 0)));
       statsEl.append(cell);
     }
@@ -244,7 +280,7 @@
     if (!items.length) {
       const tr = el("tr");
       const td = el("td", "batch-empty", total ? "当前筛选下没有素材" : "批次为空");
-      td.colSpan = 8;
+      td.colSpan = 6;
       tr.append(td);
       rowsEl.append(tr);
     } else {

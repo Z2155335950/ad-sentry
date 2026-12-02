@@ -52,6 +52,7 @@ def _element(
         crop_path=str(SAMPLE_IMAGE),
         frame_path=str(SAMPLE_IMAGE),
         source="auto:test",
+        search_status="empty",
     )
     session.add(element)
     session.commit()
@@ -249,6 +250,7 @@ def test_asset_summary_counts_and_dedupes_sources():
             "medium": 1,
             "review": 0,
             "low": 1,
+            "unchecked": 0,
         }
         assert summary["unique_sources"] == 2
         assert summary["with_source"] == 2
@@ -387,21 +389,25 @@ def _copyright_finding(
     session.commit()
 
 
-def test_weak_visual_p3_copyright_image_is_review_not_medium():
+def test_weak_visual_p3_copyright_image_is_asset_level_review():
+    """没有 bbox 的整图线索不再挂到每个元素，由汇总层按「待确认」处理。"""
+    from app.pipeline import asset_risk
+
     with Session(engine) as session:
         asset = _asset(session, "4" * 64)
         element = _element(session, asset)
         _copyright_finding(session, asset, level="P3")
 
         risk = element_risk.assess_element(session, element)
-        assert risk["level"] == "review"
-        assert risk["label"] == "待确认"
-        chain = next(c for c in risk["chains"] if c["name"] == "copyright_image")
-        assert chain["level"] == "review"
+        assert risk["level"] == "low", "资产级 Finding 不应改变元素级结论"
+        summary = asset_risk.assess_summary(session, asset.id)
+        assert summary["level"] == "review"
 
 
-def test_p2_copyright_image_still_medium():
-    # 元信息等非弱视觉的 P2 不受影响，仍按中风险处理。
+def test_p2_copyright_image_untouched_by_element_but_medium_in_summary():
+    # 元信息等非弱视觉的 P2 属于资产级证据，汇总层仍按中风险处理。
+    from app.pipeline import asset_risk
+
     with Session(engine) as session:
         asset = _asset(session, "5" * 64)
         element = _element(session, asset)
@@ -410,4 +416,6 @@ def test_p2_copyright_image_still_medium():
         )
 
         risk = element_risk.assess_element(session, element)
-        assert risk["level"] == "medium"
+        assert risk["level"] == "low"
+        summary = asset_risk.assess_summary(session, asset.id)
+        assert summary["level"] == "medium"

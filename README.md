@@ -60,8 +60,9 @@ P0–P3 分级卡片 + 可点开的证据链
 | 能力 | 说明 |
 | --- | --- |
 | 图片 / 视频分析 | 视频自动抽帧、切片、语音转写，逐帧过检测 |
-| 批量上传与批量 CSV | 一次多选（默认最多 100 个文件），批次页逐条显示进度与 P0–P3 计数，按等级筛选、失败重试，导出批量 CSV；worker 默认 2 并发，50 张压测 135.86s（目标 ≤180s） |
+| 批量上传与批量 CSV | 一次多选（默认最多 100 个文件），批次页逐条显示进度与汇总结论计数（高/中/待确认/低/未检查），按结论筛选、失败重试，导出批量 CSV；worker 默认 2 并发，50 张压测 135.86s（目标 ≤180s） |
 | 元素拆分与逐元素反查 | 把合成广告拆成产品主体、背景、人物、logo、水印、装饰元素；产品/人物/装饰自动贴合轮廓并输出透明抠图，每个元素单独反查来源，并按图搜、关联 Finding、水印与授权多链路给出高/中/低风险；支持人工框选、合并、拆分与坐标修正 |
+| 汇总结论 | 元素证据按来源去重后给素材级结论（高/中/待确认/低 + 未检查），飞书卡片、元素页顶部、批次页与 CSV 口径一致；关键权利没查时结论至少「待确认」，不把“没查完”报成低风险 |
 | 版权图像 | 默认本地 pHash 演示图库命中；可切 Google Vision 反向图搜，附来源页面 |
 | 元信息线索 | 本机读取 EXIF / XMP / PNG 文本中的相机型号、软件、作者、版权与图库声明、GPS 提示；命中图库/版权或 AI 线索时生成 P2 中风险信号，复核页、元素页与 CSV 均展示，不上传外部服务 |
 | 人脸提示 | 默认本地 OpenCV 检测：出现人脸即 P2，提示确认肖像授权 / AI 标注；不识别身份、不外传人脸 |
@@ -183,12 +184,17 @@ app 与 worker 拆成两个容器，共用 `./data` 目录。目前只支持单�
 ## 已知限制
 
 - **元素拆分是启发式组合，不是语义分割模型**：多 seed GrabCut（人脸/logo 作种子）分前景/背景，前景连通域拆成多个独立元素，GrabCut 失败时分水岭兜底；OCR 认水印/文字，OCR 品牌行经 `pipeline/logo_text.py` 合并成品牌锁定区（内置常见品牌词表，可用 `LOGO_BRAND_LEXICON` 扩展；17 条代理集 logo 召回 43%），纯图形 logo 仍会漏；人物在 Haar 人脸/全身之外用 OpenCV HOG 行人提案补漏（`ELEMENT_PERSON_HOG`，默认开启；17 条集 person 命中 5→9/15），代价是约 0.5 个误检框/图；产品/人物/装饰有自动边界与软边透明抠图，logo/文字目前多为矩形。复杂合成图仍会漏拆或框偏，页面提供人工框选、合并、拆分与坐标修正。可选 CLIP 视觉复核：`make fetch-logo-clip` 下载 89MB int8 模型（不进仓库）后设 `LOGO_CLIP_MODE=candidates`，对边缘带强梯度候选做零样本 logo 分类（17 条集 logo 43%→48%、p50 +约 0.1s，默认 `off`）；同一模型还可做类型纠正，设 `ELEMENT_CLIP_KIND_MODE=candidates` 把产品/装饰/其他组件重新归类（17 条集整体 54%/47%→56%/49%，默认 `off`）。可选高质量抠图：`make fetch-matter` 下载 224MB BiRefNet 模型（不进仓库）后设 `ELEMENT_MATTER_MODE=cutout`（只优化软边、bbox 不变）或 `split`（整图前景替换）；17 条代理集实测 bbox 指标不提升、p50 +5s 左右，默认 `off`。可选 FastSAM-s 实例提案：`make fetch-fastsam` 下载 47MB ONNX 模型（AGPL-3.0 权重，仅比赛演示/研究用）后设 `ELEMENT_FASTSAM_MODE=refine|supplement`，吸收「先提案、后分类」——FastSAM 只给类别无关实例框（单图约 0.3–0.75s），类型交给现有 CLIP；17 条代理集实测（VLM supplement 基线 64.1%/46.8% 之上）：supplement **66.0%/43.0%**、refine 66.0%/42.8%，召回 +2 但精确 −4，故默认 `off`，开启后用于实例 mask、人工框选贴边（box prompt）与样例演示。
-- **元素风险规则是启发式**：高/中相似度阈值、域名权重和授权升级规则需要按 10–20 张外部图做盲测校准；高/中强制要求可点来源 URL，没有来源的图库水印只标“待确认”。
+- **元素风险按权利类型给出，汇总层给最终结论**：每个元素逐项列肖像权、著作权、商标权、广告合规、外观设计、字体，每项标高/中/待确认/低或「未检查」；元素类型只决定该查哪些权利。素材级结论由 `pipeline/asset_risk.py` 计算：同一来源 URL 只算一次，元素再多也不放大；关键权利（整图反查、人脸检测、OCR 词表）没运行时结论至少「待确认」，`TOOLS_MODE=mock` / `DEMO_MODE=true` 属于 fixture 回放，不计为已检查。没有 bbox 的资产级 Finding 不再广播到每个元素。
+- **肖像权按人脸定级**：任何人脸固定 P2，识别出具体公众人物升级 P1；人脸框落在哪个元素里，哪个元素就有肖像链，不要求先拆成「人物」。人物元素保留，用于承载服装造型著作权与人物授权台账。
+- **广告合规是离线词表提示，不是侵权判定**：绝对化用语、医疗功效、平台禁词按 OCR 行匹配，命中词带 bbox 挂到文字元素（hard→P2、soft→P3），可用 `CLAIMS_LEXICON` 追加 JSON；字体与文案著作权不做自动判定。
+- **装饰元素切分但不单独检索**：保留装饰框与整图 ORB 归属，不逐项花额度补搜，状态如实写「未单独检索」；整图归属命中图库/同图时照常升级。
+- **认不出的品牌元素如实标注**：纯图形 logo、词表外品牌不会被静默当低风险；logo 元素没有对应商标证据时标「未识别出品牌」，汇总结论至少「待确认」。
+- **元素风险规则是启发式**：高/中相似度阈值、域名权重和授权升级规则需要按 10–20 张外部图做盲测校准；高/中强制要求可点来源 URL，没有来源的图库水印只标“待确认”。外观设计/字体暂无自动检测能力，界面明确标为能力边界。
 - **元信息线索只作辅助**：EXIF / XMP / PNG 文本可被编辑、清空或继承自模板，命中图库/版权或 AI 关键词只给 P2 供人工核对，不单独定高风险；目前只解析图片，视频容器标签尚未纳入。
 - **元素检索跟随生效 provider**：默认 `local_library`（只有 `lib_001`）；联网时改 `auto` / `serpapi` 并设 `SERPAPI_CACHE_ONLY=false`；`mock` 模式没有元素级 fixture，不会伪造命中。
 - **live 元素检索已并发、超时按 provider 对齐，但单图 15s 仍需并行调度**：`ELEMENT_SEARCH_CONCURRENCY=4` 时每个元素用独立 Session 并发检索（local/mock 仍串行）；runtime 等待上限改为 `SERPAPI_TIMEOUT + 2`（默认 22s），不再用 10s 误杀 p90 12.4s 的 SerpAPI 请求。12 个元素全量 live 仍约 3 轮，叠加 OCR/拆分后单图会超过 15s；50 张批量更依赖附录 C 的「整图 1 次 + 本地归属」快速模式（已实现，默认 live 生效）。
 - **整图反查与抽取并行**：图片且图搜为 live 时，worker 在 OCR/拆帧前先提交整图反查（`PREFETCH_IMAGE_SEARCH=true`，默认），抽取结束后 join；检测阶段用同一 input_hash 命中 ToolCache，不再重复上传/搜索。视频、local、mock 自动跳过。串行耗时是「抽取 + 整图搜索」相加，并行后约等于两者较大值；尚未用 live 彩排实测 p90。
-- **快速模式（`ELEMENT_SEARCH_STRATEGY=fast`，默认 live）**：job 同步链路只负责整图反查 + 拆分，并把元素标为 `pending`；整图反查复用工具层 ToolCache / SerpAPI 样例缓存。**整图 ORB 归属与关键元素补搜在 job 完成后由后台任务执行**（`POSTPROCESS_WORKERS=2`），元素页每 3s 轮询 `search_status`，pending 清零后自动刷新。每个元素仍保留自己的来源 URL、相似度与 bbox；未归属且非关键的元素如实标「未命中」，关键元素补搜最多 `ELEMENT_FAST_TARGETED=2` 个。live 彩排（5 张真实广告，13 额度）：**卡片 p50 11.6s / p90 12.3s（15s 达标）**，元素页后台完成 p50 29.1s；2.6 次付费调用/图。`ELEMENT_SEARCH_STRATEGY=element` 保留逐元素同步检索。
+- **快速模式（`ELEMENT_SEARCH_STRATEGY=fast`，默认 live）**：job 同步链路只负责整图反查 + 拆分，并把元素标为 `pending`；整图反查复用工具层 ToolCache / SerpAPI 样例缓存。**整图 ORB 归属与关键元素补搜在 job 完成后由后台任务执行**（`POSTPROCESS_WORKERS=2`），元素页每 3s 轮询 `search_status`，pending 清零后自动刷新。每个元素仍保留自己的来源 URL、相似度与 bbox；未归属且非关键的元素如实标「未单独检索」（不再显示为“未命中”），关键元素补搜最多 `ELEMENT_FAST_TARGETED=2` 个。live 彩排（5 张真实广告，13 额度）：**卡片 p50 11.6s / p90 12.3s（15s 达标）**，元素页后台完成 p50 29.1s；2.6 次付费调用/图。`ELEMENT_SEARCH_STRATEGY=element` 保留逐元素同步检索。
 - **产品框精修（默认开，需本地模型）**：大广告的整图前景常把产品/人物/装饰并成一块，最大连通域做产品框会变成近全图大框。产品框面积 >0.40 时，用 FastSAM 实例 + CLIP 分类在框内找最大的 product 候选替换（只替换、不新增）；需先 `make fetch-fastsam` + `make fetch-logo-clip`，模型缺失时自动跳过。17 条代理集离线实测：产品命中 **4→6**、整体召回 **54.4%→56.3%**、精确 **47.1%→48.3%**，p50 **4.11→5.65s**；这是样本内结果，留出集仍需验证。15s 卡片的 demo profile 默认关闭（`ELEMENT_PRODUCT_REFINE=false`），需要更强拆分时再打开（卡片仍有余量）。
 - **默认离线、联网需显式开启**：`IMAGE_SEARCH_PROVIDER=local_library` + `SERPAPI_CACHE_ONLY=true` 时不联网、不耗额度；联网时设 `IMAGE_SEARCH_PROVIDER=auto`（有 key 走 SerpAPI）或 `serpapi`，并把 `SERPAPI_CACHE_ONLY=false`（每张未录制图 1–3 次调用，注意额度）。`CELEBRITY_PROVIDER=local` 只检测“有人脸”，不识别身份。
 - **Google Vision / AWS Rekognition 仍未用真实凭证验证**：需要时把 provider 切回 `google` / `aws`，并按 `make eval-live` 跑真实对照。SerpAPI Google Lens 已接通并录制 **19 条样例**（digitaling_01 整图 + digitaling_20 产品/人物/logo 元素，共 4 次；china 品牌公开图盲测 15 张，共 20 次；累计消耗 39 次、剩余约 177）：默认 `SERPAPI_CACHE_ONLY=true` 只回放 `fixtures/cache/serpapi/` 里的录制结果，未录制返回不可用、不消耗额度；设为 `false` 才实时反查；录制用 `python scripts/record_serpapi_sample.py <图片> --live`（每张 1 次额度，`--check` 只查余额），盲测用 `python scripts/eval_serpapi_blind.py --record`。盲测 Top-5 官方来源主机命中 **6/15（40%）**、页面 27%，低于 60% 建议线；命中时全部第 1 名；exact 0 / visual 899；p50 8.4s。样例均为 visual → P2，没有伪造 P0/P1；`SERPAPI_TIMEOUT=20`（实测 6–13s，8s 会误杀）。**精确匹配第二遍** `SERPAPI_EXACT_PASS=off|whole|all`（默认 off，整图每图 +1 次额度）：精确命中映射 full 并标注「像素级重复」；整图 Finding 定级与元素风险链同口径——**图库 full/partial 才判高，公开网络同图落中，仅品牌官网 exact 落待确认**（`websearch.finding_level`）；15 张 exact 盲测 **主机 40%、页面 20%**，与 visual 基本持平，价值在 full 证据而非覆盖提升；单图 exact 最多几百条，合并上限 10 条。部分精确结果给的是 `google.com/goto` 跳转链接，域名只能算 unknown。

@@ -22,6 +22,7 @@ from app.models import (
     Job,
     utcnow,
 )
+from app.pipeline import asset_risk
 from app.pipeline.report import build_card
 
 logger = logging.getLogger(__name__)
@@ -65,21 +66,34 @@ def notify_job_done(job_id: int) -> None:
             return
         asset = session.get(Asset, job.asset_id)
         payload = _findings_payload(session, job.asset_id)
+        try:
+            summary = asset_risk.latest_summary(session, job.asset_id)
+        except Exception:  # 汇总读取失败时退回 Finding 卡片
+            summary = None
 
         try:
-            if not payload:
+            if summary is None and not payload:
                 client.send_text(event.chat_id, NO_RISK_TEXT)
             else:
                 base = settings.public_base_url.rstrip("/")
                 urls = {item["id"]: make_review_url_for(base, item["id"]) for item in payload}
-                client.send_card(event.chat_id, build_card(payload, urls))
+                fallback = (
+                    f"{base}/assets/{job.asset_id}/elements" if summary is not None else None
+                )
+                client.send_card(
+                    event.chat_id,
+                    build_card(payload, urls, summary=summary, fallback_url=fallback),
+                )
                 client.append_bitable(
                     {
                         "素材": (asset.sha256[:16] if asset else ""),
                         "媒体类型": asset.media_type if asset else "",
-                        "最高等级": payload[0]["level"],
+                        "最高等级": (
+                            (summary or {}).get("label")
+                            or (payload[0]["level"] if payload else "—")
+                        ),
                         "信号数": len(payload),
-                        "复核链接": urls.get(payload[0]["id"], ""),
+                        "复核链接": urls.get(payload[0]["id"], "") if payload else fallback or "",
                         "检查时间": utcnow().isoformat(timespec="seconds"),
                     }
                 )

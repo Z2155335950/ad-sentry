@@ -26,6 +26,7 @@ from __future__ import annotations
 
 import logging
 import re
+import threading
 import uuid
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass
@@ -96,6 +97,24 @@ KIND_ORDER = {
     ElementKind.background.value: 6,
     ElementKind.other.value: 7,
 }
+
+# 拆分输出清理：页面/评分只看清理后的元素；人工元素不参与。
+# 类型上限沿用生成阶段的 KIND_LIMITS，避免为了观感误删真文字/真装饰、伤召回；
+# 观感问题主要由元素页精简视图折叠文字/装饰解决。
+CLEANUP_KIND_LIMITS = dict(KIND_LIMITS)
+CLEANUP_DEDUPE_IOU = 0.80
+CLEANUP_MAX_LOGO_AREA = 0.25
+CLEANUP_MAX_DECORATION_AREA = 0.60
+CLEANUP_MIN_TEXT_AREA = 0.0005
+
+_ASSET_LOCKS: dict[int, threading.Lock] = {}
+_ASSET_LOCKS_GUARD = threading.Lock()
+
+
+def _asset_lock(asset_id: int) -> threading.Lock:
+    """同一素材的拆分串行化，避免元素页与 worker 各拆一次写出重复元素。"""
+    with _ASSET_LOCKS_GUARD:
+        return _ASSET_LOCKS.setdefault(int(asset_id), threading.Lock())
 
 
 @dataclass
@@ -2267,7 +2286,7 @@ def _delete_element_rows(session: Session, element: Element) -> None:
 def _delete_auto(session: Session, asset: Asset) -> None:
     rows = session.exec(select(Element).where(Element.asset_id == asset.id)).all()
     for element in rows:
-        if element.source == "manual":
+        if (element.source or "").startswith("manual"):
             continue
         _delete_element_rows(session, element)
     session.commit()
@@ -2676,8 +2695,9 @@ def run_fast_element_search(
                 element.search_status = "pending"
                 element.search_note = "快速模式：整图候选未归属，后台补搜中"
             else:
-                element.search_status = "empty"
-                element.search_note = "快速模式：整图候选未归属；非关键元素不补搜"
+                # 不把“没查”伪装成“查过没命中”：装饰/文字等非关键元素如实标未检查。
+                element.search_status = "not_searched"
+                element.search_note = "未单独检索（整图候选未归属；非关键元素不补搜）"
             element.updated_at = utcnow()
             session.add(element)
             session.commit()
@@ -2827,6 +2847,7 @@ def _build(
             )
         )
     session.commit()
+    elements = cleanup_auto_elements(session, asset, elements)
     if search and settings.element_search_enabled:
         _search_elements(session, elements, runtime, on_stage=on_stage, asset=asset)
     return elements
@@ -2844,16 +2865,151 @@ def build_for_job(
 ) -> list[Element]:
     if not settings.elements_enabled:
         return []
-    _delete_auto(session, asset)
-    return _build(
-        session,
-        asset,
-        job_id,
-        extraction,
-        signals,
-        runtime,
-        on_stage=on_stage,
-    )
+    with _asset_lock(asset.id):
+        _delete_auto(session, asset)
+        return _build(
+            session,
+            asset,
+            job_id,
+            extraction,
+            signals,
+            runtime,
+            on_stage=on_stage,
+        )
+
+
+def _box_area(box: tuple[float, float, float, float] | None) -> float:
+    if not box:
+        return 0.0
+    x1, y1, x2, y2 = box
+    return max(0.0, x2 - x1) * max(0.0, y2 - y1)
+
+
+def _ocr_bbox_for_label(
+    lines: list[dict], label: str
+) -> tuple[float, float, float, float] | None:
+    """在 OCR 行里找品牌标签对应的真实框；取面积最小的一行，避免锁定区过大。"""
+    wanted = (label or "").strip()
+    if not wanted:
+        return None
+    best: tuple[float, float, float, float] | None = None
+    for line in lines:
+        if not isinstance(line, dict):
+            continue
+        text = str(line.get("text") or "").strip()
+        box = line.get("bbox")
+        if not text or not isinstance(box, (list, tuple)) or len(box) != 4:
+            continue
+        if text == wanted or wanted in text or text in wanted:
+            candidate = tuple(float(value) for value in box)
+            if best is None or _box_area(candidate) < _box_area(best):
+                best = candidate
+    return best
+
+
+def cleanup_auto_elements(
+    session: Session,
+    asset: Asset,
+    elements: list[Element] | None = None,
+) -> list[Element]:
+    """清理自动拆分输出：巨框 logo 修正、巨框装饰/文字碎片删除、去重与类型上限。
+
+    只处理 ``source != "manual"`` 的元素；人工框保留。清理在拆分落库后、检索前执行，
+    也用于已有素材的读取路径，保证重复拆分的旧数据被收敛。
+    """
+    rows = elements if elements is not None else list_elements(session, asset.id)
+    auto = [
+        element
+        for element in rows
+        if not (element.source or "").startswith("manual")
+    ]
+    if not auto:
+        return rows
+    extraction = extract.load_extraction(asset.sha256) or {}
+    ocr_lines = (extraction.get("ocr") or {}).get("lines") or []
+    delete_ids: set[int] = set()
+
+    # 1) 品牌锁定区可能把 logo 扩到近全图；用 OCR 行框修正，没有对应行则删除
+    for element in auto:
+        if element.kind != ElementKind.logo.value:
+            continue
+        box = parse_bbox(element.bbox)
+        if box is None or _box_area(box) <= CLEANUP_MAX_LOGO_AREA:
+            continue
+        corrected = _ocr_bbox_for_label(ocr_lines, element.label)
+        if corrected is None:
+            delete_ids.add(element.id)
+            continue
+        x1, y1, x2, y2 = corrected
+        margin = 0.01
+        new_box = (
+            max(0.0, x1 - margin),
+            max(0.0, y1 - margin),
+            min(1.0, x2 + margin),
+            min(1.0, y2 + margin),
+        )
+        try:
+            update_element(
+                session,
+                element,
+                bbox=format_bbox(new_box),
+                search=False,
+            )
+        except Exception as exc:  # noqa: BLE001 - 单条修正失败不拖垮页面
+            logger.warning("清理巨框 logo 失败 %s: %s", element.id, exc)
+            delete_ids.add(element.id)
+
+    # 2) 删除覆盖大半画面的“装饰”和面积接近 0 的文字碎片
+    survivors: list[Element] = []
+    for element in auto:
+        if element.id in delete_ids:
+            continue
+        box = parse_bbox(element.bbox)
+        area = _box_area(box)
+        if element.kind == ElementKind.decoration.value and area > CLEANUP_MAX_DECORATION_AREA:
+            delete_ids.add(element.id)
+            continue
+        if element.kind == ElementKind.text.value and area < CLEANUP_MIN_TEXT_AREA:
+            delete_ids.add(element.id)
+            continue
+        survivors.append(element)
+
+    # 3) 同类型近似去重 + 类型上限；置信度和面积高的优先
+    kept: list[Element] = []
+    for kind in KIND_ORDER:
+        group = [element for element in survivors if element.kind == kind]
+        group.sort(
+            key=lambda element: (
+                float(element.confidence or 0.0),
+                _box_area(parse_bbox(element.bbox)),
+            ),
+            reverse=True,
+        )
+        chosen: list[Element] = []
+        for element in group:
+            box = parse_bbox(element.bbox)
+            if box is None:
+                delete_ids.add(element.id)
+                continue
+            if any(
+                _iou(box, other_box) > CLEANUP_DEDUPE_IOU
+                for other in chosen
+                if (other_box := parse_bbox(other.bbox)) is not None
+            ):
+                delete_ids.add(element.id)
+                continue
+            if len(chosen) >= CLEANUP_KIND_LIMITS.get(kind, 2):
+                delete_ids.add(element.id)
+                continue
+            chosen.append(element)
+        kept.extend(chosen)
+
+    if delete_ids:
+        for element in auto:
+            if element.id in delete_ids:
+                _delete_element_rows(session, element)
+        session.commit()
+    return [element for element in rows if element.id not in delete_ids]
 
 
 def ensure_for_asset(
@@ -2867,23 +3023,28 @@ def ensure_for_asset(
 ) -> list[Element]:
     if not settings.elements_enabled:
         return []
-    existing = list_elements(session, asset.id)
-    if existing and not force:
-        if any(element.source != "manual" for element in existing):
+    with _asset_lock(asset.id):
+        existing = list_elements(session, asset.id)
+        if existing and not force:
+            if any(
+                not (element.source or "").startswith("manual")
+                for element in existing
+            ):
+                return cleanup_auto_elements(session, asset, existing)
             return existing
-    if force:
-        _delete_auto(session, asset)
-    extraction = extract.load_extraction(asset.sha256)
-    signals = _signals_from_findings(session, asset)
-    return _build(
-        session,
-        asset,
-        job_id,
-        extraction,
-        signals,
-        runtime,
-        search=search,
-    )
+        if force:
+            _delete_auto(session, asset)
+        extraction = extract.load_extraction(asset.sha256)
+        signals = _signals_from_findings(session, asset)
+        return _build(
+            session,
+            asset,
+            job_id,
+            extraction,
+            signals,
+            runtime,
+            search=search,
+        )
 
 
 def _create_from_bbox(
@@ -3073,6 +3234,7 @@ def update_element(
     kind: str | None = None,
     bbox: str | None = None,
     label: str | None = None,
+    search: bool = True,
 ) -> Element:
     changed = False
     if kind is not None:
@@ -3129,7 +3291,7 @@ def update_element(
     session.add(element)
     session.commit()
     session.refresh(element)
-    if settings.element_search_enabled:
+    if search and settings.element_search_enabled:
         search_element(session, element)
     return element
 

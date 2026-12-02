@@ -1,14 +1,17 @@
-"""元素风险评级：多元素、多链路证据合成。
+"""元素风险评级：按权利类型给出证据，而不是给元素拍一个总分。
 
-单个元素的风险不是按“产品/背景/文字”拍脑袋，而是把四条链路合在一起：
+每个元素只评它可能涉及的权利：
 
-1. 图搜链路：该元素自己的来源命中（域名类型、match_type、相似度）；
-2. 类型链路：同位置的 logo / 人物 / 商标 / 政策 Finding；
-3. 水印链路：OCR 识别出的图库水印文本；
-4. 授权链路：素材挂接的授权记录状态（过期 / 地域不符 / 范围不符会升级）。
+- 肖像权：人脸/人物（人脸落在哪个元素里，哪个元素就有肖像链）；
+- 著作权：产品/背景/人物/logo/水印/装饰等视觉元素；
+- 商标权：logo 与文字商标；
+- 广告合规：文字里的违禁词/绝对化用语；
+- 外观设计、字体：当前没有自动检测能力，如实标「未检查」。
 
-高/中风险必须至少有一条可点来源 URL；没有来源的图库水印线索标为“待确认”，
-不硬凑高风险。资产级汇总取元素最高等级，并按来源 URL 去重。
+证据链仍然只有四条来源：元素图搜、资产级 Finding（只认带 bbox 的证据）、
+水印文本、授权台账。**没有 bbox 的资产级 Finding 不再广播到每个元素**，
+它们由 asset_risk 汇总层消费。高/中风险必须带可点 URL（肖像、合规、授权
+这类本地证据除外），否则降「待确认」。
 """
 
 from __future__ import annotations
@@ -53,6 +56,9 @@ RISK_ACTIONS = {
     "review": "存在相似线索待核验，或缺可点来源/授权信息，建议人工补证后再定级。",
     "low": "未发现明确公开来源，保留记录即可。",
 }
+UNCHECKED_LABEL = "未检查"
+UNCHECKED_ACTION = "存在未检查项，建议补查或人工确认后再定级。"
+
 DOMAIN_LABELS = {
     "stock": "版权图库",
     "official": "品牌官网",
@@ -62,6 +68,39 @@ DOMAIN_LABELS = {
     "blog": "博客",
     "unknown": "其他/未知",
 }
+
+RIGHT_LABELS = {
+    "portrait": "肖像权",
+    "copyright": "著作权",
+    "trademark": "商标权",
+    "ad_compliance": "广告合规",
+    "appearance": "外观设计",
+    "font": "字体",
+}
+RIGHT_ORDER = ("portrait", "copyright", "trademark", "ad_compliance", "appearance", "font")
+
+# 元素类型 → 默认适用的权利；肖像权按“是否有人脸框落在元素内”动态追加。
+KIND_RIGHTS = {
+    ElementKind.product.value: {"copyright", "appearance"},
+    ElementKind.background.value: {"copyright"},
+    ElementKind.person.value: {"portrait", "copyright"},
+    ElementKind.logo.value: {"trademark", "copyright"},
+    ElementKind.watermark.value: {"copyright"},
+    ElementKind.decoration.value: {"copyright"},
+    ElementKind.text.value: {"trademark", "ad_compliance", "font"},
+    ElementKind.other.value: {"copyright"},
+}
+FINDING_RIGHT = {
+    "copyright_image": "copyright",
+    "celebrity": "portrait",
+    "logo": "trademark",
+    "trademark_text": "trademark",
+    "ad_claim": "ad_compliance",
+    "policy": "ad_compliance",
+    "ai_generated": "ad_compliance",
+    "bgm": "music",
+}
+# 元素/授权类型 → 授权台账类别（与 ledger/status.py 的 scope_type 对齐）
 KIND_CATEGORY = {
     ElementKind.product.value: "copyright_image",
     ElementKind.background.value: "copyright_image",
@@ -69,9 +108,17 @@ KIND_CATEGORY = {
     ElementKind.logo.value: "logo",
     ElementKind.watermark.value: "copyright_image",
     ElementKind.decoration.value: "copyright_image",
-    ElementKind.text.value: "copyright_image",
+    ElementKind.text.value: "trademark_text",
     ElementKind.other.value: "copyright_image",
 }
+LICENSE_RIGHT = {
+    "celebrity": "portrait",
+    "copyright_image": "copyright",
+    "logo": "trademark",
+    "trademark_text": "trademark",
+    "font": "font",
+}
+# 兼容旧的 Finding 挂载表；带 bbox 的证据才允许挂到元素。
 FINDING_KINDS = {
     "logo": {"logo"},
     "celebrity": {"person"},
@@ -88,6 +135,7 @@ FINDING_KINDS = {
     },
     "policy": {"text", "watermark"},
     "ai_generated": {"watermark", "person"},
+    "ad_claim": {"text"},
 }
 
 
@@ -126,6 +174,21 @@ def _iou(left, right) -> float:
     return intersection / union if union > 0 else 0.0
 
 
+def _center_inside(outer, inner) -> bool:
+    outer = _parse_bbox(outer)
+    inner = _parse_bbox(inner)
+    if outer is None or inner is None:
+        return False
+    cx = (inner[0] + inner[2]) / 2
+    cy = (inner[1] + inner[3]) / 2
+    return outer[0] <= cx <= outer[2] and outer[1] <= cy <= outer[3]
+
+
+def _face_intersects(element_bbox, face_bbox) -> bool:
+    """人脸落在元素框内（中心点）或与元素框有明显重叠。"""
+    return _center_inside(element_bbox, face_bbox) or _iou(element_bbox, face_bbox) > 0.05
+
+
 def _max_level(levels: list[str]) -> str:
     valid = [level for level in levels if level in RISK_SCORES]
     if not valid:
@@ -133,7 +196,9 @@ def _max_level(levels: list[str]) -> str:
     return max(valid, key=RISK_SCORES.__getitem__)
 
 
-def _upgrade(level: str) -> str:
+def _upgrade(level: str | None) -> str:
+    if level is None:
+        return "review"
     if level == "low":
         return "medium"
     if level in {"review", "medium"}:
@@ -141,11 +206,14 @@ def _upgrade(level: str) -> str:
     return level
 
 
-def _finding_level(level: str) -> str:
+def _finding_level(level: str, category: str | None = None) -> str:
     if level in {"P0", "P1"}:
         return "high"
     if level == "P2":
         return "medium"
+    if category in {"copyright_image", "ad_claim", "policy"}:
+        # 弱视觉相似/擦边用语不直接算低，交人工确认。
+        return "review"
     return "low"
 
 
@@ -256,19 +324,32 @@ def _match_chain(matches: list[ElementMatch]) -> dict | None:
 def _finding_applies(
     finding: Finding, evidences: list[Evidence], element: Element
 ) -> bool:
-    if element.kind not in FINDING_KINDS.get(finding.category, set()):
+    """元素级只认带 bbox 的 Finding；没有 bbox 的资产级证据交给汇总层。
+
+    肖像权是例外：人脸框落在哪个元素里，哪个元素就有肖像链，不要求它被
+    拆成「人物」。
+    """
+    if finding.category == "celebrity":
+        kind_ok = True
+    else:
+        kind_ok = element.kind in FINDING_KINDS.get(finding.category, set())
+    if not kind_ok:
         return False
     stamps = [ev.t_start for ev in evidences if ev.t_start is not None]
     if stamps and element.timestamp is not None:
         if min(abs(float(stamp) - float(element.timestamp)) for stamp in stamps) > 1.0:
             return False
     bboxes = [ev.bbox for ev in evidences if ev.bbox]
-    if bboxes:
-        return any(_iou(element.bbox, bbox) > 0.05 for bbox in bboxes)
-    return True
+    if not bboxes:
+        return False
+    if finding.category == "celebrity":
+        return any(_face_intersects(element.bbox, bbox) for bbox in bboxes)
+    return any(_iou(element.bbox, bbox) > 0.05 for bbox in bboxes)
 
 
-def _finding_chain(finding: Finding, evidences: list[Evidence]) -> dict:
+def _finding_sources(
+    finding: Finding, evidences: list[Evidence], *, right: str
+) -> list[dict]:
     sources = []
     for ev in evidences:
         if ev.ref_url or ev.ref_record_id or ev.clause_id:
@@ -277,22 +358,22 @@ def _finding_chain(finding: Finding, evidences: list[Evidence]) -> dict:
                     ev.ref_url,
                     ev.ref_record_id or ev.clause_id,
                     domain_kind=(
-                        "registry"
-                        if finding.category in {"logo", "trademark_text"}
-                        else "unknown"
+                        "registry" if finding.category in {"logo", "trademark_text"} else "unknown"
                     ),
                     provider="finding",
                 )
             )
-    level = _finding_level(finding.level)
-    if finding.category == "copyright_image" and finding.level == "P3":
-        # 整图只有 visually similar 的弱线索：P3 不直接算低，按「待确认」交给人工。
-        level = "review"
+        elif ev.bbox:
+            sources.append(_source(None, "bbox", provider="finding", kind="bbox"))
+    return sources
+
+
+def _finding_chain(finding: Finding, evidences: list[Evidence]) -> dict:
     return {
         "name": finding.category,
-        "level": level,
+        "level": _finding_level(finding.level, finding.category),
         "detail": finding.suggestion or finding.category,
-        "sources": _dedupe_sources(sources),
+        "sources": _dedupe_sources(_finding_sources(finding, evidences, right="")),
     }
 
 
@@ -376,6 +457,40 @@ def _load_matches(session: Session, element_ids: list[int]) -> dict[int, list[El
     return result
 
 
+def _right_entry(
+    right: str,
+    *,
+    state: str,
+    level: str | None = None,
+    detail: str = "",
+    sources: list[dict] | None = None,
+) -> dict:
+    return {
+        "right": right,
+        "label": RIGHT_LABELS[right],
+        "state": state,
+        "level": level,
+        "label_text": RISK_LABELS.get(level or "", UNCHECKED_LABEL),
+        "detail": detail,
+        "sources": _dedupe_sources(sources or []),
+    }
+
+
+def _apply_url_red_line(entry: dict) -> dict:
+    """高/中风险必须带可点 URL；肖像、合规、授权这类本地证据不受此限。"""
+    if entry["right"] not in {"copyright", "trademark"}:
+        return entry
+    if entry["level"] in {"high", "medium"} and not any(
+        source.get("url") for source in entry["sources"]
+    ):
+        entry["level"] = "review"
+        entry["label_text"] = RISK_LABELS["review"]
+        entry["detail"] = (
+            entry["detail"] + "；缺少可点来源 URL，按证据红线降为待确认。"
+        )
+    return entry
+
+
 def assess_element(
     session: Session,
     element: Element,
@@ -401,47 +516,182 @@ def assess_element(
         )
     ledger = ledger if ledger is not None else gate.ledger_context(session, element.asset_id)
 
-    chains: list[dict] = []
-    reasons: list[str] = []
-    sources: list[dict] = []
-    levels: list[str] = []
-
-    match_chain = _match_chain(matches)
-    if match_chain:
-        chains.append(match_chain)
-        levels.append(match_chain["level"])
-        reasons.append(match_chain["detail"])
-        sources.extend(match_chain.get("sources") or [])
-
+    applicable_findings: dict[str, list[tuple[Finding, list[Evidence]]]] = {}
     for finding in findings:
-        if finding.category not in FINDING_KINDS:
+        if finding.category not in FINDING_RIGHT:
             continue
         evidences = evidence_by_finding.get(finding.id, [])
         if not _finding_applies(finding, evidences, element):
             continue
-        chain = _finding_chain(finding, evidences)
-        chains.append(chain)
-        levels.append(chain["level"])
-        reasons.append(f"{finding.category}：{chain['detail']}")
-        sources.extend(chain.get("sources") or [])
+        applicable_findings.setdefault(finding.category, []).append((finding, evidences))
 
+    portrait_findings = applicable_findings.get("celebrity", [])
+    applies_portrait = element.kind == ElementKind.person.value or bool(portrait_findings)
+    applies = set(KIND_RIGHTS.get(element.kind, {"copyright"}))
+    if applies_portrait:
+        applies.add("portrait")
+
+    match_chain = _match_chain(matches)
     watermark_chain = _watermark_chain(element)
-    if watermark_chain:
-        chains.append(watermark_chain)
-        levels.append(watermark_chain["level"])
-        reasons.append(watermark_chain["detail"])
+    rights: list[dict] = []
+    chains: list[dict] = []
+    reasons: list[str] = []
+    sources: list[dict] = []
+    license_upgraded: set[str] = set()
 
+    for right in RIGHT_ORDER:
+        if right not in applies:
+            rights.append(
+                _right_entry(right, state="not_applicable", detail="不适用")
+            )
+            continue
+
+        if right == "portrait":
+            if portrait_findings:
+                level = _max_level(
+                    [
+                        _finding_level(finding.level, finding.category)
+                        for finding, _ in portrait_findings
+                    ]
+                )
+                detail = "；".join(
+                    finding.suggestion or finding.category
+                    for finding, _ in portrait_findings[:2]
+                )
+                right_sources: list[dict] = []
+                for finding, evidences in portrait_findings:
+                    right_sources.extend(
+                        _finding_sources(finding, evidences, right=right)
+                    )
+                entry = _right_entry(
+                    right, state="evidence", level=level, detail=detail, sources=right_sources
+                )
+            else:
+                entry = _right_entry(
+                    right,
+                    state="unchecked",
+                    detail="人物元素未检测到可识别人脸；肖像授权需人工确认。",
+                )
+        elif right == "copyright":
+            right_sources = []
+            if match_chain:
+                level = match_chain["level"]
+                detail = match_chain["detail"]
+                right_sources.extend(match_chain.get("sources") or [])
+                entry = _right_entry(
+                    right, state="evidence", level=level, detail=detail, sources=right_sources
+                )
+            elif watermark_chain:
+                entry = _right_entry(
+                    right,
+                    state="evidence",
+                    level=watermark_chain["level"],
+                    detail=watermark_chain["detail"],
+                )
+            elif element.search_status == "pending":
+                entry = _right_entry(
+                    right, state="unchecked", detail="元素级来源检索中（后台补查）。"
+                )
+            elif element.search_status in {"error", "unavailable", "off", "not_searched"}:
+                entry = _right_entry(
+                    right,
+                    state="unchecked",
+                    detail=f"元素未检索（{element.search_status}）；结果待补。",
+                )
+            else:
+                entry = _right_entry(
+                    right, state="checked", level="low", detail="未命中公开来源。"
+                )
+        elif right == "trademark":
+            pairs = applicable_findings.get("logo", []) + applicable_findings.get(
+                "trademark_text", []
+            )
+            right_sources = []
+            if pairs:
+                level = _max_level(
+                    [_finding_level(finding.level, finding.category) for finding, _ in pairs]
+                )
+                detail = "；".join(
+                    finding.suggestion or finding.category for finding, _ in pairs[:2]
+                )
+                for finding, evidences in pairs:
+                    right_sources.extend(_finding_sources(finding, evidences, right=right))
+                entry = _right_entry(
+                    right, state="evidence", level=level, detail=detail, sources=right_sources
+                )
+            elif element.kind == ElementKind.logo.value:
+                # 纯图形标识/词表外品牌：如实标未识别，不静默当低风险。
+                entry = _right_entry(
+                    right,
+                    state="evidence",
+                    level="review",
+                    detail="标识未识别出品牌，建议人工确认是否为品牌商标。",
+                )
+            elif element.label:
+                entry = _right_entry(
+                    right, state="checked", level="low", detail="文字未命中商标词表。"
+                )
+            else:
+                entry = _right_entry(
+                    right, state="unchecked", detail="文字内容未知，未做商标核验。"
+                )
+        elif right == "ad_compliance":
+            pairs = applicable_findings.get("ad_claim", [])
+            if pairs:
+                level = _max_level(
+                    [_finding_level(finding.level, finding.category) for finding, _ in pairs]
+                )
+                detail = "；".join(
+                    finding.suggestion or finding.category for finding, _ in pairs[:2]
+                )
+                right_sources = []
+                for finding, evidences in pairs:
+                    right_sources.extend(_finding_sources(finding, evidences, right=right))
+                entry = _right_entry(
+                    right, state="evidence", level=level, detail=detail, sources=right_sources
+                )
+            elif element.label or "ocr" in (element.source or ""):
+                entry = _right_entry(
+                    right, state="checked", level="low", detail="未命中广告合规词表。"
+                )
+            else:
+                entry = _right_entry(
+                    right, state="unchecked", detail="文字内容未知，未做合规检查。"
+                )
+        elif right == "appearance":
+            entry = _right_entry(
+                right,
+                state="unchecked",
+                detail="暂无外观设计/装潢自动检测能力，建议人工或专利检索。",
+            )
+        else:  # font
+            entry = _right_entry(
+                right,
+                state="unchecked",
+                detail="暂无字体自动识别能力，建议人工确认商用授权。",
+            )
+
+        if entry["detail"]:
+            reasons.append(f"{entry['label']}：{entry['detail']}")
+        rights.append(entry)
+
+    # 授权台账：风险记录按元素类别升级对应权利
     positive_licenses, risk_licenses, review_licenses = _license_chains(
         session, element, ledger
     )
-    for detail in positive_licenses:
-        reasons.append(f"授权台账：{detail}（需人工核对范围）")
-    for detail in review_licenses:
-        reasons.append(f"授权台账：{detail}")
-    license_upgrade = bool(risk_licenses)
-    for detail in risk_licenses:
-        reasons.append(f"授权台账：{detail}")
-    if license_upgrade:
+    if risk_licenses:
+        license_right = LICENSE_RIGHT.get(KIND_CATEGORY.get(element.kind, "copyright_image"))
+        for entry in rights:
+            if entry["right"] == license_right and entry["state"] != "not_applicable":
+                entry["level"] = _upgrade(entry["level"])
+                entry["state"] = "evidence"
+                entry["label_text"] = RISK_LABELS.get(entry["level"] or "", UNCHECKED_LABEL)
+                entry["detail"] = (
+                    (entry["detail"] + "；" if entry["detail"] else "")
+                    + "授权台账风险："
+                    + "；".join(risk_licenses)
+                )
+                license_upgraded.add(entry["right"])
         chains.append(
             {
                 "name": "license",
@@ -450,26 +700,66 @@ def assess_element(
                 "sources": [],
             }
         )
+    for detail in positive_licenses:
+        reasons.append(f"授权台账：{detail}（需人工核对范围）")
+    for detail in review_licenses:
+        reasons.append(f"授权台账：{detail}")
+    for detail in risk_licenses:
+        reasons.append(f"授权台账：{detail}")
 
-    level = _max_level(levels)
-    if license_upgrade:
-        level = _upgrade(level)
+    # 目录里可能没有对应的权利（例如人物授权的类别映射）；此时把风险并入总级。
+    license_extra = None
+    if risk_licenses and not license_upgraded:
+        license_extra = "review"
+
+    for entry in rights:
+        if entry["state"] == "not_applicable":
+            continue
+        if entry["right"] not in license_upgraded:
+            _apply_url_red_line(entry)
+        sources.extend(entry.get("sources") or [])
+
+    if match_chain:
+        chains.insert(0, match_chain)
+    for _category, pairs in applicable_findings.items():
+        for finding, evidences in pairs:
+            chains.append(_finding_chain(finding, evidences))
+    if watermark_chain and watermark_chain not in chains:
+        chains.append(watermark_chain)
+
+    checked_levels = [entry["level"] for entry in rights if entry.get("level")]
+    unchecked = [
+        entry["label"]
+        for entry in rights
+        if entry["state"] == "unchecked"
+    ]
+    level = _max_level(checked_levels) if checked_levels else None
+    if license_extra:
+        level = _max_level([level or "low", license_extra])
+    if level is None:
+        label = UNCHECKED_LABEL
+        action = UNCHECKED_ACTION
+        state = "unchecked"
+    else:
+        label = RISK_LABELS[level]
+        action = RISK_ACTIONS[level]
+        state = "checked"
+
     if not reasons:
         reasons.append("未命中公开来源，也没有可用的授权或水印线索。")
 
     sources = _dedupe_sources(sources)
-    if level in {"high", "medium"} and not any(item.get("url") for item in sources):
-        level = "review"
-        reasons.append("高风险/中风险缺少可点来源 URL，按证据红线降为待确认。")
-
     return {
         "level": level,
-        "label": RISK_LABELS[level],
-        "score": RISK_SCORES[level],
+        "label": label,
+        "state": state,
+        "score": RISK_SCORES.get(level or "", 0),
+        "rights": rights,
+        "unchecked": unchecked,
         "reasons": reasons,
         "chains": chains,
         "sources": sources,
-        "action": RISK_ACTIONS[level],
+        "action": action,
     }
 
 
@@ -503,11 +793,12 @@ def assess_asset(
         )
         items.append((element, risk))
 
-    counts = {"high": 0, "medium": 0, "review": 0, "low": 0}
+    counts = {"high": 0, "medium": 0, "review": 0, "low": 0, "unchecked": 0}
     source_urls: set[str] = set()
     with_source = 0
     for _element, risk in items:
-        counts[risk["level"]] = counts.get(risk["level"], 0) + 1
+        key = risk["level"] or "unchecked"
+        counts[key] = counts.get(key, 0) + 1
         urls = {
             source["url"]
             for source in risk.get("sources") or []
@@ -517,11 +808,12 @@ def assess_asset(
             with_source += 1
             source_urls.update(urls)
 
-    level = _max_level([risk["level"] for _element, risk in items])
+    checked_levels = [risk["level"] for _element, risk in items if risk.get("level")]
+    level = _max_level(checked_levels) if checked_levels else None
     top_items = sorted(
         items,
         key=lambda pair: (
-            RISK_SORT.get(pair[1]["level"], 9),
+            RISK_SORT.get(pair[1]["level"], 9) if pair[1]["level"] else 9,
             -(pair[1].get("score") or 0),
             pair[0].id or 0,
         ),
@@ -540,7 +832,7 @@ def assess_asset(
     ]
     reasons = [
         f"{len(items)} 个元素：高 {counts['high']} / 中 {counts['medium']} / "
-        f"待确认 {counts['review']} / 低 {counts['low']}。"
+        f"待确认 {counts['review']} / 低 {counts['low']} / 未检查 {counts['unchecked']}。"
     ]
     if source_urls:
         reasons.append(
@@ -551,13 +843,13 @@ def assess_asset(
 
     return {
         "level": level,
-        "label": RISK_LABELS[level],
-        "score": RISK_SCORES[level],
+        "label": RISK_LABELS.get(level or "", UNCHECKED_LABEL),
+        "score": RISK_SCORES.get(level or "", 0),
         "counts": counts,
         "elements": len(items),
         "with_source": with_source,
         "unique_sources": len(source_urls),
         "top": top,
         "reasons": reasons,
-        "action": RISK_ACTIONS[level],
+        "action": RISK_ACTIONS.get(level or "", UNCHECKED_ACTION),
     }
