@@ -47,6 +47,14 @@
     </div>
   </section>
 
+  <section class="panel review-queue-panel" aria-label="待复核队列">
+    <header class="review-queue-head">
+      <h2>待复核队列 <span class="queue-count" id="queue-count">0</span></h2>
+      <span class="meta">完成一个出现一个，按完成时间倒序</span>
+    </header>
+    <div class="review-queue" id="review-queue"></div>
+  </section>
+
   <nav class="batch-filters" aria-label="按汇总结论筛选">
     <button class="btn filter" type="button" data-filter="all" aria-pressed="true">全部</button>
     <button class="btn filter" type="button" data-filter="action" aria-pressed="false">需处理（高）</button>
@@ -56,6 +64,7 @@
     <button class="btn filter" type="button" data-filter="reviewed" aria-pressed="false">已人工定级</button>
     <button class="btn filter" type="button" data-filter="pass" aria-pressed="false">通过 / 低</button>
     <button class="btn filter" type="button" data-filter="failed" aria-pressed="false">失败</button>
+    <button class="btn sort-toggle" type="button" id="sort-review" aria-pressed="false">待复核优先</button>
   </nav>
 
   <section class="panel batch-table-panel">
@@ -98,6 +107,37 @@
   .batch-actions [hidden] { display: none; }
   .batch-filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 20px 0 12px; }
   .batch-filters .filter[aria-pressed="true"] { border-color: var(--ink); background: var(--bg); }
+  .batch-filters .sort-toggle { margin-left: auto; }
+  .batch-filters .sort-toggle[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); }
+  .review-queue-panel { padding: 0; margin-top: 12px; }
+  .review-queue-head { display: flex; flex-wrap: wrap; align-items: baseline;
+    justify-content: space-between; gap: 8px; padding: 12px 16px 0; }
+  .review-queue-head h2 { font-size: 14px; }
+  .queue-count { display: inline-block; min-width: 20px; margin-left: 4px;
+    padding: 1px 6px; border-radius: 999px; background: var(--bg);
+    border: 1px solid var(--line); font: 500 11px/1.6 var(--mono); text-align: center; }
+  .review-queue { display: flex; gap: 10px; overflow-x: auto; padding: 12px 16px 16px; }
+  .queue-card { flex: 0 0 216px; display: flex; gap: 10px; padding: 8px;
+    border: 1px solid var(--line); border-radius: 6px; background: var(--surface);
+    text-decoration: none; color: inherit; transition: border-color 150ms var(--ease); }
+  .queue-card:hover { border-color: var(--accent); }
+  .queue-card.is-new { border-color: var(--accent); background: rgba(29, 78, 216, 0.04); }
+  .queue-thumb { width: 52px; height: 52px; object-fit: cover; border-radius: 4px;
+    border: 1px solid var(--line); background: var(--bg); flex: 0 0 auto; }
+  .queue-thumb.placeholder { display: flex; align-items: center; justify-content: center;
+    font-size: 11px; color: var(--ink-2); }
+  .queue-main { min-width: 0; display: flex; flex-direction: column; gap: 3px; }
+  .queue-name { font-size: 12px; font-weight: 580; overflow: hidden;
+    text-overflow: ellipsis; white-space: nowrap; }
+  .queue-badges { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; }
+  .queue-new { color: var(--accent); font: 500 10px/1.6 var(--sans); }
+  .queue-meta { font-size: 11px; color: var(--ink-2); }
+  .queue-cta { margin-top: auto; color: var(--accent); font-size: 12px; }
+  .queue-empty { width: 100%; padding: 10px 2px 2px; color: var(--ink-2); font-size: 12px; }
+  .queue-more { flex: 0 0 auto; align-self: center; height: 32px; }
+  .batch-table tr.just-done td { background: rgba(29, 78, 216, 0.045); }
+  .batch-table tr.just-done td:first-child { box-shadow: inset 3px 0 0 var(--accent); }
+  .is-new-text { color: var(--accent); }
   .batch-table { width: 100%; border-collapse: collapse; font-size: 13px; }
   .batch-table thead th { padding: 10px 12px; border-bottom: 1px solid var(--line);
     font-size: 12px; font-weight: 500; color: var(--ink-2); text-align: left; white-space: nowrap; }
@@ -113,6 +153,7 @@
     font-size: 11px; color: var(--ink-2); }
   .batch-row-text { min-width: 0; }
   .batch-reason { max-width: 360px; color: var(--ink-2); overflow-wrap: anywhere; }
+  .batch-reason-line + .batch-reason-line { margin-top: 4px; }
   .batch-sub { margin-top: 2px; font-size: 12px; color: var(--ink-2); }
   .batch-sub.err { color: var(--p0); }
   .level-badge { display: inline-block; padding: 1px 6px; border: 1px solid var(--line);
@@ -149,6 +190,9 @@
   const statsEl = document.getElementById("stats");
   const stripStatus = document.getElementById("strip-status");
   const retryBtn = document.getElementById("retry-btn");
+  const queueEl = document.getElementById("review-queue");
+  const queueCount = document.getElementById("queue-count");
+  const sortBtn = document.getElementById("sort-review");
 
   const STATUS_LABELS = { queued: "排队中", running: "处理中", done: "完成", failed: "失败" };
   const STAGE_LABELS = { extract: "解析素材", tools: "识别信号", elements: "元素拆分", fuse: "汇总证据" };
@@ -159,6 +203,12 @@
   let currentFilter = "all";
   let lastData = null;
   let timer = null;
+  let reviewFirst = false;
+  let firstRender = true;
+  const newUntil = new Map();
+  const seenReady = new Set();
+  let readyNext = {};
+  let newTimer = null;
 
   function summaryLevel(row) {
     if (row.summary_level) return row.summary_level;
@@ -184,6 +234,81 @@
     });
   }
 
+  function timeValue(iso) {
+    const value = Date.parse(iso || "");
+    return Number.isFinite(value) ? value : 0;
+  }
+
+  function readyItems(data) {
+    return (data.items || [])
+      .filter((row) => row.status === "done" && !row.review_decision)
+      .sort((left, right) =>
+        timeValue(right.finished_at) - timeValue(left.finished_at)
+        || (left.position || 0) - (right.position || 0));
+  }
+
+  function isNew(row) {
+    if (row.asset_id == null) return false;
+    const until = newUntil.get(row.asset_id) || 0;
+    if (!until) return false;
+    if (until <= Date.now()) {
+      newUntil.delete(row.asset_id);
+      return false;
+    }
+    return true;
+  }
+
+  function markNew(ready) {
+    if (firstRender) {
+      for (const row of ready) {
+        if (row.asset_id != null) seenReady.add(row.asset_id);
+      }
+      firstRender = false;
+      return;
+    }
+    let added = false;
+    for (const row of ready) {
+      if (row.asset_id == null || seenReady.has(row.asset_id)) continue;
+      seenReady.add(row.asset_id);
+      newUntil.set(row.asset_id, Date.now() + 6000);
+      added = true;
+    }
+    if (added) {
+      if (newTimer) clearTimeout(newTimer);
+      newTimer = setTimeout(() => {
+        newTimer = null;
+        if (lastData) render(lastData);
+      }, 6300);
+    }
+  }
+
+  function buildReadyLinks(items, ready) {
+    readyNext = {};
+    const ids = ready.map((row) => row.asset_id).filter((id) => id != null);
+    if (ids.length === 1) readyNext[ids[0]] = "";
+    if (ids.length > 1) {
+      for (let index = 0; index < ids.length; index += 1) {
+        const chain = [];
+        for (let step = 1; step < ids.length; step += 1) {
+          chain.push(ids[(index + step) % ids.length]);
+        }
+        readyNext[ids[index]] = chain.join(",");
+      }
+    }
+    const all = ids.join(",");
+    for (const row of items) {
+      if (row.asset_id != null && !(row.asset_id in readyNext)) {
+        readyNext[row.asset_id] = all;
+      }
+    }
+  }
+
+  function reviewHref(row) {
+    const chain = readyNext[row.asset_id] || "";
+    return "/assets/" + row.asset_id + "/elements"
+      + (chain ? "?next=" + chain : "") + "#review";
+  }
+
   function el(tag, cls, text) {
     const node = document.createElement(tag);
     if (cls) node.className = cls;
@@ -205,10 +330,17 @@
     return true;
   }
 
+  function syncFilterButtons() {
+    for (const item of document.querySelectorAll(".filter")) {
+      item.setAttribute("aria-pressed", item.dataset.filter === currentFilter ? "true" : "false");
+    }
+  }
+
   function renderRow(row) {
     const tr = el("tr");
     tr.dataset.status = row.status;
     tr.dataset.level = row.top_level || "";
+    if (row.ready_for_review && isNew(row)) tr.classList.add("just-done");
 
     const nameCell = el("td");
     const rowMain = el("div", "batch-row-main");
@@ -249,15 +381,14 @@
 
     const level = summaryLevel(row);
     const levelCell = el("td");
-    const reviewHref = row.asset_id
-      ? "/assets/" + row.asset_id + "/elements#review" : null;
+    const href = row.asset_id ? reviewHref(row) : null;
     if (row.status === "done") {
       if (level) {
         const badge = el("span", "level-badge " + level,
           row.summary_label || SUMMARY_LABELS[level] || level);
-        if (reviewHref) {
+        if (href) {
           const link = el("a", "level-link");
-          link.href = reviewHref;
+          link.href = href;
           link.title = "进入人工复核";
           link.append(badge);
           levelCell.append(link);
@@ -281,7 +412,7 @@
     if (row.status === "done") {
       if (row.review_decision) {
         const link = el("a", "level-link");
-        link.href = reviewHref;
+        link.href = href;
         link.title = row.review_label || "人工定级";
         link.append(el("span", "level-badge " + row.review_decision,
           row.review_short || SUMMARY_LABELS[row.review_decision] || row.review_decision));
@@ -292,9 +423,12 @@
         if (row.review_unresolved > 0) {
           reviewCell.append(el("div", "batch-sub", row.review_unresolved + " 项仍待确认"));
         }
-      } else if (reviewHref) {
+      } else if (href) {
+        if (row.ready_for_review && isNew(row)) {
+          reviewCell.append(el("div", "batch-sub is-new-text", "刚完成 · 可复核"));
+        }
         const link = el("a", "batch-review-todo", "去复核 →");
-        link.href = reviewHref;
+        link.href = href;
         reviewCell.append(link);
         reviewCell.append(el("div", "batch-sub", "未人工定级"));
       } else {
@@ -307,7 +441,13 @@
 
     const reasonCell = el("td", "batch-reason");
     const reasons = row.reasons || [];
-    reasonCell.textContent = reasons.length ? reasons.join("；") : (row.verdict || "—");
+    if (reasons.length) {
+      for (const reason of reasons.slice(0, 3)) {
+        reasonCell.append(el("div", "batch-reason-line", reason));
+      }
+    } else {
+      reasonCell.textContent = row.verdict || "—";
+    }
     tr.append(reasonCell);
 
     const uncheckedCell = el("td", "batch-reason");
@@ -330,6 +470,64 @@
     }
     tr.append(elementCell);
     return tr;
+  }
+
+  function renderQueue(data, ready) {
+    queueCount.textContent = String(ready.length);
+    queueEl.replaceChildren();
+    if (!ready.length) {
+      const progress = data.progress || {};
+      const message = (progress.finished || 0) < (progress.total || 0)
+        ? "批量处理中：完成一张就会出现在这里。"
+        : "本批次没有待复核素材（都已人工定级，或仍在处理）。";
+      queueEl.append(el("div", "queue-empty", message));
+      return;
+    }
+    for (const row of ready.slice(0, 12)) {
+      const card = el("a", "queue-card" + (isNew(row) ? " is-new" : ""));
+      card.href = reviewHref(row);
+      if (row.thumb_url) {
+        const thumb = el("img", "queue-thumb");
+        thumb.src = row.thumb_url;
+        thumb.alt = (row.filename || "素材") + " 缩略图";
+        thumb.loading = "lazy";
+        thumb.addEventListener("error", () => {
+          thumb.replaceWith(el("div", "queue-thumb placeholder", "无图"));
+        });
+        card.append(thumb);
+      } else {
+        card.append(el("div", "queue-thumb placeholder", "无图"));
+      }
+      const main = el("div", "queue-main");
+      main.append(el("div", "queue-name", row.filename));
+      const badges = el("div", "queue-badges");
+      const level = summaryLevel(row);
+      if (level) {
+        badges.append(el("span", "level-badge " + level,
+          row.summary_label || SUMMARY_LABELS[level] || level));
+      }
+      if (isNew(row)) badges.append(el("span", "queue-new", "刚完成"));
+      main.append(badges);
+      main.append(el("div", "queue-meta",
+        (row.unchecked_count || 0)
+          ? row.unchecked_count + " 项待确认"
+          : "无待确认项"));
+      main.append(el("div", "queue-cta", "去复核 →"));
+      card.append(main);
+      queueEl.append(card);
+    }
+    if (ready.length > 12) {
+      const more = el("button", "btn queue-more", "查看全部 " + ready.length + " 个");
+      more.type = "button";
+      more.addEventListener("click", () => {
+        currentFilter = "todo";
+        syncFilterButtons();
+        render(lastData);
+        document.querySelector(".batch-table-panel")
+          .scrollIntoView({ block: "start" });
+      });
+      queueEl.append(more);
+    }
   }
 
   function render(data) {
@@ -367,8 +565,24 @@
     reviewed.append(el("b", null, String(reviewTotals.reviewed || 0)));
     statsEl.append(reviewed);
 
+    const ready = readyItems(data);
+    markNew(ready);
+    buildReadyLinks(data.items || [], ready);
+    renderQueue(data, ready);
+
     rowsEl.replaceChildren();
     const items = (data.items || []).filter((row) => rowMatches(row, currentFilter));
+    if (reviewFirst) {
+      items.sort((left, right) => {
+        const leftReady = left.ready_for_review ? 1 : 0;
+        const rightReady = right.ready_for_review ? 1 : 0;
+        if (leftReady !== rightReady) return rightReady - leftReady;
+        if (leftReady && rightReady) {
+          return timeValue(right.finished_at) - timeValue(left.finished_at);
+        }
+        return (left.position || 0) - (right.position || 0);
+      });
+    }
     if (!items.length) {
       const tr = el("tr");
       const td = el("td", "batch-empty", total ? "当前筛选下没有素材" : "批次为空");
@@ -403,12 +617,23 @@
   for (const button of document.querySelectorAll(".filter")) {
     button.addEventListener("click", () => {
       currentFilter = button.dataset.filter;
-      for (const item of document.querySelectorAll(".filter")) {
-        item.setAttribute("aria-pressed", item === button ? "true" : "false");
-      }
+      syncFilterButtons();
       if (lastData) render(lastData);
     });
   }
+
+  sortBtn.addEventListener("click", () => {
+    reviewFirst = !reviewFirst;
+    sortBtn.setAttribute("aria-pressed", reviewFirst ? "true" : "false");
+    if (lastData) render(lastData);
+  });
+
+  // 审完一张回到批次页时，即使批次已结束也刷新一次队列
+  function refreshWhenVisible() {
+    if (!document.hidden && lastData) poll();
+  }
+  document.addEventListener("visibilitychange", refreshWhenVisible);
+  window.addEventListener("focus", refreshWhenVisible);
 
   retryBtn.addEventListener("click", async () => {
     retryBtn.disabled = true;

@@ -108,6 +108,17 @@
     font-size: 12px; color: var(--ink-2);
   }
   .risk-summary .top { flex-basis: 100%; font-size: 12px; color: var(--ink-2); }
+  .summary-reasons { flex-basis: 100%; }
+  .summary-label { margin-bottom: 4px; font-size: 12px; color: var(--ink-2); }
+  .reason-list { display: flex; flex-direction: column; gap: 6px; margin: 0; padding: 0; list-style: none; }
+  .reason-item { padding: 6px 0 6px 10px; border-left: 2px solid var(--line); }
+  .reason-head { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+  .reason-text { flex-basis: 100%; font-size: 12px; line-height: 1.55;
+    color: var(--ink-2); overflow-wrap: anywhere; }
+  .reason-sources { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 3px; font-size: 12px; }
+  .reason-sources a, .summary-sources a { color: var(--accent); text-decoration: none; }
+  .reason-sources a:hover, .summary-sources a:hover { text-decoration: underline; }
+  .summary-sources { display: flex; flex-wrap: wrap; gap: 8px; align-items: baseline; }
   .review-panel {
     padding: 0; margin-bottom: 16px; border-left: 3px solid var(--accent);
     scroll-margin-top: 72px;
@@ -142,6 +153,9 @@
     gap: 8px; align-items: center;
   }
   .review-actions .meta { font-size: 12px; color: var(--ink-2); }
+  .review-auto { display: inline-flex; align-items: center; gap: 6px; }
+  .review-auto[hidden] { display: none; }
+  .review-auto input { width: auto; min-height: 0; }
   @media (max-width: 700px) {
     .review-form { grid-template-columns: 1fr; }
     .review-item { flex-direction: column; }
@@ -263,6 +277,9 @@
       <div class="review-actions">
         <button class="btn primary" id="review-submit" type="button">保存人工定级</button>
         <button class="btn" id="review-reset" type="button" hidden>撤销复核</button>
+        <label class="meta review-auto" id="review-auto-wrap" hidden>
+          <input type="checkbox" id="review-auto-next"> 保存后进入下一张
+        </label>
         <span class="meta" id="review-message" role="status"></span>
       </div>
     </div>
@@ -340,6 +357,8 @@
   const INITIAL_ELEMENTS = {{ elements | tojson }};
   const INITIAL_RISK = {{ risk_summary | tojson }};
   const INITIAL_REVIEW = {{ review | tojson }};
+  const NEXT_IDS = (new URLSearchParams(location.search).get("next") || "")
+    .split(",").filter((value) => /^\d+$/.test(value));
   const DOMAIN_LABELS = {
     stock: "版权图库", official: "品牌官网", social: "社交媒体",
     news: "新闻网站", ecommerce: "电商", blog: "博客", unknown: "其他/未知",
@@ -423,7 +442,69 @@
       box.append(el("div", "top", summary.verdict));
     }
     if (summary.reasons && summary.reasons.length) {
-      box.append(el("div", "top", "主要依据：" + summary.reasons.slice(0, 3).join("；")));
+      const wrap = el("div", "summary-reasons");
+      wrap.append(el("div", "summary-label", "主要依据"));
+      const list = el("ul", "reason-list");
+      const reasonItems = (summary.reason_items && summary.reason_items.length)
+        ? summary.reason_items
+        : summary.reasons.map((text) => ({
+          detail: text, level: null, right_label: "", sources: [],
+        }));
+      for (const item of reasonItems.slice(0, 5)) {
+        const li = el("li", "reason-item");
+        const head = el("div", "reason-head");
+        if (item.level) {
+          head.append(el("span", "risk-badge risk-" + item.level,
+            RISK_LABELS[item.level] || item.level));
+        }
+        if (item.right_label) head.append(el("span", "meta", item.right_label));
+        head.append(el("span", "reason-text", item.detail || ""));
+        li.append(head);
+        const sources = (item.sources || []).filter(
+          (source) => source && (source.url || source.ref));
+        if (sources.length) {
+          const row = el("div", "reason-sources");
+          row.append(el("span", "meta", "来源："));
+          for (const source of sources.slice(0, 3)) {
+            if (source.url) {
+              const href = safeHref(source.url);
+              if (href) {
+                const link = el("a", null, source.domain || source.url);
+                link.href = href;
+                link.target = "_blank";
+                link.rel = "noopener";
+                link.title = source.url;
+                row.append(link);
+              } else {
+                row.append(el("span", null, source.domain || source.url));
+              }
+            } else {
+              row.append(el("span", null, source.ref || "本地证据"));
+            }
+          }
+          li.append(row);
+        } else {
+          li.append(el("div", "reason-sources meta", "来源：本地证据 / 未提供可点 URL"));
+        }
+        list.append(li);
+      }
+      wrap.append(list);
+      box.append(wrap);
+    }
+    if (summary.source_links && summary.source_links.length) {
+      const row = el("div", "top summary-sources");
+      row.append(el("span", "meta", "全部来源："));
+      for (const source of summary.source_links.slice(0, 8)) {
+        const href = safeHref(source.url);
+        if (!href) continue;
+        const link = el("a", null, source.domain || source.url);
+        link.href = href;
+        link.target = "_blank";
+        link.rel = "noopener";
+        link.title = source.url;
+        row.append(link);
+      }
+      if (row.childElementCount > 1) box.append(row);
     }
     if (summary.unchecked && summary.unchecked.length) {
       box.append(el("div", "top", "未检查：" + summary.unchecked.slice(0, 5).join("；")));
@@ -554,6 +635,16 @@
     const message = document.getElementById("review-message");
     if (!submit) return;
 
+    const autoWrap = document.getElementById("review-auto-wrap");
+    const autoNext = document.getElementById("review-auto-next");
+    if (autoWrap && autoNext && NEXT_IDS.length) {
+      autoWrap.hidden = false;
+      autoNext.checked = localStorage.getItem("adsentry.autoNext") === "1";
+      autoNext.addEventListener("change", () => {
+        localStorage.setItem("adsentry.autoNext", autoNext.checked ? "1" : "0");
+      });
+    }
+
     const ackAll = document.getElementById("review-ack-all");
     if (ackAll) {
       ackAll.addEventListener("click", () => {
@@ -599,6 +690,15 @@
         renderSummary(state.risk);
         message.textContent = "已保存人工定级：" + (data.decision_short || decision.value);
         setStatus("人工复核已保存");
+        if (autoNext && autoNext.checked && NEXT_IDS.length) {
+          const nextId = NEXT_IDS[0];
+          const rest = NEXT_IDS.slice(1);
+          const query = rest.length ? "?next=" + rest.join(",") : "";
+          setStatus("已保存，进入下一张待复核素材…");
+          setTimeout(() => {
+            window.location.href = "/assets/" + nextId + "/elements" + query + "#review";
+          }, 500);
+        }
       } catch (error) {
         message.textContent = error.message || "保存失败";
       } finally {

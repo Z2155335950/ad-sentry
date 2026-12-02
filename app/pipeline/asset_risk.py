@@ -14,6 +14,8 @@
 
 from __future__ import annotations
 
+from urllib.parse import urlsplit
+
 from sqlmodel import Session, select
 
 from app.config import settings
@@ -76,6 +78,65 @@ def _max_level(levels: list[str]) -> str:
     if not valid:
         return "low"
     return max(valid, key=LEVEL_SCORES.__getitem__)
+
+
+def _domain(url: str) -> str:
+    try:
+        host = urlsplit(url).hostname or ""
+    except ValueError:
+        return ""
+    return host[4:] if host.startswith("www.") else host
+
+
+def _reason_items(evidence: list[dict], limit: int = 5) -> list[dict]:
+    """把证据整理成可逐条展示的依据：同一段文字只出现一次，来源合并。"""
+    merged: dict[str, dict] = {}
+    for item in evidence:
+        detail = str(item.get("detail") or "").strip()
+        if not detail:
+            continue
+        entry = merged.get(detail)
+        if entry is None:
+            entry = {
+                "detail": detail,
+                "level": item.get("level") or "review",
+                "right": item.get("right") or "",
+                "right_label": element_risk.RIGHT_LABELS.get(
+                    item.get("right"), item.get("right") or ""
+                ),
+                "sources": [],
+            }
+            merged[detail] = entry
+        elif LEVEL_SCORES.get(item.get("level"), 0) > LEVEL_SCORES.get(
+            entry["level"], 0
+        ):
+            entry["level"] = item["level"]
+        for source in item.get("sources") or []:
+            url = str(source.get("url") or "")
+            ref = str(source.get("ref") or source.get("clause_id") or "")
+            key = url or ref
+            if not key:
+                continue
+            if any((s.get("url") or s.get("ref")) == key for s in entry["sources"]):
+                continue
+            entry["sources"].append(
+                {
+                    "url": url,
+                    "domain": _domain(url) if url else "",
+                    "ref": ref if not url else "",
+                    "provider": source.get("provider") or "",
+                }
+            )
+    ordered = sorted(
+        merged.values(),
+        key=lambda item: (
+            LEVEL_ORDER.get(item["level"], 9),
+            RIGHT_PRIORITY.get(item["right"], 9),
+        ),
+    )
+    for entry in ordered:
+        entry["sources"] = entry["sources"][:3]
+    return ordered[:limit]
 
 
 def _level_at_least(level: str, floor: str) -> str:
@@ -317,13 +378,18 @@ def _rights_summary(
             state = "checked"
         else:
             state = "unchecked"
+        details: list[str] = []
+        for item in items:
+            text = str(item.get("detail") or "")
+            if text and text not in details:
+                details.append(text)
         rows.append(
             {
                 "right": right,
                 "label": element_risk.RIGHT_LABELS[right],
                 "state": state,
                 "level": level,
-                "detail": "；".join(item["detail"] for item in items[:3]),
+                "detail": "；".join(details[:3]),
             }
         )
     music_items = [item for item in evidence if item["right"] == "music"]
@@ -476,16 +542,16 @@ def assess_summary(
             if url and url not in unique_urls:
                 unique_urls.append(url)
 
-    reasons = [
-        item["detail"]
-        for item in sorted(
-            evidence,
-            key=lambda item: (
-                LEVEL_ORDER.get(item["level"], 9),
-                RIGHT_PRIORITY.get(item["right"], 9),
-            ),
-        )
-    ][:3]
+    reason_items = _reason_items(evidence)
+    reasons = [item["detail"] for item in reason_items][:3]
+    source_links: list[dict] = []
+    seen_domains: set[str] = set()
+    for url in unique_urls:
+        domain = _domain(url)
+        if not domain or domain in seen_domains:
+            continue
+        seen_domains.add(domain)
+        source_links.append({"url": url, "domain": domain})
     unchecked: list[str] = []
     if missing:
         unchecked.extend(f"{label}未检查" for label in missing)
@@ -503,7 +569,9 @@ def assess_summary(
         "verdict": _verdict(level, evidence, incomplete),
         "complete": not incomplete,
         "reasons": reasons,
+        "reason_items": reason_items,
         "sources": unique_urls[:5],
+        "source_links": source_links[:8],
         "unique_sources": len(unique_urls),
         "evidence_count": len(evidence),
         "rights": _rights_summary(evidence, coverage),

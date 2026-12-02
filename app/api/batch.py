@@ -328,6 +328,7 @@ def batch_status(batch_id: int, session: Session = Depends(get_session)):
                 "review_note": (review.note or "")[:120] if review else "",
                 "review_updated_at": _iso(review.updated_at) if review else None,
                 "review_unresolved": review_pending,
+                "ready_for_review": status == JobStatus.done.value and review is None,
                 "started_at": _iso(job.started_at) if job else None,
                 "finished_at": _iso(job.finished_at) if job else None,
             }

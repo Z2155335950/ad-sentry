@@ -126,6 +126,8 @@ def test_review_api_and_batch_csv_closed_loop():
         batch_id = uploaded.json()["batch_id"]
         row = _wait_batch(client, batch_id)["items"][0]
         asset_id = row["asset_id"]
+        assert row["ready_for_review"] is True
+        assert row["finished_at"]
 
         review = client.get(f"/api/assets/{asset_id}/review")
         assert review.status_code == 200
@@ -179,6 +181,12 @@ def test_review_api_and_batch_csv_closed_loop():
         item = batch["items"][0]
         assert item["review_decision"] == "high"
         assert item["review_reviewer"] == "张审核"
+        assert item["ready_for_review"] is False
+
+        batch_page = client.get(f"/batch/{batch_id}")
+        assert batch_page.status_code == 200
+        assert "待复核队列" in batch_page.text
+        assert "待复核优先" in batch_page.text
 
         csv_text = client.get(f"/api/batch/{batch_id}/export.csv").text
         assert "人工定级" in csv_text
@@ -189,6 +197,8 @@ def test_review_api_and_batch_csv_closed_loop():
         assert page.status_code == 200
         assert "人工复核" in page.text
         assert "保存人工定级" in page.text
+        chained = client.get(f"/assets/{asset_id}/elements?next=999")
+        assert "保存后进入下一张" in chained.text
 
         element_csv = client.get(f"/api/assets/{asset_id}/export.csv").text
         assert "人工定级" in element_csv

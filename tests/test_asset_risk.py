@@ -201,6 +201,42 @@ def test_summary_dedupes_same_source_across_elements():
         assert summary["level"] == "high"
         assert summary["unique_sources"] == 1
         assert summary["sources"] == ["https://www.shutterstock.com/image-photo/demo"]
+        assert len(summary["reason_items"]) == 1
+        item = summary["reason_items"][0]
+        assert item["sources"][0]["domain"] == "shutterstock.com"
+        assert summary["source_links"][0]["domain"] == "shutterstock.com"
+
+
+def test_reason_items_merge_same_text_and_keep_all_sources():
+    evidence = [
+        {
+            "detail": "同一段依据",
+            "level": "medium",
+            "right": "copyright",
+            "sources": [{"url": "https://a.example.com/x"}],
+        },
+        {
+            "detail": "同一段依据",
+            "level": "high",
+            "right": "copyright",
+            "sources": [{"url": "https://b.example.com/y"}],
+        },
+        {
+            "detail": "另一段依据",
+            "level": "review",
+            "right": "portrait",
+            "sources": [],
+        },
+    ]
+    items = asset_risk._reason_items(evidence)
+    assert len(items) == 2
+    merged = next(item for item in items if item["detail"] == "同一段依据")
+    assert merged["level"] == "high"
+    assert [source["domain"] for source in merged["sources"]] == [
+        "a.example.com",
+        "b.example.com",
+    ]
+    assert items[0]["detail"] == "同一段依据"
 
 
 def test_summary_floors_unchecked_coverage_to_review(monkeypatch):
