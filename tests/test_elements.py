@@ -680,6 +680,74 @@ def test_suppress_false_products_and_persons():
     assert id(normal_product) in identities
 
 
+def test_product_admission_rejects_sparse_auto_cutout_only():
+    mask = np.zeros((100, 100), dtype=np.uint8)
+    mask[10:40, 10:40] = 255
+    image = Image.new("RGB", (100, 100), "white")
+    sparse = elements.ElementCandidate(
+        kind="product", bbox=(0.10, 0.10, 0.60, 0.60), label="背景拼块",
+        confidence=0.6, source="auto:cutout",
+    )
+    manual = elements.ElementCandidate(
+        kind="product", bbox=sparse.bbox, label="人工产品",
+        confidence=0.6, source="manual",
+    )
+    kept = elements._suppress_false_elements(image, mask, [sparse, manual])
+    assert sparse not in kept
+    assert manual in kept
+
+
+def test_product_admission_requires_dense_large_auto_cutout():
+    image = Image.new("RGB", (100, 100), "white")
+    mask = np.zeros((100, 100), dtype=np.uint8)
+    mask[5:65, 5:70] = 255
+    sparse_large = elements.ElementCandidate(
+        kind="product", bbox=(0.0, 0.0, 0.9, 0.8), label="近整图背景",
+        confidence=0.6, source="auto:cutout",
+    )
+    dense_mask = np.zeros((100, 100), dtype=np.uint8)
+    dense_mask[5:75, 5:85] = 255
+    assert sparse_large not in elements._suppress_false_elements(image, mask, [sparse_large])
+    assert sparse_large in elements._suppress_false_elements(image, dense_mask, [sparse_large])
+    manual = elements.ElementCandidate(
+        kind="product", bbox=sparse_large.bbox, label="人工产品",
+        confidence=0.6, source="manual",
+    )
+    assert manual in elements._suppress_false_elements(image, mask, [manual])
+
+
+def test_product_admission_rejects_tiny_auto_cutout_not_manual():
+    image = Image.new("RGB", (100, 100), "white")
+    mask = np.full((100, 100), 255, dtype=np.uint8)
+    small = elements.ElementCandidate(
+        kind="product", bbox=(0.10, 0.10, 0.25, 0.25), label="碎片",
+        confidence=0.6, source="auto:cutout",
+    )
+    manual = elements.ElementCandidate(
+        kind="product", bbox=small.bbox, label="人工产品",
+        confidence=0.6, source="manual",
+    )
+    assert elements._suppress_false_elements(image, mask, [small, manual]) == [manual]
+
+
+def test_product_admission_rejects_text_dominated_auto_cutout_only():
+    image = Image.new("RGB", (100, 100), "white")
+    mask = np.full((100, 100), 255, dtype=np.uint8)
+    large = elements.ElementCandidate(
+        kind="product", bbox=(0.1, 0.1, 0.8, 0.8), label="文案底图",
+        confidence=0.6, source="auto:cutout",
+    )
+    text = elements.ElementCandidate(
+        kind="text", bbox=(0.2, 0.2, 0.7, 0.7), label="文案",
+        confidence=0.6, source="auto:ocr",
+    )
+    manual = elements.ElementCandidate(
+        kind="product", bbox=large.bbox, label="人工产品",
+        confidence=0.6, source="manual",
+    )
+    assert elements._suppress_false_elements(image, mask, [large, text, manual]) == [text, manual]
+
+
 def test_suppress_vlm_person_on_background():
     import numpy as np
 

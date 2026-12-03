@@ -1572,7 +1572,8 @@ def _suppress_false_elements(
     - VLM 产品在人物框内且面积很小：衣服/配饰被误标成产品；
     - VLM 产品/人物落在前景 mask 之外：背景物体被误标；
     - 面积 >0.40 的产品框包住人物：整图前景被当成产品（车+人并块的反向情形）；
-    - 面积 <0.05 的产品框与 logo/文字高度重叠：包装文字/标识碎片被当成产品。
+    - 面积 <0.05 的产品框与 logo/文字高度重叠：包装文字/标识碎片被当成产品；
+    - 自动 cutout 产品的低前景覆盖、近整图低覆盖、小碎片或文案占主导：不准入。
     """
     persons = [
         candidate
@@ -1583,6 +1584,12 @@ def _suppress_false_elements(
         candidate
         for candidate in candidates
         if candidate.kind in {ElementKind.logo.value, ElementKind.text.value}
+    ]
+    text_boxes = [
+        candidate.bbox
+        for candidate in logos_texts
+        if candidate.kind == ElementKind.text.value
+        and _bbox_area(candidate.bbox) >= float(settings.element_text_min_area)
     ]
     kept: list[ElementCandidate] = []
     for candidate in candidates:
@@ -1618,6 +1625,24 @@ def _suppress_false_elements(
             ):
                 continue
         elif candidate.kind == ElementKind.product.value:
+            if candidate.source == "auto:cutout":
+                # 连通域不到画面 2.5% 的矩形，多是包装/装饰碎片。
+                if area < 0.025:
+                    continue
+                # 面积较大的产品框若一半以上落在独立 OCR 文案上，优先按文案而非产品处理。
+                if area >= 0.30 and sum(
+                    max(0.0, min(candidate.bbox[2], box[2]) - max(candidate.bbox[0], box[0]))
+                    * max(0.0, min(candidate.bbox[3], box[3]) - max(candidate.bbox[1], box[1]))
+                    for box in text_boxes
+                ) / area >= 0.50:
+                    continue
+            if candidate.source == "auto:cutout" and coverage is not None:
+                # bbox 内前景不足 45%，不能把背景拼块冒充产品。
+                if coverage < 0.45:
+                    continue
+                # 近整图的大框若连通域仍覆盖不到 70%，多为背景拼块。
+                if area >= 0.60 and coverage < 0.70:
+                    continue
             if candidate.source == "auto:vlm":
                 if area < 0.15 and any(
                     _contained_overlap(candidate.bbox, person.bbox) >= 0.6
