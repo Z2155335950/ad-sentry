@@ -83,6 +83,32 @@ def test_generic_terms_are_p3(catalog):
     assert signals and signals[0]["level"] == "P3"
 
 
+def test_chery_tiggo_aliases_match(catalog):
+    matches = trademark.match_text("瑞虎8", catalog=catalog)
+    assert any(match.brand.mark == "瑞虎" and match.method == "cjk" for match in matches)
+    chery = trademark.match_text("CHERY", catalog=catalog)
+    assert any(match.brand.mark == "奇瑞" for match in chery)
+
+
+def test_single_cjk_brand_is_own_candidate(catalog):
+    signals = trademark.trademark_signals([_frame("瑞虎8")], catalog=catalog)
+    assert len(signals) == 1
+    signal = signals[0]
+    assert signal["level"] == "P3"
+    assert "自有品牌" in signal["suggestion"]
+    assert any(
+        ev.get("kind") == "metadata" and "自有品牌候选" in (ev.get("note") or "")
+        for ev in signal["evidence"]
+    )
+
+
+def test_explicit_own_brand_marks_are_p3(catalog):
+    signals = trademark.trademark_signals(
+        [_frame("NIKE")], catalog=catalog, own_brand_marks={"Nike"}
+    )
+    assert signals and signals[0]["level"] == "P3"
+
+
 def test_asr_transcript_hit_without_bbox(catalog):
     signals = trademark.trademark_signals([], "this ad features Nike", catalog=catalog)
     assert signals and signals[0]["level"] == "P1"

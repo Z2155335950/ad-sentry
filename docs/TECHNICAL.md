@@ -151,7 +151,19 @@ Laplacian 清晰度优先）→ `ocr`（逐帧）。
   粗分前景，失败时回退居中矩形；前景 mask 做连通域，最大非人脸组件作为产品主体，其余显著组件
   分配为装饰 / 其他元素；GrabCut 失败时用 Otsu + 距离变换 + 分水岭兜底；inpaint 背景；
   本地 Haar 人脸 / 全身级联补人物；工具层 logo 信号的 bbox 转成 logo 元素；OCR 行按水印
-  关键词或商标词表分成水印 / logo / 文字。结果写 `Element`，裁剪图落 `data/elements/<sha256>/`。
+  关键词（含 `@账号`、`.com/.cn/.net/.org`）或商标词表分成水印 / logo / 文字。结果写
+  `Element`，裁剪图落 `data/elements/<sha256>/`。
+- **文字粒度（2026-12-03）**：`_merge_text_blocks` 同时处理横排相邻行与竖排文案列——
+  竖长条（高 > 宽 ×1.5）、高度比 ≥0.6、纵向重叠 ≥0.5、横向间距 ≤0.6×较窄宽度的列并成
+  一个文案块；合并后 IoU ≥0.70 的重复框只留面积更大的一个。17 条代理集：文字召回
+  73%→82%、精确 48%→58%，整体 66.0%/48.6%→73.8%/54.7%，水印 0/4→4/4，p50 5.26→4.81s。
+  竖排合并对横排文案和包装文字不生效，但可能把本应分开的竖排文案并块，真实客户图需抽查。
+- **误报抑制（2026-12-03）**：`_suppress_false_elements` 在 `_dedupe` 前只做减法：
+  HOG 人物框被更大同类框包含 ≥0.8、无脸/HOG/VLM 支撑的方形大身体组件（>0.25）、
+  VLM 产品 <0.15 且 ≥60% 落在人物框内、VLM 产品/人物前景 mask 覆盖率 <0.08、
+  >0.40 的产品框包住人物 ≥50%、<0.05 的产品框与 logo/文字 IoU ≥0.5，均不保留。
+  17 条代理集：召回 73.8%→72.8%、精确 54.7%→59.1%、F1 62.8%→65.1%，产品精确
+  43%→60%、人物精确 53%→69%；代价是产品少 1 个命中。
 - **输出清理（2026-12-02）**：`cleanup_auto_elements` 在落库后、检索前清理自动元素：
   品牌锁定区 >25% 的 logo 用 OCR 行框修正（无对应行则删除）、装饰 >60% 面积删除、
   文字 <0.05% 面积删除、同类型 IoU >0.80 去重、类型上限沿用 `KIND_LIMITS`
@@ -159,11 +171,12 @@ Laplacian 清晰度优先）→ `ocr`（逐帧）。
   `ensure_for_asset` /
   `build_for_job` 用 per-asset 锁避免元素页与 worker 双拆。元素页默认精简视图，
   只展示产品/人物/logo/背景/水印，文字/装饰折叠并可一键展开。
-- **HOG 行人提案**：`element_person_hog`（默认开启）在人物候选之外跑 OpenCV HOG 行人检测
+- **HOG 行人提案**：`element_person_hog`（2026-12-03 起默认关闭）在人物候选之外跑 OpenCV HOG 行人检测
   （无模型、离线）。门控：SVM 权重 ≥`ELEMENT_PERSON_HOG_MIN_WEIGHT`（0.5）、框内至少
   50% 落在前景 mask、与已有人物框 IoU ≤0.3，单帧最多 4 个。17 条代理集：person 命中
   5→9（共 15）、整体 50%/47%→54%/47%，单图约 +0.5 个误检框、+0.06s；默认档 logo 仍为
-  10/12（与规则基线一致）。关闭开关即回到纯连通域人物。
+  10/12（与规则基线一致）。关闭原因：车图前轮会被判成行人（SVM 权重 0.84，无 CLIP
+  复核），演示口径优先精确；需要侧背影召回时显式打开并接受误检。
 - **人脸二次验证（2026-12-02）**：Haar 没有置信度，水花、纹理和边缘图案会产生误报。
   `celebrity.detect_faces` 在 Haar 之后做肤色占比 / 双眼 / 贴边验证：贴边框直接丢弃，
   低肤色框要求双眼齐全才保留（`CELEBRITY_FACE_VERIFY`，默认开；阈值
@@ -235,11 +248,25 @@ Laplacian 清晰度优先）→ `ocr`（逐帧）。
   一次。17 条代理集实测（VLM supplement 基线 66/103、64.1%/46.8%）：supplement
   **68/103、66.0%/43.0%**、p50 6.43s；refine 68/103、66.0%/42.8%、p50 7.14s；
   类别无关提案覆盖 31–40/58，召回 +2 但精确 −4，默认 off；保留它用于实例 mask、
-  人工框选贴边与「先提案、后分类」演示。
+  人工框选贴边与「先提案、后分类」演示。`decode` 按真实 ONNX 布局 `(1, 4+1+32, N)`
+  读取：第 5 行是置信度、第 6–37 行是 32 个 mask 系数；mask 先裁到实例框再出轮廓/
+  抠图，避免远处背景响应把轮廓拉到画面另一端（2026-12-03 修正）。
 - **产品框精修**：产品候选面积 >0.40 时，用 FastSAM 实例提案 + CLIP 分类，在退化
   产品框内找最大的 `product` 实例替换（`_product_refine`，只替换不新增）；模型缺失
-  自动跳过。17 条代理集：产品命中 4→6、整体召回 54.4%→56.3%、精确 47.1%→48.3%，
-  p50 +1.5s。CLIP 打分对预处理失败的框保留占位，保证分数与框一一对应。
+  自动跳过。精修框除「实例大部分在原框内」外，还必须覆盖原产品框 ≥
+  `ELEMENT_PRODUCT_REFINE_MIN_COVERAGE`（默认 0.70），否则保留原框，防止用半辆车
+  替换整辆车（2026-12-03）。17 条代理集：产品命中 4→6、整体召回 54.4%→56.3%、
+  精确 47.1%→48.3%，p50 +1.5s。CLIP 打分对预处理失败的框保留占位，保证分数与框
+  一一对应。
+- **调度计划（planner）**：`pipeline/planner.py` 在拆分后、元素检索前生成确定性计划，
+  输入为元素检索模式（off / local / live）、provider、整图反查等级（P0/P2/P3）、元素列表
+  与 SerpAPI 最近一小时计数；输出 `strategy`、`skip_paid_elements`、`max_element_searches`、
+  `paid_calls_estimate`、`quota`、`exact_pass` 和逐条 `reasons`。规则：整图 P0 且按次计费 →
+  跳过自动元素付费补搜（后台仍做本地 ORB 归属）；`manual` → 自动补搜 0；`fast` → 取
+  `ELEMENT_FAST_TARGETED` 与小时余额较小值；`element` → 按余额截断并优先关键元素；
+  离线/样例回放 → 全量但不计费。计划按素材 upsert 到 `AssetPlan`，元素页「调度决策」展示；
+  人工补搜和「检索全部」是显式操作，不受计划限制。计划是生成时快照，后台执行时额度变化
+  不回写。
 - **逐元素检索**：默认 `manual`（live）——job 同步链路做整图反查 + 拆分并标 `pending`；
   `workers/postprocess.py` 后台只做 ORB 归属，不再自动发起元素外部搜索；未归属的关键元素
   标 `manual`（待人工补搜），文字/水印/背景标 `not_searched`。元素页显示「建议补搜 N 个」
@@ -255,7 +282,8 @@ Laplacian 清晰度优先）→ `ocr`（逐帧）。
   勾选两个以上元素可合并（union bbox + GrabCut 贴边 + 重搜），卡片「拆分」可拖框从现有
   元素拆出新元素；`source=manual` / `manual:merge` / `manual:split` 的元素不会被「重新拆分」
   覆盖。删除与重新拆分都是两段确认，不依赖浏览器 `confirm` 弹窗。
-- **接口**：`GET /api/assets/{id}/elements`、`POST /api/assets/{id}/elements`、
+- **接口**：`GET /api/assets/{id}/elements`、`GET /api/assets/{id}/plan`、
+  `POST /api/assets/{id}/elements`、
   `POST /api/assets/{id}/elements/merge`、`POST /api/assets/{id}/elements/rebuild`、
   `POST /api/assets/{id}/elements/search`（manual 模式需 body `{"element_ids": [...]}`）、
   `PATCH /api/elements/{id}`、`DELETE /api/elements/{id}`、`POST /api/elements/{id}/split`、
@@ -486,7 +514,7 @@ Laplacian 清晰度优先）→ `ocr`（逐帧）。
 
 - **演示缓存**：`DEMO_MODE=true` 时工具优先读 `fixtures/cache/<tool>/<sha256>.json`，
   缓存缺失才回落 `TOOLS_MODE` 的 mock / live。`scripts/make_demo_cache.py` 从 flat mock 生成。
-- **回放**：`GET /demo` 列出五个场景，`GET /demo/replay/{id}` 打开结果页。
+- **回放**：`GET /demo` 列出六个场景（含 `stock_alamy` 与 `license_expiry` 两个高风险样本），`GET /demo/replay/{id}` 打开结果页。
   场景：高风险视频全链路、证据链与授权到期、干净占位素材、AI 球鞋素材、历史素材批量巡检。
 - **证据快照**：演示 / mock 的 `ref_url` 指向 `fixtures/evidence/` 下的本地页面，
   由 `/evidence` 静态路由提供；页面显式标注「演示数据」，不使用不可达的示例域名。
@@ -518,7 +546,7 @@ Laplacian 清晰度优先）→ `ocr`（逐帧）。
 | `make p4` | 三份授权书状态 + 挂接素材 + 复核动作落库 |
 | `make p5` | 飞书事件 mock 回环：验签、幂等、回执、卡片、复核链接 |
 | `make eval` | 跑评测集，生成 `eval_report.md` / `eval_report.json` |
-| `make demo` | 离线回放五个演示场景 |
+| `make demo` | 离线回放六个演示场景 |
 | `make p8` | 全量单测 + 延迟 / 误报 / 彩排 |
 | `make cleanup` | 手动执行一次 TTL 清理 |
 | `make test` / `make lint` / `make run` | 单测 / ruff / 开发服务器 |

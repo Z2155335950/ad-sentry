@@ -52,6 +52,7 @@ BRAND_DOMAINS: dict[str, tuple[str, ...]] = {
     "蜜雪冰城": ("mxbc.com",),
     "Apple": ("apple.com", "apple.com.cn"),
     "比亚迪": ("byd.com", "bydauto.com.cn"),
+    "奇瑞": ("chery.cn",),
     "蔚来": ("nio.com", "nio.cn"),
     "小鹏": ("xiaopeng.com", "heyxpeng.com"),
     "索尼": ("sony.com", "sony.com.cn"),

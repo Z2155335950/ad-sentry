@@ -17,7 +17,7 @@ from urllib.parse import urlsplit
 import httpx
 
 from app.config import settings
-from app.tools import base, features, imagelib
+from app.tools import base, features, imagelib, noise_domains
 
 logger = logging.getLogger(__name__)
 
@@ -39,6 +39,13 @@ STOCK_DOMAINS = (
     "vecteezy.com",
     "visualchina.com",
     "vcg.com",
+)
+# 免费图库：命中是真实来源线索，但许可仍需逐张核对（署名/肖像/商标），
+# 因此单独归类，不按付费图库抬到 P0。
+FREE_STOCK_DOMAINS = (
+    "pexels.com",
+    "pixabay.com",
+    "unsplash.com",
 )
 ECOMMERCE_DOMAINS = (
     "amazon.com",
@@ -98,6 +105,11 @@ def classify_domain(url: str) -> str:
     host = (parsed.hostname or "").lower()
     if not host:
         return "unknown"
+    if noise_domains.is_noise_host(host, parsed.path or ""):
+        return "noise"
+    for domain in FREE_STOCK_DOMAINS:
+        if host == domain or host.endswith("." + domain):
+            return "free_stock"
     for domain in STOCK_DOMAINS:
         if host == domain or host.endswith("." + domain):
             return "stock"
@@ -164,8 +176,16 @@ def normalize_vision_response(payload: dict) -> dict:
 
 def assess(normalized: dict) -> dict:
     """按 PROMPT §8.1 定级：full/partial + 图库域名 → P0；匹配页未知来源 → P1；
-    仅 visually similar → P2；无命中 → 不产出。"""
-    matches = normalized.get("matches") or []
+    仅 visually similar → P2；无命中 → 不产出。
+
+    技术噪声（搜索跳转包装、代理缩略图、缓存页）先剔除，不参与定级。
+    """
+    matches = [
+        item
+        for item in (normalized.get("matches") or [])
+        if isinstance(item, dict)
+        and not noise_domains.is_noise_url(str(item.get("url") or ""))
+    ]
     if not matches:
         return {"level": None, "confidence": None, "matches": []}
 
@@ -193,10 +213,17 @@ def finding_level(normalized: dict) -> str | None:
     - 只有品牌官网 strong → P3（待确认：品牌自有来源是归属线索，不是侵权证据）；
     - 只有视觉相似 → P3（待确认）；无命中 → None。
 
+    技术噪声（搜索跳转包装、代理缩略图、缓存页）先剔除，不参与定级。
+
     整图 Finding 没有 bbox，会应用到所有元素；不在这里收紧规则，exact 命中品牌
     官网或公开转载就会把整张干净广告抬成高风险（2026-12-01 复核：13/15）。
     """
-    matches = (normalized or {}).get("matches") or []
+    matches = [
+        match
+        for match in ((normalized or {}).get("matches") or [])
+        if isinstance(match, dict)
+        and not noise_domains.is_noise_url(str(match.get("url") or ""))
+    ]
     if not matches:
         return None
     strong = [
@@ -235,6 +262,17 @@ def _live_search(image_path: Path) -> dict:
     return normalize_vision_response(response.json())
 
 
+def _strip_noise(data: dict) -> dict:
+    """从命中里剔除技术噪声；缓存文件仍保留原始记录供审计。"""
+    if not isinstance(data, dict):
+        return data
+    kept, dropped = noise_domains.split_matches(data.get("matches") or [])
+    data["matches"] = kept
+    if dropped:
+        data.setdefault("_meta", {})["noise_filtered"] = dropped
+    return data
+
+
 def live_search(image_path: str | Path, *, scope: str = "element") -> dict:
     """元素级反查入口：按 IMAGE_SEARCH_PROVIDER 分派 Vision / SerpAPI。
 
@@ -248,11 +286,11 @@ def live_search(image_path: str | Path, *, scope: str = "element") -> dict:
     if provider == "baidu_qianfan":
         from app.tools import baidu_qianfan
 
-        return baidu_qianfan.search(Path(image_path))
+        return _strip_noise(baidu_qianfan.search(Path(image_path)))
     if provider == "baidu_image_search":
         from app.tools import baidu_image_search
 
-        return baidu_image_search.search(Path(image_path))
+        return _strip_noise(baidu_image_search.search(Path(image_path)))
     if provider == "serpapi":
         from app.tools import serpapi
 
@@ -271,6 +309,7 @@ def live_search(image_path: str | Path, *, scope: str = "element") -> dict:
                 exact = None
             if exact:
                 data = serpapi.merge_exact(data, exact)
+        data = _strip_noise(data)
         if features.enabled():
             try:
                 orb_stats = features.verify_matches(
@@ -281,7 +320,7 @@ def live_search(image_path: str | Path, *, scope: str = "element") -> dict:
                 logger.warning("ORB 复核失败，保留原图搜结果", exc_info=True)
         return data
     if provider == "google":
-        return _live_search(Path(image_path))
+        return _strip_noise(_live_search(Path(image_path)))
     raise base.ToolUnavailable(f"图搜 provider {provider} 未接入")
 
 

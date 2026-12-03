@@ -285,6 +285,7 @@ def attribute_to_queries(
     weak = {"similar", "visually_similar"}
     domain_rank = {
         "stock": 0,
+        "free_stock": 1,
         "official": 1,
         "ecommerce": 2,
         "news": 3,

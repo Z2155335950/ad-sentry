@@ -1,4 +1,4 @@
-"""演示回放接口：五个场景可离线打开，结果幂等且符合预置预期。"""
+"""演示回放接口：六个场景可离线打开，结果幂等且符合预置预期。"""
 
 from __future__ import annotations
 
@@ -13,19 +13,22 @@ def _client(monkeypatch) -> TestClient:
     return TestClient(app)
 
 
-def test_demo_index_lists_five_scenarios(monkeypatch):
+def test_demo_index_lists_scenarios(monkeypatch):
     with _client(monkeypatch) as client:
         response = client.get("/demo")
         assert response.status_code == 200
         titles = (
             "高风险视频全链路",
             "证据链与授权到期",
+            "图库同图：Alamy 素材",
             "干净占位素材",
             "AI 球鞋素材",
             "历史素材批量巡检",
         )
         for title in titles:
             assert title in response.text
+        assert "图库同图 → 高" in response.text
+        assert "授权到期 → 高" in response.text
 
 
 def test_replay_is_idempotent_and_keeps_evidence(monkeypatch):
@@ -55,6 +58,18 @@ def test_license_expiry_raises_bgm_with_license_evidence(monkeypatch):
         assert data["ledger"]["items"][0]["status"] == "expired"
 
 
+def test_stock_alamy_scenario_is_high(monkeypatch):
+    with _client(monkeypatch) as client:
+        data = client.get("/demo/replay/stock_alamy?format=json").json()
+        finding = next(
+            f for f in data["findings"] if f["category"] == "copyright_image"
+        )
+        assert finding["level"] == "P0"
+        assert any("Alamy" in (ev.get("note") or "") for ev in finding["evidence"])
+        assert data["card"] is not None
+        assert "P0" in data["card"]["header"]["title"]["content"]
+
+
 def test_recheck_pass_and_clean_ai_levels(monkeypatch):
     with _client(monkeypatch) as client:
         passed = client.get("/demo/replay/recheck_pass?format=json").json()
@@ -70,9 +85,9 @@ def test_batch_scan_totals(monkeypatch):
     with _client(monkeypatch) as client:
         batch = client.get("/demo/replay/batch_scan?format=json").json()["batch"]
 
-        assert batch["assets"] == 4
-        assert batch["totals"] == {"P0": 2, "P1": 1, "P2": 3, "P3": 1}
-        assert batch["needs_action"] == 3
+        assert batch["assets"] == 5
+        assert batch["totals"] == {"P0": 3, "P1": 1, "P2": 3, "P3": 1}
+        assert batch["needs_action"] == 4
 
 
 def test_csv_export_contains_required_columns_and_sources(monkeypatch):

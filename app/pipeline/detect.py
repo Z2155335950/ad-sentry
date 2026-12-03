@@ -137,11 +137,17 @@ def _run_logo(
 
 
 def _run_trademark(
-    extraction: dict, catalog: trademark.Catalog
+    extraction: dict,
+    catalog: trademark.Catalog,
+    *,
+    own_brand_marks: set[str] | None = None,
 ) -> list[dict]:
     transcript = (extraction.get("asr") or {}).get("text") or ""
     return trademark.trademark_signals(
-        extraction.get("frames") or [], transcript, catalog=catalog
+        extraction.get("frames") or [],
+        transcript,
+        catalog=catalog,
+        own_brand_marks=own_brand_marks,
     )
 
 
@@ -218,7 +224,15 @@ def run(
 
     if enabled("trademark_text"):
         _notify(on_stage, "trademark")
-        signals.extend(_run_trademark(extraction, catalog))
+        logo_marks = {
+            str(signal.get("dedupe_key", "")).split(":", 1)[1]
+            for signal in signals
+            if signal.get("category") == "logo"
+            and str(signal.get("dedupe_key", "")).startswith("logo:")
+        }
+        signals.extend(
+            _run_trademark(extraction, catalog, own_brand_marks=logo_marks)
+        )
 
     if enabled("ad_claim"):
         _notify(on_stage, "ad_claim")

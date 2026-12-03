@@ -67,6 +67,8 @@ SEED_BRANDS: dict[str, list[str]] = {
     "美的": ["美的", "Midea"],
     "格力": ["格力", "GREE"],
     "比亚迪": ["比亚迪", "BYD"],
+    "奇瑞": ["奇瑞", "CHERY", "Chery"],
+    "瑞虎": ["瑞虎", "TIGGO", "Tiggo"],
     "特斯拉": ["特斯拉", "Tesla"],
     "蔚来": ["蔚来", "NIO"],
     "小鹏": ["小鹏", "XPENG"],

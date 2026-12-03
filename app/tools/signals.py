@@ -44,6 +44,7 @@ def websearch_signals(result: base.ToolResult, *, frame: dict) -> list[dict]:
     )
     domain_labels = {
         "stock": "图库站点",
+        "free_stock": "免费图库",
         "official": "品牌官网",
         "ecommerce": "电商站点",
         "social": "社交平台",
@@ -76,10 +77,16 @@ def websearch_signals(result: base.ToolResult, *, frame: dict) -> list[dict]:
             "建议上线前核实素材授权来源。"
         )
     elif finding_level == "P2":
-        suggestion = (
-            f"检索到公开网络同图线索「{public_strong.get('title') or public_strong['url']}」，"
-            "来源与授权范围需人工确认后再投放。"
-        )
+        if public_strong.get("domain_kind") == "free_stock":
+            suggestion = (
+                f"检索到免费图库来源「{public_strong.get('title') or public_strong['url']}」，"
+                "免费许可仍需核对署名、肖像与商标条款后再投放。"
+            )
+        else:
+            suggestion = (
+                f"检索到公开网络同图线索「{public_strong.get('title') or public_strong['url']}」，"
+                "来源与授权范围需人工确认后再投放。"
+            )
     elif official_strong:
         suggestion = "检索到品牌官网来源，确认是否为本品牌授权素材。"
     else:

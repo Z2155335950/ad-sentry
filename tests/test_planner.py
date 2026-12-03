@@ -158,6 +158,19 @@ def test_plan_save_and_load_roundtrip(monkeypatch):
     assert loaded["strategy"] == "element"
 
 
+def test_plan_invalidated_after_element_change(monkeypatch):
+    init_db()
+    with Session(engine) as session:
+        asset = _asset(session)
+        item = _element(session, asset)
+        monkeypatch.setattr(elements, "element_search_mode", lambda: "local")
+        monkeypatch.setattr(base, "image_search_provider", lambda: "local_library")
+        plan = planner.build(session, asset, None, [], [item])
+        planner.save(session, asset, None, plan)
+        planner.invalidate(session, asset.id)
+        assert planner.load(session, asset.id) is None
+
+
 def test_skipped_plan_marks_elements_not_searched(monkeypatch):
     init_db()
     with Session(engine) as session:

@@ -7,6 +7,9 @@ from app.tools import websearch
 def test_classify_domain():
     assert websearch.classify_domain("https://www.shutterstock.com/image-photo/x") == "stock"
     assert websearch.classify_domain("https://stock.adobe.com/images/x") == "stock"
+    assert websearch.classify_domain("https://www.pexels.com/photo/x-123/") == "free_stock"
+    assert websearch.classify_domain("https://images.unsplash.com/photo-1") == "free_stock"
+    assert websearch.classify_domain("https://pixabay.com/photos/x-1/") == "free_stock"
     assert websearch.classify_domain("https://www.amazon.com/dp/B000") == "ecommerce"
     assert websearch.classify_domain("https://www.instagram.com/p/abc") == "social"
     assert websearch.classify_domain("https://medium.com/@someone/post") == "blog"

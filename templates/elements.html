@@ -432,7 +432,7 @@
     <p class="meta" style="margin:0">{{ plan.headline }}</p>
     <ul class="plan-reasons">
       {% for reason in plan.reasons %}
-      <li><span class="plan-rule mono">{{ reason.rule }}</span>{{ reason.detail }}</li>
+      <li><span class="plan-rule mono">{{ reason.rule }}</span> · {{ reason.detail }}</li>
       {% endfor %}
     </ul>
   </div>
@@ -600,7 +600,7 @@
   const NEXT_IDS = (new URLSearchParams(location.search).get("next") || "")
     .split(",").filter((value) => /^\d+$/.test(value));
   const DOMAIN_LABELS = {
-    stock: "版权图库", official: "品牌官网", social: "社交媒体",
+    stock: "版权图库", free_stock: "免费图库", official: "品牌官网", social: "社交媒体",
     news: "新闻网站", ecommerce: "电商", blog: "博客", unknown: "其他/未知",
   };
   const STATUS_LABELS = {

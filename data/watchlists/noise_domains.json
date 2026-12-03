@@ -1,0 +1,37 @@
+{
+  "note": "技术噪声域名表：搜索结果的跳转包装、代理缩略图、缓存页与图片搜索 UI。命中后不计入证据与风险定级；真实来源页（含图库、社交、新闻）不要加进来。",
+  "updated_at": "2026-12-03",
+  "host_suffixes": [
+    "gstatic.com",
+    "googleusercontent.com",
+    "lens.google.com",
+    "images.google.com",
+    "googleadservices.com",
+    "googlesyndication.com",
+    "th.bing.com",
+    "mm.bing.net",
+    "cc.bingj.com",
+    "cache.baiducontent.com",
+    "nourl.ubs.baidu.com",
+    "image.baidu.com",
+    "avatars.mds.yandex.net",
+    "images.weserv.nl",
+    "wsrv.nl"
+  ],
+  "host_patterns": [
+    "^(img|gimg)\\d+\\.baidu\\.com$",
+    "^im\\d+-tub(-[a-z]+)?\\.yandex\\.net$"
+  ],
+  "path_prefixes": [
+    {"host": "google.com", "prefix": "/goto"},
+    {"host": "google.com", "prefix": "/url"},
+    {"host": "google.com", "prefix": "/search"},
+    {"host": "google.com", "prefix": "/imgres"},
+    {"host": "bing.com", "prefix": "/images/search"},
+    {"host": "bing.com", "prefix": "/search"},
+    {"host": "yandex.com", "prefix": "/images/search"},
+    {"host": "yandex.ru", "prefix": "/images/search"},
+    {"host": "yandex.com", "prefix": "/search"},
+    {"host": "yandex.ru", "prefix": "/search"}
+  ]
+}

@@ -66,6 +66,7 @@ from app.tools import (
     celebrity,
     features,
     imagelib,
+    noise_domains,
     qwen_vl,
     trademark,
     websearch,
@@ -87,6 +88,16 @@ WATERMARK_RE = re.compile(
     r"getty|视觉中国|vcg|adobe\s*stock|dreamstime|123rf|alamy|depositphotos|demo)",
     re.IGNORECASE,
 )
+# 社媒账号、域名、角标常出现在图片边角，OCR 只读到文字，不会带 © 等关键词。
+WATERMARK_HANDLE_RE = re.compile(
+    r"(^\s*@|\.com\b|\.cn\b|\.net\b|\.org\b)",
+    re.IGNORECASE,
+)
+
+
+def is_watermark_text(text: str) -> bool:
+    """OCR 行是否更像水印/账号/域名，而不是广告正文。"""
+    return bool(WATERMARK_RE.search(text) or WATERMARK_HANDLE_RE.search(text))
 KIND_LIMITS = {
     ElementKind.product.value: 2,
     ElementKind.background.value: 1,
@@ -682,6 +693,30 @@ def _mask_to_outline(mask) -> list[tuple[float, float]] | None:
     return points if len(points) >= 3 else None
 
 
+def _crop_mask_to_bbox(mask, bbox, pad: float = 0.02):
+    """把实例 mask 裁到提案框内。
+
+    FastSAM 的 mask 常带远处的背景响应；不裁就取最大轮廓，会让元素轮廓和
+    透明抠图跑到画面另一处。裁完没有有效像素时返回 None，调用方回退矩形。
+    """
+    if mask is None:
+        return None
+    try:
+        import numpy as np
+    except Exception:
+        return mask
+    height, width = mask.shape[:2]
+    x1 = max(0, int((bbox[0] - pad) * width))
+    y1 = max(0, int((bbox[1] - pad) * height))
+    x2 = min(width, int((bbox[2] + pad) * width) + 1)
+    y2 = min(height, int((bbox[3] + pad) * height) + 1)
+    if x2 <= x1 or y2 <= y1:
+        return None
+    cropped = np.zeros_like(mask)
+    cropped[y1:y2, x1:x2] = mask[y1:y2, x1:x2]
+    return cropped if cropped.any() else None
+
+
 def _masked_cutout(image: Image.Image, mask, feather: float = 1.2) -> Image.Image | None:
     """把 mask 写进 alpha 通道，得到透明底元素图；feather 做软边，避免锯齿。"""
     if mask is None:
@@ -941,6 +976,31 @@ def _can_merge_text(
     return overlap / max(1e-6, min(width_a, width_b)) >= 0.50
 
 
+def _can_merge_vertical_text(
+    first: list[float], second: list[float]
+) -> bool:
+    """并排的竖排文字列：高度接近、纵向大幅重叠、横向间距很小。"""
+    height_a = first[3] - first[1]
+    height_b = second[3] - second[1]
+    width_a = first[2] - first[0]
+    width_b = second[2] - second[0]
+    if min(height_a, height_b, width_a, width_b) <= 0:
+        return False
+    # 只处理竖长条，避免把普通横排文案的相邻列并掉。
+    if height_a < width_a * 1.5 or height_b < width_b * 1.5:
+        return False
+    height = max(height_a, height_b)
+    if min(height_a, height_b) / height < 0.60:
+        return False
+    vertical_overlap = max(
+        0.0, min(first[3], second[3]) - max(first[1], second[1])
+    )
+    if vertical_overlap / min(height_a, height_b) < 0.50:
+        return False
+    horizontal_gap = max(second[0] - first[2], first[0] - second[2], 0.0)
+    return horizontal_gap <= 0.60 * min(width_a, width_b)
+
+
 def _merge_text_blocks(texts: list[ElementCandidate]) -> list[ElementCandidate]:
     """把相邻 OCR 行合并成文案块，贴近人工标注的粒度。"""
     items: list[list] = [[list(candidate.bbox), candidate] for candidate in texts]
@@ -957,7 +1017,10 @@ def _merge_text_blocks(texts: list[ElementCandidate]) -> list[ElementCandidate]:
                 if used[other_index]:
                     continue
                 other_bbox = items[other_index][0]
-                if not _can_merge_text(current, other_bbox):
+                if not (
+                    _can_merge_text(current, other_bbox)
+                    or _can_merge_vertical_text(current, other_bbox)
+                ):
                     continue
                 current = [
                     min(current[0], other_bbox[0]),
@@ -975,6 +1038,12 @@ def _merge_text_blocks(texts: list[ElementCandidate]) -> list[ElementCandidate]:
             (item[0][2] - item[0][0]) * (item[0][3] - item[0][1])
         )
     )
+    deduped: list[list] = []
+    for bbox, candidate in items:
+        if any(_iou(bbox, other) >= 0.70 for other, _ in deduped):
+            continue
+        deduped.append([bbox, candidate])
+    items = deduped
     filtered: list[list] = []
     kept: list[tuple[list[float], float]] = []
     for bbox, candidate in items:
@@ -1021,7 +1090,7 @@ def _text_candidates(ocr_lines: list[dict]) -> list[ElementCandidate]:
         if not text or bbox is None:
             continue
         # 椭圆/圆形常被 OCR 读成单个 "O"；单字符不作为文字元素，除非命中水印关键词。
-        if len(text.strip()) < 2 and not WATERMARK_RE.search(text):
+        if len(text.strip()) < 2 and not is_watermark_text(text):
             continue
         try:
             confidence = float(line.get("confidence"))
@@ -1095,7 +1164,7 @@ def _text_candidates(ocr_lines: list[dict]) -> list[ElementCandidate]:
         text = entry["text"]
         bbox = entry["bbox"]
         confidence = entry["confidence"]
-        if WATERMARK_RE.search(text):
+        if is_watermark_text(text):
             if len(watermarks) < KIND_LIMITS[ElementKind.watermark.value]:
                 watermarks.append(
                     ElementCandidate(
@@ -1474,6 +1543,103 @@ def _vlm_element_candidates(
     return found
 
 
+def _mask_coverage(mask, bbox: tuple[float, float, float, float]) -> float | None:
+    """归一化 bbox 内前景 mask 的占比；mask 缺失时返回 None。"""
+    if mask is None:
+        return None
+    try:
+        height, width = mask.shape[:2]
+    except Exception:
+        return None
+    x1 = max(0, min(width, int(round(bbox[0] * width))))
+    y1 = max(0, min(height, int(round(bbox[1] * height))))
+    x2 = max(0, min(width, int(round(bbox[2] * width))))
+    y2 = max(0, min(height, int(round(bbox[3] * height))))
+    region = mask[y1:y2, x1:x2]
+    if region.size == 0:
+        return 0.0
+    return float((region > 0).mean())
+
+
+def _suppress_false_elements(
+    image: Image.Image,
+    mask,
+    candidates: list[ElementCandidate],
+) -> list[ElementCandidate]:
+    """抑制产品/人物的典型误报，不改已有候选的框，只决定留不留。
+
+    - HOG 人物框被更大的同类框包含：同一人被重复提案，删小框；
+    - 大块身体组件没有脸/HOG/VLM 人物支撑且宽高比接近方形：多半是背景块；
+    - VLM 产品在人物框内且面积很小：衣服/配饰被误标成产品；
+    - VLM 产品/人物落在前景 mask 之外：背景物体被误标；
+    - 面积 >0.40 的产品框包住人物：整图前景被当成产品（车+人并块的反向情形）；
+    - 面积 <0.05 的产品框与 logo/文字高度重叠：包装文字/标识碎片被当成产品。
+    """
+    persons = [
+        candidate
+        for candidate in candidates
+        if candidate.kind == ElementKind.person.value
+    ]
+    logos_texts = [
+        candidate
+        for candidate in candidates
+        if candidate.kind in {ElementKind.logo.value, ElementKind.text.value}
+    ]
+    kept: list[ElementCandidate] = []
+    for candidate in candidates:
+        area = _bbox_area(candidate.bbox)
+        width = candidate.bbox[2] - candidate.bbox[0]
+        height = candidate.bbox[3] - candidate.bbox[1]
+        coverage = _mask_coverage(mask, candidate.bbox)
+        if candidate.kind == ElementKind.person.value:
+            if candidate.source == "auto:hog" and any(
+                other is not candidate
+                and _bbox_area(other.bbox) > area * 1.2
+                and _contained_overlap(candidate.bbox, other.bbox) >= 0.8
+                for other in persons
+            ):
+                continue
+            if (
+                candidate.source == "auto:vlm"
+                and coverage is not None
+                and coverage < 0.08
+                and area < 0.10
+            ):
+                continue
+            if (
+                candidate.source == "auto:body-component"
+                and area > 0.25
+                and width >= height * 0.9
+                and not any(
+                    other is not candidate
+                    and other.source != "auto:body-component"
+                    and _iou(candidate.bbox, other.bbox) > 0.0
+                    for other in persons
+                )
+            ):
+                continue
+        elif candidate.kind == ElementKind.product.value:
+            if candidate.source == "auto:vlm":
+                if area < 0.15 and any(
+                    _contained_overlap(candidate.bbox, person.bbox) >= 0.6
+                    for person in persons
+                ):
+                    continue
+                if coverage is not None and coverage < 0.08 and area < 0.20:
+                    continue
+            if area > 0.40 and any(
+                _contained_overlap(person.bbox, candidate.bbox) >= 0.5
+                for person in persons
+            ):
+                continue
+            if area < 0.05 and any(
+                _iou(candidate.bbox, other.bbox) >= 0.5 for other in logos_texts
+            ):
+                continue
+        kept.append(candidate)
+    return kept
+
+
 def _vlm_allowed_kinds() -> set[str]:
     raw = str(settings.element_vlm_kinds or "")
     kinds = {normalize_kind(part) for part in raw.split(",")}
@@ -1504,6 +1670,7 @@ def _fastsam_element(
 ) -> ElementCandidate:
     """实例提案 → 元素候选：bbox 用 FastSAM 实例框，轮廓/抠图用实例 mask。"""
     mask = fastsam.full_size_mask(proposal, image.size)
+    mask = _crop_mask_to_bbox(mask, proposal.bbox)
     outline = _mask_to_outline(mask) if mask is not None else None
     cutout = _masked_cutout(image, mask) if mask is not None else None
     return ElementCandidate(
@@ -1620,6 +1787,7 @@ def _pick_product_refinement(
     contain_required: float,
     min_area: float,
     max_area: float,
+    min_coverage: float = 0.0,
 ):
     """在退化产品框内选「最大的 product 实例」；返回 (proposal, prob) 或 None。"""
     picks = []
@@ -1631,6 +1799,10 @@ def _pick_product_refinement(
         if not (min_area <= area <= max_area):
             continue
         if _containment_ratio(bbox, product_bbox) < contain_required:
+            continue
+        # containment 只保证实例大部分在原框内；还要保证原框大部分被实例
+        # 覆盖，否则可能用半辆车替换整辆车。
+        if _containment_ratio(product_bbox, bbox) < min_coverage:
             continue
         picks.append((area, float(prob), proposal))
     if not picks:
@@ -1699,6 +1871,7 @@ def _product_refine(
         contain_required=contain_required,
         min_area=min_area,
         max_area=max_area,
+        min_coverage=float(settings.element_product_refine_min_coverage),
     )
     if picked is None:
         return candidates
@@ -2074,6 +2247,9 @@ def split_frame(
     candidates = _fastsam_candidates(image, candidates)
     candidates = _product_refine(image, candidates)
     candidates.extend(_logo_clip_candidates(image, candidates))
+    candidates = _suppress_false_elements(
+        image, union_mask if union_mask is not None else mask, candidates
+    )
     return _dedupe(candidates)
 
 
@@ -2379,7 +2555,8 @@ def _store_matches(
         or ("local_library" if mode == "local" else "google_vision")
     )
     distance = data.get("distance")
-    matches = data.get("matches") or []
+    # 跳转包装/代理缩略图/缓存页不计入证据；保留原始 data 供审计，只过滤落库。
+    matches, noise_dropped = noise_domains.split_matches(data.get("matches") or [])
     # 品牌线索取元素标签、同素材的文字/logo/水印标签与 Lens guess；命中品牌官网
     # 子域/地区站（chagee.us、vn.chagee.com…）的条目标 official，排序置顶。
     sibling_labels = session.exec(
@@ -2445,9 +2622,13 @@ def _store_matches(
     for row in rows[: settings.element_search_top_k]:
         session.add(row)
     element.search_status = "ok" if rows else "empty"
-    element.search_note = (
-        f"{provider} 命中 {len(rows)} 条" if rows else f"{provider} 未命中"
-    )
+    if rows:
+        note = f"{provider} 命中 {len(rows)} 条"
+    else:
+        note = f"{provider} 未命中"
+    if noise_dropped:
+        note += f"；已忽略技术噪声 {noise_dropped} 条"
+    element.search_note = note
     return rows
 
 
@@ -3193,11 +3374,21 @@ def cleanup_auto_elements(
             reverse=True,
         )
         chosen: list[Element] = []
+        seen_watermark_labels: set[str] = set()
         for element in group:
             box = parse_bbox(element.bbox)
             if box is None:
                 delete_ids.add(element.id)
                 continue
+            if kind == ElementKind.watermark.value:
+                # 整图平铺的图库水印会被 OCR 拆成多个同文本框；同文本只保留
+                # 置信度/面积最高的一个代表框，避免同一水印重复进人工复核队列。
+                label_key = " ".join((element.label or "").casefold().split())
+                if label_key:
+                    if label_key in seen_watermark_labels:
+                        delete_ids.add(element.id)
+                        continue
+                    seen_watermark_labels.add(label_key)
             if any(
                 _iou(box, other_box) > CLEANUP_DEDUPE_IOU
                 for other in chosen
@@ -3368,6 +3559,7 @@ def merge_elements(
     for item in items:
         _delete_element_rows(session, item)
     session.commit()
+    planner.invalidate(session, asset.id)
     return merged
 
 
@@ -3395,7 +3587,7 @@ def split_element(
     if normalized is None:
         raise ValueError("未知元素类型")
     base_label = element.label or ELEMENT_KIND_LABELS.get(normalized, normalized)
-    return _create_from_bbox(
+    created = _create_from_bbox(
         session,
         asset,
         kind=normalized,
@@ -3404,6 +3596,8 @@ def split_element(
         label=label or f"{base_label}（拆分）",
         source="manual:split",
     )
+    planner.invalidate(session, asset.id)
+    return created
 
 
 def add_manual(
@@ -3423,7 +3617,7 @@ def add_manual(
     parsed = parse_bbox(bbox)
     if parsed is None:
         raise ValueError("bbox 格式应为 x1,y1,x2,y2（0–1）")
-    return _create_from_bbox(
+    created = _create_from_bbox(
         session,
         asset,
         kind=normalized,
@@ -3432,6 +3626,8 @@ def add_manual(
         label=label.strip() or ELEMENT_KIND_LABELS.get(normalized, normalized),
         source="manual",
     )
+    planner.invalidate(session, asset.id)
+    return created
 
 
 def _brush_binary(mask_png: bytes, size: tuple[int, int]):
@@ -3636,14 +3832,17 @@ def update_element(
     session.add(element)
     session.commit()
     session.refresh(element)
+    planner.invalidate(session, element.asset_id)
     if search and settings.element_search_enabled:
         search_element(session, element)
     return element
 
 
 def delete_element(session: Session, element: Element) -> None:
+    asset_id = element.asset_id
     _delete_element_rows(session, element)
     session.commit()
+    planner.invalidate(session, asset_id)
 
 
 def search_all(

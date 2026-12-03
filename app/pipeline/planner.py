@@ -298,3 +298,13 @@ def load(session: Session, asset_id: int) -> dict | None:
         select(AssetPlan).where(AssetPlan.asset_id == asset_id)
     ).first()
     return row.payload if row is not None else None
+
+
+def invalidate(session: Session, asset_id: int) -> None:
+    """元素被人工新增/修改/删除后，旧计划的元素计数与目标已失真，删掉重算。"""
+    row = session.exec(
+        select(AssetPlan).where(AssetPlan.asset_id == asset_id)
+    ).first()
+    if row is not None:
+        session.delete(row)
+        session.commit()

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T13:56:43+00:00",
+ "generated_at": "2026-12-03T07:32:08+00:00",
  "dataset": "holdout_public_ads",
  "note": "公开品牌官网留出集，仅用于本地离线演示；图片不入库、不随仓库分发。",
  "total": 30,
@@ -10,8 +10,8 @@
   "low": 0,
   "unchecked": 0
  },
- "elements_total": 175,
- "findings_total": 49,
+ "elements_total": 174,
+ "findings_total": 51,
  "items": [
   {
    "filename": "avatr_07_kv_person.jpg",
@@ -34,7 +34,68 @@
     "reasons": [
      "画面出现人脸，涉及肖像权，请确认肖像授权与使用范围；若为 AI 生成人脸，按平台要求标注。",
      "人物：新闻网站命中「阿维塔副总裁解释为何紧急取消发布会：今晚直接公布价格_搜狐网」（full，相似度 0.90）；公开网络同图，需确认是否为授权来源；整图候选归属；ORB 复核：内点 253/312（81%），判定同图",
-     "人物：新闻网站命中「阿维塔副总裁解释为何紧急取消发布会：今晚直接公布价格_搜狐网」（full，相似度 0.90）；公开网络同图，需确认是否为授权来源；整图候选归属；ORB 复核：内点 253/312（81%），判定同图"
+     "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。"
+    ],
+    "reason_items": [
+     {
+      "detail": "画面出现人脸，涉及肖像权，请确认肖像授权与使用范围；若为 AI 生成人脸，按平台要求标注。",
+      "level": "medium",
+      "right": "portrait",
+      "right_label": "肖像权",
+      "sources": []
+     },
+     {
+      "detail": "人物：新闻网站命中「阿维塔副总裁解释为何紧急取消发布会：今晚直接公布价格_搜狐网」（full，相似度 0.90）；公开网络同图，需确认是否为授权来源；整图候选归属；ORB 复核：内点 253/312（81%），判定同图",
+      "level": "medium",
+      "right": "copyright",
+      "right_label": "著作权",
+      "sources": [
+       {
+        "url": "https://www.sohu.com/a/1094206653_115831",
+        "domain": "sohu.com",
+        "ref": "",
+        "provider": "whole_image_orb"
+       },
+       {
+        "url": "https://m.sohu.com/a/1094564225_100097944?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+        "domain": "m.sohu.com",
+        "ref": "",
+        "provider": "whole_image_orb"
+       },
+       {
+        "url": "https://finance.sina.com.cn/tech/digi/2026-07-03/doc-inifmrts2608993.shtml",
+        "domain": "finance.sina.com.cn",
+        "ref": "",
+        "provider": "whole_image_orb"
+       }
+      ]
+     },
+     {
+      "detail": "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。",
+      "level": "review",
+      "right": "copyright",
+      "right_label": "著作权",
+      "sources": [
+       {
+        "url": "https://www.avatr.com/en/07L",
+        "domain": "avatr.com",
+        "ref": "",
+        "provider": "finding"
+       },
+       {
+        "url": "https://chejiahao.m.autohome.com.cn/info/26761769",
+        "domain": "chejiahao.m.autohome.com.cn",
+        "ref": "",
+        "provider": "finding"
+       },
+       {
+        "url": "https://www.avatr.com/en/news?newsChId=b9b75c6d886fe42cbd9a3d49f1459478&newsEngId=",
+        "domain": "avatr.com",
+        "ref": "",
+        "provider": "finding"
+       }
+      ]
+     }
     ],
     "sources": [
      "https://www.avatr.com/en/07L",
@@ -42,6 +103,28 @@
      "https://www.avatr.com/en/news?newsChId=b9b75c6d886fe42cbd9a3d49f1459478&newsEngId=",
      "https://www.sohu.com/a/1094206653_115831",
      "https://m.sohu.com/a/1094564225_100097944?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334"
+    ],
+    "source_links": [
+     {
+      "url": "https://www.avatr.com/en/07L",
+      "domain": "avatr.com"
+     },
+     {
+      "url": "https://chejiahao.m.autohome.com.cn/info/26761769",
+      "domain": "chejiahao.m.autohome.com.cn"
+     },
+     {
+      "url": "https://www.sohu.com/a/1094206653_115831",
+      "domain": "sohu.com"
+     },
+     {
+      "url": "https://m.sohu.com/a/1094564225_100097944?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+      "domain": "m.sohu.com"
+     },
+     {
+      "url": "https://finance.sina.com.cn/tech/digi/2026-07-03/doc-inifmrts2608993.shtml",
+      "domain": "finance.sina.com.cn"
+     }
     ],
     "unique_sources": 6,
     "evidence_count": 5,
@@ -58,7 +141,7 @@
       "label": "著作权",
       "state": "evidence",
       "level": "medium",
-      "detail": "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。；人物：新闻网站命中「阿维塔副总裁解释为何紧急取消发布会：今晚直接公布价格_搜狐网」（full，相似度 0.90）；公开网络同图，需确认是否为授权来源；整图候选归属；ORB 复核：内点 253/312（81%），判定同图；人物：新闻网站命中「阿维塔副总裁解释为何紧急取消发布会：今晚直接公布价格_搜狐网」（full，相似度 0.90）；公开网络同图，需确认是否为授权来源；整图候选归属；ORB 复核：内点 253/312（81%），判定同图"
+      "detail": "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。；人物：新闻网站命中「阿维塔副总裁解释为何紧急取消发布会：今晚直接公布价格_搜狐网」（full，相似度 0.90）；公开网络同图，需确认是否为授权来源；整图候选归属；ORB 复核：内点 253/312（81%），判定同图"
      },
      {
       "right": "trademark",
@@ -200,14 +283,74 @@
     "verdict": "发现中风险线索（来源或授权待确认），建议人工复核后再投放。",
     "complete": true,
     "reasons": [
-     "产品主体：其他/未知命中「阿维塔_阿维塔汽车官网」（full，相似度 0.90）；公开网络同图，需确认是否为授权来源；整图候选归属；ORB 复核：内点 117/156（75%），判定同图",
+     "产品主体：其他/未知命中「新款阿维塔12上市标配四激光雷达/三电机2.9秒破百29.39万起售_车 ...」（full，相似度 0.90）；公开网络同图，需确认是否为授权来源；整图候选归属；ORB 复核：内点 192/228（84%），判定同图",
      "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。"
+    ],
+    "reason_items": [
+     {
+      "detail": "产品主体：其他/未知命中「新款阿维塔12上市标配四激光雷达/三电机2.9秒破百29.39万起售_车 ...」（full，相似度 0.90）；公开网络同图，需确认是否为授权来源；整图候选归属；ORB 复核：内点 192/228（84%），判定同图",
+      "level": "medium",
+      "right": "copyright",
+      "right_label": "著作权",
+      "sources": [
+       {
+        "url": "https://client.sina.com.cn/sales/20240411avatr/index.php?extparam=dark_id=2026-04-30_1641537045_5290573682705938__1777536661&luicode=awt_darwin&mid=5290573682705938&pos=Daerwen06",
+        "domain": "client.sina.com.cn",
+        "ref": "",
+        "provider": "whole_image_orb"
+       }
+      ]
+     },
+     {
+      "detail": "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。",
+      "level": "review",
+      "right": "copyright",
+      "right_label": "著作权",
+      "sources": [
+       {
+        "url": "https://www.avatr.com/12",
+        "domain": "avatr.com",
+        "ref": "",
+        "provider": "finding"
+       },
+       {
+        "url": "https://chejiahao.m.autohome.com.cn/info/25194837",
+        "domain": "chejiahao.m.autohome.com.cn",
+        "ref": "",
+        "provider": "finding"
+       },
+       {
+        "url": "https://share-m.kakamobi.com/m.toutiao.kakamobi.com/detail/?id=3476188",
+        "domain": "share-m.kakamobi.com",
+        "ref": "",
+        "provider": "finding"
+       }
+      ]
+     }
     ],
     "sources": [
      "https://www.avatr.com/12",
      "https://chejiahao.m.autohome.com.cn/info/25194837",
      "https://share-m.kakamobi.com/m.toutiao.kakamobi.com/detail/?id=3476188",
      "https://client.sina.com.cn/sales/20240411avatr/index.php?extparam=dark_id=2026-04-30_1641537045_5290573682705938__1777536661&luicode=awt_darwin&mid=5290573682705938&pos=Daerwen06"
+    ],
+    "source_links": [
+     {
+      "url": "https://www.avatr.com/12",
+      "domain": "avatr.com"
+     },
+     {
+      "url": "https://chejiahao.m.autohome.com.cn/info/25194837",
+      "domain": "chejiahao.m.autohome.com.cn"
+     },
+     {
+      "url": "https://share-m.kakamobi.com/m.toutiao.kakamobi.com/detail/?id=3476188",
+      "domain": "share-m.kakamobi.com"
+     },
+     {
+      "url": "https://client.sina.com.cn/sales/20240411avatr/index.php?extparam=dark_id=2026-04-30_1641537045_5290573682705938__1777536661&luicode=awt_darwin&mid=5290573682705938&pos=Daerwen06",
+      "domain": "client.sina.com.cn"
+     }
     ],
     "unique_sources": 4,
     "evidence_count": 2,
@@ -224,7 +367,7 @@
       "label": "著作权",
       "state": "evidence",
       "level": "medium",
-      "detail": "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。；产品主体：其他/未知命中「阿维塔_阿维塔汽车官网」（full，相似度 0.90）；公开网络同图，需确认是否为授权来源；整图候选归属；ORB 复核：内点 117/156（75%），判定同图"
+      "detail": "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。；产品主体：其他/未知命中「新款阿维塔12上市标配四激光雷达/三电机2.9秒破百29.39万起售_车 ...」（full，相似度 0.90）；公开网络同图，需确认是否为授权来源；整图候选归属；ORB 复核：内点 192/228（84%），判定同图"
      },
      {
       "right": "trademark",
@@ -282,10 +425,10 @@
       "element_id": 7,
       "kind": "product",
       "kind_label": "产品主体",
-      "label": "产品主体（FastSAM）",
+      "label": "产品主体",
       "level": "medium",
       "risk_label": "中",
-      "reason": "著作权：其他/未知命中「阿维塔_阿维塔汽车官网」（full，相似度 0.90）；公开网络同图，需确认是否为授权来源；整图候选归属；ORB 复核：内点 117/156（75%），判定同图"
+      "reason": "著作权：其他/未知命中「新款阿维塔12上市标配四激光雷达/三电机2.9秒破百29.39万起售_车 ...」（full，相似度 0.90）；公开网络同图，需确认是否为授权来源；整图候选归属；ORB 复核：内点 192/228（84%），判定同图"
      },
      {
       "element_id": 8,
@@ -345,10 +488,48 @@
     "reasons": [
      "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。"
     ],
+    "reason_items": [
+     {
+      "detail": "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。",
+      "level": "review",
+      "right": "copyright",
+      "right_label": "著作权",
+      "sources": [
+       {
+        "url": "https://www.avatr.com/en",
+        "domain": "avatr.com",
+        "ref": "",
+        "provider": "finding"
+       },
+       {
+        "url": "https://www.avatr.com/en/06",
+        "domain": "avatr.com",
+        "ref": "",
+        "provider": "finding"
+       },
+       {
+        "url": "https://avatruae.com/avatr-12-review-premium-electric-gran-coupe-in-uae/",
+        "domain": "avatruae.com",
+        "ref": "",
+        "provider": "finding"
+       }
+      ]
+     }
+    ],
     "sources": [
      "https://www.avatr.com/en",
      "https://www.avatr.com/en/06",
      "https://avatruae.com/avatr-12-review-premium-electric-gran-coupe-in-uae/"
+    ],
+    "source_links": [
+     {
+      "url": "https://www.avatr.com/en",
+      "domain": "avatr.com"
+     },
+     {
+      "url": "https://avatruae.com/avatr-12-review-premium-electric-gran-coupe-in-uae/",
+      "domain": "avatruae.com"
+     }
     ],
     "unique_sources": 3,
     "evidence_count": 1,
@@ -402,29 +583,29 @@
     },
     "unchecked": [
      "外观设计 1 个元素未检查",
-     "著作权 2 个元素未检查"
+     "著作权 1 个元素未检查"
     ],
     "capability_gaps": [
      "外观设计"
     ],
     "counts": {
      "high": 0,
-     "medium": 0,
+     "medium": 1,
      "review": 0,
      "low": 0,
-     "unchecked": 2
+     "unchecked": 1
     },
     "elements": 2,
-    "with_source": 0,
+    "with_source": 1,
     "top": [
      {
       "element_id": 10,
       "kind": "product",
       "kind_label": "产品主体",
-      "label": "产品主体（FastSAM）",
-      "level": null,
-      "risk_label": "未检查",
-      "reason": "著作权：元素未检索（unavailable）；结果待补。"
+      "label": "产品主体",
+      "level": "medium",
+      "risk_label": "中",
+      "reason": "著作权：其他/未知命中「AVATR Global | Intelligent Luxury EV Companion」（full，相似度 0.90）；公开网络同图，需确认是否为授权来源；整图候选归属；ORB 复核：内点 178/202（88%），判定同图"
      },
      {
       "element_id": 11,
@@ -472,15 +653,65 @@
     "verdict": "存在待核实的线索或未识别品牌元素，建议人工补证后再定级。",
     "complete": true,
     "reasons": [
-     "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。"
+     "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。",
+     "命中品牌词「瑞虎」（瑞虎，中文匹配）；画面仅出现该品牌词，疑似广告主自有品牌，需确认投放主体后按自有品牌处理。"
+    ],
+    "reason_items": [
+     {
+      "detail": "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。",
+      "level": "review",
+      "right": "copyright",
+      "right_label": "著作权",
+      "sources": [
+       {
+        "url": "https://www.chery.cn/vehicles/tiggo8leopard/",
+        "domain": "chery.cn",
+        "ref": "",
+        "provider": "finding"
+       },
+       {
+        "url": "https://auto.news18a.com/news/storys_297238.html",
+        "domain": "auto.news18a.com",
+        "ref": "",
+        "provider": "finding"
+       },
+       {
+        "url": "https://www.sgpetch.co.uk/motability/chery/tiggo8",
+        "domain": "sgpetch.co.uk",
+        "ref": "",
+        "provider": "finding"
+       }
+      ]
+     },
+     {
+      "detail": "命中品牌词「瑞虎」（瑞虎，中文匹配）；画面仅出现该品牌词，疑似广告主自有品牌，需确认投放主体后按自有品牌处理。",
+      "level": "low",
+      "right": "trademark",
+      "right_label": "商标权",
+      "sources": []
+     }
     ],
     "sources": [
      "https://www.chery.cn/vehicles/tiggo8leopard/",
      "https://auto.news18a.com/news/storys_297238.html",
      "https://www.sgpetch.co.uk/motability/chery/tiggo8"
     ],
+    "source_links": [
+     {
+      "url": "https://www.chery.cn/vehicles/tiggo8leopard/",
+      "domain": "chery.cn"
+     },
+     {
+      "url": "https://auto.news18a.com/news/storys_297238.html",
+      "domain": "auto.news18a.com"
+     },
+     {
+      "url": "https://www.sgpetch.co.uk/motability/chery/tiggo8",
+      "domain": "sgpetch.co.uk"
+     }
+    ],
     "unique_sources": 3,
-    "evidence_count": 1,
+    "evidence_count": 2,
     "rights": [
      {
       "right": "portrait",
@@ -499,9 +730,9 @@
      {
       "right": "trademark",
       "label": "商标权",
-      "state": "checked",
-      "level": null,
-      "detail": ""
+      "state": "evidence",
+      "level": "low",
+      "detail": "命中品牌词「瑞虎」（瑞虎，中文匹配）；画面仅出现该品牌词，疑似广告主自有品牌，需确认投放主体后按自有品牌处理。"
      },
      {
       "right": "ad_compliance",
@@ -531,53 +762,41 @@
     },
     "unchecked": [
      "外观设计 1 个元素未检查",
-     "字体 1 个元素未检查",
-     "肖像权 1 个元素未检查",
      "著作权 3 个元素未检查"
     ],
     "capability_gaps": [
-     "外观设计",
-     "字体"
+     "外观设计"
     ],
     "counts": {
      "high": 0,
      "medium": 0,
-     "review": 0,
-     "low": 1,
-     "unchecked": 3
+     "review": 1,
+     "low": 0,
+     "unchecked": 2
     },
-    "elements": 4,
+    "elements": 3,
     "with_source": 0,
     "top": [
      {
-      "element_id": 14,
-      "kind": "text",
-      "kind_label": "文字",
-      "label": "瑞虎8",
-      "level": "low",
-      "risk_label": "低",
-      "reason": "商标权：文字未命中商标词表。"
+      "element_id": 13,
+      "kind": "logo",
+      "kind_label": "logo / 标识",
+      "label": "瑞虎",
+      "level": "review",
+      "risk_label": "待确认",
+      "reason": "著作权：元素待人工补搜；结果待补。"
      },
      {
       "element_id": 12,
       "kind": "product",
       "kind_label": "产品主体",
-      "label": "产品主体（FastSAM）",
+      "label": "产品主体",
       "level": null,
       "risk_label": "未检查",
-      "reason": "著作权：元素未检索（unavailable）；结果待补。"
+      "reason": "著作权：元素待人工补搜；结果待补。"
      },
      {
-      "element_id": 13,
-      "kind": "person",
-      "kind_label": "人物",
-      "label": "人物",
-      "level": null,
-      "risk_label": "未检查",
-      "reason": "肖像权：人物元素未检测到可识别人脸；肖像授权需人工确认。"
-     },
-     {
-      "element_id": 15,
+      "element_id": 14,
       "kind": "background",
       "kind_label": "背景",
       "label": "背景",
@@ -595,15 +814,21 @@
      "level": "P3",
      "confidence": 0.5,
      "suggestion": "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。"
+    },
+    {
+     "category": "trademark_text",
+     "category_label": "商标词与文案",
+     "level": "P3",
+     "confidence": 0.72,
+     "suggestion": "命中品牌词「瑞虎」（瑞虎，中文匹配）；画面仅出现该品牌词，疑似广告主自有品牌，需确认投放主体后按自有品牌处理。"
     }
    ],
    "element_counts": {
     "background": 1,
-    "person": 1,
-    "product": 1,
-    "text": 1
+    "logo": 1,
+    "product": 1
    },
-   "element_total": 4
+   "element_total": 3
   },
   {
    "filename": "chery_tiggo9_front.png",
@@ -624,15 +849,65 @@
     "verdict": "存在待核实的线索或未识别品牌元素，建议人工补证后再定级。",
     "complete": true,
     "reasons": [
-     "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。"
+     "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。",
+     "命中品牌词「瑞虎」（瑞虎，中文匹配）；画面仅出现该品牌词，疑似广告主自有品牌，需确认投放主体后按自有品牌处理。"
+    ],
+    "reason_items": [
+     {
+      "detail": "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。",
+      "level": "review",
+      "right": "copyright",
+      "right_label": "著作权",
+      "sources": [
+       {
+        "url": "https://www.chery.cn/vehicles/tiggo9/",
+        "domain": "chery.cn",
+        "ref": "",
+        "provider": "finding"
+       },
+       {
+        "url": "https://m.gasgoo.com/news/70454879.html",
+        "domain": "m.gasgoo.com",
+        "ref": "",
+        "provider": "finding"
+       },
+       {
+        "url": "https://www.bitauto.my/zh/wiki/奇瑞 Jaecoo 8/",
+        "domain": "bitauto.my",
+        "ref": "",
+        "provider": "finding"
+       }
+      ]
+     },
+     {
+      "detail": "命中品牌词「瑞虎」（瑞虎，中文匹配）；画面仅出现该品牌词，疑似广告主自有品牌，需确认投放主体后按自有品牌处理。",
+      "level": "low",
+      "right": "trademark",
+      "right_label": "商标权",
+      "sources": []
+     }
     ],
     "sources": [
      "https://www.chery.cn/vehicles/tiggo9/",
      "https://m.gasgoo.com/news/70454879.html",
      "https://www.bitauto.my/zh/wiki/奇瑞 Jaecoo 8/"
     ],
+    "source_links": [
+     {
+      "url": "https://www.chery.cn/vehicles/tiggo9/",
+      "domain": "chery.cn"
+     },
+     {
+      "url": "https://m.gasgoo.com/news/70454879.html",
+      "domain": "m.gasgoo.com"
+     },
+     {
+      "url": "https://www.bitauto.my/zh/wiki/奇瑞 Jaecoo 8/",
+      "domain": "bitauto.my"
+     }
+    ],
     "unique_sources": 3,
-    "evidence_count": 1,
+    "evidence_count": 2,
     "rights": [
      {
       "right": "portrait",
@@ -651,9 +926,9 @@
      {
       "right": "trademark",
       "label": "商标权",
-      "state": "checked",
-      "level": null,
-      "detail": ""
+      "state": "evidence",
+      "level": "low",
+      "detail": "命中品牌词「瑞虎」（瑞虎，中文匹配）；画面仅出现该品牌词，疑似广告主自有品牌，需确认投放主体后按自有品牌处理。"
      },
      {
       "right": "ad_compliance",
@@ -693,33 +968,33 @@
     "counts": {
      "high": 0,
      "medium": 0,
-     "review": 0,
-     "low": 1,
+     "review": 1,
+     "low": 0,
      "unchecked": 2
     },
     "elements": 3,
     "with_source": 0,
     "top": [
      {
-      "element_id": 17,
+      "element_id": 25,
       "kind": "text",
       "kind_label": "文字",
       "label": "全新一代瑞虎9",
-      "level": "low",
-      "risk_label": "低",
-      "reason": "商标权：文字未命中商标词表。"
+      "level": "review",
+      "risk_label": "待确认",
+      "reason": "商标权：命中品牌词「瑞虎」（瑞虎，中文匹配）；画面仅出现该品牌词，疑似广告主自有品牌，需确认投放主体后按自有品牌处理。"
      },
      {
-      "element_id": 16,
+      "element_id": 24,
       "kind": "product",
       "kind_label": "产品主体",
       "label": "产品主体",
       "level": null,
       "risk_label": "未检查",
-      "reason": "著作权：元素未检索（unavailable）；结果待补。"
+      "reason": "著作权：元素待人工补搜；结果待补。"
      },
      {
-      "element_id": 18,
+      "element_id": 26,
       "kind": "background",
       "kind_label": "背景",
       "label": "背景",
@@ -737,6 +1012,13 @@
      "level": "P3",
      "confidence": 0.5,
      "suggestion": "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。"
+    },
+    {
+     "category": "trademark_text",
+     "category_label": "商标词与文案",
+     "level": "P3",
+     "confidence": 0.72,
+     "suggestion": "命中品牌词「瑞虎」（瑞虎，中文匹配）；画面仅出现该品牌词，疑似广告主自有品牌，需确认投放主体后按自有品牌处理。"
     }
    ],
    "element_counts": {
@@ -768,11 +1050,71 @@
      "背景：新闻网站命中「多重冲击下，海尔智家2025年业绩双创新高_新浪财经」（full，相似度 0.90）；公开网络同图，需确认是否为授权来源；整图候选归属；ORB 复核：内点 133/154（86%），判定同图",
      "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。"
     ],
+    "reason_items": [
+     {
+      "detail": "背景：新闻网站命中「多重冲击下，海尔智家2025年业绩双创新高_新浪财经」（full，相似度 0.90）；公开网络同图，需确认是否为授权来源；整图候选归属；ORB 复核：内点 133/154（86%），判定同图",
+      "level": "medium",
+      "right": "copyright",
+      "right_label": "著作权",
+      "sources": [
+       {
+        "url": "https://finance.sina.com.cn/wm/2026-03-27/doc-inhsmnzu2071468.shtml",
+        "domain": "finance.sina.com.cn",
+        "ref": "",
+        "provider": "whole_image_orb"
+       }
+      ]
+     },
+     {
+      "detail": "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。",
+      "level": "review",
+      "right": "copyright",
+      "right_label": "著作权",
+      "sources": [
+       {
+        "url": "https://www.haier.com/markets/2026seeker/",
+        "domain": "haier.com",
+        "ref": "",
+        "provider": "finding"
+       },
+       {
+        "url": "https://www.huawei.com/en/media-center/transform/14/12-midea",
+        "domain": "huawei.com",
+        "ref": "",
+        "provider": "finding"
+       },
+       {
+        "url": "https://news.samsung.com/us/samsung-most-recommended-home-appliance-tv-brand-according-to-acsi/",
+        "domain": "news.samsung.com",
+        "ref": "",
+        "provider": "finding"
+       }
+      ]
+     }
+    ],
     "sources": [
      "https://www.haier.com/markets/2026seeker/",
      "https://www.huawei.com/en/media-center/transform/14/12-midea",
      "https://news.samsung.com/us/samsung-most-recommended-home-appliance-tv-brand-according-to-acsi/",
      "https://finance.sina.com.cn/wm/2026-03-27/doc-inhsmnzu2071468.shtml"
+    ],
+    "source_links": [
+     {
+      "url": "https://www.haier.com/markets/2026seeker/",
+      "domain": "haier.com"
+     },
+     {
+      "url": "https://www.huawei.com/en/media-center/transform/14/12-midea",
+      "domain": "huawei.com"
+     },
+     {
+      "url": "https://news.samsung.com/us/samsung-most-recommended-home-appliance-tv-brand-according-to-acsi/",
+      "domain": "news.samsung.com"
+     },
+     {
+      "url": "https://finance.sina.com.cn/wm/2026-03-27/doc-inhsmnzu2071468.shtml",
+      "domain": "finance.sina.com.cn"
+     }
     ],
     "unique_sources": 4,
     "evidence_count": 2,
@@ -844,7 +1186,7 @@
     "with_source": 1,
     "top": [
      {
-      "element_id": 27,
+      "element_id": 23,
       "kind": "background",
       "kind_label": "背景",
       "label": "背景",
@@ -853,7 +1195,7 @@
       "reason": "著作权：新闻网站命中「多重冲击下，海尔智家2025年业绩双创新高_新浪财经」（full，相似度 0.90）；公开网络同图，需确认是否为授权来源；整图候选归属；ORB 复核：内点 133/154（86%），判定同图"
      },
      {
-      "element_id": 21,
+      "element_id": 17,
       "kind": "text",
       "kind_label": "文字",
       "label": "BSeeker套系全球首套L4级智能体家电",
@@ -862,7 +1204,7 @@
       "reason": "商标权：文字未命中商标词表。"
      },
      {
-      "element_id": 22,
+      "element_id": 18,
       "kind": "text",
       "kind_label": "文字",
       "label": "三凭感知前行",
@@ -871,7 +1213,7 @@
       "reason": "商标权：文字未命中商标词表。"
      },
      {
-      "element_id": 23,
+      "element_id": 19,
       "kind": "text",
       "kind_label": "文字",
       "label": "为探索而生",
@@ -880,13 +1222,13 @@
       "reason": "商标权：文字未命中商标词表。"
      },
      {
-      "element_id": 19,
+      "element_id": 15,
       "kind": "product",
       "kind_label": "产品主体",
       "label": "产品主体",
       "level": null,
       "risk_label": "未检查",
-      "reason": "著作权：元素未检索（unavailable）；结果待补。"
+      "reason": "著作权：元素待人工补搜；结果待补。"
      }
     ],
     "action": "建议人工确认来源与授权范围，再决定是否上线。"
@@ -930,10 +1272,55 @@
      "画面出现人脸，涉及肖像权，请确认肖像授权与使用范围；若为 AI 生成人脸，按平台要求标注。",
      "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。"
     ],
+    "reason_items": [
+     {
+      "detail": "画面出现人脸，涉及肖像权，请确认肖像授权与使用范围；若为 AI 生成人脸，按平台要求标注。",
+      "level": "medium",
+      "right": "portrait",
+      "right_label": "肖像权",
+      "sources": []
+     },
+     {
+      "detail": "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。",
+      "level": "review",
+      "right": "copyright",
+      "right_label": "著作权",
+      "sources": [
+       {
+        "url": "https://www.haier.com/markets/2026yxxl/",
+        "domain": "haier.com",
+        "ref": "",
+        "provider": "finding"
+       },
+       {
+        "url": "https://www.haier.com/press-events/news/20230504_209326.shtml",
+        "domain": "haier.com",
+        "ref": "",
+        "provider": "finding"
+       },
+       {
+        "url": "https://www.samsung.com/us/lifestyle-tvs/the-frame/65-inch-the-frame-pro-neo-qled-4k-tv-ls03hw-sku-qn65ls03hwfxza/",
+        "domain": "samsung.com",
+        "ref": "",
+        "provider": "finding"
+       }
+      ]
+     }
+    ],
     "sources": [
      "https://www.haier.com/markets/2026yxxl/",
      "https://www.haier.com/press-events/news/20230504_209326.shtml",
      "https://www.samsung.com/us/lifestyle-tvs/the-frame/65-inch-the-frame-pro-neo-qled-4k-tv-ls03hw-sku-qn65ls03hwfxza/"
+    ],
+    "source_links": [
+     {
+      "url": "https://www.haier.com/markets/2026yxxl/",
+      "domain": "haier.com"
+     },
+     {
+      "url": "https://www.samsung.com/us/lifestyle-tvs/the-frame/65-inch-the-frame-pro-neo-qled-4k-tv-ls03hw-sku-qn65ls03hwfxza/",
+      "domain": "samsung.com"
+     }
     ],
     "unique_sources": 3,
     "evidence_count": 2,
@@ -1003,7 +1390,7 @@
     "with_source": 0,
     "top": [
      {
-      "element_id": 28,
+      "element_id": 27,
       "kind": "person",
       "kind_label": "人物",
       "label": "人物",
@@ -1012,7 +1399,7 @@
       "reason": "肖像权：画面出现人脸，涉及肖像权，请确认肖像授权与使用范围；若为 AI 生成人脸，按平台要求标注。"
      },
      {
-      "element_id": 31,
+      "element_id": 30,
       "kind": "background",
       "kind_label": "背景",
       "label": "背景",
@@ -1021,7 +1408,7 @@
       "reason": "肖像权：画面出现人脸，涉及肖像权，请确认肖像授权与使用范围；若为 AI 生成人脸，按平台要求标注。"
      },
      {
-      "element_id": 32,
+      "element_id": 31,
       "kind": "other",
       "kind_label": "其他",
       "label": "未识别前景",
@@ -1030,16 +1417,16 @@
       "reason": "肖像权：画面出现人脸，涉及肖像权，请确认肖像授权与使用范围；若为 AI 生成人脸，按平台要求标注。"
      },
      {
-      "element_id": 29,
+      "element_id": 28,
       "kind": "logo",
       "kind_label": "logo / 标识",
       "label": "海尔",
       "level": "review",
       "risk_label": "待确认",
-      "reason": "著作权：元素未检索（unavailable）；结果待补。"
+      "reason": "著作权：元素待人工补搜；结果待补。"
      },
      {
-      "element_id": 30,
+      "element_id": 29,
       "kind": "text",
       "kind_label": "文字",
       "label": "漫步云溪间生活自悠然",
@@ -1096,10 +1483,52 @@
     "reasons": [
      "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。"
     ],
+    "reason_items": [
+     {
+      "detail": "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。",
+      "level": "review",
+      "right": "copyright",
+      "right_label": "著作权",
+      "sources": [
+       {
+        "url": "https://www.mi.com/shop/buy/detail?product_id=23575",
+        "domain": "mi.com",
+        "ref": "",
+        "provider": "finding"
+       },
+       {
+        "url": "https://www.jd.com/hprm/7374100c547c01086c3.html",
+        "domain": "jd.com",
+        "ref": "",
+        "provider": "finding"
+       },
+       {
+        "url": "https://www.haier.com/markets/2026haier1111/",
+        "domain": "haier.com",
+        "ref": "",
+        "provider": "finding"
+       }
+      ]
+     }
+    ],
     "sources": [
      "https://www.mi.com/shop/buy/detail?product_id=23575",
      "https://www.jd.com/hprm/7374100c547c01086c3.html",
      "https://www.haier.com/markets/2026haier1111/"
+    ],
+    "source_links": [
+     {
+      "url": "https://www.mi.com/shop/buy/detail?product_id=23575",
+      "domain": "mi.com"
+     },
+     {
+      "url": "https://www.jd.com/hprm/7374100c547c01086c3.html",
+      "domain": "jd.com"
+     },
+     {
+      "url": "https://www.haier.com/markets/2026haier1111/",
+      "domain": "haier.com"
+     }
     ],
     "unique_sources": 3,
     "evidence_count": 1,
@@ -1169,34 +1598,34 @@
     "with_source": 0,
     "top": [
      {
-      "element_id": 35,
+      "element_id": 34,
       "kind": "logo",
       "kind_label": "logo / 标识",
       "label": "海尔",
       "level": "review",
       "risk_label": "待确认",
-      "reason": "著作权：元素未检索（not_searched）；结果待补。"
+      "reason": "著作权：元素待人工补搜；结果待补。"
      },
      {
-      "element_id": 33,
+      "element_id": 32,
       "kind": "product",
       "kind_label": "产品主体",
       "label": "产品主体",
       "level": null,
       "risk_label": "未检查",
-      "reason": "著作权：元素未检索（unavailable）；结果待补。"
+      "reason": "著作权：元素待人工补搜；结果待补。"
      },
      {
-      "element_id": 34,
+      "element_id": 33,
       "kind": "product",
       "kind_label": "产品主体",
       "label": "产品主体 2",
       "level": null,
       "risk_label": "未检查",
-      "reason": "著作权：元素未检索（unavailable）；结果待补。"
+      "reason": "著作权：元素待人工补搜；结果待补。"
      },
      {
-      "element_id": 36,
+      "element_id": 35,
       "kind": "decoration",
       "kind_label": "装饰元素",
       "label": "装饰元素",
@@ -1205,7 +1634,7 @@
       "reason": "著作权：元素未检索（not_searched）；结果待补。"
      },
      {
-      "element_id": 37,
+      "element_id": 36,
       "kind": "background",
       "kind_label": "背景",
       "label": "背景",
@@ -1254,10 +1683,44 @@
     "reasons": [
      "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。"
     ],
+    "reason_items": [
+     {
+      "detail": "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。",
+      "level": "review",
+      "right": "copyright",
+      "right_label": "著作权",
+      "sources": [
+       {
+        "url": "https://www.midea.com/my/laundry/washer-dryer-combo/laundry-suite/midea-laundry-suite.ml19f100d80wt",
+        "domain": "midea.com",
+        "ref": "",
+        "provider": "finding"
+       },
+       {
+        "url": "https://www.midea.com/us/laundry/ventless-pump-dryers/4-4-cu-ft-compact-heat-pump-dryer.mlhe27h7bcg",
+        "domain": "midea.com",
+        "ref": "",
+        "provider": "finding"
+       },
+       {
+        "url": "https://www.midea.com/global/laundry/laundry-suite",
+        "domain": "midea.com",
+        "ref": "",
+        "provider": "finding"
+       }
+      ]
+     }
+    ],
     "sources": [
      "https://www.midea.com/my/laundry/washer-dryer-combo/laundry-suite/midea-laundry-suite.ml19f100d80wt",
      "https://www.midea.com/us/laundry/ventless-pump-dryers/4-4-cu-ft-compact-heat-pump-dryer.mlhe27h7bcg",
      "https://www.midea.com/global/laundry/laundry-suite"
+    ],
+    "source_links": [
+     {
+      "url": "https://www.midea.com/my/laundry/washer-dryer-combo/laundry-suite/midea-laundry-suite.ml19f100d80wt",
+      "domain": "midea.com"
+     }
     ],
     "unique_sources": 3,
     "evidence_count": 1,
@@ -1327,22 +1790,31 @@
     "with_source": 0,
     "top": [
      {
+      "element_id": 39,
+      "kind": "logo",
+      "kind_label": "logo / 标识",
+      "label": "海尔",
+      "level": "review",
+      "risk_label": "待确认",
+      "reason": "著作权：元素待人工补搜；结果待补。"
+     },
+     {
       "element_id": 40,
       "kind": "logo",
       "kind_label": "logo / 标识",
       "label": "海尔",
       "level": "review",
       "risk_label": "待确认",
-      "reason": "著作权：元素未检索（not_searched）；结果待补。"
+      "reason": "著作权：元素待人工补搜；结果待补。"
      },
      {
-      "element_id": 41,
-      "kind": "logo",
-      "kind_label": "logo / 标识",
-      "label": "海尔",
-      "level": "review",
-      "risk_label": "待确认",
-      "reason": "著作权：元素未检索（not_searched）；结果待补。"
+      "element_id": 37,
+      "kind": "product",
+      "kind_label": "产品主体",
+      "label": "产品主体",
+      "level": null,
+      "risk_label": "未检查",
+      "reason": "著作权：元素待人工补搜；结果待补。"
      },
      {
       "element_id": 38,
@@ -1351,19 +1823,10 @@
       "label": "产品主体 2",
       "level": null,
       "risk_label": "未检查",
-      "reason": "著作权：元素未检索（unavailable）；结果待补。"
+      "reason": "著作权：元素待人工补搜；结果待补。"
      },
      {
-      "element_id": 39,
-      "kind": "product",
-      "kind_label": "产品主体",
-      "label": "产品主体（FastSAM）",
-      "level": null,
-      "risk_label": "未检查",
-      "reason": "著作权：元素未检索（unavailable）；结果待补。"
-     },
-     {
-      "element_id": 42,
+      "element_id": 41,
       "kind": "background",
       "kind_label": "背景",
       "label": "背景",
@@ -1411,10 +1874,52 @@
     "reasons": [
      "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。"
     ],
+    "reason_items": [
+     {
+      "detail": "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。",
+      "level": "review",
+      "right": "copyright",
+      "right_label": "著作权",
+      "sources": [
+       {
+        "url": "https://www.oppo.com/tw/smartphones/series-a/a7-pro-max-5g/",
+        "domain": "oppo.com",
+        "ref": "",
+        "provider": "finding"
+       },
+       {
+        "url": "https://www.vopmart.com/honor-700-pro.html",
+        "domain": "vopmart.com",
+        "ref": "",
+        "provider": "finding"
+       },
+       {
+        "url": "https://dorangadget.com/spesifikasi-honor-700-pro/",
+        "domain": "dorangadget.com",
+        "ref": "",
+        "provider": "finding"
+       }
+      ]
+     }
+    ],
     "sources": [
      "https://www.oppo.com/tw/smartphones/series-a/a7-pro-max-5g/",
      "https://www.vopmart.com/honor-700-pro.html",
      "https://dorangadget.com/spesifikasi-honor-700-pro/"
+    ],
+    "source_links": [
+     {
+      "url": "https://www.oppo.com/tw/smartphones/series-a/a7-pro-max-5g/",
+      "domain": "oppo.com"
+     },
+     {
+      "url": "https://www.vopmart.com/honor-700-pro.html",
+      "domain": "vopmart.com"
+     },
+     {
+      "url": "https://dorangadget.com/spesifikasi-honor-700-pro/",
+      "domain": "dorangadget.com"
+     }
     ],
     "unique_sources": 3,
     "evidence_count": 1,
@@ -1486,7 +1991,7 @@
     "with_source": 0,
     "top": [
      {
-      "element_id": 44,
+      "element_id": 43,
       "kind": "text",
       "kind_label": "文字",
       "label": "20",
@@ -1495,16 +2000,16 @@
       "reason": "商标权：文字未命中商标词表。"
      },
      {
-      "element_id": 43,
+      "element_id": 42,
       "kind": "product",
       "kind_label": "产品主体",
       "label": "产品主体",
       "level": null,
       "risk_label": "未检查",
-      "reason": "著作权：元素未检索（unavailable）；结果待补。"
+      "reason": "著作权：元素待人工补搜；结果待补。"
      },
      {
-      "element_id": 45,
+      "element_id": 44,
       "kind": "background",
       "kind_label": "背景",
       "label": "背景",
@@ -1513,7 +2018,7 @@
       "reason": "著作权：元素未检索（not_searched）；结果待补。"
      },
      {
-      "element_id": 46,
+      "element_id": 45,
       "kind": "other",
       "kind_label": "其他",
       "label": "未识别前景",
@@ -1562,10 +2067,52 @@
     "reasons": [
      "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。"
     ],
+    "reason_items": [
+     {
+      "detail": "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。",
+      "level": "review",
+      "right": "copyright",
+      "right_label": "著作权",
+      "sources": [
+       {
+        "url": "https://se.pinterest.com/pin/724657396337715042/",
+        "domain": "se.pinterest.com",
+        "ref": "",
+        "provider": "finding"
+       },
+       {
+        "url": "https://stock.adobe.com/search?k=\"pixel+phone\"",
+        "domain": "stock.adobe.com",
+        "ref": "",
+        "provider": "finding"
+       },
+       {
+        "url": "https://www.senukai.lt/p/mobilusis-telefonas-xiaomi-15t-68156-256-gb-pilka-sp/12low",
+        "domain": "senukai.lt",
+        "ref": "",
+        "provider": "finding"
+       }
+      ]
+     }
+    ],
     "sources": [
      "https://se.pinterest.com/pin/724657396337715042/",
      "https://stock.adobe.com/search?k=\"pixel+phone\"",
      "https://www.senukai.lt/p/mobilusis-telefonas-xiaomi-15t-68156-256-gb-pilka-sp/12low"
+    ],
+    "source_links": [
+     {
+      "url": "https://se.pinterest.com/pin/724657396337715042/",
+      "domain": "se.pinterest.com"
+     },
+     {
+      "url": "https://stock.adobe.com/search?k=\"pixel+phone\"",
+      "domain": "stock.adobe.com"
+     },
+     {
+      "url": "https://www.senukai.lt/p/mobilusis-telefonas-xiaomi-15t-68156-256-gb-pilka-sp/12low",
+      "domain": "senukai.lt"
+     }
     ],
     "unique_sources": 3,
     "evidence_count": 1,
@@ -1632,7 +2179,7 @@
     "with_source": 0,
     "top": [
      {
-      "element_id": 47,
+      "element_id": 51,
       "kind": "background",
       "kind_label": "背景",
       "label": "背景",
@@ -1641,7 +2188,7 @@
       "reason": "著作权：元素未检索（not_searched）；结果待补。"
      },
      {
-      "element_id": 48,
+      "element_id": 52,
       "kind": "other",
       "kind_label": "其他",
       "label": "未识别前景",
@@ -1687,8 +2234,71 @@
     "complete": true,
     "reasons": [
      "画面出现人脸，涉及肖像权，请确认肖像授权与使用范围；若为 AI 生成人脸，按平台要求标注。",
-     "产品主体：品牌官网命中「LI-NING – Shop Now, Pay Later via ATOME / GRABPAY」（full，相似度 0.90）；整图候选归属；品牌官网域名（李宁）；ORB 复核：内点 31/39（80%），判定同图；来源为品牌官网，确认是否为本品牌授权素材",
-     "人物：品牌官网命中「LI-NING – Shop Now, Pay Later via ATOME / GRABPAY」（full，相似度 0.90）；整图候选归属；品牌官网域名（李宁）；ORB 复核：内点 94/124（76%），判定同图；来源为品牌官网，确认是否为本品牌授权素材"
+     "产品主体：新闻网站命中「9月9日启程！库里开启李宁时代首次中国行北京东莞深圳香港四城_ ...」（partial，相似度 0.80）；公开网络同图，需确认是否为授权来源；整图候选归属；ORB 复核：内点 19/25（76%），判定部分同图",
+     "人物：新闻网站命中「9月9日启程！库里开启李宁时代首次中国行北京东莞深圳香港四城_ ...」（full，相似度 0.90）；公开网络同图，需确认是否为授权来源；整图候选归属；ORB 复核：内点 97/113（86%），判定同图"
+    ],
+    "reason_items": [
+     {
+      "detail": "画面出现人脸，涉及肖像权，请确认肖像授权与使用范围；若为 AI 生成人脸，按平台要求标注。",
+      "level": "medium",
+      "right": "portrait",
+      "right_label": "肖像权",
+      "sources": []
+     },
+     {
+      "detail": "产品主体：新闻网站命中「9月9日启程！库里开启李宁时代首次中国行北京东莞深圳香港四城_ ...」（partial，相似度 0.80）；公开网络同图，需确认是否为授权来源；整图候选归属；ORB 复核：内点 19/25（76%），判定部分同图",
+      "level": "medium",
+      "right": "copyright",
+      "right_label": "著作权",
+      "sources": [
+       {
+        "url": "https://m.sohu.com/a/1068723873_138481?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+        "domain": "m.sohu.com",
+        "ref": "",
+        "provider": "whole_image_orb"
+       }
+      ]
+     },
+     {
+      "detail": "人物：新闻网站命中「9月9日启程！库里开启李宁时代首次中国行北京东莞深圳香港四城_ ...」（full，相似度 0.90）；公开网络同图，需确认是否为授权来源；整图候选归属；ORB 复核：内点 97/113（86%），判定同图",
+      "level": "medium",
+      "right": "copyright",
+      "right_label": "著作权",
+      "sources": [
+       {
+        "url": "https://www.sohu.com/a/1068711741_121119509",
+        "domain": "sohu.com",
+        "ref": "",
+        "provider": "whole_image_orb"
+       }
+      ]
+     },
+     {
+      "detail": "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。",
+      "level": "review",
+      "right": "copyright",
+      "right_label": "著作权",
+      "sources": [
+       {
+        "url": "https://www.lining.my/?lang=zh-CN",
+        "domain": "lining.my",
+        "ref": "",
+        "provider": "finding"
+       },
+       {
+        "url": "https://en.lining.com/",
+        "domain": "en.lining.com",
+        "ref": "",
+        "provider": "finding"
+       },
+       {
+        "url": "https://www.atcomm.cn/en/work/lining-curry-wide-open/",
+        "domain": "atcomm.cn",
+        "ref": "",
+        "provider": "finding"
+       }
+      ]
+     }
     ],
     "sources": [
      "https://www.lining.my/?lang=zh-CN",
@@ -1696,6 +2306,28 @@
      "https://www.atcomm.cn/en/work/lining-curry-wide-open/",
      "https://m.sohu.com/a/1068723873_138481?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
      "https://www.sohu.com/a/1068711741_121119509"
+    ],
+    "source_links": [
+     {
+      "url": "https://www.lining.my/?lang=zh-CN",
+      "domain": "lining.my"
+     },
+     {
+      "url": "https://en.lining.com/",
+      "domain": "en.lining.com"
+     },
+     {
+      "url": "https://www.atcomm.cn/en/work/lining-curry-wide-open/",
+      "domain": "atcomm.cn"
+     },
+     {
+      "url": "https://m.sohu.com/a/1068723873_138481?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+      "domain": "m.sohu.com"
+     },
+     {
+      "url": "https://www.sohu.com/a/1068711741_121119509",
+      "domain": "sohu.com"
+     }
     ],
     "unique_sources": 5,
     "evidence_count": 4,
@@ -1712,7 +2344,7 @@
       "label": "著作权",
       "state": "evidence",
       "level": "medium",
-      "detail": "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。；产品主体：品牌官网命中「LI-NING – Shop Now, Pay Later via ATOME / GRABPAY」（full，相似度 0.90）；整图候选归属；品牌官网域名（李宁）；ORB 复核：内点 31/39（80%），判定同图；来源为品牌官网，确认是否为本品牌授权素材；人物：品牌官网命中「LI-NING – Shop Now, Pay Later via ATOME / GRABPAY」（full，相似度 0.90）；整图候选归属；品牌官网域名（李宁）；ORB 复核：内点 94/124（76%），判定同图；来源为品牌官网，确认是否为本品牌授权素材"
+      "detail": "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。；产品主体：新闻网站命中「9月9日启程！库里开启李宁时代首次中国行北京东莞深圳香港四城_ ...」（partial，相似度 0.80）；公开网络同图，需确认是否为授权来源；整图候选归属；ORB 复核：内点 19/25（76%），判定部分同图；人物：新闻网站命中「9月9日启程！库里开启李宁时代首次中国行北京东莞深圳香港四城_ ...」（full，相似度 0.90）；公开网络同图，需确认是否为授权来源；整图候选归属；ORB 复核：内点 97/113（86%），判定同图"
      },
      {
       "right": "trademark",
@@ -1765,16 +2397,16 @@
     "with_source": 4,
     "top": [
      {
-      "element_id": 49,
+      "element_id": 46,
       "kind": "product",
       "kind_label": "产品主体",
       "label": "产品主体",
       "level": "medium",
       "risk_label": "中",
-      "reason": "著作权：品牌官网命中「LI-NING – Shop Now, Pay Later via ATOME / GRABPAY」（full，相似度 0.90）；整图候选归属；品牌官网域名（李宁）；ORB 复核：内点 31/39（80%），判定同图；来源为品牌官网，确认是否为本品牌授权素材"
+      "reason": "著作权：新闻网站命中「9月9日启程！库里开启李宁时代首次中国行北京东莞深圳香港四城_ ...」（partial，相似度 0.80）；公开网络同图，需确认是否为授权来源；整图候选归属；ORB 复核：内点 19/25（76%），判定部分同图"
      },
      {
-      "element_id": 50,
+      "element_id": 47,
       "kind": "person",
       "kind_label": "人物",
       "label": "人物",
@@ -1783,7 +2415,7 @@
       "reason": "肖像权：画面出现人脸，涉及肖像权，请确认肖像授权与使用范围；若为 AI 生成人脸，按平台要求标注。"
      },
      {
-      "element_id": 51,
+      "element_id": 48,
       "kind": "person",
       "kind_label": "人物",
       "label": "人物",
@@ -1792,7 +2424,7 @@
       "reason": "肖像权：画面出现人脸，涉及肖像权，请确认肖像授权与使用范围；若为 AI 生成人脸，按平台要求标注。"
      },
      {
-      "element_id": 52,
+      "element_id": 49,
       "kind": "background",
       "kind_label": "背景",
       "label": "背景",
@@ -1801,7 +2433,7 @@
       "reason": "肖像权：画面出现人脸，涉及肖像权，请确认肖像授权与使用范围；若为 AI 生成人脸，按平台要求标注。"
      },
      {
-      "element_id": 53,
+      "element_id": 50,
       "kind": "other",
       "kind_label": "其他",
       "label": "未识别前景",
@@ -1858,10 +2490,55 @@
      "画面出现人脸，涉及肖像权，请确认肖像授权与使用范围；若为 AI 生成人脸，按平台要求标注。",
      "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。"
     ],
+    "reason_items": [
+     {
+      "detail": "画面出现人脸，涉及肖像权，请确认肖像授权与使用范围；若为 AI 生成人脸，按平台要求标注。",
+      "level": "medium",
+      "right": "portrait",
+      "right_label": "肖像权",
+      "sources": []
+     },
+     {
+      "detail": "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。",
+      "level": "review",
+      "right": "copyright",
+      "right_label": "著作权",
+      "sources": [
+       {
+        "url": "https://www.adidas.com/us/arizona-state-sun-devils-mens-1-2-zip-golf-jacket/KS2027.html",
+        "domain": "adidas.com",
+        "ref": "",
+        "provider": "finding"
+       },
+       {
+        "url": "https://www.adidas.com/us/arizona_state_university-long_sleeve_shirts",
+        "domain": "adidas.com",
+        "ref": "",
+        "provider": "finding"
+       },
+       {
+        "url": "https://www.yougou.com/c-lining/sku-ahsw753-yg101705228.shtml",
+        "domain": "yougou.com",
+        "ref": "",
+        "provider": "finding"
+       }
+      ]
+     }
+    ],
     "sources": [
      "https://www.adidas.com/us/arizona-state-sun-devils-mens-1-2-zip-golf-jacket/KS2027.html",
      "https://www.adidas.com/us/arizona_state_university-long_sleeve_shirts",
      "https://www.yougou.com/c-lining/sku-ahsw753-yg101705228.shtml"
+    ],
+    "source_links": [
+     {
+      "url": "https://www.adidas.com/us/arizona-state-sun-devils-mens-1-2-zip-golf-jacket/KS2027.html",
+      "domain": "adidas.com"
+     },
+     {
+      "url": "https://www.yougou.com/c-lining/sku-ahsw753-yg101705228.shtml",
+      "domain": "yougou.com"
+     }
     ],
     "unique_sources": 3,
     "evidence_count": 2,
@@ -1915,8 +2592,8 @@
     },
     "unchecked": [
      "字体 3 个元素未检查",
-     "肖像权 2 个元素未检查",
-     "著作权 5 个元素未检查"
+     "肖像权 1 个元素未检查",
+     "著作权 4 个元素未检查"
     ],
     "capability_gaps": [
      "字体"
@@ -1926,13 +2603,13 @@
      "medium": 3,
      "review": 0,
      "low": 3,
-     "unchecked": 2
+     "unchecked": 1
     },
-    "elements": 8,
+    "elements": 7,
     "with_source": 0,
     "top": [
      {
-      "element_id": 55,
+      "element_id": 54,
       "kind": "person",
       "kind_label": "人物",
       "label": "人物",
@@ -1941,7 +2618,7 @@
       "reason": "肖像权：画面出现人脸，涉及肖像权，请确认肖像授权与使用范围；若为 AI 生成人脸，按平台要求标注。"
      },
      {
-      "element_id": 60,
+      "element_id": 58,
       "kind": "background",
       "kind_label": "背景",
       "label": "背景",
@@ -1950,7 +2627,7 @@
       "reason": "肖像权：画面出现人脸，涉及肖像权，请确认肖像授权与使用范围；若为 AI 生成人脸，按平台要求标注。"
      },
      {
-      "element_id": 61,
+      "element_id": 59,
       "kind": "other",
       "kind_label": "其他",
       "label": "未识别前景",
@@ -1959,7 +2636,7 @@
       "reason": "肖像权：画面出现人脸，涉及肖像权，请确认肖像授权与使用范围；若为 AI 生成人脸，按平台要求标注。"
      },
      {
-      "element_id": 57,
+      "element_id": 55,
       "kind": "text",
       "kind_label": "文字",
       "label": "502",
@@ -1968,7 +2645,7 @@
       "reason": "商标权：文字未命中商标词表。"
      },
      {
-      "element_id": 58,
+      "element_id": 56,
       "kind": "text",
       "kind_label": "文字",
       "label": "广告画面仅供参考，产品请以实物为准。",
@@ -1998,10 +2675,10 @@
    "element_counts": {
     "background": 1,
     "other": 1,
-    "person": 3,
+    "person": 2,
     "text": 3
    },
-   "element_total": 8
+   "element_total": 7
   },
   {
    "filename": "lining_kv_group.jpg",
@@ -2023,15 +2700,84 @@
     "complete": true,
     "reasons": [
      "画面出现人脸，涉及肖像权，请确认肖像授权与使用范围；若为 AI 生成人脸，按平台要求标注。",
+     "人物：新闻网站命中「李宁中报：营收152.4亿，户外金标新兴赛道展现潜力- 搜狐时间线」（full，相似度 0.90）；公开网络同图，需确认是否为授权来源；整图候选归属；ORB 复核：内点 94/103（91%），判定同图",
      "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。"
+    ],
+    "reason_items": [
+     {
+      "detail": "画面出现人脸，涉及肖像权，请确认肖像授权与使用范围；若为 AI 生成人脸，按平台要求标注。",
+      "level": "medium",
+      "right": "portrait",
+      "right_label": "肖像权",
+      "sources": []
+     },
+     {
+      "detail": "人物：新闻网站命中「李宁中报：营收152.4亿，户外金标新兴赛道展现潜力- 搜狐时间线」（full，相似度 0.90）；公开网络同图，需确认是否为授权来源；整图候选归属；ORB 复核：内点 94/103（91%），判定同图",
+      "level": "medium",
+      "right": "copyright",
+      "right_label": "著作权",
+      "sources": [
+       {
+        "url": "https://timeline.sohu.com/news/tsVIPyt3AQ",
+        "domain": "timeline.sohu.com",
+        "ref": "",
+        "provider": "whole_image_orb"
+       }
+      ]
+     },
+     {
+      "detail": "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。",
+      "level": "review",
+      "right": "copyright",
+      "right_label": "著作权",
+      "sources": [
+       {
+        "url": "https://www.adquan.com/article/362902",
+        "domain": "adquan.com",
+        "ref": "",
+        "provider": "finding"
+       },
+       {
+        "url": "https://www.mdtoday.co.kr/news/articleView.html?idxno=609231",
+        "domain": "mdtoday.co.kr",
+        "ref": "",
+        "provider": "finding"
+       },
+       {
+        "url": "https://www.threads.com/@wingwing729/post/DeBqbflHWvH/實在太開心全國cotti-外賣袋都係北滿李寧店有藍色亞運制度/",
+        "domain": "threads.com",
+        "ref": "",
+        "provider": "finding"
+       }
+      ]
+     }
     ],
     "sources": [
      "https://www.adquan.com/article/362902",
      "https://www.mdtoday.co.kr/news/articleView.html?idxno=609231",
-     "https://www.threads.com/@wingwing729/post/DeBqbflHWvH/實在太開心全國cotti-外賣袋都係北滿李寧店有藍色亞運制度/"
+     "https://www.threads.com/@wingwing729/post/DeBqbflHWvH/實在太開心全國cotti-外賣袋都係北滿李寧店有藍色亞運制度/",
+     "https://timeline.sohu.com/news/tsVIPyt3AQ"
     ],
-    "unique_sources": 3,
-    "evidence_count": 2,
+    "source_links": [
+     {
+      "url": "https://www.adquan.com/article/362902",
+      "domain": "adquan.com"
+     },
+     {
+      "url": "https://www.mdtoday.co.kr/news/articleView.html?idxno=609231",
+      "domain": "mdtoday.co.kr"
+     },
+     {
+      "url": "https://www.threads.com/@wingwing729/post/DeBqbflHWvH/實在太開心全國cotti-外賣袋都係北滿李寧店有藍色亞運制度/",
+      "domain": "threads.com"
+     },
+     {
+      "url": "https://timeline.sohu.com/news/tsVIPyt3AQ",
+      "domain": "timeline.sohu.com"
+     }
+    ],
+    "unique_sources": 4,
+    "evidence_count": 3,
     "rights": [
      {
       "right": "portrait",
@@ -2044,8 +2790,8 @@
       "right": "copyright",
       "label": "著作权",
       "state": "evidence",
-      "level": "review",
-      "detail": "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。"
+      "level": "medium",
+      "detail": "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。；人物：新闻网站命中「李宁中报：营收152.4亿，户外金标新兴赛道展现潜力- 搜狐时间线」（full，相似度 0.90）；公开网络同图，需确认是否为授权来源；整图候选归属；ORB 复核：内点 94/103（91%），判定同图"
      },
      {
       "right": "trademark",
@@ -2084,7 +2830,7 @@
      "外观设计 1 个元素未检查",
      "字体 5 个元素未检查",
      "肖像权 2 个元素未检查",
-     "著作权 7 个元素未检查"
+     "著作权 6 个元素未检查"
     ],
     "capability_gaps": [
      "外观设计",
@@ -2092,16 +2838,16 @@
     ],
     "counts": {
      "high": 0,
-     "medium": 3,
+     "medium": 4,
      "review": 1,
      "low": 5,
-     "unchecked": 3
+     "unchecked": 2
     },
     "elements": 12,
-    "with_source": 0,
+    "with_source": 1,
     "top": [
      {
-      "element_id": 65,
+      "element_id": 62,
       "kind": "person",
       "kind_label": "人物",
       "label": "人物",
@@ -2110,7 +2856,7 @@
       "reason": "肖像权：画面出现人脸，涉及肖像权，请确认肖像授权与使用范围；若为 AI 生成人脸，按平台要求标注。"
      },
      {
-      "element_id": 66,
+      "element_id": 63,
       "kind": "person",
       "kind_label": "人物",
       "label": "人物",
@@ -2119,7 +2865,16 @@
       "reason": "肖像权：画面出现人脸，涉及肖像权，请确认肖像授权与使用范围；若为 AI 生成人脸，按平台要求标注。"
      },
      {
-      "element_id": 73,
+      "element_id": 64,
+      "kind": "person",
+      "kind_label": "人物",
+      "label": "人物",
+      "level": "medium",
+      "risk_label": "中",
+      "reason": "肖像权：人物元素未检测到可识别人脸；肖像授权需人工确认。"
+     },
+     {
+      "element_id": 71,
       "kind": "background",
       "kind_label": "背景",
       "label": "背景",
@@ -2128,22 +2883,13 @@
       "reason": "肖像权：画面出现人脸，涉及肖像权，请确认肖像授权与使用范围；若为 AI 生成人脸，按平台要求标注。"
      },
      {
-      "element_id": 67,
+      "element_id": 65,
       "kind": "logo",
       "kind_label": "logo / 标识",
       "label": "李宁",
       "level": "review",
       "risk_label": "待确认",
-      "reason": "著作权：元素未检索（not_searched）；结果待补。"
-     },
-     {
-      "element_id": 68,
-      "kind": "text",
-      "kind_label": "文字",
-      "label": "场下有一套",
-      "level": "low",
-      "risk_label": "低",
-      "reason": "商标权：文字未命中商标词表。"
+      "reason": "著作权：元素待人工补搜；结果待补。"
      }
     ],
     "action": "建议人工确认来源与授权范围，再决定是否上线。"
@@ -2196,10 +2942,62 @@
      "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。",
      "文案包含通用词「pro」，仅作提示，通常不构成商标风险。"
     ],
+    "reason_items": [
+     {
+      "detail": "文案出现禁用/高风险表述「顶级」（绝对化用语），上线前请核对平台审核规则与广告法用语。",
+      "level": "medium",
+      "right": "ad_compliance",
+      "right_label": "广告合规",
+      "sources": []
+     },
+     {
+      "detail": "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。",
+      "level": "review",
+      "right": "copyright",
+      "right_label": "著作权",
+      "sources": [
+       {
+        "url": "https://www.jd.com/xinghao/1318098f63dbcf74df12.html",
+        "domain": "jd.com",
+        "ref": "",
+        "provider": "finding"
+       },
+       {
+        "url": "https://m.lining.com/market/product/search?key=绝影",
+        "domain": "m.lining.com",
+        "ref": "",
+        "provider": "finding"
+       },
+       {
+        "url": "https://www.jd.com/jiage/13185fce13fb9d7e0348.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_default&page=2",
+        "domain": "jd.com",
+        "ref": "",
+        "provider": "finding"
+       }
+      ]
+     },
+     {
+      "detail": "文案包含通用词「pro」，仅作提示，通常不构成商标风险。",
+      "level": "low",
+      "right": "trademark",
+      "right_label": "商标权",
+      "sources": []
+     }
+    ],
     "sources": [
      "https://www.jd.com/xinghao/1318098f63dbcf74df12.html",
      "https://m.lining.com/market/product/search?key=绝影",
      "https://www.jd.com/jiage/13185fce13fb9d7e0348.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_default&page=2"
+    ],
+    "source_links": [
+     {
+      "url": "https://www.jd.com/xinghao/1318098f63dbcf74df12.html",
+      "domain": "jd.com"
+     },
+     {
+      "url": "https://m.lining.com/market/product/search?key=绝影",
+      "domain": "m.lining.com"
+     }
     ],
     "unique_sources": 3,
     "evidence_count": 3,
@@ -2271,25 +3069,25 @@
     "with_source": 0,
     "top": [
      {
-      "element_id": 75,
+      "element_id": 73,
       "kind": "logo",
       "kind_label": "logo / 标识",
       "label": "李宁",
       "level": "review",
       "risk_label": "待确认",
-      "reason": "著作权：元素未检索（not_searched）；结果待补。"
+      "reason": "著作权：元素待人工补搜；结果待补。"
      },
      {
-      "element_id": 76,
+      "element_id": 74,
       "kind": "logo",
       "kind_label": "logo / 标识",
       "label": "李宁",
       "level": "low",
       "risk_label": "低",
-      "reason": "著作权：元素未检索（unavailable）；结果待补。"
+      "reason": "著作权：元素待人工补搜；结果待补。"
      },
      {
-      "element_id": 77,
+      "element_id": 75,
       "kind": "text",
       "kind_label": "文字",
       "label": "御水畅跑劲道缓弹",
@@ -2298,7 +3096,7 @@
       "reason": "商标权：文字未命中商标词表。"
      },
      {
-      "element_id": 78,
+      "element_id": 76,
       "kind": "text",
       "kind_label": "文字",
       "label": "拒水防滑·缓弹有劲稳护舒适",
@@ -2307,7 +3105,7 @@
       "reason": "商标权：文字未命中商标词表。"
      },
      {
-      "element_id": 79,
+      "element_id": 77,
       "kind": "text",
       "kind_label": "文字",
       "label": "IPRO",
@@ -2372,11 +3170,78 @@
      "产品主体：新闻网站命中「全新理想L9 Livis壁纸来了！每一款都多金_新浪财经」（partial，相似度 0.80）；公开网络同图，需确认是否为授权来源；整图候选归属；ORB 复核：内点 23/36（64%），判定部分同图",
      "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。"
     ],
+    "reason_items": [
+     {
+      "detail": "画面出现人脸，涉及肖像权，请确认肖像授权与使用范围；若为 AI 生成人脸，按平台要求标注。",
+      "level": "medium",
+      "right": "portrait",
+      "right_label": "肖像权",
+      "sources": []
+     },
+     {
+      "detail": "产品主体：新闻网站命中「全新理想L9 Livis壁纸来了！每一款都多金_新浪财经」（partial，相似度 0.80）；公开网络同图，需确认是否为授权来源；整图候选归属；ORB 复核：内点 23/36（64%），判定部分同图",
+      "level": "medium",
+      "right": "copyright",
+      "right_label": "著作权",
+      "sources": [
+       {
+        "url": "https://finance.sina.com.cn/wm/2026-05-24/doc-inhyypeq4482185.shtml",
+        "domain": "finance.sina.com.cn",
+        "ref": "",
+        "provider": "whole_image_orb"
+       }
+      ]
+     },
+     {
+      "detail": "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。",
+      "level": "review",
+      "right": "copyright",
+      "right_label": "著作权",
+      "sources": [
+       {
+        "url": "https://liautoyerevan.am/en/l9-livis/",
+        "domain": "liautoyerevan.am",
+        "ref": "",
+        "provider": "finding"
+       },
+       {
+        "url": "https://finance.yahoo.com/economy/articles/china-pv-retail-sales-fall-113943657.html",
+        "domain": "finance.yahoo.com",
+        "ref": "",
+        "provider": "finding"
+       },
+       {
+        "url": "https://www.automotiveworld.com/news/li-auto-launches-all-new-l9-with-global-rollout-planned/",
+        "domain": "automotiveworld.com",
+        "ref": "",
+        "provider": "finding"
+       }
+      ]
+     }
+    ],
     "sources": [
      "https://liautoyerevan.am/en/l9-livis/",
      "https://finance.yahoo.com/economy/articles/china-pv-retail-sales-fall-113943657.html",
      "https://www.automotiveworld.com/news/li-auto-launches-all-new-l9-with-global-rollout-planned/",
      "https://finance.sina.com.cn/wm/2026-05-24/doc-inhyypeq4482185.shtml"
+    ],
+    "source_links": [
+     {
+      "url": "https://liautoyerevan.am/en/l9-livis/",
+      "domain": "liautoyerevan.am"
+     },
+     {
+      "url": "https://finance.yahoo.com/economy/articles/china-pv-retail-sales-fall-113943657.html",
+      "domain": "finance.yahoo.com"
+     },
+     {
+      "url": "https://www.automotiveworld.com/news/li-auto-launches-all-new-l9-with-global-rollout-planned/",
+      "domain": "automotiveworld.com"
+     },
+     {
+      "url": "https://finance.sina.com.cn/wm/2026-05-24/doc-inhyypeq4482185.shtml",
+      "domain": "finance.sina.com.cn"
+     }
     ],
     "unique_sources": 4,
     "evidence_count": 3,
@@ -2446,7 +3311,7 @@
     "with_source": 2,
     "top": [
      {
-      "element_id": 84,
+      "element_id": 82,
       "kind": "product",
       "kind_label": "产品主体",
       "label": "产品主体",
@@ -2455,7 +3320,7 @@
       "reason": "著作权：新闻网站命中「全新理想L9 Livis壁纸来了！每一款都多金_新浪财经」（partial，相似度 0.80）；公开网络同图，需确认是否为授权来源；整图候选归属；ORB 复核：内点 23/36（64%），判定部分同图"
      },
      {
-      "element_id": 85,
+      "element_id": 83,
       "kind": "person",
       "kind_label": "人物",
       "label": "人物",
@@ -2464,7 +3329,7 @@
       "reason": "肖像权：画面出现人脸，涉及肖像权，请确认肖像授权与使用范围；若为 AI 生成人脸，按平台要求标注。"
      },
      {
-      "element_id": 87,
+      "element_id": 85,
       "kind": "background",
       "kind_label": "背景",
       "label": "背景",
@@ -2473,7 +3338,7 @@
       "reason": "肖像权：画面出现人脸，涉及肖像权，请确认肖像授权与使用范围；若为 AI 生成人脸，按平台要求标注。"
      },
      {
-      "element_id": 86,
+      "element_id": 84,
       "kind": "decoration",
       "kind_label": "装饰元素",
       "label": "装饰元素",
@@ -2530,10 +3395,59 @@
      "画面出现人脸，涉及肖像权，请确认肖像授权与使用范围；若为 AI 生成人脸，按平台要求标注。",
      "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。"
     ],
+    "reason_items": [
+     {
+      "detail": "画面出现人脸，涉及肖像权，请确认肖像授权与使用范围；若为 AI 生成人脸，按平台要求标注。",
+      "level": "medium",
+      "right": "portrait",
+      "right_label": "肖像权",
+      "sources": []
+     },
+     {
+      "detail": "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。",
+      "level": "review",
+      "right": "copyright",
+      "right_label": "著作权",
+      "sources": [
+       {
+        "url": "https://liautoyerevan.am/en/l9-livis/",
+        "domain": "liautoyerevan.am",
+        "ref": "",
+        "provider": "finding"
+       },
+       {
+        "url": "https://www.caiwennews.com/article/1446858.shtml",
+        "domain": "caiwennews.com",
+        "ref": "",
+        "provider": "finding"
+       },
+       {
+        "url": "https://lixiang.by/li-l9/",
+        "domain": "lixiang.by",
+        "ref": "",
+        "provider": "finding"
+       }
+      ]
+     }
+    ],
     "sources": [
      "https://liautoyerevan.am/en/l9-livis/",
      "https://www.caiwennews.com/article/1446858.shtml",
      "https://lixiang.by/li-l9/"
+    ],
+    "source_links": [
+     {
+      "url": "https://liautoyerevan.am/en/l9-livis/",
+      "domain": "liautoyerevan.am"
+     },
+     {
+      "url": "https://www.caiwennews.com/article/1446858.shtml",
+      "domain": "caiwennews.com"
+     },
+     {
+      "url": "https://lixiang.by/li-l9/",
+      "domain": "lixiang.by"
+     }
     ],
     "unique_sources": 3,
     "evidence_count": 2,
@@ -2600,25 +3514,25 @@
     "with_source": 0,
     "top": [
      {
+      "element_id": 86,
+      "kind": "person",
+      "kind_label": "人物",
+      "label": "人物",
+      "level": "medium",
+      "risk_label": "中",
+      "reason": "肖像权：画面出现人脸，涉及肖像权，请确认肖像授权与使用范围；若为 AI 生成人脸，按平台要求标注。"
+     },
+     {
+      "element_id": 87,
+      "kind": "person",
+      "kind_label": "人物",
+      "label": "人物",
+      "level": "medium",
+      "risk_label": "中",
+      "reason": "肖像权：画面出现人脸，涉及肖像权，请确认肖像授权与使用范围；若为 AI 生成人脸，按平台要求标注。"
+     },
+     {
       "element_id": 88,
-      "kind": "person",
-      "kind_label": "人物",
-      "label": "人物",
-      "level": "medium",
-      "risk_label": "中",
-      "reason": "肖像权：画面出现人脸，涉及肖像权，请确认肖像授权与使用范围；若为 AI 生成人脸，按平台要求标注。"
-     },
-     {
-      "element_id": 89,
-      "kind": "person",
-      "kind_label": "人物",
-      "label": "人物",
-      "level": "medium",
-      "risk_label": "中",
-      "reason": "肖像权：画面出现人脸，涉及肖像权，请确认肖像授权与使用范围；若为 AI 生成人脸，按平台要求标注。"
-     },
-     {
-      "element_id": 90,
       "kind": "background",
       "kind_label": "背景",
       "label": "背景",
@@ -2672,10 +3586,52 @@
     "reasons": [
      "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。"
     ],
+    "reason_items": [
+     {
+      "detail": "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。",
+      "level": "review",
+      "right": "copyright",
+      "right_label": "著作权",
+      "sources": [
+       {
+        "url": "https://liautoyerevan.am/en/l9-livis/",
+        "domain": "liautoyerevan.am",
+        "ref": "",
+        "provider": "finding"
+       },
+       {
+        "url": "https://www.caiwennews.com/article/1446858.shtml",
+        "domain": "caiwennews.com",
+        "ref": "",
+        "provider": "finding"
+       },
+       {
+        "url": "https://www.instagram.com/p/Dc1IlODiJI1/",
+        "domain": "instagram.com",
+        "ref": "",
+        "provider": "finding"
+       }
+      ]
+     }
+    ],
     "sources": [
      "https://liautoyerevan.am/en/l9-livis/",
      "https://www.caiwennews.com/article/1446858.shtml",
      "https://www.instagram.com/p/Dc1IlODiJI1/"
+    ],
+    "source_links": [
+     {
+      "url": "https://liautoyerevan.am/en/l9-livis/",
+      "domain": "liautoyerevan.am"
+     },
+     {
+      "url": "https://www.caiwennews.com/article/1446858.shtml",
+      "domain": "caiwennews.com"
+     },
+     {
+      "url": "https://www.instagram.com/p/Dc1IlODiJI1/",
+      "domain": "instagram.com"
+     }
     ],
     "unique_sources": 3,
     "evidence_count": 1,
@@ -2745,16 +3701,16 @@
     "with_source": 0,
     "top": [
      {
-      "element_id": 91,
+      "element_id": 89,
       "kind": "product",
       "kind_label": "产品主体",
       "label": "产品主体",
       "level": null,
       "risk_label": "未检查",
-      "reason": "著作权：元素未检索（unavailable）；结果待补。"
+      "reason": "著作权：元素待人工补搜；结果待补。"
      },
      {
-      "element_id": 92,
+      "element_id": 90,
       "kind": "background",
       "kind_label": "背景",
       "label": "背景",
@@ -2763,7 +3719,7 @@
       "reason": "著作权：元素未检索（not_searched）；结果待补。"
      },
      {
-      "element_id": 93,
+      "element_id": 91,
       "kind": "other",
       "kind_label": "其他",
       "label": "未识别前景",
@@ -2772,7 +3728,7 @@
       "reason": "著作权：元素未检索（not_searched）；结果待补。"
      },
      {
-      "element_id": 94,
+      "element_id": 92,
       "kind": "other",
       "kind_label": "其他",
       "label": "未识别前景",
@@ -2821,10 +3777,59 @@
      "画面出现人脸，涉及肖像权，请确认肖像授权与使用范围；若为 AI 生成人脸，按平台要求标注。",
      "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。"
     ],
+    "reason_items": [
+     {
+      "detail": "画面出现人脸，涉及肖像权，请确认肖像授权与使用范围；若为 AI 生成人脸，按平台要求标注。",
+      "level": "medium",
+      "right": "portrait",
+      "right_label": "肖像权",
+      "sources": []
+     },
+     {
+      "detail": "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。",
+      "level": "review",
+      "right": "copyright",
+      "right_label": "著作权",
+      "sources": [
+       {
+        "url": "https://www.lixiang.com/L9",
+        "domain": "lixiang.com",
+        "ref": "",
+        "provider": "finding"
+       },
+       {
+        "url": "https://eletric-vehicles.com/li/li-auto-launches-l9-livis-with-1650-km-combined-range-same-day-deliveries/",
+        "domain": "eletric-vehicles.com",
+        "ref": "",
+        "provider": "finding"
+       },
+       {
+        "url": "https://www.jiemian.com/article/14437519.html",
+        "domain": "jiemian.com",
+        "ref": "",
+        "provider": "finding"
+       }
+      ]
+     }
+    ],
     "sources": [
      "https://www.lixiang.com/L9",
      "https://eletric-vehicles.com/li/li-auto-launches-l9-livis-with-1650-km-combined-range-same-day-deliveries/",
      "https://www.jiemian.com/article/14437519.html"
+    ],
+    "source_links": [
+     {
+      "url": "https://www.lixiang.com/L9",
+      "domain": "lixiang.com"
+     },
+     {
+      "url": "https://eletric-vehicles.com/li/li-auto-launches-l9-livis-with-1650-km-combined-range-same-day-deliveries/",
+      "domain": "eletric-vehicles.com"
+     },
+     {
+      "url": "https://www.jiemian.com/article/14437519.html",
+      "domain": "jiemian.com"
+     }
     ],
     "unique_sources": 3,
     "evidence_count": 2,
@@ -2895,7 +3900,7 @@
     "with_source": 0,
     "top": [
      {
-      "element_id": 95,
+      "element_id": 103,
       "kind": "person",
       "kind_label": "人物",
       "label": "人物",
@@ -2904,7 +3909,7 @@
       "reason": "肖像权：画面出现人脸，涉及肖像权，请确认肖像授权与使用范围；若为 AI 生成人脸，按平台要求标注。"
      },
      {
-      "element_id": 99,
+      "element_id": 107,
       "kind": "background",
       "kind_label": "背景",
       "label": "背景",
@@ -2913,7 +3918,7 @@
       "reason": "肖像权：画面出现人脸，涉及肖像权，请确认肖像授权与使用范围；若为 AI 生成人脸，按平台要求标注。"
      },
      {
-      "element_id": 97,
+      "element_id": 105,
       "kind": "text",
       "kind_label": "文字",
       "label": "全新理想L9luv",
@@ -2922,7 +3927,7 @@
       "reason": "商标权：文字未命中商标词表。"
      },
      {
-      "element_id": 96,
+      "element_id": 104,
       "kind": "person",
       "kind_label": "人物",
       "label": "人物",
@@ -2931,7 +3936,7 @@
       "reason": "肖像权：人物元素未检测到可识别人脸；肖像授权需人工确认。"
      },
      {
-      "element_id": 98,
+      "element_id": 106,
       "kind": "decoration",
       "kind_label": "装饰元素",
       "label": "装饰元素",
@@ -2985,9 +3990,84 @@
     "verdict": "发现中风险线索（来源或授权待确认），建议人工复核后再投放。",
     "complete": true,
     "reasons": [
-     "产品主体：电商命中「蒙牛一米八八儿童奶粉188奶粉学生含钙赖氨酸营养旗舰店-淘宝 ...」（partial，相似度 0.80）；公开网络同图，需确认是否为授权来源；整图候选归属；ORB 复核：内点 14/27（52%），判定部分同图",
+     "产品主体：电商命中「蒙牛一米八八儿童奶粉188奶粉学生含钙赖氨酸营养旗舰店-淘宝 ...」（full，相似度 0.90）；公开网络同图，需确认是否为授权来源；整图候选归属；ORB 复核：内点 192/229（84%），判定同图",
      "检测到疑似商标词「nba」（NBA，精确匹配），词表无注册信息，建议人工核实该用词是否涉及商标权。",
      "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。"
+    ],
+    "reason_items": [
+     {
+      "detail": "产品主体：电商命中「蒙牛一米八八儿童奶粉188奶粉学生含钙赖氨酸营养旗舰店-淘宝 ...」（full，相似度 0.90）；公开网络同图，需确认是否为授权来源；整图候选归属；ORB 复核：内点 192/229（84%），判定同图",
+      "level": "medium",
+      "right": "copyright",
+      "right_label": "著作权",
+      "sources": [
+       {
+        "url": "https://www.taobao.com/list/item/Q3psTHg5WVU5ZXNpWG9jamZmaXRMQT09.htm",
+        "domain": "taobao.com",
+        "ref": "",
+        "provider": "whole_image_orb"
+       },
+       {
+        "url": "https://www.taobao.com/list/item/QytJcVREeGlockszbVFzaWxYZnZxUT09.htm?spm=a21wu.24122187/default.recommend-goods.6",
+        "domain": "taobao.com",
+        "ref": "",
+        "provider": "whole_image_orb"
+       },
+       {
+        "url": "https://goods.taobao.com/t/xueshengnaifen_384/6355aa72a2099d7788dd0322d74780e4.html",
+        "domain": "goods.taobao.com",
+        "ref": "",
+        "provider": "whole_image_orb"
+       }
+      ]
+     },
+     {
+      "detail": "检测到疑似商标词「nba」（NBA，精确匹配），词表无注册信息，建议人工核实该用词是否涉及商标权。",
+      "level": "medium",
+      "right": "trademark",
+      "right_label": "商标权",
+      "sources": []
+     },
+     {
+      "detail": "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。",
+      "level": "review",
+      "right": "copyright",
+      "right_label": "著作权",
+      "sources": [
+       {
+        "url": "https://www.mengniu.com.cn/news/Powdered/detail/24764.html",
+        "domain": "mengniu.com.cn",
+        "ref": "",
+        "provider": "finding"
+       },
+       {
+        "url": "https://www.jd.com/phb/1319f7a8fab5136085f3.html",
+        "domain": "jd.com",
+        "ref": "",
+        "provider": "finding"
+       },
+       {
+        "url": "https://www.mengniu.com.cn/newproducts.html",
+        "domain": "mengniu.com.cn",
+        "ref": "",
+        "provider": "finding"
+       }
+      ]
+     },
+     {
+      "detail": "画面/口播文字可能涉及Meta政策「Objectionable Content > Minors」，请对照条款原文确认（生效日期 2025-01-01）。",
+      "level": "review",
+      "right": "ad_compliance",
+      "right_label": "广告合规",
+      "sources": [
+       {
+        "url": "https://transparency.meta.com/policies/ad-standards/",
+        "domain": "transparency.meta.com",
+        "ref": "",
+        "provider": "finding"
+       }
+      ]
+     }
     ],
     "sources": [
      "https://www.mengniu.com.cn/news/Powdered/detail/24764.html",
@@ -2996,8 +4076,30 @@
      "https://transparency.meta.com/policies/ad-standards/",
      "https://www.taobao.com/list/item/Q3psTHg5WVU5ZXNpWG9jamZmaXRMQT09.htm"
     ],
-    "unique_sources": 5,
-    "evidence_count": 4,
+    "source_links": [
+     {
+      "url": "https://www.mengniu.com.cn/news/Powdered/detail/24764.html",
+      "domain": "mengniu.com.cn"
+     },
+     {
+      "url": "https://www.jd.com/phb/1319f7a8fab5136085f3.html",
+      "domain": "jd.com"
+     },
+     {
+      "url": "https://transparency.meta.com/policies/ad-standards/",
+      "domain": "transparency.meta.com"
+     },
+     {
+      "url": "https://www.taobao.com/list/item/Q3psTHg5WVU5ZXNpWG9jamZmaXRMQT09.htm",
+      "domain": "taobao.com"
+     },
+     {
+      "url": "https://goods.taobao.com/t/xueshengnaifen_384/6355aa72a2099d7788dd0322d74780e4.html",
+      "domain": "goods.taobao.com"
+     }
+    ],
+    "unique_sources": 7,
+    "evidence_count": 6,
     "rights": [
      {
       "right": "portrait",
@@ -3011,7 +4113,7 @@
       "label": "著作权",
       "state": "evidence",
       "level": "medium",
-      "detail": "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。；产品主体：电商命中「蒙牛一米八八儿童奶粉188奶粉学生含钙赖氨酸营养旗舰店-淘宝 ...」（partial，相似度 0.80）；公开网络同图，需确认是否为授权来源；整图候选归属；ORB 复核：内点 14/27（52%），判定部分同图"
+      "detail": "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。；产品主体：电商命中「蒙牛一米八八儿童奶粉188奶粉学生含钙赖氨酸营养旗舰店-淘宝 ...」（full，相似度 0.90）；公开网络同图，需确认是否为授权来源；整图候选归属；ORB 复核：内点 192/229（84%），判定同图"
      },
      {
       "right": "trademark",
@@ -3058,54 +4160,54 @@
     "counts": {
      "high": 0,
      "medium": 1,
-     "review": 2,
-     "low": 6,
+     "review": 3,
+     "low": 5,
      "unchecked": 1
     },
     "elements": 10,
-    "with_source": 1,
+    "with_source": 2,
     "top": [
      {
-      "element_id": 100,
+      "element_id": 93,
       "kind": "product",
       "kind_label": "产品主体",
-      "label": "产品主体（FastSAM）",
+      "label": "产品主体",
       "level": "medium",
       "risk_label": "中",
-      "reason": "著作权：电商命中「蒙牛一米八八儿童奶粉188奶粉学生含钙赖氨酸营养旗舰店-淘宝 ...」（partial，相似度 0.80）；公开网络同图，需确认是否为授权来源；整图候选归属；ORB 复核：内点 14/27（52%），判定部分同图"
+      "reason": "著作权：电商命中「蒙牛一米八八儿童奶粉188奶粉学生含钙赖氨酸营养旗舰店-淘宝 ...」（full，相似度 0.90）；公开网络同图，需确认是否为授权来源；整图候选归属；ORB 复核：内点 192/229（84%），判定同图"
      },
      {
-      "element_id": 101,
+      "element_id": 94,
       "kind": "logo",
       "kind_label": "logo / 标识",
       "label": "蒙牛",
       "level": "review",
       "risk_label": "待确认",
-      "reason": "著作权：元素未检索（unavailable）；结果待补。"
+      "reason": "著作权：元素待人工补搜；结果待补。"
      },
      {
-      "element_id": 102,
+      "element_id": 95,
       "kind": "logo",
       "kind_label": "logo / 标识",
       "label": "NBA",
       "level": "review",
       "risk_label": "待确认",
-      "reason": "著作权：元素未检索（unavailable）；结果待补。"
+      "reason": "著作权：元素待人工补搜；结果待补。"
      },
      {
-      "element_id": 103,
+      "element_id": 98,
+      "kind": "text",
+      "kind_label": "文字",
+      "label": "NBA中国官方市场合作伙伴",
+      "level": "review",
+      "risk_label": "待确认",
+      "reason": "商标权：命中品牌词「nba」（NBA，精确匹配）；需确认是否广告主自有品牌，未确认前按待确认。"
+     },
+     {
+      "element_id": 96,
       "kind": "text",
       "kind_label": "文字",
       "label": "36个月龄以上至15岁以下儿童适用",
-      "level": "low",
-      "risk_label": "低",
-      "reason": "商标权：文字未命中商标词表。"
-     },
-     {
-      "element_id": 104,
-      "kind": "text",
-      "kind_label": "文字",
-      "label": "调制乳粉",
       "level": "low",
       "risk_label": "低",
       "reason": "商标权：文字未命中商标词表。"
@@ -3163,14 +4265,66 @@
     "verdict": "发现中风险线索（来源或授权待确认），建议人工复核后再投放。",
     "complete": true,
     "reasons": [
-     "背景：品牌官网命中「蒙牛官网」（full，相似度 0.90）；整图候选归属；品牌官网域名（蒙牛）；ORB 复核：内点 150/164（92%），判定同图；来源为品牌官网，确认是否为本品牌授权素材",
+     "背景：新闻网站命中「年在一起，为爱要强- 蒙牛的春节档来了！_搜狐网」（partial，相似度 0.80）；公开网络同图，需确认是否为授权来源；整图候选归属；ORB 复核：内点 19/21（90%），判定部分同图",
      "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。"
+    ],
+    "reason_items": [
+     {
+      "detail": "背景：新闻网站命中「年在一起，为爱要强- 蒙牛的春节档来了！_搜狐网」（partial，相似度 0.80）；公开网络同图，需确认是否为授权来源；整图候选归属；ORB 复核：内点 19/21（90%），判定部分同图",
+      "level": "medium",
+      "right": "copyright",
+      "right_label": "著作权",
+      "sources": [
+       {
+        "url": "https://www.sohu.com/a/653404835_121147429",
+        "domain": "sohu.com",
+        "ref": "",
+        "provider": "whole_image_orb"
+       }
+      ]
+     },
+     {
+      "detail": "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。",
+      "level": "review",
+      "right": "copyright",
+      "right_label": "著作权",
+      "sources": [
+       {
+        "url": "https://www.mengniu.com.cn/",
+        "domain": "mengniu.com.cn",
+        "ref": "",
+        "provider": "finding"
+       },
+       {
+        "url": "https://www.mengniu.com.cn/news/group_news/detail/20707.html",
+        "domain": "mengniu.com.cn",
+        "ref": "",
+        "provider": "finding"
+       },
+       {
+        "url": "https://www.mengniu.com.cn/news/group_news/detail/20051.html",
+        "domain": "mengniu.com.cn",
+        "ref": "",
+        "provider": "finding"
+       }
+      ]
+     }
     ],
     "sources": [
      "https://www.mengniu.com.cn/",
      "https://www.mengniu.com.cn/news/group_news/detail/20707.html",
      "https://www.mengniu.com.cn/news/group_news/detail/20051.html",
      "https://www.sohu.com/a/653404835_121147429"
+    ],
+    "source_links": [
+     {
+      "url": "https://www.mengniu.com.cn/",
+      "domain": "mengniu.com.cn"
+     },
+     {
+      "url": "https://www.sohu.com/a/653404835_121147429",
+      "domain": "sohu.com"
+     }
     ],
     "unique_sources": 4,
     "evidence_count": 2,
@@ -3187,7 +4341,7 @@
       "label": "著作权",
       "state": "evidence",
       "level": "medium",
-      "detail": "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。；背景：品牌官网命中「蒙牛官网」（full，相似度 0.90）；整图候选归属；品牌官网域名（蒙牛）；ORB 复核：内点 150/164（92%），判定同图；来源为品牌官网，确认是否为本品牌授权素材"
+      "detail": "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。；背景：新闻网站命中「年在一起，为爱要强- 蒙牛的春节档来了！_搜狐网」（partial，相似度 0.80）；公开网络同图，需确认是否为授权来源；整图候选归属；ORB 复核：内点 19/21（90%），判定部分同图"
      },
      {
       "right": "trademark",
@@ -3232,8 +4386,8 @@
     ],
     "counts": {
      "high": 0,
-     "medium": 2,
-     "review": 0,
+     "medium": 1,
+     "review": 1,
      "low": 1,
      "unchecked": 0
     },
@@ -3242,24 +4396,24 @@
     "top": [
      {
       "element_id": 110,
-      "kind": "product",
-      "kind_label": "产品主体",
-      "label": "产品主体（FastSAM）",
-      "level": "medium",
-      "risk_label": "中",
-      "reason": "著作权：品牌官网命中「蒙牛官网」（full，相似度 0.90）；整图候选归属；品牌官网域名（蒙牛）；ORB 复核：内点 37/44（84%），判定同图；来源为品牌官网，确认是否为本品牌授权素材"
-     },
-     {
-      "element_id": 112,
       "kind": "background",
       "kind_label": "背景",
       "label": "背景",
       "level": "medium",
       "risk_label": "中",
-      "reason": "著作权：品牌官网命中「蒙牛官网」（full，相似度 0.90）；整图候选归属；品牌官网域名（蒙牛）；ORB 复核：内点 150/164（92%），判定同图；来源为品牌官网，确认是否为本品牌授权素材"
+      "reason": "著作权：新闻网站命中「年在一起，为爱要强- 蒙牛的春节档来了！_搜狐网」（partial，相似度 0.80）；公开网络同图，需确认是否为授权来源；整图候选归属；ORB 复核：内点 19/21（90%），判定部分同图"
      },
      {
-      "element_id": 111,
+      "element_id": 108,
+      "kind": "product",
+      "kind_label": "产品主体",
+      "label": "产品主体",
+      "level": "review",
+      "risk_label": "待确认",
+      "reason": "著作权：品牌官网命中「蒙牛官网」（full，相似度 0.90）；整图候选归属；品牌官网域名（蒙牛）；ORB 复核：内点 222/249（89%），判定同图；来源为品牌官网，确认是否为本品牌授权素材"
+     },
+     {
+      "element_id": 109,
       "kind": "text",
       "kind_label": "文字",
       "label": "蒙手有好",
@@ -3307,10 +4461,52 @@
     "reasons": [
      "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。"
     ],
+    "reason_items": [
+     {
+      "detail": "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。",
+      "level": "review",
+      "right": "copyright",
+      "right_label": "著作权",
+      "sources": [
+       {
+        "url": "https://www.midea.com.cn/en/our-businesses",
+        "domain": "midea.com.cn",
+        "ref": "",
+        "provider": "finding"
+       },
+       {
+        "url": "https://www.oakgroveaptliving.com/",
+        "domain": "oakgroveaptliving.com",
+        "ref": "",
+        "provider": "finding"
+       },
+       {
+        "url": "https://www.palmer-chiropractic.com/",
+        "domain": "palmer-chiropractic.com",
+        "ref": "",
+        "provider": "finding"
+       }
+      ]
+     }
+    ],
     "sources": [
      "https://www.midea.com.cn/en/our-businesses",
      "https://www.oakgroveaptliving.com/",
      "https://www.palmer-chiropractic.com/"
+    ],
+    "source_links": [
+     {
+      "url": "https://www.midea.com.cn/en/our-businesses",
+      "domain": "midea.com.cn"
+     },
+     {
+      "url": "https://www.oakgroveaptliving.com/",
+      "domain": "oakgroveaptliving.com"
+     },
+     {
+      "url": "https://www.palmer-chiropractic.com/",
+      "domain": "palmer-chiropractic.com"
+     }
     ],
     "unique_sources": 3,
     "evidence_count": 1,
@@ -3380,7 +4576,7 @@
     "with_source": 1,
     "top": [
      {
-      "element_id": 113,
+      "element_id": 121,
       "kind": "product",
       "kind_label": "产品主体",
       "label": "产品主体",
@@ -3389,7 +4585,7 @@
       "reason": "著作权：其他/未知命中「Our Businesses」（full，相似度 0.90）；公开网络同图，需确认是否为授权来源；整图候选归属；ORB 复核：内点 88/92（96%），判定同图"
      },
      {
-      "element_id": 114,
+      "element_id": 122,
       "kind": "background",
       "kind_label": "背景",
       "label": "背景",
@@ -3436,10 +4632,52 @@
     "reasons": [
      "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。"
     ],
+    "reason_items": [
+     {
+      "detail": "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。",
+      "level": "review",
+      "right": "copyright",
+      "right_label": "著作权",
+      "sources": [
+       {
+        "url": "https://www.perfectdiary.com/",
+        "domain": "perfectdiary.com",
+        "ref": "",
+        "provider": "finding"
+       },
+       {
+        "url": "https://omakase-tokyo.com/products/perfect-diary-animal-eyeshadow-palette",
+        "domain": "omakase-tokyo.com",
+        "ref": "",
+        "provider": "finding"
+       },
+       {
+        "url": "https://www.tesolife.com/zh/400000366661.html",
+        "domain": "tesolife.com",
+        "ref": "",
+        "provider": "finding"
+       }
+      ]
+     }
+    ],
     "sources": [
      "https://www.perfectdiary.com/",
      "https://omakase-tokyo.com/products/perfect-diary-animal-eyeshadow-palette",
      "https://www.tesolife.com/zh/400000366661.html"
+    ],
+    "source_links": [
+     {
+      "url": "https://www.perfectdiary.com/",
+      "domain": "perfectdiary.com"
+     },
+     {
+      "url": "https://omakase-tokyo.com/products/perfect-diary-animal-eyeshadow-palette",
+      "domain": "omakase-tokyo.com"
+     },
+     {
+      "url": "https://www.tesolife.com/zh/400000366661.html",
+      "domain": "tesolife.com"
+     }
     ],
     "unique_sources": 3,
     "evidence_count": 1,
@@ -3511,7 +4749,7 @@
     "with_source": 0,
     "top": [
      {
-      "element_id": 117,
+      "element_id": 113,
       "kind": "text",
       "kind_label": "文字",
       "label": "AR",
@@ -3520,7 +4758,7 @@
       "reason": "商标权：文字未命中商标词表。"
      },
      {
-      "element_id": 118,
+      "element_id": 114,
       "kind": "text",
       "kind_label": "文字",
       "label": "ANIMAL-INSPIRED",
@@ -3529,7 +4767,7 @@
       "reason": "商标权：文字未命中商标词表。"
      },
      {
-      "element_id": 119,
+      "element_id": 115,
       "kind": "text",
       "kind_label": "文字",
       "label": "comingsoon....",
@@ -3538,7 +4776,7 @@
       "reason": "商标权：文字未命中商标词表。"
      },
      {
-      "element_id": 120,
+      "element_id": 116,
       "kind": "text",
       "kind_label": "文字",
       "label": "RFECT",
@@ -3547,7 +4785,7 @@
       "reason": "商标权：文字未命中商标词表。"
      },
      {
-      "element_id": 121,
+      "element_id": 117,
       "kind": "text",
       "kind_label": "文字",
       "label": "PERIFIECTDIARY",
@@ -3598,11 +4836,78 @@
      "背景：电商命中「Nars Powermatte Lip Pigment 0.18oz/5.5ml New In Box ...」（partial，相似度 0.80）；公开网络同图，需确认是否为授权来源；整图候选归属；ORB 复核：内点 15/19（79%），判定部分同图",
      "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。"
     ],
+    "reason_items": [
+     {
+      "detail": "画面出现人脸，涉及肖像权，请确认肖像授权与使用范围；若为 AI 生成人脸，按平台要求标注。",
+      "level": "medium",
+      "right": "portrait",
+      "right_label": "肖像权",
+      "sources": []
+     },
+     {
+      "detail": "背景：电商命中「Nars Powermatte Lip Pigment 0.18oz/5.5ml New In Box ...」（partial，相似度 0.80）；公开网络同图，需确认是否为授权来源；整图候选归属；ORB 复核：内点 15/19（79%），判定部分同图",
+      "level": "medium",
+      "right": "copyright",
+      "right_label": "著作权",
+      "sources": [
+       {
+        "url": "https://www.walmart.com/ip/Nars-Powermatte-Lip-Pigment-0-18oz-5-5ml-New-In-Box-Choose-Your-Shade/457164838",
+        "domain": "walmart.com",
+        "ref": "",
+        "provider": "whole_image_orb"
+       }
+      ]
+     },
+     {
+      "detail": "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。",
+      "level": "review",
+      "right": "copyright",
+      "right_label": "著作权",
+      "sources": [
+       {
+        "url": "https://www.perfectdiary.com/",
+        "domain": "perfectdiary.com",
+        "ref": "",
+        "provider": "finding"
+       },
+       {
+        "url": "https://macolala.com/",
+        "domain": "macolala.com",
+        "ref": "",
+        "provider": "finding"
+       },
+       {
+        "url": "https://www.amazon.com/clp/B0747YVV1T",
+        "domain": "amazon.com",
+        "ref": "",
+        "provider": "finding"
+       }
+      ]
+     }
+    ],
     "sources": [
      "https://www.perfectdiary.com/",
      "https://macolala.com/",
      "https://www.amazon.com/clp/B0747YVV1T",
      "https://www.walmart.com/ip/Nars-Powermatte-Lip-Pigment-0-18oz-5-5ml-New-In-Box-Choose-Your-Shade/457164838"
+    ],
+    "source_links": [
+     {
+      "url": "https://www.perfectdiary.com/",
+      "domain": "perfectdiary.com"
+     },
+     {
+      "url": "https://macolala.com/",
+      "domain": "macolala.com"
+     },
+     {
+      "url": "https://www.amazon.com/clp/B0747YVV1T",
+      "domain": "amazon.com"
+     },
+     {
+      "url": "https://www.walmart.com/ip/Nars-Powermatte-Lip-Pigment-0-18oz-5-5ml-New-In-Box-Choose-Your-Shade/457164838",
+      "domain": "walmart.com"
+     }
     ],
     "unique_sources": 4,
     "evidence_count": 3,
@@ -3674,7 +4979,7 @@
     "with_source": 1,
     "top": [
      {
-      "element_id": 126,
+      "element_id": 124,
       "kind": "person",
       "kind_label": "人物",
       "label": "人物",
@@ -3683,7 +4988,7 @@
       "reason": "肖像权：画面出现人脸，涉及肖像权，请确认肖像授权与使用范围；若为 AI 生成人脸，按平台要求标注。"
      },
      {
-      "element_id": 127,
+      "element_id": 125,
       "kind": "person",
       "kind_label": "人物",
       "label": "人物",
@@ -3692,7 +4997,7 @@
       "reason": "肖像权：画面出现人脸，涉及肖像权，请确认肖像授权与使用范围；若为 AI 生成人脸，按平台要求标注。"
      },
      {
-      "element_id": 131,
+      "element_id": 129,
       "kind": "background",
       "kind_label": "背景",
       "label": "背景",
@@ -3701,7 +5006,7 @@
       "reason": "肖像权：画面出现人脸，涉及肖像权，请确认肖像授权与使用范围；若为 AI 生成人脸，按平台要求标注。"
      },
      {
-      "element_id": 128,
+      "element_id": 126,
       "kind": "text",
       "kind_label": "文字",
       "label": "SHOPNOW",
@@ -3710,7 +5015,7 @@
       "reason": "商标权：文字未命中商标词表。"
      },
      {
-      "element_id": 129,
+      "element_id": 127,
       "kind": "text",
       "kind_label": "文字",
       "label": "No Caption Lip Pigment",
@@ -3767,10 +5072,59 @@
      "画面出现人脸，涉及肖像权，请确认肖像授权与使用范围；若为 AI 生成人脸，按平台要求标注。",
      "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。"
     ],
+    "reason_items": [
+     {
+      "detail": "画面出现人脸，涉及肖像权，请确认肖像授权与使用范围；若为 AI 生成人脸，按平台要求标注。",
+      "level": "medium",
+      "right": "portrait",
+      "right_label": "肖像权",
+      "sources": []
+     },
+     {
+      "detail": "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。",
+      "level": "review",
+      "right": "copyright",
+      "right_label": "著作权",
+      "sources": [
+       {
+        "url": "https://www.uniqlo.com/us/en/products/E486630-000/00",
+        "domain": "uniqlo.com",
+        "ref": "",
+        "provider": "finding"
+       },
+       {
+        "url": "https://www.semir.com/",
+        "domain": "semir.com",
+        "ref": "",
+        "provider": "finding"
+       },
+       {
+        "url": "https://www.ellemen.com/information/a73302583/semir-0730/",
+        "domain": "ellemen.com",
+        "ref": "",
+        "provider": "finding"
+       }
+      ]
+     }
+    ],
     "sources": [
      "https://www.uniqlo.com/us/en/products/E486630-000/00",
      "https://www.semir.com/",
      "https://www.ellemen.com/information/a73302583/semir-0730/"
+    ],
+    "source_links": [
+     {
+      "url": "https://www.uniqlo.com/us/en/products/E486630-000/00",
+      "domain": "uniqlo.com"
+     },
+     {
+      "url": "https://www.semir.com/",
+      "domain": "semir.com"
+     },
+     {
+      "url": "https://www.ellemen.com/information/a73302583/semir-0730/",
+      "domain": "ellemen.com"
+     }
     ],
     "unique_sources": 3,
     "evidence_count": 2,
@@ -3823,28 +5177,28 @@
      }
     },
     "unchecked": [
-     "肖像权 3 个元素未检查",
-     "著作权 1 个元素未检查"
+     "肖像权 2 个元素未检查",
+     "著作权 5 个元素未检查"
     ],
     "capability_gaps": [],
     "counts": {
      "high": 0,
-     "medium": 5,
+     "medium": 3,
      "review": 0,
      "low": 0,
-     "unchecked": 0
+     "unchecked": 2
     },
     "elements": 5,
-    "with_source": 4,
+    "with_source": 0,
     "top": [
      {
-      "element_id": 132,
+      "element_id": 130,
       "kind": "person",
       "kind_label": "人物",
       "label": "人物",
       "level": "medium",
       "risk_label": "中",
-      "reason": "肖像权：人物元素未检测到可识别人脸；肖像授权需人工确认。"
+      "reason": "肖像权：画面出现人脸，涉及肖像权，请确认肖像授权与使用范围；若为 AI 生成人脸，按平台要求标注。"
      },
      {
       "element_id": 133,
@@ -3857,30 +5211,30 @@
      },
      {
       "element_id": 134,
-      "kind": "person",
-      "kind_label": "人物",
-      "label": "人物",
-      "level": "medium",
-      "risk_label": "中",
-      "reason": "肖像权：人物元素未检测到可识别人脸；肖像授权需人工确认。"
-     },
-     {
-      "element_id": 135,
-      "kind": "person",
-      "kind_label": "人物",
-      "label": "人物",
-      "level": "medium",
-      "risk_label": "中",
-      "reason": "肖像权：人物元素未检测到可识别人脸；肖像授权需人工确认。"
-     },
-     {
-      "element_id": 136,
       "kind": "background",
       "kind_label": "背景",
       "label": "背景",
       "level": "medium",
       "risk_label": "中",
       "reason": "肖像权：画面出现人脸，涉及肖像权，请确认肖像授权与使用范围；若为 AI 生成人脸，按平台要求标注。"
+     },
+     {
+      "element_id": 131,
+      "kind": "person",
+      "kind_label": "人物",
+      "label": "人物",
+      "level": null,
+      "risk_label": "未检查",
+      "reason": "肖像权：人物元素未检测到可识别人脸；肖像授权需人工确认。"
+     },
+     {
+      "element_id": 132,
+      "kind": "person",
+      "kind_label": "人物",
+      "label": "人物",
+      "level": null,
+      "risk_label": "未检查",
+      "reason": "肖像权：人物元素未检测到可识别人脸；肖像授权需人工确认。"
      }
     ],
     "action": "建议人工确认来源与授权范围，再决定是否上线。"
@@ -3928,10 +5282,52 @@
     "reasons": [
      "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。"
     ],
+    "reason_items": [
+     {
+      "detail": "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。",
+      "level": "review",
+      "right": "copyright",
+      "right_label": "著作权",
+      "sources": [
+       {
+        "url": "https://www.uniqlo.com/us/en/products/E478577-000/00",
+        "domain": "uniqlo.com",
+        "ref": "",
+        "provider": "finding"
+       },
+       {
+        "url": "https://www.semir.com/",
+        "domain": "semir.com",
+        "ref": "",
+        "provider": "finding"
+       },
+       {
+        "url": "https://www.mercari.com/us/item/m64396025394/",
+        "domain": "mercari.com",
+        "ref": "",
+        "provider": "finding"
+       }
+      ]
+     }
+    ],
     "sources": [
      "https://www.uniqlo.com/us/en/products/E478577-000/00",
      "https://www.semir.com/",
      "https://www.mercari.com/us/item/m64396025394/"
+    ],
+    "source_links": [
+     {
+      "url": "https://www.uniqlo.com/us/en/products/E478577-000/00",
+      "domain": "uniqlo.com"
+     },
+     {
+      "url": "https://www.semir.com/",
+      "domain": "semir.com"
+     },
+     {
+      "url": "https://www.mercari.com/us/item/m64396025394/",
+      "domain": "mercari.com"
+     }
     ],
     "unique_sources": 3,
     "evidence_count": 1,
@@ -3984,38 +5380,39 @@
      }
     },
     "unchecked": [
-     "外观设计 1 个元素未检查"
+     "外观设计 1 个元素未检查",
+     "著作权 2 个元素未检查"
     ],
     "capability_gaps": [
      "外观设计"
     ],
     "counts": {
      "high": 0,
-     "medium": 2,
+     "medium": 0,
      "review": 0,
      "low": 0,
-     "unchecked": 0
+     "unchecked": 2
     },
     "elements": 2,
-    "with_source": 2,
+    "with_source": 0,
     "top": [
      {
-      "element_id": 137,
+      "element_id": 135,
       "kind": "product",
       "kind_label": "产品主体",
       "label": "产品主体",
-      "level": "medium",
-      "risk_label": "中",
-      "reason": "著作权：其他/未知命中「森马· 再造新常服- 森马集团」（full，相似度 0.90）；公开网络同图，需确认是否为授权来源；整图候选归属；ORB 复核：内点 147/150（98%），判定同图"
+      "level": null,
+      "risk_label": "未检查",
+      "reason": "著作权：元素级来源检索中（后台补查）。"
      },
      {
-      "element_id": 138,
+      "element_id": 136,
       "kind": "background",
       "kind_label": "背景",
       "label": "背景",
-      "level": "medium",
-      "risk_label": "中",
-      "reason": "著作权：其他/未知命中「森马· 再造新常服- 森马集团」（full，相似度 0.90）；公开网络同图，需确认是否为授权来源；整图候选归属；ORB 复核：内点 251/255（98%），判定同图"
+      "level": null,
+      "risk_label": "未检查",
+      "reason": "著作权：元素级来源检索中（后台补查）。"
      }
     ],
     "action": "存在相似线索待核验，或缺可点来源/授权信息，建议人工补证后再定级。"
@@ -4057,10 +5454,59 @@
      "画面出现人脸，涉及肖像权，请确认肖像授权与使用范围；若为 AI 生成人脸，按平台要求标注。",
      "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。"
     ],
+    "reason_items": [
+     {
+      "detail": "画面出现人脸，涉及肖像权，请确认肖像授权与使用范围；若为 AI 生成人脸，按平台要求标注。",
+      "level": "medium",
+      "right": "portrait",
+      "right_label": "肖像权",
+      "sources": []
+     },
+     {
+      "detail": "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。",
+      "level": "review",
+      "right": "copyright",
+      "right_label": "著作权",
+      "sources": [
+       {
+        "url": "https://www.semir.com/",
+        "domain": "semir.com",
+        "ref": "",
+        "provider": "finding"
+       },
+       {
+        "url": "https://www.facebook.com/semirmongol/photos/122111498013293879/",
+        "domain": "facebook.com",
+        "ref": "",
+        "provider": "finding"
+       },
+       {
+        "url": "https://si.diesel.com/relaxed/relaxed-jeans-1996-d-sire-09p95-blue/A2340509P9506.html",
+        "domain": "si.diesel.com",
+        "ref": "",
+        "provider": "finding"
+       }
+      ]
+     }
+    ],
     "sources": [
      "https://www.semir.com/",
      "https://www.facebook.com/semirmongol/photos/122111498013293879/",
      "https://si.diesel.com/relaxed/relaxed-jeans-1996-d-sire-09p95-blue/A2340509P9506.html"
+    ],
+    "source_links": [
+     {
+      "url": "https://www.semir.com/",
+      "domain": "semir.com"
+     },
+     {
+      "url": "https://www.facebook.com/semirmongol/photos/122111498013293879/",
+      "domain": "facebook.com"
+     },
+     {
+      "url": "https://si.diesel.com/relaxed/relaxed-jeans-1996-d-sire-09p95-blue/A2340509P9506.html",
+      "domain": "si.diesel.com"
+     }
     ],
     "unique_sources": 3,
     "evidence_count": 2,
@@ -4116,7 +5562,7 @@
      "外观设计 1 个元素未检查",
      "字体 1 个元素未检查",
      "肖像权 1 个元素未检查",
-     "著作权 4 个元素未检查"
+     "著作权 5 个元素未检查"
     ],
     "capability_gaps": [
      "外观设计",
@@ -4130,10 +5576,10 @@
      "unchecked": 2
     },
     "elements": 6,
-    "with_source": 1,
+    "with_source": 0,
     "top": [
      {
-      "element_id": 140,
+      "element_id": 138,
       "kind": "person",
       "kind_label": "人物",
       "label": "人物",
@@ -4142,7 +5588,7 @@
       "reason": "肖像权：画面出现人脸，涉及肖像权，请确认肖像授权与使用范围；若为 AI 生成人脸，按平台要求标注。"
      },
      {
-      "element_id": 143,
+      "element_id": 141,
       "kind": "background",
       "kind_label": "背景",
       "label": "背景",
@@ -4151,7 +5597,7 @@
       "reason": "肖像权：画面出现人脸，涉及肖像权，请确认肖像授权与使用范围；若为 AI 生成人脸，按平台要求标注。"
      },
      {
-      "element_id": 144,
+      "element_id": 142,
       "kind": "other",
       "kind_label": "其他",
       "label": "未识别前景",
@@ -4160,7 +5606,7 @@
       "reason": "肖像权：画面出现人脸，涉及肖像权，请确认肖像授权与使用范围；若为 AI 生成人脸，按平台要求标注。"
      },
      {
-      "element_id": 142,
+      "element_id": 140,
       "kind": "text",
       "kind_label": "文字",
       "label": "MONITA",
@@ -4169,13 +5615,13 @@
       "reason": "商标权：文字未命中商标词表。"
      },
      {
-      "element_id": 139,
+      "element_id": 137,
       "kind": "product",
       "kind_label": "产品主体",
       "label": "产品主体",
       "level": null,
       "risk_label": "未检查",
-      "reason": "著作权：元素未检索（unavailable）；结果待补。"
+      "reason": "著作权：元素级来源检索中（后台补查）。"
      }
     ],
     "action": "建议人工确认来源与授权范围，再决定是否上线。"
@@ -4197,11 +5643,13 @@
     }
    ],
    "element_counts": {
-    "other": 2,
-    "person": 1,
-    "product": 1
+    "background": 1,
+    "other": 1,
+    "person": 2,
+    "product": 1,
+    "text": 1
    },
-   "element_total": 4
+   "element_total": 6
   },
   {
    "filename": "yili_football_team.jpg",
@@ -4223,17 +5671,64 @@
     "complete": true,
     "reasons": [
      "画面出现人脸，涉及肖像权，请确认肖像授权与使用范围；若为 AI 生成人脸，按平台要求标注。",
-     "logo / 标识：品牌官网命中「万象-伊利」（partial，相似度 0.80）；整图候选归属；品牌官网域名（伊利）；ORB 复核：内点 21/28（75%），判定部分同图；来源为品牌官网，确认是否为本品牌授权素材",
      "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。"
+    ],
+    "reason_items": [
+     {
+      "detail": "画面出现人脸，涉及肖像权，请确认肖像授权与使用范围；若为 AI 生成人脸，按平台要求标注。",
+      "level": "medium",
+      "right": "portrait",
+      "right_label": "肖像权",
+      "sources": []
+     },
+     {
+      "detail": "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。",
+      "level": "review",
+      "right": "copyright",
+      "right_label": "著作权",
+      "sources": [
+       {
+        "url": "https://yiliportal.yili.com/wx.htm",
+        "domain": "yiliportal.yili.com",
+        "ref": "",
+        "provider": "finding"
+       },
+       {
+        "url": "https://sports.sina.cn/2026-07-20/detail-iniimkkq4959968.d.html?vt=4",
+        "domain": "sports.sina.cn",
+        "ref": "",
+        "provider": "finding"
+       },
+       {
+        "url": "https://www.adquan.com/article/361222",
+        "domain": "adquan.com",
+        "ref": "",
+        "provider": "finding"
+       }
+      ]
+     }
     ],
     "sources": [
      "https://yiliportal.yili.com/wx.htm",
      "https://sports.sina.cn/2026-07-20/detail-iniimkkq4959968.d.html?vt=4",
-     "https://www.adquan.com/article/361222",
-     "https://marketing.hd.weibo.com/article/view/10347"
+     "https://www.adquan.com/article/361222"
     ],
-    "unique_sources": 4,
-    "evidence_count": 3,
+    "source_links": [
+     {
+      "url": "https://yiliportal.yili.com/wx.htm",
+      "domain": "yiliportal.yili.com"
+     },
+     {
+      "url": "https://sports.sina.cn/2026-07-20/detail-iniimkkq4959968.d.html?vt=4",
+      "domain": "sports.sina.cn"
+     },
+     {
+      "url": "https://www.adquan.com/article/361222",
+      "domain": "adquan.com"
+     }
+    ],
+    "unique_sources": 3,
+    "evidence_count": 2,
     "rights": [
      {
       "right": "portrait",
@@ -4246,8 +5741,8 @@
       "right": "copyright",
       "label": "著作权",
       "state": "evidence",
-      "level": "medium",
-      "detail": "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。；logo / 标识：品牌官网命中「万象-伊利」（partial，相似度 0.80）；整图候选归属；品牌官网域名（伊利）；ORB 复核：内点 21/28（75%），判定部分同图；来源为品牌官网，确认是否为本品牌授权素材"
+      "level": "review",
+      "detail": "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。"
      },
      {
       "right": "trademark",
@@ -4285,23 +5780,23 @@
     "unchecked": [
      "字体 4 个元素未检查",
      "肖像权 2 个元素未检查",
-     "著作权 6 个元素未检查"
+     "著作权 8 个元素未检查"
     ],
     "capability_gaps": [
      "字体"
     ],
     "counts": {
      "high": 0,
-     "medium": 4,
-     "review": 2,
+     "medium": 3,
+     "review": 3,
      "low": 4,
      "unchecked": 2
     },
     "elements": 12,
-    "with_source": 2,
+    "with_source": 0,
     "top": [
      {
-      "element_id": 147,
+      "element_id": 145,
       "kind": "person",
       "kind_label": "人物",
       "label": "人物",
@@ -4310,7 +5805,7 @@
       "reason": "肖像权：画面出现人脸，涉及肖像权，请确认肖像授权与使用范围；若为 AI 生成人脸，按平台要求标注。"
      },
      {
-      "element_id": 148,
+      "element_id": 146,
       "kind": "person",
       "kind_label": "人物",
       "label": "人物",
@@ -4319,16 +5814,7 @@
       "reason": "肖像权：画面出现人脸，涉及肖像权，请确认肖像授权与使用范围；若为 AI 生成人脸，按平台要求标注。"
      },
      {
-      "element_id": 149,
-      "kind": "logo",
-      "kind_label": "logo / 标识",
-      "label": "伊利",
-      "level": "medium",
-      "risk_label": "中",
-      "reason": "著作权：品牌官网命中「万象-伊利」（partial，相似度 0.80）；整图候选归属；品牌官网域名（伊利）；ORB 复核：内点 21/28（75%），判定部分同图；来源为品牌官网，确认是否为本品牌授权素材"
-     },
-     {
-      "element_id": 156,
+      "element_id": 154,
       "kind": "background",
       "kind_label": "背景",
       "label": "背景",
@@ -4337,13 +5823,22 @@
       "reason": "肖像权：画面出现人脸，涉及肖像权，请确认肖像授权与使用范围；若为 AI 生成人脸，按平台要求标注。"
      },
      {
-      "element_id": 150,
+      "element_id": 147,
       "kind": "logo",
       "kind_label": "logo / 标识",
       "label": "伊利",
       "level": "review",
       "risk_label": "待确认",
-      "reason": "著作权：元素未检索（not_searched）；结果待补。"
+      "reason": "著作权：元素级来源检索中（后台补查）。"
+     },
+     {
+      "element_id": 148,
+      "kind": "logo",
+      "kind_label": "logo / 标识",
+      "label": "伊利",
+      "level": "review",
+      "risk_label": "待确认",
+      "reason": "著作权：元素级来源检索中（后台补查）。"
      }
     ],
     "action": "建议人工确认来源与授权范围，再决定是否上线。"
@@ -4392,18 +5887,64 @@
     "complete": true,
     "reasons": [
      "画面出现人脸，涉及肖像权，请确认肖像授权与使用范围；若为 AI 生成人脸，按平台要求标注。",
-     "人物：新闻网站命中「伊利成为杭州亚运会官方乳制品独家供应商，推出江南主题新品-新华网」（partial，相似度 0.80）；公开网络同图，需确认是否为授权来源；整图候选归属；ORB 复核：内点 22/27（82%），判定部分同图",
-     "人物：新闻网站命中「伊利成为杭州亚运会官方乳制品独家供应商，推出江南主题新品-新华网」（partial，相似度 0.80）；公开网络同图，需确认是否为授权来源；整图候选归属；ORB 复核：内点 22/27（82%），判定部分同图"
+     "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。"
+    ],
+    "reason_items": [
+     {
+      "detail": "画面出现人脸，涉及肖像权，请确认肖像授权与使用范围；若为 AI 生成人脸，按平台要求标注。",
+      "level": "medium",
+      "right": "portrait",
+      "right_label": "肖像权",
+      "sources": []
+     },
+     {
+      "detail": "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。",
+      "level": "review",
+      "right": "copyright",
+      "right_label": "著作权",
+      "sources": [
+       {
+        "url": "https://www.chinanews.com.cn/cj/2025/06-23/10436584.shtml",
+        "domain": "chinanews.com.cn",
+        "ref": "",
+        "provider": "finding"
+       },
+       {
+        "url": "https://x.com/hoppang121/status/1936834074578182162",
+        "domain": "x.com",
+        "ref": "",
+        "provider": "finding"
+       },
+       {
+        "url": "https://xueqiu.com/4830049643/387753287",
+        "domain": "xueqiu.com",
+        "ref": "",
+        "provider": "finding"
+       }
+      ]
+     }
     ],
     "sources": [
      "https://www.chinanews.com.cn/cj/2025/06-23/10436584.shtml",
      "https://x.com/hoppang121/status/1936834074578182162",
-     "https://xueqiu.com/4830049643/387753287",
-     "http://www.news.cn/food/20230614/bd620308493045cd9ddae6175abb14df/c.html",
-     "https://www.sohu.com/a/595241411_121474299"
+     "https://xueqiu.com/4830049643/387753287"
     ],
-    "unique_sources": 5,
-    "evidence_count": 4,
+    "source_links": [
+     {
+      "url": "https://www.chinanews.com.cn/cj/2025/06-23/10436584.shtml",
+      "domain": "chinanews.com.cn"
+     },
+     {
+      "url": "https://x.com/hoppang121/status/1936834074578182162",
+      "domain": "x.com"
+     },
+     {
+      "url": "https://xueqiu.com/4830049643/387753287",
+      "domain": "xueqiu.com"
+     }
+    ],
+    "unique_sources": 3,
+    "evidence_count": 2,
     "rights": [
      {
       "right": "portrait",
@@ -4416,8 +5957,8 @@
       "right": "copyright",
       "label": "著作权",
       "state": "evidence",
-      "level": "medium",
-      "detail": "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。；人物：新闻网站命中「伊利成为杭州亚运会官方乳制品独家供应商，推出江南主题新品-新华网」（partial，相似度 0.80）；公开网络同图，需确认是否为授权来源；整图候选归属；ORB 复核：内点 22/27（82%），判定部分同图；人物：新闻网站命中「伊利成为杭州亚运会官方乳制品独家供应商，推出江南主题新品-新华网」（partial，相似度 0.80）；公开网络同图，需确认是否为授权来源；整图候选归属；ORB 复核：内点 22/27（82%），判定部分同图"
+      "level": "review",
+      "detail": "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。"
      },
      {
       "right": "trademark",
@@ -4454,7 +5995,7 @@
     },
     "unchecked": [
      "字体 6 个元素未检查",
-     "肖像权 2 个元素未检查",
+     "肖像权 1 个元素未检查",
      "著作权 5 个元素未检查"
     ],
     "capability_gaps": [
@@ -4465,11 +6006,20 @@
      "medium": 3,
      "review": 1,
      "low": 6,
-     "unchecked": 2
+     "unchecked": 1
     },
-    "elements": 12,
-    "with_source": 1,
+    "elements": 11,
+    "with_source": 0,
     "top": [
+     {
+      "element_id": 155,
+      "kind": "person",
+      "kind_label": "人物",
+      "label": "人物",
+      "level": "medium",
+      "risk_label": "中",
+      "reason": "肖像权：画面出现人脸，涉及肖像权，请确认肖像授权与使用范围；若为 AI 生成人脸，按平台要求标注。"
+     },
      {
       "element_id": 157,
       "kind": "person",
@@ -4480,16 +6030,7 @@
       "reason": "肖像权：画面出现人脸，涉及肖像权，请确认肖像授权与使用范围；若为 AI 生成人脸，按平台要求标注。"
      },
      {
-      "element_id": 160,
-      "kind": "person",
-      "kind_label": "人物",
-      "label": "人物",
-      "level": "medium",
-      "risk_label": "中",
-      "reason": "肖像权：画面出现人脸，涉及肖像权，请确认肖像授权与使用范围；若为 AI 生成人脸，按平台要求标注。"
-     },
-     {
-      "element_id": 168,
+      "element_id": 165,
       "kind": "background",
       "kind_label": "背景",
       "label": "背景",
@@ -4498,16 +6039,16 @@
       "reason": "肖像权：画面出现人脸，涉及肖像权，请确认肖像授权与使用范围；若为 AI 生成人脸，按平台要求标注。"
      },
      {
-      "element_id": 161,
+      "element_id": 158,
       "kind": "logo",
       "kind_label": "logo / 标识",
       "label": "伊利",
       "level": "review",
       "risk_label": "待确认",
-      "reason": "著作权：元素未检索（not_searched）；结果待补。"
+      "reason": "著作权：元素级来源检索中（后台补查）。"
      },
      {
-      "element_id": 162,
+      "element_id": 159,
       "kind": "text",
       "kind_label": "文字",
       "label": "山海",
@@ -4537,10 +6078,10 @@
    "element_counts": {
     "background": 1,
     "logo": 1,
-    "person": 4,
+    "person": 3,
     "text": 6
    },
-   "element_total": 12
+   "element_total": 11
   },
   {
    "filename": "yili_wish2030.jpg",
@@ -4565,11 +6106,78 @@
      "文案出现绝对化/夸大表述「领先」，建议核对平台政策后酌情修改。",
      "画面/口播文字可能涉及Meta政策「Restricted Content > Unrealistic Outcomes」，请对照条款原文确认（生效日期 2025-01-01）。"
     ],
+    "reason_items": [
+     {
+      "detail": "画面与公开图像存在视觉相似，建议补充素材来源说明后再投放。",
+      "level": "review",
+      "right": "copyright",
+      "right_label": "著作权",
+      "sources": [
+       {
+        "url": "https://www.sedex.com/zh/knowledge-hub/news/sedex-供应链大奖获奖企业采访：伊利集团/",
+        "domain": "sedex.com",
+        "ref": "",
+        "provider": "finding"
+       },
+       {
+        "url": "https://www.yili.com/uploads/2026-06-02/5c36790b-23d1-4998-b56b-b4bd8bc2acac1780398361395.pdf",
+        "domain": "yili.com",
+        "ref": "",
+        "provider": "finding"
+       },
+       {
+        "url": "https://www.xjwytn.com/",
+        "domain": "xjwytn.com",
+        "ref": "",
+        "provider": "finding"
+       }
+      ]
+     },
+     {
+      "detail": "文案出现绝对化/夸大表述「领先」，建议核对平台政策后酌情修改。",
+      "level": "review",
+      "right": "ad_compliance",
+      "right_label": "广告合规",
+      "sources": []
+     },
+     {
+      "detail": "画面/口播文字可能涉及Meta政策「Restricted Content > Unrealistic Outcomes」，请对照条款原文确认（生效日期 2025-01-01）。",
+      "level": "review",
+      "right": "ad_compliance",
+      "right_label": "广告合规",
+      "sources": [
+       {
+        "url": "https://transparency.meta.com/policies/ad-standards/",
+        "domain": "transparency.meta.com",
+        "ref": "",
+        "provider": "finding"
+       }
+      ]
+     }
+    ],
     "sources": [
      "https://www.sedex.com/zh/knowledge-hub/news/sedex-供应链大奖获奖企业采访：伊利集团/",
      "https://www.yili.com/uploads/2026-06-02/5c36790b-23d1-4998-b56b-b4bd8bc2acac1780398361395.pdf",
      "https://www.xjwytn.com/",
      "https://transparency.meta.com/policies/ad-standards/"
+    ],
+    "source_links": [
+     {
+      "url": "https://www.sedex.com/zh/knowledge-hub/news/sedex-供应链大奖获奖企业采访：伊利集团/",
+      "domain": "sedex.com"
+     },
+     {
+      "url": "https://www.yili.com/uploads/2026-06-02/5c36790b-23d1-4998-b56b-b4bd8bc2acac1780398361395.pdf",
+      "domain": "yili.com"
+     },
+     {
+      "url": "https://www.xjwytn.com/",
+      "domain": "xjwytn.com"
+     },
+     {
+      "url": "https://transparency.meta.com/policies/ad-standards/",
+      "domain": "transparency.meta.com"
+     }
     ],
     "unique_sources": 4,
     "evidence_count": 3,
@@ -4641,7 +6249,7 @@
     "with_source": 0,
     "top": [
      {
-      "element_id": 171,
+      "element_id": 168,
       "kind": "text",
       "kind_label": "文字",
       "label": "社会价值领先",
@@ -4650,7 +6258,7 @@
       "reason": "商标权：文字未命中商标词表。"
      },
      {
-      "element_id": 170,
+      "element_id": 167,
       "kind": "text",
       "kind_label": "文字",
       "label": "创造ESG综合价值",
@@ -4659,7 +6267,7 @@
       "reason": "商标权：文字未命中商标词表。"
      },
      {
-      "element_id": 172,
+      "element_id": 169,
       "kind": "text",
       "kind_label": "文字",
       "label": "让世界共享健康",
@@ -4668,7 +6276,7 @@
       "reason": "商标权：文字未命中商标词表。"
      },
      {
-      "element_id": 173,
+      "element_id": 170,
       "kind": "text",
       "kind_label": "文字",
       "label": "共创价值",
@@ -4677,7 +6285,7 @@
       "reason": "商标权：文字未命中商标词表。"
      },
      {
-      "element_id": 174,
+      "element_id": 171,
       "kind": "text",
       "kind_label": "文字",
       "label": "共享美好",

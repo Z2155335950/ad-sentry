@@ -8,13 +8,14 @@ import time
 from io import BytesIO
 from pathlib import Path
 
+import numpy as np
 import pytest
 from app.config import settings
 from app.db import engine, init_db
 from app.main import app
 from app.models import Asset, Element, ElementMatch, Job
 from app.pipeline import elements, logo_clip, official_check
-from app.tools import base, official_site, qwen_vl, serpapi
+from app.tools import base, noise_domains, official_site, qwen_vl, serpapi
 from fastapi.testclient import TestClient
 from PIL import Image, ImageDraw
 from sqlmodel import Session, select
@@ -541,6 +542,119 @@ def test_adjacent_text_lines_merge_but_different_blocks_do_not():
     assert len(separate) == 2
 
 
+def test_vertical_text_columns_merge_into_one_block():
+    def column(bbox, label):
+        return elements.ElementCandidate(
+            kind="text", bbox=bbox, label=label, confidence=0.9, source="auto:ocr"
+        )
+
+    merged = elements._merge_text_blocks(
+        [
+            column((0.55, 0.11, 0.62, 0.40), "第一列"),
+            column((0.47, 0.11, 0.54, 0.43), "第二列"),
+            column((0.39, 0.10, 0.49, 0.43), "第三列"),
+        ]
+    )
+    assert len(merged) == 1
+    assert merged[0].bbox == pytest.approx((0.39, 0.10, 0.62, 0.43))
+
+
+def test_watermark_handle_and_domain_are_reclassified():
+    candidates = elements._text_candidates(
+        [
+            {
+                "text": "@snowdescent",
+                "bbox": [0.75, 0.97, 0.99, 0.99],
+                "confidence": 0.9,
+            },
+            {
+                "text": "shop.example.com",
+                "bbox": [0.05, 0.95, 0.30, 0.99],
+                "confidence": 0.9,
+            },
+            {
+                "text": "限时折扣",
+                "bbox": [0.10, 0.20, 0.40, 0.30],
+                "confidence": 0.9,
+            },
+        ]
+    )
+    kinds = [candidate.kind for candidate in candidates]
+    assert kinds.count("watermark") == 2
+    assert kinds.count("text") == 1
+
+    assert elements.is_watermark_text("@brand")
+    assert elements.is_watermark_text("www.brand.com")
+    assert not elements.is_watermark_text("限时折扣")
+
+
+def test_suppress_false_products_and_persons():
+    import numpy as np
+
+    def candidate(kind, bbox, source):
+        return elements.ElementCandidate(
+            kind=kind, bbox=bbox, label=kind, confidence=0.6, source=source
+        )
+
+    image = Image.new("RGB", (100, 100), (250, 250, 250))
+    mask = np.full((100, 100), 255, dtype=np.uint8)
+    body = candidate("person", (0.10, 0.10, 0.60, 0.90), "auto:body-component")
+    hog = candidate("person", (0.20, 0.20, 0.35, 0.50), "auto:hog")
+    product_in_person = candidate(
+        "product", (0.20, 0.30, 0.30, 0.40), "auto:vlm"
+    )
+    product_covering_person = candidate(
+        "product", (0.0, 0.0, 0.90, 0.90), "auto:cutout"
+    )
+    logo = candidate("logo", (0.50, 0.50, 0.61, 0.61), "auto:ocr")
+    product_on_logo = candidate(
+        "product", (0.50, 0.50, 0.60, 0.60), "auto:cutout"
+    )
+    normal_product = candidate(
+        "product", (0.65, 0.20, 0.80, 0.50), "auto:cutout"
+    )
+
+    kept = elements._suppress_false_elements(
+        image,
+        mask,
+        [
+            body,
+            hog,
+            product_in_person,
+            product_covering_person,
+            logo,
+            product_on_logo,
+            normal_product,
+        ],
+    )
+    identities = {id(item) for item in kept}
+    assert id(body) in identities
+    assert id(hog) not in identities
+    assert id(product_in_person) not in identities
+    assert id(product_covering_person) not in identities
+    assert id(logo) in identities
+    assert id(product_on_logo) not in identities
+    assert id(normal_product) in identities
+
+
+def test_suppress_vlm_person_on_background():
+    import numpy as np
+
+    def candidate(kind, bbox, source):
+        return elements.ElementCandidate(
+            kind=kind, bbox=bbox, label=kind, confidence=0.6, source=source
+        )
+
+    image = Image.new("RGB", (100, 100), (250, 250, 250))
+    mask = np.zeros((100, 100), dtype=np.uint8)
+    mask[:40, :40] = 255
+    background_person = candidate(
+        "person", (0.70, 0.60, 0.90, 0.80), "auto:vlm"
+    )
+    kept = elements._suppress_false_elements(image, mask, [background_person])
+    assert kept == []
+
+
 def test_hog_person_candidates_filter_by_weight_and_foreground(monkeypatch):
     import cv2
     import numpy as np
@@ -806,6 +920,51 @@ def test_store_matches_prioritizes_brand_official_domains():
         assert payload["matches"][0]["domain_kind"] == "official"
 
 
+def test_store_matches_skips_technical_noise(monkeypatch):
+    monkeypatch.setattr(settings, "watchlists_dir", ROOT / "data" / "watchlists")
+    noise_domains.reset_cache()
+    init_db()
+    with Session(engine) as session:
+        asset = Asset(
+            sha256="d" * 64,
+            media_type="image",
+            path=str(COMPOSITE_IMAGE),
+            width=960,
+            height=640,
+        )
+        session.add(asset)
+        session.commit()
+        session.refresh(asset)
+        product = Element(asset_id=asset.id, kind="product", bbox="0.3,0.3,0.7,0.7")
+        session.add(product)
+        session.commit()
+        session.refresh(product)
+        data = {
+            "provider": "serpapi_google_lens",
+            "matches": [
+                {
+                    "url": "https://www.google.com/goto?url=abc",
+                    "match_type": "full",
+                    "domain_kind": "noise",
+                },
+                {
+                    "url": "https://www.shutterstock.com/image-photo/x",
+                    "match_type": "full",
+                    "domain_kind": "stock",
+                },
+            ],
+        }
+        elements._store_matches(session, product, data, "live")
+        session.commit()
+        rows = session.exec(
+            select(ElementMatch).where(ElementMatch.element_id == product.id)
+        ).all()
+        assert [row.url for row in rows] == [
+            "https://www.shutterstock.com/image-photo/x"
+        ]
+        assert "技术噪声 1" in product.search_note
+
+
 def test_official_check_endpoint_infers_brand_and_returns_result(monkeypatch):
     init_db()
     captured = {}
@@ -873,7 +1032,7 @@ def test_official_check_endpoint_infers_brand_and_returns_result(monkeypatch):
         assert row.match_type == "full"
         assert row.url.startswith("https://www.chagee.com.sg/")
         refreshed = elements.element_payload(check, product)
-        assert refreshed["risk"]["level"] == "medium"
+        assert refreshed["risk"]["level"] == "review"
         assert any(
             "chagee.com.sg" in (source.get("url") or "")
             for source in refreshed["risk"]["sources"]
@@ -1611,6 +1770,16 @@ def test_fast_mode_sync_marks_elements_pending(monkeypatch):
         )
 
 
+def test_crop_mask_to_bbox_removes_far_background():
+    mask = np.zeros((100, 100), dtype=np.uint8)
+    mask[10:40, 10:40] = 255
+    mask[80:95, 80:95] = 255
+    cropped = elements._crop_mask_to_bbox(mask, (0.05, 0.05, 0.45, 0.45))
+    assert cropped is not None
+    assert cropped[20, 20] == 255
+    assert cropped[85, 85] == 0
+
+
 def test_pick_product_refinement_prefers_largest_contained_product():
     current = (0.05, 0.05, 0.95, 0.95)
     proposals = [
@@ -1640,6 +1809,28 @@ def test_pick_product_refinement_prefers_largest_contained_product():
     assert prob == 0.45
 
 
+def test_pick_product_refinement_rejects_half_object():
+    current = (0.10, 0.10, 0.90, 0.70)
+    proposals = [
+        elements.fastsam.Proposal(bbox=(0.10, 0.10, 0.45, 0.70), score=0.9),
+        elements.fastsam.Proposal(bbox=(0.15, 0.12, 0.85, 0.68), score=0.8),
+    ]
+    scored = [("product", 0.6), ("product", 0.55)]
+    picked = elements._pick_product_refinement(
+        current,
+        proposals,
+        scored,
+        min_prob=0.4,
+        contain_required=0.6,
+        min_area=0.03,
+        max_area=0.6,
+        min_coverage=0.7,
+    )
+    assert picked is not None
+    proposal, _prob = picked
+    assert proposal.bbox == (0.15, 0.12, 0.85, 0.68)
+
+
 def test_product_refine_replaces_degenerate_product(monkeypatch):
     image = Image.new("RGB", (640, 480), (200, 200, 200))
     product = elements.ElementCandidate(
@@ -1656,7 +1847,7 @@ def test_product_refine_replaces_degenerate_product(monkeypatch):
         confidence=0.6,
         source="auto:body-component",
     )
-    proposal = elements.fastsam.Proposal(bbox=(0.20, 0.20, 0.60, 0.70), score=0.6)
+    proposal = elements.fastsam.Proposal(bbox=(0.12, 0.12, 0.88, 0.88), score=0.6)
     monkeypatch.setattr(settings, "element_product_refine", True)
     monkeypatch.setattr(elements.fastsam, "available", lambda: True)
     monkeypatch.setattr(elements.logo_clip, "available", lambda: True)
@@ -1961,3 +2152,62 @@ def test_element_page_shows_manual_budget_panel(monkeypatch):
         assert "省额度模式" in page.text
         assert "补搜建议" in page.text
         assert "搜索需人工确认" in page.text or "外部补搜需要人工确认" in page.text
+
+
+def test_cleanup_merges_repeated_watermark_labels():
+    init_db()
+    with Session(engine) as session:
+        asset = Asset(
+            sha256="d7" * 32,
+            media_type="image",
+            path=str(SAMPLE_IMAGE),
+            width=640,
+            height=480,
+        )
+        session.add(asset)
+        session.commit()
+        session.refresh(asset)
+        for index, bbox in enumerate(
+            (
+                "0.05,0.05,0.20,0.10",
+                "0.30,0.30,0.45,0.35",
+                "0.55,0.55,0.70,0.60",
+                "0.75,0.75,0.90,0.80",
+            )
+        ):
+            session.add(
+                Element(
+                    asset_id=asset.id,
+                    kind="watermark",
+                    bbox=bbox,
+                    label="alamy",
+                    confidence=0.80 + index * 0.01,
+                    source="auto:ocr",
+                )
+            )
+        session.add(
+            Element(
+                asset_id=asset.id,
+                kind="watermark",
+                bbox="0.10,0.80,0.30,0.90",
+                label="getty",
+                confidence=0.90,
+                source="auto:ocr",
+            )
+        )
+        session.commit()
+
+        rows = elements.list_elements(session, asset.id)
+        kept = elements.cleanup_auto_elements(session, asset, rows)
+        watermarks = [element for element in kept if element.kind == "watermark"]
+        assert len(watermarks) == 2
+        assert sorted((element.label or "").lower() for element in watermarks) == [
+            "alamy",
+            "getty",
+        ]
+        alamy = next(
+            element
+            for element in watermarks
+            if (element.label or "").lower() == "alamy"
+        )
+        assert float(alamy.confidence or 0) == pytest.approx(0.83)

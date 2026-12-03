@@ -1,0 +1,539 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://www.familysmartphones.com/product/oppo-find-x9-pro/",
+      "title": "Oppo find X9 Pro Family Smartphones -",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNDM16jSWG96-_wX8eT35AaeR8cxzuQJt38g&s",
+      "image": "https://www.familysmartphones.com/wp-content/uploads/2026/03/Oppo-find-x9-red.webp",
+      "source": "Family Smartphones"
+    },
+    {
+      "url": "https://www.oppo.com/cn/smartphones/series-find-x/find-x9-pro/",
+      "title": "OPPO Find X9 Pro 够清晰够还原够哈苏| OPPO 官方网站",
+      "match_type": "similar",
+      "domain_kind": "official",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIvdjR0lGFHNqi-vcd-Hyc7SuX0d3ogIXX9Q&s",
+      "image": "https://www.oppo.com/content/dam/oppo_com/oppo/product-asset-library/find-x/find-x9-series-cn/find-x9-pro/assets/images-ksp-1-mo-1-9e6e3d.jpg.webp",
+      "source": "OPPO",
+      "note": "品牌官网域名（OPPO）"
+    },
+    {
+      "url": "https://www.ebay.com/itm/298170429667",
+      "title": "OPPO Find X9 CPH2797 256GB 12GB RAM Factory Unlocked 6.59 ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDSPr5wsK_ymMc1UNCJjl9Wrns5y_m5Ip4rw&s",
+      "image": "https://i.ebayimg.com/images/g/Z-MAAeSw9ChpyCm8/s-l1200.jpg",
+      "source": "eBay"
+    },
+    {
+      "url": "https://www.motorola.com/sa/en/p/phones/moto-g/86-5g/pmipmhs41m6",
+      "title": "moto g86 5G | motorola",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHMcsA_8IVwgaMjEzbqXN8wuFA7eyFxEMU8Q&s",
+      "image": "https://assets.motorola.com/global/nice/motorola_g86_pdp_design_chrysanthmum_02_m_.jpg",
+      "source": "Motorola"
+    },
+    {
+      "url": "https://m.made-in-china.com/product/China-12GB-RAM-256GB-ROM-High-Speed-Android-Phone-for-Seamless-APP-Switching-with-Ufs-4-1-Flash-Storage-Technology-2168526992.html",
+      "title": "China 12GB RAM 256GB ROM High Speed Android Phone for ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRooB1WaNlSOO8ZyN5FlEAOgC8iaAipGvkpxQ&s",
+      "image": "https://image.made-in-china.com/202f0j00pfWBzZYlJCgV/China-12GB-RAM-256GB-ROM-High-Speed-Android-Phone-for-Seamless-APP-Switching-with-Ufs-4-1-Flash-Storage-Technology.webp",
+      "source": "Made-in-China.com"
+    },
+    {
+      "url": "https://www.amazon.ae/Motorola-Moto-G86-Smartphone-Chrysanthemum/dp/B0FGXWJN8R",
+      "title": "Motorola Moto G86 Dual SIM 256GB ROM + 8GB RAM (GSM Only ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuh7otEv9-FVEHUmOB-eg4_2dxsD96LNsisA&s",
+      "image": "https://m.media-amazon.com/images/I/41Ctsx223mL._AC_UF350,350_QL80_.jpg",
+      "source": "Amazon.ae"
+    },
+    {
+      "url": "https://www.antutu.com/doc/135326",
+      "title": "独创绒砂工艺加持：OPPO Find X9系列特别色辨识度拉满_热点 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpIPt5mZPw2NuC0c6SP89lZFbPfr0HyGTE4g&s",
+      "image": "https://img.antutu.com/2025/09/26/14d3a53ed64e316acbc55bd7414d1096_Y29tcHJlc3NfZm9ybWF0X2pwZw==.jpg",
+      "source": "安兔兔"
+    },
+    {
+      "url": "https://post.m.smzdm.com/p/awwp6lqg/",
+      "title": "7500mAh+80W快充实测：OPPO Find X9 Pro充电到底够不够快？学生 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBaWuRWQ8Gnvkt5BbVEoTjOchRTPzrYm9vcQ&s",
+      "image": "https://a.zdmimg.com/202606/24/6a3bd7867f4599155.jpg_a320.jpg",
+      "source": "什么值得买"
+    },
+    {
+      "url": "https://www.amazon.sa/-/en/MOTOROLA-Dimensity-Display-Android-Chrysanthemum/dp/B0FN7S836N",
+      "title": "MOTOROLA MOTO G86 Power 5G, 8+16GB RAM Boost, 512 GB ROM ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEKitBcCy2lO7mTCOKLAjCi8omk3AfXHxOMA&s",
+      "image": "https://m.media-amazon.com/images/I/41zAp33AF8L.jpg",
+      "source": "Amazon.sa"
+    },
+    {
+      "url": "https://www.themobilemarvel.com/products/oppo-find-x9-chinese-version?variant=47342713962755&country=NI&currency=NIO",
+      "title": "Oppo Find X9 Pro Chinese version – The Mobile Marvel",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQokKX7KFUOJR8DL72ThRJDYhZ5jra2nhMz3g&s",
+      "image": "http://www.themobilemarvel.com/cdn/shop/files/Oppo-find-x9-red.jpg?v=1760884114",
+      "source": "The Mobile Marvel"
+    },
+    {
+      "url": "https://w.meuregistro.store/?ba64cc3=03_2385008_2_25",
+      "title": "Snapdragon 800 Series Resellers Phones / Revoluciona Tu ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShW1G2IHdPAeptn0e_bWSGZvlkYE9FukNubA&s",
+      "image": "https://s.alicdn.com/@sc04/kf/H2c50c8159bd244819fede5ba3eeaabeaO/OPOP-Find-X9-Pro-Global-Version-Smartphone-Snapdragon-800-Series-7500mAh-10-19W-Fast-Charging-108MP-Camera-Deca-Core-CDMA-French.jpg",
+      "source": "meuregistro.store"
+    },
+    {
+      "url": "https://www.ebay.com/b/OPPO-Red-Unlocked-Cell-Phones-Smartphones/9355/bn_111333081",
+      "title": "OPPO Red Unlocked Cell Phones & Smartphones for Sale | Shop ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUc4eaozyyfE_cq2VfcAWMMNxBjhi5X5KL0w&s",
+      "image": "https://i.ebayimg.com/images/g/GrYAAeSwuklo9fBw/s-l1200.webp",
+      "source": "eBay"
+    },
+    {
+      "url": "https://www.jyes.com.tw/product/OPPO-Find-X9",
+      "title": "OPPO Find X9 (12G/256G) 最低價格,規格,跑分,比較及評價|傑昇 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVMqU3bzgho9M-qUSzculRWJorRoE3MARQfw&s",
+      "image": "https://file1.jyes.com.tw/data/goods/gallery/202510/1761814561675636783.jpg",
+      "source": "傑昇通信"
+    },
+    {
+      "url": "https://nokiamob.net/2026/08/31/oppo-find-x10-splecs-leak-huge-battery-pro-level-cameras-and-eye-friendly-display/",
+      "title": "Oppo Find X10 Specs Leak: Everything We Know So Far",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSj7C0JgYsNqB9Wo0Q-5aIvjc2gizLLjtE6Tg&s",
+      "image": "https://nokiamob.net/wp-content/uploads/2026/08/Oppo-Find-X9-5G-1.png",
+      "source": "Nokiamob"
+    },
+    {
+      "url": "https://www.pepper.pl/promocje/oppo-find-x9-pro-global-version-16512-hongkong-1213783",
+      "title": "Oppo Find X9 Pro 16/512 w Hongkong za 4276,65 zł ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXSw17tgBjeUVuApVl58EcbcNr0A0ZWdzXkA&s",
+      "image": "https://static.pepper.pl/threads/raw/U1KL6/1213783_1/re/300x300/qt/60/1213783_1.jpg",
+      "source": "Pepper.pl"
+    },
+    {
+      "url": "https://i.ifeng.com/c/8rcgU5zBtYD",
+      "title": "曝OPPO Find X10 Pro Max将配备约6.89英寸2K屏_凤凰网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJj05Ch5PzaOsCtcqX01MzL5vAIMZeZdELlA&s",
+      "image": "https://x0.ifengimg.com/res/2026/48ADCE9DC4850E1A43061FCC1FB59A0AD4B42899_size131_w600_h440.png",
+      "source": "凤凰网"
+    },
+    {
+      "url": "https://www.reddit.com/r/Oppo/comments/1oow792/i_got_my_red_find_x_9_pro/",
+      "title": "I got my red Find X 9 Pro! : r/Oppo",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSV7kH4wzhmzlfpnewAbRaAuwSZOSYUTT0EYw&s",
+      "image": "https://preview.redd.it/i-got-my-red-find-x-9-pro-v0-qpoqa1au0ezf1.jpg?width=640&crop=smart&auto=webp&s=ac5d0dab81defb8bb55151e8ed38c057672e16eb",
+      "source": "Reddit"
+    },
+    {
+      "url": "https://news.mydrivers.com/1/1098/1098204.htm",
+      "title": "2025年中国手机市场在售机型超460款小米数量垫底-快科技-科技 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKOrVDV4VshCjkx82lvh0KCye8j7-qJxp2tg&s",
+      "image": "https://img1.mydrivers.com/img/20260114/3514aef94fdf48f19b95f5534a8af440.png",
+      "source": "快科技"
+    },
+    {
+      "url": "https://www.indulgexpress.com/gadgets/2026/Jan/10/gadgets-of-the-week-clicks-communicator-on-cloud-x4-and-tenniix",
+      "title": "Gadgets of the week: Clicks Communicator, On Cloud X4 and ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRu9yZD7nMd2qXr9Cn4QpwGFxL6Of5J936Xmg&s",
+      "image": "https://cf-images.assettype.com/indulgexpress/2026-01-10/8x7i3qdx/Gadget-Review-OPPOFindX9.jpg?w=640&auto=format,compress",
+      "source": "Indulge Express"
+    },
+    {
+      "url": "https://timeline.sohu.com/news/YOtgxeWA1N",
+      "title": "公认“能用6年依然舒服”的5款手机：苹果排第一没毛病，华为压轴 ...",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFUJL_AcgafyALje88qtkhs9M3_gnsGamgIg&s",
+      "image": "https://n1.itc.cn/img7/adapt/wb/sohulife/2026/08/23/178748908244673225_664_2000.JPEG",
+      "source": "搜狐新闻时间线"
+    },
+    {
+      "url": "https://baothanhhoa.vn/diem-danh-cac-mau-dien-thoai-oppo-cu-dang-mua-nam-2026-dep-ben-gia-hop-ly-301739.htm",
+      "title": "Điểm danh các mẫu điện thoại OPPO cũ đáng mua năm 2026: Đẹp ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSL_OMOlivPUP_HOrpia-lgw8WOByXLazyy0w&s",
+      "image": "https://c.baothanhhoa.vn/media/img/420/news/2637/180d2094224t11200l1-11.webp",
+      "source": "Báo Thanh Hóa"
+    },
+    {
+      "url": "https://www.themobilemarvel.com/products/oppo-find-x9-pro-chinese-version",
+      "title": "Oppo Find X9 Pro Chinese version – The Mobile Marvel",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT84_sUyAQwGQUcPyXtorn1T_rPNcN2XU0C8g&s",
+      "image": "https://www.themobilemarvel.com/cdn/shop/files/Oppo-find-x9-red.jpg?v=1760884114&width=416",
+      "source": "The Mobile Marvel"
+    },
+    {
+      "url": "https://mymarket.ge/product/axali/teleponebi-da-aqsesuarebi/mobiluri-teleponebi/mobiluri-teleponi-motorola-moto-g57-power-5g-8gb-256gb-pink-35971967/",
+      "title": "მობილური ტელეფონი MOTOROLA MOTO G57 POWER 5G ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtej39LOpj1bOKGCUMy81d2UXjDqy10eVcuA&s",
+      "image": "https://static.tnet.ge/mymarket/photos/large/0804/35971967_2.jpg?v=2",
+      "source": "MyMarket"
+    },
+    {
+      "url": "https://www.4anet.com/p/01k87kqrnpw2s61mnjaczyn4az",
+      "title": "OPPO新短片，快把李清照谐音梗玩坏了- 4A广告网",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTS7zV8s2-x1R2bFKUE2kzUCJNNnQjLyW4eXg&s",
+      "image": "https://media.4anet.com/media/54924/conversions/a0247f00205b014c9abf2df04f93c1b2-800.jpg",
+      "source": "4A广告网"
+    },
+    {
+      "url": "https://www.techlusive.in/mobile-phones/oppo-find-x9s-india-launch-confirmed-with-mediateks-dimensity-9500s-chipset-1644568/",
+      "title": "OPPO Find X9s India launch confirmed with MediaTek's ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeu_7GTrLKeb0WQgifxyOQ0EvGNJMBKHjShA&s",
+      "image": "https://st1.techlusive.in/wp-content/uploads/2026/02/OPPO-Find-X9-1.jpg?impolicy=Medium_Widthonly&w=350",
+      "source": "Techlusive"
+    },
+    {
+      "url": "https://cdek.shopping/p/28403978/smartfon-oppo-find-x9-pro-16-gb512-gb-2-nano-sim-krasnyi",
+      "title": "Смартфон OPPO Find X9 Pro (CN), 16 ГБ/512 ГБ, 2 nano-SIM ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2S-kCagmrdGMEuCILMvuWodQY18ffVd6L3w&s",
+      "image": "https://n.cdn.cdek.shopping/images/shopping/fw/150/150/8f6deda071bb4c7e83a83763532048e7.jpg?v=1",
+      "source": "CDEK.Shopping"
+    },
+    {
+      "url": "https://ezone.hk/article/20107539/史上最強手機螢幕登場-oppo-find-x-首發全新-天工屏-附業界最高-bt-色域-月正式發佈",
+      "title": "史上最強手機螢幕登場？OPPO Find X10 首發全新「天工屏」 附 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjwdAEbLUtK1gXUg4I9jZp3kCmfISqEfOD4g&s",
+      "image": "https://resource02.ulifestyle.com.hk/ulcms/content/article/image/w600/2026/08/20260826163647_8959aead8ec855ffc537496d71ecfbae66ff4b8d.jpg",
+      "source": "eZone"
+    },
+    {
+      "url": "https://www.vivo.com/kh/products/v60",
+      "title": "vivo V60-50MP ZEISS កាមេរ៉ា, 6500mAh, IP68/69 & FOS ...",
+      "match_type": "similar",
+      "domain_kind": "official",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXwSsofq_pRwnOJ7sRSRCvFAWs8lfokRpPCQ&s",
+      "image": "https://asia-exstatic-vivofs.vivo.com/PSee2l50xoirPK7y/product/1765364841613/zip/img/wap/vivo-v60-with-zeiss-professional-portrait.png",
+      "source": "Vivo",
+      "note": "品牌官网域名（vivo）"
+    },
+    {
+      "url": "https://post.m.smzdm.com/p/al3vlz0e/",
+      "title": "OPPO Find X9s Pro/X9 Ultra官宣定档！Find X9瞬间不香了？",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIs2piTbTkDTWskRdK7ZaV1SI8zQRXmDwllA&s",
+      "image": "https://a.zdmimg.com/202604/01/69cc71f281ce84030.png_fo742.jpg",
+      "source": "post.m.smzdm.com"
+    },
+    {
+      "url": "https://www.ifanr.com/1660769",
+      "title": "专访OPPO 影像算法总监罗俊：好的计算摄影，就是让你忘掉计算 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhiXMiit6MwkIOQi1liVBBD19PO1DSqyx7vw&s",
+      "image": "https://s3.ifanr.com/wp-content/uploads/2026/04/img04_f3fe54e4.jpeg!720",
+      "source": "爱范儿"
+    },
+    {
+      "url": "https://www.facebook.com/Phearith77333/posts/oppo-find-x9pro-ch-12256-9999-645-charger-case-screen-free-sim-2-tell-012-798-78/1041469361568907/",
+      "title": "Oppo find X9Pro CH 12/256 99.99% 645$ Charger Case Screen ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKZH4LYdSvBC_MOa5UTmUBN6CE8CffCYUsYw&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1041468934902283",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://zhuanlan.zhihu.com/p/2049888742157072055",
+      "title": "2026年街拍手机推荐Top5：5000元价位段随手出片神器盘点- 知乎",
+      "match_type": "similar",
+      "domain_kind": "blog",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSo8vjIesH8ehmeSF9xhCDWVm2yYl4Qb9gwTA&s",
+      "image": "https://pic3.zhimg.com/v2-bfa1d2232fa909b3ea0e2984539da4a4_1440w.jpg",
+      "source": "知乎专栏"
+    },
+    {
+      "url": "https://www.instagram.com/popular/oppo-x-hasselblad-price/",
+      "title": "Oppo X Hasselblad Price",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROj1Bawn7k3nmNgsGRvnwwwPfDhh7xs2RMbA&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3764669185079232418",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://timeline.sohu.com/news/mxi3sQRyKq",
+      "title": "OPPO手机哪款值得买？2026年OPPO七款热销机型配置解析，体验好 ...",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRItSee5f9v7AxXD3UCvlnLW8uEv8uAgAKNw&s",
+      "image": "https://n1.itc.cn/img7/adapt/wb/sohulife/2026/09/20/178986703894788350_664_2000.PNG",
+      "source": "搜狐新闻时间线"
+    },
+    {
+      "url": "https://mikeshouts.com/oppo-find-x9-series-smartphone/",
+      "title": "Oppo Find X9 Is Already Here, and It's a Beast With a 200 MP ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVJm9DMPSrDf1Tasn7Nk81NiTyhsynCRBEUQ&s",
+      "image": "https://d2cdo4blch85n8.cloudfront.net/wp-content/uploads/2025/10/Oppo-Find-X9-Pro-Smartphone-2-1024x1024.jpg",
+      "source": "mikeshouts"
+    },
+    {
+      "url": "https://www.reddit.com/r/GadgetsIndia/comments/1t7eu6u/beauty_and_beast/",
+      "title": "Beauty and Beast♥️ : r/GadgetsIndia",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHE-aFrLhDbnPv_jTtjRF34CEORNaInokjQw&s",
+      "image": "https://preview.redd.it/beauty-and-beast-v0-gdiya7yv8yzg1.jpg?width=1080&crop=smart&auto=webp&s=9f97c5ae02b61d3977aa75820e0edbb3a445e9f6",
+      "source": "Reddit"
+    },
+    {
+      "url": "https://www.gadgets360.com/ai/news/mwc-2026-oppo-mediatek-on-device-ai-features-next-gen-ai-phones-showcase-details-11171410",
+      "title": "MWC 2026: Oppo, MediaTek Join Hands to Showcase New On ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNmLvsHepsYyEcRMeSYHqYYqTzDmptLtGilw&s",
+      "image": "https://i.gadgets360cdn.com/large/oppo_find_x9_main_small_gadgets_360_1767788698699.jpg",
+      "source": "Gadgets 360"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=n4ZwD4nRHvk",
+      "title": "NUBIA V90 PRO 5G Unboxing & First Look | 108MP CAMERA + ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9cmlsCJPl_7zquhHzGdKmyYqWR8h2S5R_YQ&s",
+      "image": "https://i.ytimg.com/vi/n4ZwD4nRHvk/sddefault.jpg",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://www.flashfly.net/wp/495055",
+      "title": "ชมเครื่องจริง OPPO Find X9 Series สีใหม่ “Velvet Red ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVg3MxyicJPG7kvykl7MzYXGFuTtuY56ok2w&s",
+      "image": "https://www.flashfly.net/wp/wp-content/uploads/2025/11/unnamed-1-2-350x250.jpg",
+      "source": "Flashfly Dot Net"
+    },
+    {
+      "url": "https://www.instagram.com/popular/oppo-find-x14/",
+      "title": "Oppo Find X14",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3KxsY-5fPY6uoMd0k2U6iQiYLQvjlQaxYRQ&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/instagram/DV6D25diP3J/0/image.jpg",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://stephensegal.com/2025/09/10/huawei-pura-80-pro-review/",
+      "title": "Huawei Pura 80 Pro Review: Powerful, Sleek, Beautiful ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRcK5S-iNsZPoGjFgAbfJ5rcoyGAvx-ZjALA&s",
+      "image": "https://stephensegal.com/wp-content/uploads/2025/09/Screenshot-2025-09-10-at-3.30.39-PM.png",
+      "source": "Stephen Segal"
+    },
+    {
+      "url": "https://myfone.blog/tech-news/newsletter/news2-oppo-find-x9-pro-2510083/",
+      "title": "手機變大砲！OPPO Find X9 Pro外掛「增距鏡」 讓你從演唱會拍到 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_YlyfKOBEqzbeIF81Qtos7nH0C66QhSJO6g&s",
+      "image": "https://i0.wp.com/myfone.blog/wp-content/uploads/2025/10/5-19.webp?resize=747,561&ssl=1",
+      "source": "OP響樂生活"
+    },
+    {
+      "url": "https://www.abs-cbn.com/news/technology/2026/11/26/review-the-xiaomi-18-pro-is-likely-most-interesting-flagship-of-the-year-1900",
+      "title": "REVIEW: The Xiaomi 18 Pro is likely most interesting ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqCp_s5TiyeBWO2SfWlJTNSHEvKx6bogsalg&s",
+      "image": "https://od2-image-api.abs-cbn.com/prod/editorImage/1795673404090xiaomi 18 pro max camera.jpg",
+      "source": "ABS-CBN"
+    },
+    {
+      "url": "https://news.qq.com/rain/a/20261013A0D57G00",
+      "title": "2026公认“无短板”的4款手机，16GB+512GB价格触底，用六年不卡",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlbBEOmBVlhdjx1irLIVP_-GAyeqVBuBGpwA&s",
+      "image": "https://inews.gtimg.com/news_bt/OHrN3jUD9ncSsZEKqReysaOzsQSPN4xm6MSmQUt6q5WZUAA/641",
+      "source": "腾讯网"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=A-i4iqQwlF4",
+      "title": "Huawei Pura 70 Pro Unboxing & Pura 70 series All colors ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSngHrsqFKDI5k-9Q_6vrOsu5AP11zq-317UA&s",
+      "image": "https://i.ytimg.com/vi/A-i4iqQwlF4/mqdefault.jpg",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://www.techinthebasket.com/oppo-find-x9-pro-pplg110-cn-16-512gb-red.html",
+      "title": "Buy Oppo Find X9 Pro PPLG110 CN 16+512GB Red | Techinthebasket",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjDlzHyyfCRKh96LM-6XNmIczPbYNOQUi15Q&s",
+      "image": "https://dfksb1dwoard2.cloudfront.net/media/catalog/product/6/_/6_94_3.png?width=700&height=862&store=default&image-type=image",
+      "source": "Techinthebasket"
+    },
+    {
+      "url": "https://www.gsmchoice.com/en/news/8369/",
+      "title": "Motorola prezentuje nowe smartfony Motorola Moto G57 i Moto ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWqahEjk1JHSNjbE6S5qlrk4rVj8qwIifHhg&s",
+      "image": "https://files.gsmchoice.com/news/25326/038-motorola-moto-g57-71877-th.jpg",
+      "source": "GSMchoice.com"
+    },
+    {
+      "url": "https://www.reddit.com/r/Oppo/comments/1p7udbi/sales_advisor_forced_me_to_open_the_box_of_my/",
+      "title": "Sales advisor forced me to open the box of my CHINESE ROM ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTScD0nhHrLTNlGsnr-TPuULhT0p3WLn-J8lQ&s",
+      "image": "https://preview.redd.it/sales-advisor-forced-me-to-open-the-box-of-my-chinese-rom-v0-lagoi630nq3g1.jpeg?auto=webp&s=c64ff74d5e6eb6a8a320a34033b89495de29dc7a",
+      "source": "Reddit"
+    },
+    {
+      "url": "https://post.m.smzdm.com/p/aqrqpn0v/",
+      "title": "新款就强?OPPOFindX9sPro/X9Pro对比FindX10，买谁答案 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHbq5Us2dpZR3ISmIAANkG9f6ucGMAJANVdg&s",
+      "image": "https://a.zdmimg.com/202610/10/6aca5c78f230c6189.jpg_fo742.jpg",
+      "source": "post.m.smzdm.com"
+    },
+    {
+      "url": "https://timeline.sohu.com/news/IUpjZyOFsd",
+      "title": "2026年oppo和vivo手机怎么选？目前有6款能“闭眼买”，个个都是 ...",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHb1Lh5cBI7cgjNwhuGrGyLr2KLXgRRLqm7w&s",
+      "image": "https://n1.itc.cn/img7/adapt/wb/sohulife/2026/08/17/178695279432110101_664_2000.PNG",
+      "source": "搜狐新闻时间线"
+    },
+    {
+      "url": "https://www.expat-dakar.com/annonce/oppo-find-x9-pro-venant-512go-ram-16go-5g-6835675",
+      "title": "Oppo find x9 pro venant 512go ram 16go 5g - Médina | Expat-Dakar",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZSsGyBMfO-vf4tytFBeClLtrjT3XGeKkn_g&s",
+      "image": "https://i.roamcdn.net/hz/ed/listing-thumb-224w/w2Nrt5q_xFLS2qxmG4vq8g/-/_1w6IUKZ8WmlUUFaanpgAA/94131ade063ec05945af0d6f6685a3d59daa3e89.jpg",
+      "source": "Expat-Dakar"
+    },
+    {
+      "url": "https://www.sogi.com.tw/articles/oppo-find-x10/6267918",
+      "title": "OPPO Find X10系列採用這些處理器？Find X10 Pro傳有雙2億 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuUmwjLhqBNguNeSBfNwIlugpKGoasrQiYOg&s",
+      "image": "https://d3c6c8kv4if4l0.cloudfront.net/www/ProductionArticleCoverImage/36447/headline/of01.jpg",
+      "source": "SOGI手機王"
+    },
+    {
+      "url": "https://blitarkawentar.jawapos.com/oto-tekno/2610100060/xiaomi-17-pro-max-bikin-penasaran-layar-belakang-dan-baterai-7500-mah-jadi-andalan",
+      "title": "Xiaomi 17 Pro Max Bikin Penasaran, Layar Belakang dan ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjBb2H60wCEwcuWAPjAeWb9HloYV1VsMpSSw&s",
+      "image": "https://cdn-jpr.jawapos.com/images/35/2026/10/10/xiaomi-17-pro-max-hadir-dengan-layar-belakang-amoled-120-hz-kamera-leica-50-mp-snapdragon-8-elite-gen-5-dan-baterai-besar-pinterest-sSMlF.webp",
+      "source": "Blitar Kawentar - Jawa Pos"
+    },
+    {
+      "url": "https://www.huaweicentral.com/huawei-pura-90-testing-new-omnivision-and-smartsens-cameras/",
+      "title": "Huawei Pura 90 testing new OmniVision and SmartSens cameras ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAVk_BB0HvM-PFpXr9XiHkOXXiRJKvQyALAA&s",
+      "image": "https://www.huaweicentral.com/wp-content/uploads/2025/06/Huawei-Pura-80-Pro-1.jpg",
+      "source": "Huawei Central"
+    },
+    {
+      "url": "https://www.vopmart.com/oppo-reno13-pro.html",
+      "title": "OPPO Reno12 AI 5G Android Smartphone",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5Tdb0Z81aU59UTUCXIxqi4dQWotd40LSZJg&s",
+      "image": "https://www.vopmart.com/media/mf_webp/jpg/media/catalog/product/cache/9ad6741ea5482466e4f028d03a07bbb8/p/k/pkk110-f-1.webp",
+      "source": "Vopmart.com"
+    },
+    {
+      "url": "https://baike.baidu.com/en/item/HUAWEI Pura 70/1472228",
+      "title": "HUAWEI Pura 70（a smartphone product under Huawei）_Baiduwiki",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5NiEhCYpWaxTAcZJ6woGZLOT_zzZ32ddv9A&s",
+      "image": "https://gbaike-image.cdn.bcebos.com/c8ea15ce36d3d539b600a51b98defe50352ac75c1aeb/c8ea15ce36d3d539b600a51b98defe50352ac75c1aeb_16_9?x-bce-process=image/format,f_auto",
+      "source": "baike.baidu.com"
+    },
+    {
+      "url": "https://www.instagram.com/p/Df2GhTEjHpe/",
+      "title": "Xiaomi 18 Pro Max Photo Dump : All of these photos were shot ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDRtHh_taJbykuWRMFK5dQFRlKAr5FkWxAcA&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=4032437074516855072",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://texnomart.uz/ru/product/detail/358925/",
+      "title": "Купить huawei pura 80 pro 12/512gb красный в Ташкенте ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl1zPDUNRS6G02-qXa8nrH6GQuvnyJYtoiDA&s",
+      "image": "https://mini-io-api.texnomart.uz/catalog/product/3589/358925/212158/45f37569-8176-463c-be39-e19aaa72aea4-small.webp",
+      "source": "Texnomart"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "search_type": "all",
+    "recorded_at": "2026-12-03T05:36:10",
+    "query_sha256": "e782899e120e803ae24a1c90a4092ad675dff4048982147ff7d0dd2b65ea5ffb",
+    "source_path": "data/assets/e782899e120e803ae24a1c90a4092ad675dff4048982147ff7d0dd2b65ea5ffb.jpg",
+    "exact_matches": 0,
+    "visual_matches": 60,
+    "latency_s": 7.57
+  }
+}

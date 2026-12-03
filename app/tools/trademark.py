@@ -305,8 +305,15 @@ def trademark_signals(
     *,
     catalog: Catalog | None = None,
     include_competitors: bool = False,
+    own_brand_marks: set[str] | None = None,
 ) -> list[dict]:
-    """OCR 逐行与 ASR 转写匹配；同品牌合并，保留首个定位证据。"""
+    """OCR 逐行与 ASR 转写匹配；同品牌合并，保留首个定位证据。
+
+    ``own_brand_marks`` 是画面品牌标识/广告主上下文已确认的自有品牌。缺省时
+    若整条素材只命中一个中文品牌，也按「疑似自有品牌」降为待确认：中文单品牌
+    广告里该品牌通常就是广告主自己，不能直接当第三方商标风险。多品牌画面
+    仍需广告主/投放主体信息才能区分，未确认前按各自词表等级处理。
+    """
     catalog = catalog or load_catalog()
     grouped: dict[str, dict] = {}
 
@@ -348,11 +355,38 @@ def trademark_signals(
         ):
             absorb(match, bbox=None, t_start=None, source="asr")
 
+    own_marks = {
+        mark
+        for mark in (own_brand_marks or set())
+        if mark in grouped
+        and grouped[mark]["brand"].tier not in {"generic", "competitor"}
+    }
+    if not own_marks and len(grouped) == 1:
+        only_entry = next(iter(grouped.values()))
+        only = only_entry["brand"]
+        # 只对中文单品牌画面做兜底：中文广告里唯一出现的品牌通常就是广告主；
+        # 拉丁词仍按词表等级走，避免把第三方英文标静默降级。
+        if (
+            only.tier not in {"generic", "competitor"}
+            and only_entry["method"] == "cjk"
+        ):
+            own_marks.add(only.mark)
+
     signals: list[dict] = []
     for entry in grouped.values():
         brand: Brand = entry["brand"]
-        level = level_for_brand(brand)
+        own_candidate = brand.mark in own_marks
+        # Finding.level 只接受 P0–P3；自有品牌候选落 P3，元素风险层再按
+        # evidence note「自有品牌候选」抬回 review。
+        level = "P3" if own_candidate else level_for_brand(brand)
         evidence: list[dict] = []
+        if own_candidate:
+            evidence.append(
+                {
+                    "kind": "metadata",
+                    "note": "自有品牌候选：画面仅出现该品牌词，需广告主/投放主体确认。",
+                }
+            )
         if brand.has_registry:
             evidence.append(
                 {
@@ -394,7 +428,12 @@ def trademark_signals(
                 }
             )
         method_label = {"exact": "精确", "fuzzy": "模糊", "cjk": "中文"}[entry["method"]]
-        if brand.tier == "generic":
+        if own_candidate:
+            suggestion = (
+                f"命中品牌词「{entry['matched']}」（{brand.mark}，{method_label}匹配）；"
+                "画面仅出现该品牌词，疑似广告主自有品牌，需确认投放主体后按自有品牌处理。"
+            )
+        elif brand.tier == "generic":
             suggestion = f"文案包含通用词「{entry['matched']}」，仅作提示，通常不构成商标风险。"
         elif brand.tier == "competitor":
             suggestion = f"文案出现竞品词「{entry['matched']}」，请确认投放策略与平台规则。"

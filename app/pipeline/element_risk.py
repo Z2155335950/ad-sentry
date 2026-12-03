@@ -32,6 +32,7 @@ from app.models import (
     Finding,
     LicenseStatus,
 )
+from app.tools import trademark
 
 STOCK_WATERMARK_RE = re.compile(
     r"(getty|shutterstock|视觉中国|vcg|adobe\s*stock|istock|dreamstime|123rf|"
@@ -61,6 +62,7 @@ UNCHECKED_ACTION = "存在未检查项，建议补查或人工确认后再定级
 
 DOMAIN_LABELS = {
     "stock": "版权图库",
+    "free_stock": "免费图库",
     "official": "品牌官网",
     "social": "社交媒体",
     "news": "新闻网站",
@@ -263,8 +265,13 @@ def _match_chain(matches: list[ElementMatch]) -> dict | None:
             else:
                 level = "low"
         elif domain == "official":
-            # 品牌官网是本品牌自己发布的来源：不按「公开网络同图」判高风险，
-            # 只提示确认是否为本品牌授权素材。
+            # 品牌官网是本品牌自己发布的来源：命中只作为归属线索，不构成
+            # 公开网络同图风险。与整图 finding_level 的 official-only → P3
+            # 对齐：有官方命中也最多「待确认」，等授权台账/第三段上下文再升降。
+            level = "review"
+        elif domain == "free_stock":
+            # 免费图库是真实来源线索，但免费许可不等于无风险；只定中风险，
+            # 不按付费图库抬到风险最高档。
             if (
                 match_type in {"full", "partial", "page", "similar", "visually_similar"}
                 and similarity >= settings.element_medium_similarity
@@ -292,6 +299,8 @@ def _match_chain(matches: list[ElementMatch]) -> dict | None:
         )
         if match_type in {"similar", "visually_similar"}:
             detail += "；仅视觉相似，未做同图核验，建议人工核验或开启 ORB"
+        elif domain == "free_stock" and match_type in {"full", "partial"}:
+            detail += "；免费图库来源，免费许可仍需核对署名、肖像与商标条款"
         elif domain not in {"stock", "official"} and match_type in {"full", "partial"}:
             detail += "；公开网络同图，需确认是否为授权来源"
         if match.note:
@@ -622,6 +631,13 @@ def assess_element(
                 level = _max_level(
                     [_finding_level(finding.level, finding.category) for finding, _ in pairs]
                 )
+                # P3 商标词默认落 low；自有品牌候选要保留待确认，不能被低风险吞掉。
+                if any(
+                    "自有品牌候选" in (evidence.note or "")
+                    for _finding, evidences in pairs
+                    for evidence in evidences
+                ):
+                    level = _max_level([level, "review"])
                 detail = "；".join(
                     finding.suggestion or finding.category for finding, _ in pairs[:2]
                 )
@@ -630,6 +646,41 @@ def assess_element(
                 entry = _right_entry(
                     right, state="evidence", level=level, detail=detail, sources=right_sources
                 )
+            elif (
+                element.kind in {ElementKind.logo.value, ElementKind.text.value}
+                and element.label
+                and (label_matches := trademark.match_text(element.label))
+            ):
+                # 元素页可能还没重跑检测（例如人工重拆后），直接用 OCR 标签
+                # 查词表；单元素命中无法确认广告主身份，按待确认而非中风险。
+                match = label_matches[0]
+                brand = match.brand
+                method = {"exact": "精确", "fuzzy": "模糊", "cjk": "中文"}.get(
+                    match.method, match.method
+                )
+                if brand.tier == "generic":
+                    entry = _right_entry(
+                        right,
+                        state="checked",
+                        level="low",
+                        detail=f"命中通用词「{match.matched_text}」，通常不构成商标风险。",
+                    )
+                else:
+                    sources = (
+                        [_source(brand.source_url, None, note=f"商标词表：{brand.mark}")]
+                        if brand.source_url
+                        else []
+                    )
+                    entry = _right_entry(
+                        right,
+                        state="evidence",
+                        level="review",
+                        detail=(
+                            f"命中品牌词「{match.matched_text}」（{brand.mark}，{method}匹配）；"
+                            "需确认是否广告主自有品牌，未确认前按待确认。"
+                        ),
+                        sources=sources,
+                    )
             elif element.kind == ElementKind.logo.value:
                 # 纯图形标识/词表外品牌：如实标未识别，不静默当低风险。
                 entry = _right_entry(

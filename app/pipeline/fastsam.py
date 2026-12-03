@@ -125,11 +125,13 @@ def decode(
 ) -> list[Proposal]:
     """YOLOv8-seg 风格输出 → 归一化实例框（可选实例 mask）。
 
-    ``output0`` 形状 ``(1, 4 + 32 + 1, N)``，``output1`` 为 ``(1, 32, 256, 256)``
-    的 mask 原型。框坐标为 1024 输入像素，输出前统一归一化并做面积过滤/NMS。
+    ``output0`` 形状 ``(1, 4 + 1 + 32, N)``：前 4 行是框，第 5 行（索引 4）
+    是前景置信度，第 6–37 行（索引 5–36）是 32 个 mask 系数；``output1`` 为
+    ``(1, 32, 256, 256)`` 的 mask 原型。框坐标为 1024 输入像素，输出前统一
+    归一化并做面积过滤/NMS。
     """
     pred = np.asarray(output0)[0]
-    scores = pred[4 + MASK_COEFFS]
+    scores = pred[4]
     boxes_xywh = pred[:4].T
     keep = scores >= conf
     if not keep.any():
@@ -168,7 +170,7 @@ def decode(
     masks = None
     if with_masks and output1 is not None:
         protos = np.asarray(output1)[0].reshape(MASK_COEFFS, -1)  # (32, 65536)
-        coeffs = pred[4:4 + MASK_COEFFS][:, indexes].T  # (K, 32)
+        coeffs = pred[5:5 + MASK_COEFFS][:, indexes].T  # (K, 32)
         logits = coeffs @ protos  # (K, 65536)
         masks = (logits.reshape(-1, MASK_SIDE, MASK_SIDE) > 0.0)
 

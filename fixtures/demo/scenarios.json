@@ -178,6 +178,43 @@
       ]
     },
     {
+      "id": "stock_alamy",
+      "title": "图库同图：Alamy 素材",
+      "summary": "整图精确匹配命中 Alamy 图库，来源可点开，结论抬到 P0",
+      "media": "fixtures/media/alamy_stock.jpg",
+      "media_type": "image",
+      "expected": "P0 高风险；来源为图库站点（Alamy，演示快照）",
+      "campaign": {
+        "platform": "meta",
+        "market": "US",
+        "start": "2026-11-01",
+        "end": "2026-12-31"
+      },
+      "licenses": [],
+      "findings": [
+        {
+          "tool": "image_search",
+          "category": "copyright_image",
+          "level": "P0",
+          "confidence": 0.9,
+          "suggestion": "检测到图库同图：检索到 Alamy 图库页面，建议上线前核实素材授权来源。",
+          "dedupe_key": "copyright_image:alamy:demo",
+          "evidence": [
+            {
+              "kind": "reference",
+              "ref_url": "/evidence/demo-alamy-stock-page.html",
+              "note": "Alamy 图库同图（演示数据；真实来源 https://www.alamy.com/stock-photo/racing-bicycle-woman.html）"
+            },
+            {
+              "kind": "bbox",
+              "bbox": "0.0,0.0,1.0,1.0",
+              "note": "整图"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "recheck_pass",
       "title": "干净占位素材：复检通过",
       "summary": "用户提供的占位海报（非真实品牌）无任何风险信号",

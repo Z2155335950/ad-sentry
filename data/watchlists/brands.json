@@ -779,6 +779,34 @@
       "sector": null,
       "logo": null,
       "note": "通用词：单独命中只给 P3。"
+    },
+    {
+      "mark": "奇瑞",
+      "aliases": ["奇瑞", "CHERY", "Chery"],
+      "owner": "奇瑞汽车股份有限公司",
+      "jurisdictions": ["CN"],
+      "classes": [12],
+      "reg_no": null,
+      "reg_office": null,
+      "source_url": "https://www.chery.cn",
+      "tier": "standard",
+      "sector": "automotive",
+      "logo": null,
+      "note": "汽车主品牌；注册号未在官方库核对，命中最高 P2。单品牌画面按自有品牌候选处理。"
+    },
+    {
+      "mark": "瑞虎",
+      "aliases": ["瑞虎", "TIGGO", "Tiggo"],
+      "owner": "奇瑞汽车股份有限公司",
+      "jurisdictions": ["CN"],
+      "classes": [12],
+      "reg_no": null,
+      "reg_office": null,
+      "source_url": "https://www.chery.cn",
+      "tier": "standard",
+      "sector": "automotive",
+      "logo": null,
+      "note": "奇瑞车型子品牌（瑞虎 8/9 等）；注册号未核对。与奇瑞同属广告主自有品牌时按待确认处理。"
     }
   ]
 }

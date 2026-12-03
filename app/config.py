@@ -244,7 +244,7 @@ class Settings(BaseSettings):
     # 人物补检：OpenCV HOG 行人检测（无模型、离线）。前景连通域常把并排人物并成一块，
     # HOG 直接给人体框。17 条代理集标定：权重 ≥0.5 且 50% 落在前景 → person 命中 5→9，
     # 单图约 +0.5 个误检、耗时约 0.06s，故默认开启。
-    element_person_hog: bool = True
+    element_person_hog: bool = False
     element_person_hog_min_weight: float = 0.5
     element_person_hog_min_coverage: float = 0.5
     element_person_hog_max: int = 4
@@ -301,6 +301,8 @@ class Settings(BaseSettings):
     element_product_refine_min_area: float = 0.03
     element_product_refine_max_area: float = 0.60
     element_product_refine_min_prob: float = 0.40
+    # 精修框必须覆盖原产品框的比例：只允许「把粗框收细」，不允许换成半辆车
+    element_product_refine_min_coverage: float = 0.70
     # 元素风险阈值：图库来源 / 其他来源的高风险相似度，以及中风险下限
     element_high_stock_similarity: float = 0.80
     element_medium_similarity: float = 0.60

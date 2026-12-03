@@ -97,6 +97,26 @@ def test_stock_full_match_is_high_and_has_source():
         assert {chain["name"] for chain in risk["chains"]} >= {"image_search"}
 
 
+def test_free_stock_full_match_is_medium_with_license_note():
+    with Session(engine) as session:
+        asset = _asset(session, "e1" * 32)
+        element = _element(session, asset, label="产品")
+        _match(
+            session,
+            element,
+            domain="free_stock",
+            match_type="full",
+            similarity=0.95,
+            url="https://www.pexels.com/photo/demo-123/",
+        )
+        risk = element_risk.assess_element(session, element)
+        assert risk["level"] == "medium"
+        assert risk["label"] == "中"
+        joined = " ".join(risk["reasons"])
+        assert "免费图库" in joined
+        assert "许可" in joined
+
+
 def test_stock_page_match_is_medium_and_no_match_is_low():
     with Session(engine) as session:
         asset = _asset(session, "2" * 64)
@@ -210,6 +230,52 @@ def test_logo_finding_adds_registry_source_and_high_risk():
         assert product_risk["level"] == "low", "logo Finding 不应扩散到产品元素"
 
 
+def test_logo_label_hits_catalog_without_finding_is_review():
+    with Session(engine) as session:
+        asset = _asset(session, "8" * 64)
+        element = _element(session, asset, kind="logo", label="瑞虎8")
+        risk = element_risk.assess_element(session, element)
+        trademark = next(right for right in risk["rights"] if right["right"] == "trademark")
+        assert trademark["state"] == "evidence"
+        assert trademark["level"] == "review"
+        assert "命中品牌词" in trademark["detail"]
+        assert any("chery.cn" in str(source.get("url")) for source in trademark["sources"])
+
+
+def test_own_brand_trademark_finding_stays_review():
+    with Session(engine) as session:
+        asset = _asset(session, "6" * 64)
+        element = _element(session, asset, kind="logo", label="瑞虎8")
+        finding = Finding(
+            asset_id=asset.id,
+            category="trademark_text",
+            level="P3",
+            confidence=0.72,
+            suggestion=(
+                "命中品牌词「瑞虎8」（瑞虎，中文匹配）；画面仅出现该品牌词，"
+                "疑似广告主自有品牌，需确认投放主体后按自有品牌处理。"
+            ),
+            dedupe_key="trademark_text:瑞虎",
+        )
+        session.add(finding)
+        session.flush()
+        session.add(
+            Evidence(
+                finding_id=finding.id,
+                kind="metadata",
+                note="自有品牌候选：画面仅出现该品牌词，需广告主/投放主体确认。",
+                bbox=element.bbox,
+            )
+        )
+        session.commit()
+
+        risk = element_risk.assess_element(session, element)
+        trademark = next(right for right in risk["rights"] if right["right"] == "trademark")
+        assert trademark["state"] == "evidence"
+        assert trademark["level"] == "review"
+        assert "自有品牌" in trademark["detail"]
+
+
 def test_stock_watermark_without_source_is_review():
     with Session(engine) as session:
         asset = _asset(session, "6" * 64)
@@ -275,7 +341,7 @@ def test_element_csv_export_contains_risk_columns():
         assert "高" in text
 
 
-def test_match_chain_official_domain_is_medium_not_high():
+def test_match_chain_official_only_is_review_not_medium():
     match = ElementMatch(
         element_id=1,
         provider="official_site",
@@ -288,9 +354,33 @@ def test_match_chain_official_domain_is_medium_not_high():
     )
     chain = element_risk._match_chain([match])
     assert chain is not None
-    assert chain["level"] == "medium"
+    assert chain["level"] == "review"
     assert "品牌官网" in chain["detail"]
     assert "确认是否为本品牌授权素材" in chain["detail"]
+
+
+def test_match_chain_official_plus_third_party_stays_medium():
+    official = ElementMatch(
+        element_id=1,
+        provider="official_site",
+        url="https://www.chagee.com.sg/zh-sg/product/fresh-milk-tea-series",
+        title="霸王茶姬官网-关于产品",
+        domain_kind="official",
+        match_type="full",
+        similarity=0.90,
+    )
+    third_party = ElementMatch(
+        element_id=1,
+        provider="serpapi_google_lens",
+        url="https://shop.example.com/item/123",
+        title="第三方店铺",
+        domain_kind="ecommerce",
+        match_type="partial",
+        similarity=0.80,
+    )
+    chain = element_risk._match_chain([official, third_party])
+    assert chain is not None
+    assert chain["level"] == "medium"
 
 
 def test_visual_similar_match_is_review_not_low():

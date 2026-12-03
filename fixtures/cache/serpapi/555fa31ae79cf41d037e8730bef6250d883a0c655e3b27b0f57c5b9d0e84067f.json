@@ -1,0 +1,530 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://www.amazon.ie/Xiaomi-Smartphone-Summilux-warranty-Included/dp/B0G4C6BRCC",
+      "title": "Xiaomi 17, Smartphone 12+256 GB, Leica Summilux Optical Lens ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2LoPeeu0IAXd396EPhYW8gnO_wy8kc5m5cA&s",
+      "image": "https://m.media-amazon.com/images/I/71b-uW3Q-jL._AC_UF350,350_QL80_.jpg",
+      "source": "Amazon.ie"
+    },
+    {
+      "url": "https://zhongce.sina.com.cn/iframe/article/view/192155/",
+      "title": "小米17系列正式发布，还有多款生态新品亮相！_原创_新浪众测",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxh15EQbb1nIMape_jxzllcuYWUHxOaq9RPg&s",
+      "image": "https://zhongces3.sina.com.cn/products/202509/d976f8e0a5a46ac47531b1af039e1d9d.png",
+      "source": "新浪众测"
+    },
+    {
+      "url": "https://www.ebay.com/itm/406337819195",
+      "title": "Original Xiaomi 17 Smartphone 5G Phone 6.3'' OLED 100W ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiUyZTWyxMlefmTJoFFjwLEW7SVf0WX6Wvjg&s",
+      "image": "https://i.ebayimg.com/images/g/YTAAAeSwivlo2S3T/s-l400.jpg",
+      "source": "eBay"
+    },
+    {
+      "url": "https://celulareslainez.com/producto/xiaomi-17",
+      "title": "Xiaomi 17 | Celulares Lainez Solution",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRL1HkHy34vqS-kTmeelR3xsJxvmq5uWzI_Bg&s",
+      "image": "https://celulareslainez.com/assets/img/lanzamientos/xiaomi-17/color-pink.webp?v=1",
+      "source": "Celulares Lainez Solution"
+    },
+    {
+      "url": "https://post.m.smzdm.com/p/al4devqo/",
+      "title": "小米17评测：轻盈设计与强大性能的完美结合",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQOEsLbQIeOZlWBvDwzeMXIS3tsxChLs_znw&s",
+      "image": "https://am.zdmimg.com/202509/25/68d536553eae11473.png_e1080.jpg",
+      "source": "post.m.smzdm.com"
+    },
+    {
+      "url": "https://gadgets.beebom.com/news/early-xiaomi-18-render-reveals-a-familiar-inspired-look",
+      "title": "Early Xiaomi 18 Render Reveals a Familiar \"Inspired\" Look ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVKiXTnksXlpMvSRnjgCg1DkpquN47x2wyzw&s",
+      "image": "https://cdn.beebom.com/content/2026/02/xiaomi-17-pink.jpg",
+      "source": "Beebom Gadgets"
+    },
+    {
+      "url": "https://www.saturn.de/de/product/_xiaomi-17-512-gb-rosa-dual-sim-173067922.html",
+      "title": "XIAOMI 17 12+512 ALPINE PINK 512 GB Alpine Pink Dual SIM ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5TGLpCDqFoF3wJ0mSkXmaWsDx8mG5ielJHQ&s",
+      "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_176812049?x=697&y=523&format=webp&quality=60&sp=yes&strip=yes&trim=yes&ex=697&ey=523&align=center&resizesource&unsharp=0.5x0.5",
+      "source": "Saturn"
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/03/28/xiaomi-17-review-the-compact-flagship-with-a-6330mah-battery/",
+      "title": "Xiaomi 17 Review: The Compact Flagship With a 6330mAh ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeg3uU3j29O6Q--NbwDEDOMK-QCcEC5RrGqA&s",
+      "image": "https://www.yankodesign.com/images/design_news/2026/03/xiaomi-17-review-the-compact-flagship-with-a-6330mah-battery/xiaomi-17-review-03.jpg",
+      "source": "Yanko Design"
+    },
+    {
+      "url": "https://www.hotukdeals.com/deals/xiaomi-17-5g-smartphone-256gb-leica-summilux-optical-lens-6330mah-typ-battery-4933501",
+      "title": "Xiaomi 17 5G Smartphone 256GB, Leica Summilux, 6330mAh ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNI6LxnRD6s4JU9bVfngNLlXCeRpVUxWDcLg&s",
+      "image": "https://images.hotukdeals.com/threads/raw/cCGVJ/4933501_1/re/300x300/qt/60/4933501_1.jpg",
+      "source": "Hotukdeals"
+    },
+    {
+      "url": "https://today.line.me/tw/v3/article/Za89507",
+      "title": "電量降10%！國際版小米17規格表疑洩傳改用6330mAh電池| 手機王 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlJJk4l5s5Bbj5flb5PXyCw0_H4VKlTKi61A&s",
+      "image": "https://today-obs.line-scdn.net/0h9zkcvE71ZlVWGnm5xeIZAm5MaiRlfHxcdHQqNiBPO2x4NikFa381NnASOHkrKSUKdih-ZnUTPm15LHMDaA/w280",
+      "source": "LINE TODAY"
+    },
+    {
+      "url": "https://jabko.ua/product/bu-xiaomi-17-16512gb-alpine-pink-yak-novyi",
+      "title": "б/у Xiaomi 17 16/512GB (Alpine Pink) (Як Новий) — купити в ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSahu-J7bQKG-qRvdcUKRsI7ZxVV26rHPVAvw&s",
+      "image": "https://img.jabko.ua/image/cache//catalog/products/2025/10/031420/wwwwwwwfull.jpg.webp",
+      "source": "Ябко"
+    },
+    {
+      "url": "https://vtcnews.vn/tieu-diem/xiaomi-17-series.html",
+      "title": "Xiaomi 17 Series: Thông tin thêm về Xiaomi 17 Series trên ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGhL-RtkHN93i-_DneliRLn5LATrt4MuHbhg&s",
+      "image": "https://cdn-i.vtcnews.vn/resize/me/upload/2026/03/03/screenshot-2026-03-03-173928-17405224.png",
+      "source": "VTC News"
+    },
+    {
+      "url": "https://www.mi.com/se/product/xiaomi-17/",
+      "title": "Xiaomi 17 | Xiaomi Sverige | Alla specifikationer och funktioner",
+      "match_type": "similar",
+      "domain_kind": "official",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfbt2pQLZOUfF-baz5ocKSkiZiZGRcevMpSg&s",
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-17/m/48b12f8c6c0971dd4ac2179b1c07ac76.jpg",
+      "source": "Xiaomi",
+      "note": "品牌官网域名（小米）"
+    },
+    {
+      "url": "https://www.fnac.com/mp54130376/Smartphone-Xiaomi-17-6-3-5G-Double-Nano-SIM-12-RAM-512-Go-Rose-concu-avec-Leica/w-4",
+      "title": "Smartphone Xiaomi 12 rose 6.3 pouces RAM 12 Go 512 Go ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQss5WORB6a7iTeQu9DIIJcgtqgT3bXzjuBmw&s",
+      "image": "https://static.fnac-static.com/multimedia/Images/FF/1F/4A/1C/29663743-3-1541-2/tsp20260529173543/Smartphone-Xiaomi-12-rose-6-3-pouces-RAM-12-Go-512-Go.jpg",
+      "source": "Fnac"
+    },
+    {
+      "url": "https://www.amazon.fr/-/en/Xiaomi-17T-Smartphone-256GB-Telephoto/dp/B0GS684M4B",
+      "title": "Xiaomi 17T Smartphone 12+256GB Telephoto Lens Leica x5 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7fiAnWEzc6Vql7GscA3PtTOLysop84228sA&s",
+      "image": "https://m.media-amazon.com/images/I/61LF6qm7iHL._AC_UF350,350_QL80_.jpg",
+      "source": "Amazon"
+    },
+    {
+      "url": "https://www.galaxus.ch/en/s1/product/motorola-edge-60-fusion-256-gb-zephyr-667-dual-sim-5g-smartphones-57225756",
+      "title": "Motorola Edge 60 Fusion - buy at Galaxus",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZnzMkoCDcDLL0SC-E0h8tLbKKzsv9U4FoAw&s",
+      "image": "https://static01.galaxus.com/productimages/3/6/0/0/3/8/1/5/3/3/6/3/2/1/6/7/7/2/6/b914cd48-35d6-4811-9e56-64568876bdb4.jpg_720.jpeg",
+      "source": "Galaxus"
+    },
+    {
+      "url": "https://www.euro.com.pl/telefony-komorkowe/xiaomi-17-12-512gb-6-3-120hz-50mpix-rozowy.bhtml",
+      "title": "Smartfon Xiaomi 17 12/512GB 6,3\" 120Hz 50Mpix Różowy ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwpaCY8uG_z_hhV9BkT2hXFE7YEJviv-KWHQ&s",
+      "image": "https://f00.esfr.pl/si_upload/rich-card/1391017/img/xiaomi-17-12-512gb-6-3-120hz-50mpix-rozwy-1391017-herob.webp",
+      "source": "RTV Euro AGD"
+    },
+    {
+      "url": "https://www.vopmart.com/xiaomi-17-17pro-17promax.html",
+      "title": "xiaomi 17",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT06foiQEAm6LY6RG7HETm19vLcDhv93KFHGQ&s",
+      "image": "https://www.vopmart.com/media/mf_webp/png/media/catalog/product/cache/9ad6741ea5482466e4f028d03a07bbb8/p/m/pms_1758612563.27892962.webp",
+      "source": "Vopmart.com"
+    },
+    {
+      "url": "https://zhuanlan.zhihu.com/p/1955299228042630261",
+      "title": "加量不加价”小米17：小屏旗舰的终极答案，性能、续航双突破！ - 知乎",
+      "match_type": "similar",
+      "domain_kind": "blog",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCO6r8VRM9AruL9nvs556e6j9brKZFJKdWgg&s",
+      "image": "https://pica.zhimg.com/v2-eea03d9adb2506bb98550cc15a0078dc_1440w.jpg",
+      "source": "知乎专栏"
+    },
+    {
+      "url": "https://bozon.uz/product/xiaomi-17/",
+      "title": "Xiaomi 17 - price, specs, buy | BOZON.uz",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHH1zDlhxzOiSp9p0aAB2RlUT5eVPmkWRkJg&s",
+      "image": "https://bozon.uz/storage/2026/03/pink.jpg",
+      "source": "BOZON.uz"
+    },
+    {
+      "url": "https://www.trustedreviews.com/deals/xiaomis-leica-camera-toting-flagship-has-a-huge-discount-that-disappears-tonight",
+      "title": "Xiaomi's Leica camera-toting flagship has a huge discount ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUWaRrvk4iZrHzI2xteajUYgVy7ouhHy6-kA&s",
+      "image": "https://www.trustedreviews.com/wp-content/uploads/sites/7/2025/09/xiaomi-17.jpg",
+      "source": "Trusted Reviews"
+    },
+    {
+      "url": "https://tw.news.yahoo.com/簡單開-motorola-edge-60-fusion-085500816.html",
+      "title": "簡單開／motorola edge 60 fusion 美型機輕薄好看也能拍",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZLgXB-svoNCnVGBmRW_O67w6nWrEBGNhhTw&s",
+      "image": "https://s.yimg.com/lo/mysterio/api/4f787d38b24052ad06fda2eb6997d0c0c4aa93e7c29e2d546380930481da491f/lightyear_networkapi/resizefill_w1200;quality_80;format_webp/https://media.zenfs.com/en/setn.com.tw/2b4e71998ee2a8bcf4f89f23ae381dc1",
+      "source": "Yahoo新聞"
+    },
+    {
+      "url": "https://www.gamersky.com/news/202602/2095946.shtml",
+      "title": "小米17新配色来了：国际版独占这颜值你打几分？|游民星空",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXl_LMhhgkEIHxJIDJxSiwuWulHjsDsEy1AA&s",
+      "image": "https://img1.gamersky.com/upimg/pic/2026/02/24/small_202602241010237323.jpg",
+      "source": "游民星空"
+    },
+    {
+      "url": "https://mistore.se/en/products/xiaomi-17-12gb-ram-512gb-rom",
+      "title": "Köp Xiaomi 17 5G 12/512 GB – Leica-kamera | Mistore",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcJ5UKz5_DMPYnxMs5T-zaEvYLg89DWZYMjA&s",
+      "image": "https://mistore.se/cdn/shop/files/72957-Xiaomi_17_Alpine_Pink_12GB_RAM_512GB_ROM_4.png?v=1782981547&width=1200",
+      "source": "Mistore"
+    },
+    {
+      "url": "https://www.motorola.com/nz/en/p/phones/motorola-edge/60-fusion/pmipmhq40mz",
+      "title": "All new quad-curved display is here | motorola edge 60 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeecrBXDf-VDpusTiLXnkTM-tPJrELYRSe-w&s",
+      "image": "https://assets.motorola.com/global/milos_full/moto_edge_60s_cmf_design_zephyr_01_d_.jpg",
+      "source": "Motorola"
+    },
+    {
+      "url": "https://www.mi4canada.com/xiaomi-17-5g-12gb-256gb-dual-sim-alpine-pink-global-version/",
+      "title": "Buy Xiaomi 17 5G 12GB/256GB Dual Sim Alpine Pink – Global ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZxbgb0-DCo4SDfuBnEzX_o261fNrSEjG9kw&s",
+      "image": "https://www.mi4canada.com/wp-content/uploads/2026/03/4.jpg",
+      "source": "Mi4Canada"
+    },
+    {
+      "url": "https://t.cj.sina.cn/articles/view/1747383115/6826f34b02002iarc?vt=4",
+      "title": "小米17雪山粉图赏：精工雕琢，小屏美学的标杆之作_新浪财经",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUn8cBUfpD3eKJwgQx7ogfbGkrkoBJrl2waA&s",
+      "image": "https://k.sinaimg.cn/n/sinakd20250926s/320/w640h480/20250926/5855-d7b35ccc9f059635fe58e02d0ad56ee0.jpg/w700d1q75cms.jpg",
+      "source": "新浪财经"
+    },
+    {
+      "url": "https://www.ebay.com/itm/267684300683",
+      "title": "Xiaomi 17T Pro 1TB 12GB GLOBAL VESION Blue Genuine 5g",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8-p24dkuULJjZyhTakmBaVUOPAycFRn_W3w&s",
+      "image": "https://i.ebayimg.com/images/g/t7sAAeSwWUJqGjI5/s-l1200.jpg",
+      "source": "eBay"
+    },
+    {
+      "url": "https://www.kocpc.com.tw/archives/644201",
+      "title": "最平易近人的徠卡手機！Xiaomi 17T 實測：不用兩萬也能擁有真五 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJCsograM3l7LQvqZZnb-Di8v5dlFE4H6X5g&s",
+      "image": "https://www.kocpc.com.tw/wp-content/uploads/2026/05/20260529015945_0_ed0951.jpg",
+      "source": "電腦王阿達"
+    },
+    {
+      "url": "https://www.sohu.com/a/959827210_116551",
+      "title": "挑战小米17！天玑9500+潜望长焦+7000mAh，荣耀首款小屏旗舰入网_ ...",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSp57rJmFjTZV4ZXm5ifdpqS0xXVG89Ewm9sw&s",
+      "image": "https://q1.itc.cn/images01/20251129/76594ea9153a410da9f65c8486f2abd6.png",
+      "source": "搜狐"
+    },
+    {
+      "url": "https://www.gsmarena.com/xiaomi_17t-review-2967p6.php",
+      "title": "Xiaomi 17T review: Final words, our verdict, pros and cons",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSL_uPSneZ0QvuDMD4H4daEJQQjdqxgtBgWjw&s",
+      "image": "https://fdn.gsmarena.com/imgroot/reviews/26/xiaomi-17t/lifestyle/-1200w5/gsmarena_006.jpg",
+      "source": "GSMArena.com"
+    },
+    {
+      "url": "https://ximitime.com/first-look-at-the-xiaomi-17-series-shiny-new-colors-on-deck-66693/",
+      "title": "First look at the Xiaomi 17 series: Shiny new colors on deck ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROnmBxq2ofg8BpctnLU1yAzqxHzK3RhzXPww&s",
+      "image": "https://ximitime.com/wp-content/uploads/2025/09/Xiaomi-17.jpg",
+      "source": "XimiTime"
+    },
+    {
+      "url": "https://m.eprice.com.tw/mobile/talk/4568/5826061/1",
+      "title": "小米18 標準版將與Pro 版的發表時間傳有變數",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQV-FrO1d3i0mSp8k0UQfzvTDp5UmbwWOpivA&s",
+      "image": "https://timgm.eprice.com.tw/tw/mobile/img/2026-06/18/5826061/eprice_1_164c43041961eccc96f3f632f4275ca9.png",
+      "source": "ePrice"
+    },
+    {
+      "url": "https://unsplash.com/photos/hand-holding-a-dark-purple-smartphone-with-four-cameras-dOK_oiKM0BQ",
+      "title": "Hand holding a dark purple smartphone with four cameras ...",
+      "match_type": "similar",
+      "domain_kind": "free_stock",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSe0JUp-kq15o77yzpPmKdjI4b3XaxQYhCmFA&s",
+      "image": "https://images.unsplash.com/photo-1779006396299-89ea468824b5?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA=",
+      "source": "Unsplash"
+    },
+    {
+      "url": "https://tw.buy.yahoo.com/gdsale/小米-Xiaomi-17T-12GB-256GB-手機-官方旗艦館-12101115.html",
+      "title": "小米Xiaomi 17T 12GB/256GB 手機官方旗艦館| 小米| Yahoo購物中心",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_haNLV7ImhI5FrMb87bDkfqNfRRXIb4k3cg&s",
+      "image": "https://img.yec.tw/zp/MerchandiseImages/48e9affec5-Gd-12101115.jpg",
+      "source": "Yahoo購物中心"
+    },
+    {
+      "url": "https://www.pbtech.co.nz/product/MPHMIX03017211/Xiaomi-17T-5G-2026-Dual-SIM-Smartphone---12GB512GB",
+      "title": "Buy the Xiaomi 17T 5G (2026) Dual SIM Smartphone - 12GB+ ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1exVNNt27C4vbbu06w57yJXVOaYdgr3Lspg&s",
+      "image": "https://www.pbtech.co.nz/fileslib/_20260527103735_434.png",
+      "source": "PB Tech"
+    },
+    {
+      "url": "https://www.qiangqianggun3c.com/products/info.php?id=170243&title_id=5224",
+      "title": "二手小米17T 12+256G 紫色*37308(原廠保固）-強強滾3C QQG3C ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFxLiCwSGh3kCkch-jTWudE4a2NfzGE40rJg&s",
+      "image": "https://www.qiangqianggun3c.com/store_image/P178211975027.jpg",
+      "source": "強強滾3C QQG3C-手機收購,台南手機收購,台南手機無卡分期,台南二 ..."
+    },
+    {
+      "url": "https://www.epochtimes.com/gb/24/9/9/n14326712.htm",
+      "title": "英网红打造2米高功能齐全iPhone 创世界纪录| 大紀元",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGs0vvq4QhCyLhnCxXrvfSec2WekZM60YeHw&s",
+      "image": "https://i.epochtimes.com/assets/uploads/2023/09/id14074375-GettyImages-1660655940.jpg",
+      "source": "大紀元"
+    },
+    {
+      "url": "https://www.4gamers.com.tw/news/detail/79560/xiaomi-17t-series-in-taiwan",
+      "title": "小米17T系列在台推出5倍徠卡潛望變焦免NT$2萬帶回家| 4Gamers",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQY35143l2Zr-eker3a-0HlR-pw9bPjZvJYA&s",
+      "image": "https://thumbor.4gamers.com.tw/-YOCaKi0MthwZkFSTKfLO11WYoc=/filters:watermark(https://img.4gamers.com.tw/default-image/4gamers_watermark_20190925.png,-5,-3,0,17):format(jpeg):quality(90)/https://img.4gamers.com.tw/puku-clone-version/759d898aed55d963d1c69dfb93bba1d2899d3da8.jpg",
+      "source": "4Gamers"
+    },
+    {
+      "url": "https://news.mydrivers.com/1/1132/1132056.htm",
+      "title": "效仿小米命名策略REDMI跳过16代：Note 17系列7月登场-快科技 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSde-LmELt9J09OktHeOEheSV2AHvd29IOtgA&s",
+      "image": "https://img1.mydrivers.com/img/20260625/992cbc32d0f442558940923352e9e4b6.png",
+      "source": "快科技"
+    },
+    {
+      "url": "https://ty3c.com/product/小米-17t/",
+      "title": "小米17T 價格｜ 桃園門市取貨｜ TY3C 台灣網通",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1F1aXuphsL7tSxEZej0RhHOS-N73X1KmvoA&s",
+      "image": "https://ty3c.com/wp-content/uploads/2026/06/小米-Xiaomi-17T-150x150.jpg",
+      "source": "TY3C 台灣網通"
+    },
+    {
+      "url": "https://cn.soyacincau.com/2026/01/16/redmi-note-15-series-price-specs-launch-malaysia-skg/",
+      "title": "Redmi Note 15系列在大马发布：6000mAh电池、1.08亿像素相机、4 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWFZ8nZK-9DHykLQDSWi2f1DhiUEkMIOYkQw&s",
+      "image": "https://cn.soyacincau.com/wp-content/uploads/2026/01/260115-xiaomi-redmi-note-15-series-malaysia-1-of-1.jpg",
+      "source": "SoyaCincau"
+    },
+    {
+      "url": "https://www.samsung.com/au/business/",
+      "title": "Samsung Business AU | Samsung Business Solutions & Devices",
+      "match_type": "similar",
+      "domain_kind": "official",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFfLeWC8dSov0zL3uXPLOopLSjMiAwJuyIPg&s",
+      "image": "https://images.samsung.com/is/image/samsung/assets/au/business/smb/624x352_TabS11Pro_Mo.jpg?$624_352_JPG$",
+      "source": "Samsung",
+      "note": "品牌官网域名（三星）"
+    },
+    {
+      "url": "https://www.mobilemagazinehk.com/2026/11/xiaomi-18-3c-100w-7200mah-12.html",
+      "title": "Xiaomi 18 獲內地3C 認證曝光！支援100W 快充及內置7200mAh 電池 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVixmxXoQtk0i9HKBaRB7IEQZDvWVVqU0MBA&s",
+      "image": "https://www.mobilemagazinehk.com/wp-content/uploads/2026/11/Screenshot_20261107_122605-1024x628.jpg",
+      "source": "MobileMagazine"
+    },
+    {
+      "url": "https://news.now.com/home/technology/player?newsId=648836",
+      "title": "Xiaomi 17T 系列香港上市：全線搭載Leica 5倍長焦及高達7000mAh ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQciHLqU7lpATwMBJ2VALs0qwabu_4lH-n7cw&s",
+      "image": "https://news.now.com/nownews/NewsImage/2026-05-30-10-43-02tHeHTmaI.png",
+      "source": "Now 新聞"
+    },
+    {
+      "url": "https://www.phonearena.com/news/galaxy-s25-ultra-570-usd-savings_id185261",
+      "title": "The best Galaxy S25 Ultra deal yet casually saves you $570 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRy1H_rCw7HyaJ2RQ4cs6fnba_7AvmMXQ9_OQ&s",
+      "image": "https://m-cdn.phonearena.com/images/article/185219-wide-two_1200/Video-shows-off-Samsung-Galaxy-S27-Ultras-new-design.webp",
+      "source": "PhoneArena"
+    },
+    {
+      "url": "https://www.gsmarena.com/xiaomi_17t_17t_pro_china_launch_date-news-73145.php",
+      "title": "Xiaomi 17T series' launch in China next week marks the T ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnhkeMbk21qwtitJwWYzwsFpyNvBZ-fIUm3A&s",
+      "image": "https://fdn.gsmarena.com/imgroot/reviews/26/xiaomi-17t/-347x151/gsmarena_001.jpg",
+      "source": "GSMArena.com"
+    },
+    {
+      "url": "https://timeline.sohu.com/news/45BASj97Nc",
+      "title": "一抹冰蓝清透入镜OPPO Find X10 冰蓝配色图赏- 搜狐时间线",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTp-K5ZIbKejJS_p1rAEdOyHkw3NTJdvi38xQ&s",
+      "image": "https://n1.itc.cn/img7/adapt/wb/sohulife/2026/09/14/178935862958137456_664_2000.JPEG",
+      "source": "搜狐新闻时间线"
+    },
+    {
+      "url": "https://eupoupo.com/en-lt/products/xia48208-xiaomi-smartphone-17-12-512-preto-mzb0mmmeu",
+      "title": "Xiaomi Smartphone 17 12+512 Black - MZB0MMMEU | Eupoupo",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8piFbWyksZLE0E1gMd17qu5XeW3OttTb7Ag&s",
+      "image": "https://eupoupo.com/cdn/shop/files/FotosShopify-2026-04-23T185559.951.png?v=1776967083&width=1500",
+      "source": "Eupoupo"
+    },
+    {
+      "url": "https://support.apple.com/en-us/102670",
+      "title": "What's the difference between iCloud storage and device ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMMOuAyxIgRuEuHMofY-LoWijtBzX503ey8A&s",
+      "image": "https://cdsassets.apple.com/live/7WUAS350/images/apple-account/ios-27-iphone-17-pro-icloud-storage.png",
+      "source": "Apple Support"
+    },
+    {
+      "url": "https://www.facebook.com/groups/xiaomihkfansclub/posts/2527896294253253/",
+      "title": "小米17 4款質感配色，款款出色！ 雪山粉、冰融藍，通透磨砂質感 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3Jkb-e_F9XkLMK7hOYzmZYXhPCJlwKmbOHQ&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=24418960301060368",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://www.moneycontrol.com/technology/xiaomi-17t-with-leica-5x-telephoto-camera-goes-on-sale-today-check-price-discounts-and-features-article-13945787.html",
+      "title": "Xiaomi 17T with Leica 5x telephoto camera goes on sale today ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkhxBUg0IFa8POQFH6-m7-tYe9bIjPaNZQbA&s",
+      "image": "https://images.moneycontrol.com/static-mcnews/2026/06/20260604080807_Xiaomi-17T-launched.jpeg?impolicy=website&width=350&height=195",
+      "source": "Moneycontrol.com"
+    },
+    {
+      "url": "https://news.mydrivers.com/1/1126/1126293.htm",
+      "title": "小米17T系列外观图公布：全系2D直屏！四曲包裹式中框-快科技 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSunpdHK5sjSHEPUPHNn575GQ7jSUBK8EfHaw&s",
+      "image": "https://img1.mydrivers.com/img/20260601/18d9a3f4-ea2c-4110-b00f-bcd14211e6f8.jpg",
+      "source": "快科技"
+    },
+    {
+      "url": "https://today.line.me/tw/v3/article/Za8aGrr",
+      "title": "紅米小金剛登台！REDMI Note 15 Pro+等新機價格、優惠與規格一次 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSh0vDNrRyeS4YL6gBb16QRyAUzV5Lt9t7UTQ&s",
+      "image": "https://today-obs.line-scdn.net/0hMWISh_y9Enh0Kg1yhR1tL0x8HglHTAhxVktUFwIiTk5fBl0nTxxBG1YuHFQKSQd7VE9bTgN5SUkKEwApTQ/w280",
+      "source": "LINE TODAY"
+    },
+    {
+      "url": "https://www.lg.com/us/sound-suite",
+      "title": "LG Sound Suite | Wireless Spatial Surround Sound for Home ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREqHZfPQmgoPncRzBKLzTmPwgfNK0nsjnNRw&s",
+      "image": "https://media.us.lg.com/transform/f02056f6-503e-414f-97f7-f765062c15e6/Custom_HE-SoundSuite-ImmersiveQuadSuite7Pro",
+      "source": "LG Electronics"
+    },
+    {
+      "url": "https://www.usa.canon.com/",
+      "title": "Canon Homepage | Canon U.S.A., Inc.",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRd_7xvL8ANfbT68v1GPqf2nVlSi10cT1iMtw&s",
+      "image": "https://www.usa.canon.com/content/dam/canon-assets/category-sub-category-assets/consumer/home-page/holiday-takeover/2026/holiday-takeover-2026-bento-box-05.jpg",
+      "source": "Canon"
+    },
+    {
+      "url": "https://www.vodafone.com.au/mobile/mobile-phones/samsung/samsung-galaxy-z-fold8",
+      "title": "Samsung Galaxy Z Fold8 – Buy Now | Vodafone Australia",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoI_WS-y8CbRJ6dQulKbWICWZQI-9dNeLjKg&s",
+      "image": "https://www.vodafone.com.au/_next/image?url=https://www.vodafone.com.au/images/devices/samsung/samsung-galaxy-z-fold-8/samsung-galaxy-z-fold8-feature-mobile-01.webp&w=1920&q=90",
+      "source": "Vodafone Australia"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "search_type": "all",
+    "recorded_at": "2026-12-03T05:36:01",
+    "query_sha256": "555fa31ae79cf41d037e8730bef6250d883a0c655e3b27b0f57c5b9d0e84067f",
+    "source_path": "data/assets/555fa31ae79cf41d037e8730bef6250d883a0c655e3b27b0f57c5b9d0e84067f.jpg",
+    "exact_matches": 0,
+    "visual_matches": 60,
+    "latency_s": 9.616
+  }
+}

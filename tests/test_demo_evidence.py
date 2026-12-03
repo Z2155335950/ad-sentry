@@ -68,7 +68,12 @@ def test_fixture_urls_are_local_snapshots_or_real_sources():
 
 def test_evidence_snapshots_are_served_and_marked_demo():
     with TestClient(app) as client:
-        for name in ("demo-stock-page.html", "demo-blog-page.html", "demo-gallery-page.html"):
+        for name in (
+            "demo-stock-page.html",
+            "demo-blog-page.html",
+            "demo-gallery-page.html",
+            "demo-alamy-stock-page.html",
+        ):
             response = client.get(f"/evidence/{name}")
             assert response.status_code == 200, name
             assert "演示数据" in response.text, name

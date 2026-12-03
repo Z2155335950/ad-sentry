@@ -11,15 +11,15 @@ COEFFS = fastsam.MASK_COEFFS
 
 
 def _output0(boxes: list[tuple[float, float, float, float, float]]) -> np.ndarray:
-    """boxes: (cx, cy, w, h, score)，返回 (1, 37, N) 的 YOLO-seg 输出。"""
+    """boxes: (cx, cy, w, h, score)，返回 (1, 4+1+32, N) 的 YOLO-seg 输出。"""
     anchors = len(boxes)
-    out = np.zeros((1, 4 + COEFFS + 1, anchors), dtype=np.float32)
+    out = np.zeros((1, 4 + 1 + COEFFS, anchors), dtype=np.float32)
     for index, (cx, cy, w, h, score) in enumerate(boxes):
         out[0, 0, index] = cx
         out[0, 1, index] = cy
         out[0, 2, index] = w
         out[0, 3, index] = h
-        out[0, 4 + COEFFS, index] = score
+        out[0, 4, index] = score
     return out
 
 
@@ -53,12 +53,34 @@ def test_decode_area_filter_drops_tiny_and_full_frame():
 
 def test_decode_masks_from_prototypes():
     output0 = _output0([(512, 512, 512, 512, 0.9)])
-    output0[0, 4, 0] = 1.0  # 只激活原型 0
+    output0[0, 5, 0] = 1.0  # 只激活原型 0（系数从第 5 行开始）
     output1 = np.zeros((1, COEFFS, 256, 256), dtype=np.float32)
     output1[0, 0] = 1.0  # 原型 0 全图正响应
     proposal = fastsam.decode(output0, output1, conf=0.3, iou=0.6, max_props=10, with_masks=True)[0]
     assert proposal.mask is not None and proposal.mask.shape == (256, 256)
     assert bool(proposal.mask.all())
+
+
+def test_decode_reads_score_from_row_4_not_last_row():
+    output0 = np.zeros((1, 4 + 1 + COEFFS, 1), dtype=np.float32)
+    output0[0, 2:4, 0] = 512  # 整图框
+    output0[0, 4 + COEFFS, 0] = 0.99  # 最后一行的系数，不是置信度
+    assert fastsam.decode(output0, None, conf=0.3) == []
+
+    output0[0, 4, 0] = 0.99  # 第 5 行才是置信度
+    assert len(fastsam.decode(output0, None, conf=0.3)) == 1
+
+
+def test_decode_does_not_use_score_as_mask_coefficient():
+    output0 = _output0([(512, 512, 512, 512, 0.9)])
+    output0[0, 4 + COEFFS, 0] = 1.0  # 最后一个系数激活原型 31
+    output1 = np.zeros((1, COEFFS, 256, 256), dtype=np.float32)
+    output1[0, 0] = 1.0  # 只有原型 0 正响应
+    proposal = fastsam.decode(
+        output0, output1, conf=0.3, iou=0.6, max_props=10, with_masks=True
+    )[0]
+    # 如果置信度被当成第 0 个系数，原型 0 会被点亮，mask 全真
+    assert proposal.mask is not None and not bool(proposal.mask.any())
 
 
 def test_unavailable_without_model(monkeypatch, tmp_path):

@@ -69,6 +69,26 @@ def test_non_stock_full_image_search_is_medium_not_high():
     assert out[0]["level"] == "P2"
 
 
+def test_free_stock_full_image_search_is_medium_with_license_note():
+    out = signals.websearch_signals(
+        _result(
+            [
+                {
+                    "url": "https://www.pexels.com/photo/demo-123/",
+                    "title": "Demo Pexels",
+                    "match_type": "full",
+                    "domain_kind": "free_stock",
+                }
+            ]
+        ),
+        frame={"index": 0, "timestamp": 0.0, "scene_index": 0},
+    )
+    assert len(out) == 1
+    assert out[0]["level"] == "P2"
+    assert "免费图库" in out[0]["suggestion"]
+    assert "许可" in out[0]["suggestion"]
+
+
 def test_official_only_full_image_search_is_review():
     out = signals.websearch_signals(
         _result(

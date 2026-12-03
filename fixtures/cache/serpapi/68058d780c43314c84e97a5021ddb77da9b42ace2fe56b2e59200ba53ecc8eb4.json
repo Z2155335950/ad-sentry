@@ -1,0 +1,538 @@
+{
+  "provider": "serpapi_google_lens",
+  "matches": [
+    {
+      "url": "https://www.amazon.ie/Xiaomi-Smartphone-Summilux-warranty-Included/dp/B0G4C6BRCC",
+      "title": "Xiaomi 17, Smartphone 12+256 GB, Leica Summilux Optical Lens ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2LoPeeu0IAXd396EPhYW8gnO_wy8kc5m5cA&s",
+      "image": "https://m.media-amazon.com/images/I/71b-uW3Q-jL._AC_UF350,350_QL80_.jpg",
+      "source": "Amazon.ie"
+    },
+    {
+      "url": "https://gadgets.beebom.com/news/early-xiaomi-18-render-reveals-a-familiar-inspired-look",
+      "title": "Early Xiaomi 18 Render Reveals a Familiar \"Inspired\" Look ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVKiXTnksXlpMvSRnjgCg1DkpquN47x2wyzw&s",
+      "image": "https://cdn.beebom.com/content/2026/02/xiaomi-17-pink.jpg",
+      "source": "Beebom Gadgets"
+    },
+    {
+      "url": "https://www.hotukdeals.com/deals/xiaomi-17-5g-smartphone-256gb-leica-summilux-optical-lens-6330mah-typ-battery-4933501",
+      "title": "Xiaomi 17 5G Smartphone 256GB, Leica Summilux, 6330mAh ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNI6LxnRD6s4JU9bVfngNLlXCeRpVUxWDcLg&s",
+      "image": "https://images.hotukdeals.com/threads/raw/cCGVJ/4933501_1/re/300x300/qt/60/4933501_1.jpg",
+      "source": "Hotukdeals"
+    },
+    {
+      "url": "https://post.m.smzdm.com/p/a46vl94w/",
+      "title": "小米一口气推出11款新品，价格299元到13999元，你喜欢哪个？",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5bm4gWX-pjXtCMaHv12Q_t7EaLGC4R0aLpw&s",
+      "image": "https://a.zdmimg.com/202509/26/68d57fbb8ed087035.jpg_fo742.jpg",
+      "source": "post.m.smzdm.com"
+    },
+    {
+      "url": "https://today.line.me/tw/v3/article/Za89507",
+      "title": "電量降10%！國際版小米17規格表疑洩傳改用6330mAh電池| 手機王 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlJJk4l5s5Bbj5flb5PXyCw0_H4VKlTKi61A&s",
+      "image": "https://today-obs.line-scdn.net/0h9zkcvE71ZlVWGnm5xeIZAm5MaiRlfHxcdHQqNiBPO2x4NikFa381NnASOHkrKSUKdih-ZnUTPm15LHMDaA/w280",
+      "source": "LINE TODAY"
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/03/28/xiaomi-17-review-the-compact-flagship-with-a-6330mah-battery/",
+      "title": "Xiaomi 17 Review: The Compact Flagship With a 6330mAh ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeg3uU3j29O6Q--NbwDEDOMK-QCcEC5RrGqA&s",
+      "image": "https://www.yankodesign.com/images/design_news/2026/03/xiaomi-17-review-the-compact-flagship-with-a-6330mah-battery/xiaomi-17-review-03.jpg",
+      "source": "Yanko Design"
+    },
+    {
+      "url": "https://www.amazon.com/BLU-Unlocked-Infinity-Internal-Warranty/dp/B0GH2HDTCC",
+      "title": "Amazon.com: BLU Bold K12 | 2025 | Unlocked | 6.8” HD+ 120Hz ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlmMha1XyweJalQPIdbGCZL06TsoCt8lD7sw&s",
+      "image": "https://m.media-amazon.com/images/I/71JFu0gyKjL.jpg",
+      "source": "Amazon.com"
+    },
+    {
+      "url": "https://www.mi.com/hk/product/xiaomi-17/",
+      "title": "Xiaomi 17 | 小米香港| 所有規格與功能",
+      "match_type": "similar",
+      "domain_kind": "official",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfbt2pQLZOUfF-baz5ocKSkiZiZGRcevMpSg&s",
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-17/m/48b12f8c6c0971dd4ac2179b1c07ac76.jpg",
+      "source": "Xiaomi",
+      "note": "品牌官网域名（小米）"
+    },
+    {
+      "url": "http://www.xiaobaiupin.com/detail/lbkzEqPpX-g.html",
+      "title": "95新小米17 雪山粉12+256G 带包装配件97%电池演示样机第五代骁龙 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHHkzcHxyLA1tHonSupsiCzWV7QMmDRjKdTQ&s",
+      "image": "http://image.xiaobaiupin.com/upload/img/storage/goods/20261102/8bf9a9fbfafc836913339f06ef56a8e7.webp",
+      "source": "闪小白"
+    },
+    {
+      "url": "https://www.saturn.de/de/product/_xiaomi-17-512-gb-rosa-dual-sim-173067922.html",
+      "title": "XIAOMI 17 12+512 ALPINE PINK 512 GB Alpine Pink Dual SIM ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5TGLpCDqFoF3wJ0mSkXmaWsDx8mG5ielJHQ&s",
+      "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_176812049?x=697&y=523&format=webp&quality=60&sp=yes&strip=yes&trim=yes&ex=697&ey=523&align=center&resizesource&unsharp=0.5x0.5",
+      "source": "Saturn"
+    },
+    {
+      "url": "https://www.facebook.com/groups/xiaomihkfansclub/posts/2527896294253253/",
+      "title": "小米17 4款質感配色，款款出色！ 雪山粉、冰融藍，通透磨砂質感 ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyJY4xpPQtGruLz5qjJ5quOEdK53bSWb7TnA&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=24418960097727055",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://www.vopmart.com/xiaomi-17-17pro-17promax.html",
+      "title": "xiaomi 17",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT06foiQEAm6LY6RG7HETm19vLcDhv93KFHGQ&s",
+      "image": "https://www.vopmart.com/media/mf_webp/png/media/catalog/product/cache/9ad6741ea5482466e4f028d03a07bbb8/p/m/pms_1758612563.27892962.webp",
+      "source": "Vopmart.com"
+    },
+    {
+      "url": "https://www.qiangqianggun3c.com/products/info.php?id=170243&title_id=5224",
+      "title": "二手小米17T 12+256G 紫色*37308(原廠保固）-強強滾3C QQG3C ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFxLiCwSGh3kCkch-jTWudE4a2NfzGE40rJg&s",
+      "image": "https://www.qiangqianggun3c.com/store_image/P178211975027.jpg",
+      "source": "強強滾3C QQG3C-手機收購,台南手機收購,台南手機無卡分期,台南二 ..."
+    },
+    {
+      "url": "https://timeline.sohu.com/news/yTAcbpcJfH",
+      "title": "国产手机品牌排行：全维无短板旗舰实测盘点- 搜狐时间线",
+      "match_type": "similar",
+      "domain_kind": "news",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRywkvcwB2vUKndg4Uq0pEd2VtgAAKD-zIrJw&s",
+      "image": "https://n1.itc.cn/img7/adapt/wb/sohulife/2026/10/13/179185931992842582_664_2000.JPEG",
+      "source": "搜狐新闻时间线"
+    },
+    {
+      "url": "https://www.ebay.com/itm/267684300683",
+      "title": "Xiaomi 17T Pro 1TB 12GB GLOBAL VESION Blue Genuine 5g | eBay",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8-p24dkuULJjZyhTakmBaVUOPAycFRn_W3w&s",
+      "image": "https://i.ebayimg.com/images/g/t7sAAeSwWUJqGjI5/s-l1200.jpg",
+      "source": "eBay"
+    },
+    {
+      "url": "https://www.eprice.com.hk/mobile/talk/4568/227849/1",
+      "title": "小米18 系列傳改分批發布Pro 版9 月先登場、標準版延至12 月 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTGDYH5Lf4OulY_ersMiQ3NwDo7M3_QyQc8g&s",
+      "image": "https://timgm.eprice.com.tw/tw/mobile/img/2026-08/19/5826652/eprice_1_3a715b90df7a7f97ee198bc2f93fb969.jpg",
+      "source": "ePrice.HK"
+    },
+    {
+      "url": "https://www.chotot.com/mua-ban-dien-thoai-quan-ngu-hanh-son-da-nang/135925492.htm",
+      "title": "XIAOMI 17 12GB/512GB HỒNG QUỐC TẾ NEWSEAL - 135925492",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBQ26ib1LVXg-nJcS4aU4RJfMlyiYfSsmmoA&s",
+      "image": "https://cdn.chotot.com/8BhKWG7O2o_BBkpvpmuejUSoad3Cu7C5tYdAcyTikfE/preset:view/plain/d4245f75abc18a6af7a7b63934102a90-3011607862846522838.jpg",
+      "source": "Chợ Tốt"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DPgqfkGjPdb/",
+      "title": "Xiaomi 15T Unboxing Price - ₦715,800 | $500 Mediatek ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2zQ_HjhoLrQZpEmy137d9RdU8zbOszf16zQ&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3738174577739364187",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.tiktok.com/@thetechyoutuber/video/7612027977827618069",
+      "title": "Xiaomi 17 Unboxing: First Look at the New Xiaomi 17 Phone ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQR2gGobCdc59ymOnavi3vItXP6NmK629tIQ&s",
+      "image": "https://www.tiktok.com/api/img/?itemId=7612027977827618069&location=0&aid=1988",
+      "source": "TikTok"
+    },
+    {
+      "url": "https://vtcnews.vn/tieu-diem/xiaomi-17-series.html",
+      "title": "Xiaomi 17 Series: Thông tin thêm về Xiaomi 17 Series trên ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGhL-RtkHN93i-_DneliRLn5LATrt4MuHbhg&s",
+      "image": "https://cdn-i.vtcnews.vn/resize/me/upload/2026/03/03/screenshot-2026-03-03-173928-17405224.png",
+      "source": "VTC News"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=E31BZqq1geQ",
+      "title": "Xiaomi Mi 17 Small-Sized Flagship Phone: Key Specifications ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQz_z_atbZ8MrQNoxGLjVc_AuN2I94gcN8SuQ&s",
+      "image": "https://i.ytimg.com/vi/E31BZqq1geQ/maxresdefault.jpg",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://www.facebook.com/groups/xiaomi15ultravietnam/posts/34605949602352108/",
+      "title": "Xiaomi 17 nội địa giảm giá sau khi bản chính hãng ra mắt",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNzHWxxRHayFAK920Dwxrg5bTbydfE98qwHw&s",
+      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1267469478863115",
+      "source": "Facebook"
+    },
+    {
+      "url": "https://www.etoren.com/products/xiaomi-18-pro-max-5g-dual-sim-512gb-pink-12gb-ram-china-version",
+      "title": "Etoren.com | (Unlocked) Xiaomi 18 Pro Max 5G Dual Sim 512GB ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRub8up4UNJWlMQcgGyimkisptU3v82ZQPfoA&s",
+      "image": "https://cdn.etoren.com/upload/images/0.08161200_1790678919_xiaomi-18-pro-max-5g-dual-sim-512gb-pink-12gb-ram-china-version.png",
+      "source": "Etoren.com"
+    },
+    {
+      "url": "https://www.yohohongkong.com/en-us/product/339210-Xiaomi-17-12GB-512GB-Smartphone-Pink-73288",
+      "title": "Xiaomi 17 12GB/512GB Smartphone Pink (73288) | YOHO",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcrmNMgrY_wj3-aL0ELhyujDwWW3CdAawHSA&s",
+      "image": "https://www1.yohohongkong.com/images/upload/Proddb/1772423579850728652.jpg",
+      "source": "友和"
+    },
+    {
+      "url": "https://www.techadvisor.com/article/3127211/xiaomi-17t-release-date-price-and-specs-tipped.html",
+      "title": "Xiaomi 17T Release Date, Price and Specs Tipped – Tech Advisor",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQV-rorO8dKWRBdJDWcIaFvwOwHXD9M6Jo8pg&s",
+      "image": "https://www.techadvisor.com/wp-content/uploads/2026/04/Xiaomi-15T-Pro-review-2.jpg?quality=50&strip=all&w=1024",
+      "source": "Tech Advisor"
+    },
+    {
+      "url": "https://www.emag.ro/husa-pentru-motorola-moto-g86-5g-skin-case-light-pink-709839/pd/D17H5C3BM/",
+      "title": "Husa pentru Motorola Moto G86 5G skin case light pink - eMAG.ro",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUxggabM824mMebGpe9HzPjXb9JHykMx_CXA&s",
+      "image": "https://s13emagst.akamaized.net/products/105144/105143188/images/res_5cc2e8bf6b7969bdaf4840f0aca6077d.jpg?width=720&height=720&hash=503B2CE4834B2A69257C790698996E7F",
+      "source": "eMAG"
+    },
+    {
+      "url": "https://www.instagram.com/p/DYt5_eEGCPW/",
+      "title": "Look what just landed on our radar! 😚 The Xiaomi 17T Pro is ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQj_OaYlqNDZWlCcYWkawpikZ6V25pggeGHZA&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3902670968490296430",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.made-in-china.com/products-search/hot-china-products/Genuine_Cell_Phone_Price.html",
+      "title": "Genuine Cell Phone Price, 2026 Genuine Cell Phone Price ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQPFG5t2-N2QIDpIRX8OTDtHPNpTr7lXbHaQ&s",
+      "image": "https://image.made-in-china.com/43f34j00nrhCAIwWMdpa/China-M-Phone-17-Internationally-Unlocked-Mobile-Delivering-Genuine-Natural-Light-Tones-for-Overseas-Merchants-High-Value-Consignment-Purchase-Orders.jpg",
+      "source": "Made-in-China.com"
+    },
+    {
+      "url": "https://www.motorola.com/th/en/p/phones/motorola-edge/smartphones-motorola-edge-60-fusion/pmipmhq40mz",
+      "title": "edge-60-fusion | motorola",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQckC2K7xKm6WkdIfeqIyXg5CI8i4-rnATw9w&s",
+      "image": "https://assets.motorola.com/global/milos_full/moto_edge_60s_cmf_design_zephyr_01_m_.jpg",
+      "source": "Motorola"
+    },
+    {
+      "url": "https://www.kocpc.com.tw/archives/644201",
+      "title": "最平易近人的徠卡手機！Xiaomi 17T 實測：不用兩萬也能擁有真五 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJCsograM3l7LQvqZZnb-Di8v5dlFE4H6X5g&s",
+      "image": "https://www.kocpc.com.tw/wp-content/uploads/2026/05/20260529015945_0_ed0951.jpg",
+      "source": "電腦王阿達"
+    },
+    {
+      "url": "https://tech.yahoo.com/phones/articles/xiaomi-17t-targets-google-samsung-131537219.html",
+      "title": "Xiaomi 17T targets Google and Samsung with hastily refreshed ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBEkHEpYF87w45WwvH-HYjboKEslL-TNFSpg&s",
+      "image": "https://s.yimg.com/lo/mysterio/api/dd27af12e63f22730671d7504751635dc0fe1f13ac449c6e9149390505d1b982/lightyear_networkapi/resizefill_w1200;quality_80;format_jpg/https://media.zenfs.com/en/android_police_756/77d0417371191e8219c1e4eb7d8b12f6",
+      "source": "Yahoo Tech"
+    },
+    {
+      "url": "https://mobifon.ee/product-category/telefonide-klapiga-kaaned-tagused-ja-kaitseklaasid/xiaomi/redmi-note-seeria/redmi-note-14-pro-plus-5g/page/2/",
+      "title": "Redmi Note 14 Pro Plus (5G) Archives - Page 2 of 5 - mobifon.ee",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoRPCzq_bvB_Lbd8nKXkCTkVDhpmoeIUGgtg&s",
+      "image": "https://mobifon.ee/wp-content/uploads/2025/09/50331606-large_default-324x324.jpg",
+      "source": "Mobifon"
+    },
+    {
+      "url": "https://www.androidauthority.com/xiaomi-17t-and-17t-pro-debut-3672121/",
+      "title": "These Android phones could shake up the affordable flagship ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZ-LMIe5AMzXlmsnjg46hn9zsJZjKWU9BMvw&s",
+      "image": "https://www.androidauthority.com/wp-content/uploads/2026/05/Xiaomi-17T-17T-Pro-stood-up.jpg",
+      "source": "Android Authority"
+    },
+    {
+      "url": "https://ximitime.com/xiaomi-15-vs-xiaomi-17-not-much-changes-for-compact-lovers-79888/",
+      "title": "Xiaomi 15 vs Xiaomi 17: Not much changes for compact lovers ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMk9iGu8vgWvQw2ACaC-XN5ekk2zAdzfVpiw&s",
+      "image": "https://ximitime.com/wp-content/uploads/2025/10/Xiaomi-17.jpg",
+      "source": "XimiTime"
+    },
+    {
+      "url": "https://thetechnovore.com/2025/09/25/xiaomi-15t-series-unveiled-flagship-optics-advanced-connectivity-and-refined-design-arrive-in-singapore/",
+      "title": "Xiaomi 15T Series Unveiled: Flagship Optics, Advanced ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6cdMwgMq9yAeqgufJtgZU-1BTKji2nf4rMQ&s",
+      "image": "https://i0.wp.com/thetechnovore.com/wp-content/uploads/2025/09/20250912_162123.jpg?fit=4000,3000&ssl=1",
+      "source": "The Technovore"
+    },
+    {
+      "url": "https://www.techradar.com/phones/redmi-phones/redmi-note-15-pro-plus-5g-review",
+      "title": "Redmi Note 15 Pro Plus 5G review: the ultimate phone for ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEeIn5Rxw-tUttjwUhMd26Zifj945OCm5xhQ&s",
+      "image": "https://cdn.mos.cms.futurecdn.net/TAoEWqjeWc9XC5hxZzLauB-1711-80.jpg",
+      "source": "TechRadar"
+    },
+    {
+      "url": "https://www.superadrianme.com/technology/xiaomi-17t-pro-photography-review-leica-telephoto-camera-singapore-2026/",
+      "title": "Xiaomi 17T Pro Review: The S$999 Leica Telephoto Camera ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDLthLX-4WHiWktFQRPEfmOybazSrFs30nIg&s",
+      "image": "https://media.superadrianme.com/wp-content/uploads/2026/05/29223107/1780062641438-1000x500.jpg",
+      "source": "SUPERADRIANME.com"
+    },
+    {
+      "url": "https://zadikase.com/products/nimbus9-alto-2-moto-g-stylus-2025-case-pink",
+      "title": "Nimbus9 Alto 2 moto g stylus (2025) Case - Pink – 🔵 Zadikase",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5pQxDxkk-1sjaBHSc3VnKfVnrRo2K9ZfvSw&s",
+      "image": "https://zadikase.com/cdn/shop/files/media_11bf83b0-f051-40c3-917d-1cd3ad16d52b_400x@2x.jpg?v=1752691515",
+      "source": "Zadikase"
+    },
+    {
+      "url": "https://finance.biggo.com/news/202509161132_Meizu_22_Flagship_Launch",
+      "title": "Meizu 22 Flagship Launches with Snapdragon 8s Gen 4 and ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1vgscUBk_AfppdCqBFy7mGCybPy-Y2GId6w&s",
+      "image": "https://img.biggo.com/WnhF1WZLVitKOhZWru_unPPBQ3BpOAVj3Zk64A6GVPw/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlLzIwMjUwOTE2MTEzMl9NZWl6dV8yMl9GbGFnc2hpcF9MYXVuY2hfMS5qcGc.jpg",
+      "source": "BigGo Finance"
+    },
+    {
+      "url": "https://zh-cn.root-nation.com/en/news-en/it-news-en/en-redmi-note-17-pro-max/",
+      "title": "Redmi Note 17 Pro Max 将是该系列中最强大的机型- Root-Nation.com",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHsi7D8ckM66BRE8f2n-RU6XUi-DPhd0nN9g&s",
+      "image": "https://root-nation.com/wp-content/uploads/2026/04/redmi-note-17-pro-max-2-300x169.jpg",
+      "source": "Root-Nation.com"
+    },
+    {
+      "url": "https://www.forbes.com/sites/prakharkhanna/2026/05/28/xiaomi-17t-series-brings-bigger-batteries-and-more-leica-magic/",
+      "title": "Xiaomi 17T Series Brings Bigger Batteries And More Leica Magic",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdN7DT-u0UjPDdymTWL7U2mYEocC3aX2-Ebw&s",
+      "image": "https://imageio.forbes.com/specials-images/imageserve/6a17efa526b073378dcd0dc9/Xiaomi-17T-and-Xiaomi-17T-Pro-on-a-table-/0x0.jpg?format=jpg&width=480",
+      "source": "Forbes"
+    },
+    {
+      "url": "https://myworldphone.com/products/x-note15pro-5g-8-256-ti",
+      "title": "Xiaomi Redmi Note 15 Pro 5G 256GB 8GB RAM Dual SIM Unlocked ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWwlKAiwGTNrcopcb-Cc79mbAiNNrq6NY0dQ&s",
+      "image": "https://myworldphone.com/cdn/shop/files/65e80f6f-2b42-415d-958f-6a93f665aa37.png?v=1789245068&width=1445",
+      "source": "MyWorldPhone.com"
+    },
+    {
+      "url": "https://www.mercadolibre.com.uy/case-funda-honor-6-lite--x6a--x8a--x8b/up/MLUU3117069460",
+      "title": "Case Funda Honor 6 Lite / X6a / X8a / X8b | MercadoLibre",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6LIcVuE81ZURBlxYpqH0BR71YIszSB6zxMA&s",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_757140-MLU94465428697_102025-O.webp",
+      "source": "Mercado Libre Uruguay"
+    },
+    {
+      "url": "https://cn.soyacincau.com/2026/01/16/redmi-note-15-pro-5g-series-launch-price-specs-malaysia-skg/",
+      "title": "Redmi Note 15 Pro系列正式登陆大马：Dimensity 7400 Ultra ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQU-GXb_KzMz0Tu_aWIUQUd1bRwxceaWfC20g&s",
+      "image": "https://cn.soyacincau.com/wp-content/uploads/2026/01/260115-xiaomi-redmi-note-15-series-malaysia-9-of-13-1024x512.jpg",
+      "source": "SoyaCincau"
+    },
+    {
+      "url": "https://www.creativebloq.com/tech/phones-tablets/i-have-three-new-xiaomi-phones-and-a-head-full-of-opinions",
+      "title": "I have three new Xiaomi phones and a head full of opinions ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSas13QYJEOhGur0xEP2Uru_Cydicqewe96_g&s",
+      "image": "https://cdn.mos.cms.futurecdn.net/A62ztLzTCNAsdwVBD67CPm-320-80.jpg",
+      "source": "Creative Bloq"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=H2CgwqyBNxE",
+      "title": "XIAOMI 18T PRO 5G Unboxing & First Look | 200MP LEICA CAMERA ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTj5FKDC4KQ6hbmVaCoeyOHkcR61jdxZgYtKQ&s",
+      "image": "https://i.ytimg.com/vi/H2CgwqyBNxE/hqdefault.jpg",
+      "source": "YouTube"
+    },
+    {
+      "url": "https://www.pcdiga.com/mobilidade/smartphones-e-telemoveis/smartphones-android/smartphone-xiaomi-17-6-35-12gb-512gb-dual-sim-ice-blue-mzb0mlweu-6932554483418",
+      "title": "Smartphone Xiaomi 17 6.35\" 12GB/512GB Dual SIM Ice Blue | PCDIGA",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRORwdBjPEq0C99cRraFq3xsS2hEjR83x5nCg&s",
+      "image": "https://pcdiga-prod.eu.saleor.cloud/media/thumbnails/products/5_1f9ff18b_thumbnail_4096.jpg",
+      "source": "PCDIGA"
+    },
+    {
+      "url": "https://www.walmart.com/ip/Unlocked-Android-14-PINK-Mini-Smartphone-5-0-FHD-Small-Display-5G-Cell-Phone-108MP-Rear-78MP-Front-Camera-Dual-SIM-Expandable-Storage-6GB-128GB-4800m/21079201482",
+      "title": "Unlocked Android 14 PINK Mini Smartphone, 5.0\" FHD Small ...",
+      "match_type": "similar",
+      "domain_kind": "ecommerce",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQF98SkDDlNjW4N3aYwq8I5RaA9LPO0x7bbCA&s",
+      "image": "https://i5.walmartimages.com/seo/Unlocked-Android-14-PINK-Mini-Smartphone-5-0-FHD-Small-Display-5G-Cell-Phone-108MP-Rear-78MP-Front-Camera-Dual-SIM-Expandable-Storage-6GB-128GB-4800m_2324760d-f5a2-49f6-bebb-d4898198b151.a5cac0a4ff8989b63c4c7a424bd2be07.jpeg",
+      "source": "Walmart"
+    },
+    {
+      "url": "https://www.reddit.com/r/mobiles/comments/1su4n4v/redmi_note_17_pro_max_battery_camera_and_chipset/",
+      "title": "Redmi Note 17 Pro Max Battery, Camera and Chipset Details ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGiRKdT079-yKOe-m2yHUiY4ErU0zj-lMSCg&s",
+      "image": "https://external-preview.redd.it/redmi-note-17-pro-max-battery-camera-and-chipset-details-v0-Lf4nr2NA2VFIfZ9BnKp3MZr2sLbs-ZGQyojO_8WFtFY.jpeg?auto=webp&s=a6df7f4df62c159cd91f34824e70208bfcd01b4c",
+      "source": "Reddit"
+    },
+    {
+      "url": "https://today.line.me/tw/v3/article/Za8aGrr",
+      "title": "紅米小金剛登台！REDMI Note 15 Pro+等新機價格、優惠與規格一次 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSh0vDNrRyeS4YL6gBb16QRyAUzV5Lt9t7UTQ&s",
+      "image": "https://today-obs.line-scdn.net/0hMWISh_y9Enh0Kg1yhR1tL0x8HglHTAhxVktUFwIiTk5fBl0nTxxBG1YuHFQKSQd7VE9bTgN5SUkKEwApTQ/w280",
+      "source": "LINE TODAY"
+    },
+    {
+      "url": "http://www.bilibili.com/video/BV1tuPWzuEHm",
+      "title": "moto edge 60s开箱实测，都有哪些硬核实力_哔哩哔哩_bilibili",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvovZNcsp81LA29cBGcelrOmy5kfN-Ex7Yaw&s",
+      "image": "https://i0.hdslb.com/bfs/archive/e901ec1cdd5e233f0fda35272c4d5d0066c89b30.jpg@1200w_630h",
+      "source": "Bilibili"
+    },
+    {
+      "url": "https://www.estore.iq/shop/huawei-pura-90s-pro-max-58609",
+      "title": "Huawei Pura 90s Pro Max | EStore",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3Naka5a9yfbAKUaBwqDxIAiewEtHsSGHj6g&s",
+      "image": "https://d1at6b39wokfrv.cloudfront.net/be/af/beaf6d1d93d65beebdb659d31e25e8f13c58807e?response-content-type=image/webp&response-content-disposition=inline&Expires=1795996800&Signature=UFbY~jBYwQZ0zObuJj29JsNRkecZAqyra3ch21yes9dDnYUF3RGZ7fSHVC6ChENQSrheqwcLtMXv6wH2KMl9UCnTbVxZfY7k0TgKzZqwNp3QkOJugKeksms-2GOJz7b9Uzfemu9U2Ds74RZRrHHs4kRBK99cpIVl8cY5By0lb~WNa-VEDB38eLpik5yoeNX3752ClZLB9SgDYHg0Ybe-smPdQ0J00L37nKEnyAvuylQhQ4tCQNYGSQl1rBfCt4NlDZL~5L5VUPoZQxWJPx1vQV8zzw-dMx380bF~P2~ktVfuyMQC5dyJu7vq8WRE27pN8bAi2s5Hh9eCrW3oisdr1w__&Key-Pair-Id=K2VXMV9AG3GF6C&Hash-Algorithm=SHA256",
+      "source": "Estore"
+    },
+    {
+      "url": "https://www.tiktok.com/@younuscommunication/video/7576303606849129736",
+      "title": "Xiaomi 15T Rose Gold (12+12=24GB/512GB) 1 Month Used | TikTok",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjvL9iqWdND_zjJTMXS8YaSAQlb3O0QFscug&s",
+      "image": "https://www.tiktok.com/api/img/?itemId=7576303606849129736&location=0&aid=1988",
+      "source": "TikTok"
+    },
+    {
+      "url": "https://www.reddit.com/r/Android/comments/1nwahqc/gsmarena_xiaomi_15t_pro_review/?tl=zh-hans",
+      "title": "GSMArena - 小米15T Pro 评测: r/Android",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbCsY6-I7zQ3A7UNrp61xdauU5NKbeld2vCQ&s",
+      "image": "https://external-preview.redd.it/gsmarena-xiaomi-15t-pro-review-v0-1ym6Cs-zCqHoROm_err2jyKleSX8mrsFtIiZsh3lBrU.jpeg?auto=webp&s=82cdf05ce4b3b049df2c20e5cf8c9bc016357689",
+      "source": "Reddit"
+    },
+    {
+      "url": "https://cn.soyacincau.com/2026/01/16/redmi-note-15-series-price-specs-launch-malaysia-skg/",
+      "title": "Redmi Note 15系列在大马发布：6000mAh电池、1.08亿像素相机、4 ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWFZ8nZK-9DHykLQDSWi2f1DhiUEkMIOYkQw&s",
+      "image": "https://cn.soyacincau.com/wp-content/uploads/2026/01/260115-xiaomi-redmi-note-15-series-malaysia-1-of-1.jpg",
+      "source": "SoyaCincau"
+    },
+    {
+      "url": "https://en.smartphones24.org/news/786543-meizu-22-63-snapdragon-8s-gen-4",
+      "title": "Meizu 22 with 6.3-inch display and Snapdragon 8s Gen 4 chip ...",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGT6zqNBnqK2o-goVjJmsXOIBu5D2FnpdgiA&s",
+      "image": "https://en.smartphones24.org/wp-content/uploads/2025/09/meizu-22-5.jpg.webp",
+      "source": "S24"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DZ4xdrsNZ39/",
+      "title": "Xiaomi 17T Pro Unboxing Price - £799 | ₦864,100 Mediatek ...",
+      "match_type": "similar",
+      "domain_kind": "social",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHCjJryTDjC4avJSDKkcTwAzA0VuYbPkdh-w&s",
+      "image": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=4022943417381695150",
+      "source": "Instagram"
+    },
+    {
+      "url": "https://www.forbes.com/sites/prakharkhanna/2025/09/24/xiaomi-15t-pro-has-the-leica-flair-and-a-software-problem/",
+      "title": "Xiaomi 15T Pro Brings The Leica Flair To Its Design",
+      "match_type": "similar",
+      "domain_kind": "unknown",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlxNHFe52IhKs25Yd0EbzW5Z_lTwwsOHW0Tg&s",
+      "image": "https://specials-images.forbesimg.com/imageserve/68d405fbf7f013a3eaf617e0/960x0.jpg",
+      "source": "Forbes"
+    }
+  ],
+  "best_guess_labels": [],
+  "_meta": {
+    "search_type": "all",
+    "recorded_at": "2026-12-03T05:36:01",
+    "query_sha256": "68058d780c43314c84e97a5021ddb77da9b42ace2fe56b2e59200ba53ecc8eb4",
+    "source_path": "data/assets/68058d780c43314c84e97a5021ddb77da9b42ace2fe56b2e59200ba53ecc8eb4.jpg",
+    "exact_matches": 0,
+    "visual_matches": 60,
+    "latency_s": 6.36
+  }
+}
