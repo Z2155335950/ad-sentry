@@ -36,7 +36,8 @@ def _composite(tmp_path: Path) -> Path:
     return path
 
 
-def test_split_frame_returns_required_element_kinds(tmp_path):
+def test_split_frame_returns_required_element_kinds(tmp_path, monkeypatch):
+    monkeypatch.setattr(settings, "element_emit_decoration", True)
     path = _composite(tmp_path)
     candidates = elements.split_frame(
         path,
@@ -242,7 +243,8 @@ def test_brush_mask_creates_element_with_transparent_cutout(monkeypatch):
         assert "画笔" in rejected.json()["detail"]
 
 
-def test_split_frame_separates_multiple_objects(tmp_path):
+def test_split_frame_separates_multiple_objects(tmp_path, monkeypatch):
+    monkeypatch.setattr(settings, "element_emit_decoration", True)
     image = Image.new("RGB", (800, 600), (240, 240, 235))
     draw = ImageDraw.Draw(image)
     draw.rectangle((80, 80, 260, 260), fill=(200, 40, 40))
@@ -260,6 +262,46 @@ def test_split_frame_separates_multiple_objects(tmp_path):
     assert len(decorations) >= 2
     assert min(c.bbox[0] for c in decorations) < 0.5
     assert max(c.bbox[0] for c in decorations) > 0.5
+
+
+def test_split_frame_default_precision_suppresses_decoration(tmp_path):
+    image = Image.new("RGB", (800, 600), (240, 240, 235))
+    draw = ImageDraw.Draw(image)
+    draw.rectangle((80, 80, 260, 260), fill=(200, 40, 40))
+    draw.ellipse((520, 320, 720, 520), fill=(30, 80, 200))
+    path = tmp_path / "multi_no_decoration.png"
+    image.save(path)
+
+    candidates = elements.split_frame(
+        path, frame_meta={"index": 0, "timestamp": 0.0}
+    )
+    assert not any(candidate.kind == "decoration" for candidate in candidates)
+
+
+def test_precision_filter_drops_tiny_text_but_keeps_large_text(monkeypatch):
+    monkeypatch.setattr(settings, "element_text_min_area", 0.004)
+    monkeypatch.setattr(settings, "element_emit_decoration", False)
+    candidates = [
+        elements.ElementCandidate(
+            kind="text", bbox=(0.10, 0.10, 0.14, 0.14), label="碎片", source="auto:ocr",
+            confidence=0.5,
+        ),
+        elements.ElementCandidate(
+            kind="text", bbox=(0.10, 0.20, 0.40, 0.26), label="完整文案", source="auto:ocr",
+            confidence=0.5,
+        ),
+        elements.ElementCandidate(
+            kind="decoration", bbox=(0.50, 0.50, 0.70, 0.70), label="装饰",
+            source="auto:decoration", confidence=0.5,
+        ),
+        elements.ElementCandidate(
+            kind="product", bbox=(0.10, 0.50, 0.60, 0.90), label="产品",
+            source="auto:cutout", confidence=0.5,
+        ),
+    ]
+    kept = elements._precision_filter(candidates)
+    assert [candidate.kind for candidate in kept] == ["text", "product"]
+    assert kept[0].label == "完整文案"
 
 
 def test_merge_and_split_elements(monkeypatch):
@@ -492,6 +534,7 @@ def test_element_tables_cascade_when_asset_cleanup(tmp_path):
 def test_person_body_component_is_not_decoration(tmp_path, monkeypatch):
     import numpy as np
 
+    monkeypatch.setattr(settings, "element_emit_decoration", True)
     image = Image.new("RGB", (400, 400), (240, 240, 240))
     draw = ImageDraw.Draw(image)
     draw.rectangle((100, 80, 300, 380), fill=(180, 60, 40))
@@ -1888,6 +1931,36 @@ def test_product_refine_skips_small_or_unavailable(monkeypatch):
     )
     monkeypatch.setattr(elements.fastsam, "available", lambda: False)
     assert elements._product_refine(image, [big]) == [big]
+
+
+def test_cleanup_drops_auto_decoration_by_default():
+    init_db()
+    with Session(engine) as session:
+        asset = Asset(
+            sha256="d8" * 32,
+            media_type="image",
+            path=str(SAMPLE_IMAGE),
+            width=640,
+            height=480,
+        )
+        session.add(asset)
+        session.commit()
+        session.refresh(asset)
+        session.add(
+            Element(
+                asset_id=asset.id,
+                kind="decoration",
+                bbox="0.10,0.10,0.30,0.30",
+                label="装饰元素",
+                confidence=0.35,
+                source="auto:decoration",
+            )
+        )
+        session.commit()
+
+        rows = elements.list_elements(session, asset.id)
+        kept = elements.cleanup_auto_elements(session, asset, rows)
+        assert not any(element.kind == "decoration" for element in kept)
 
 
 def test_manual_mode_marks_pending_without_search(monkeypatch):

@@ -164,9 +164,14 @@ Laplacian 清晰度优先）→ `ocr`（逐帧）。
   >0.40 的产品框包住人物 ≥50%、<0.05 的产品框与 logo/文字 IoU ≥0.5，均不保留。
   17 条代理集：召回 73.8%→72.8%、精确 54.7%→59.1%、F1 62.8%→65.1%，产品精确
   43%→60%、人物精确 53%→69%；代价是产品少 1 个命中。
-- **输出清理（2026-12-02）**：`cleanup_auto_elements` 在落库后、检索前清理自动元素：
-  品牌锁定区 >25% 的 logo 用 OCR 行框修正（无对应行则删除）、装饰 >60% 面积删除、
-  文字 <0.05% 面积删除、同类型 IoU >0.80 去重、类型上限沿用 `KIND_LIMITS`
+- **精度优先收口（2026-12-03）**：`_precision_filter` 在 `split_frame` 出口、`_dedupe` 前
+  执行：自动 OCR 文字块 bbox 面积 < `ELEMENT_TEXT_MIN_AREA`（默认 0.004，即 0.4%）不输出；
+  `ELEMENT_EMIT_DECORATION=false`（默认）时自动装饰不输出。人工添加的文字/装饰不受影响。
+  17 条代理集：召回 68.0%→**58.3%**、精确 57.9%→**69.8%**、误报 3.00→**1.53 个/图**。
+- **输出清理（2026-12-02，2026-12-03 更新）**：`cleanup_auto_elements` 在落库后、检索前清理自动元素：
+  品牌锁定区 >25% 的 logo 用 OCR 行框修正（无对应行则删除）、装饰 >60% 面积删除
+  （`ELEMENT_EMIT_DECORATION=false` 时自动装饰全部删除）、文字 < `ELEMENT_TEXT_MIN_AREA`
+  （默认 0.4%）面积删除、同类型 IoU >0.80 去重、类型上限沿用 `KIND_LIMITS`
   （product2 / background1 / person4 / logo3 / watermark4 / text6 / decoration4）；
   `ensure_for_asset` /
   `build_for_job` 用 per-asset 锁避免元素页与 worker 双拆。元素页默认精简视图，

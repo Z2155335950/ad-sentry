@@ -126,7 +126,6 @@ CLEANUP_KIND_LIMITS = dict(KIND_LIMITS)
 CLEANUP_DEDUPE_IOU = 0.80
 CLEANUP_MAX_LOGO_AREA = 0.25
 CLEANUP_MAX_DECORATION_AREA = 0.60
-CLEANUP_MIN_TEXT_AREA = 0.0005
 
 _ASSET_LOCKS: dict[int, threading.Lock] = {}
 _ASSET_LOCKS_GUARD = threading.Lock()
@@ -1970,6 +1969,30 @@ def _dedupe(candidates: list[ElementCandidate]) -> list[ElementCandidate]:
     return trimmed
 
 
+def _precision_filter(candidates: list[ElementCandidate]) -> list[ElementCandidate]:
+    """精度优先的最后一刀：自动文字碎片和自动装饰不输出。
+
+    17 条代理集上文字碎片贡献 27 个误报里的大多数，装饰 3 个预测 0 命中；
+    人工元素不经过这里，仍可手动补文字/装饰。
+    """
+    kept: list[ElementCandidate] = []
+    text_min_area = float(settings.element_text_min_area)
+    for candidate in candidates:
+        if (
+            candidate.kind == ElementKind.text.value
+            and candidate.source == "auto:ocr"
+            and _bbox_area(candidate.bbox) < text_min_area
+        ):
+            continue
+        if (
+            candidate.kind == ElementKind.decoration.value
+            and not settings.element_emit_decoration
+        ):
+            continue
+        kept.append(candidate)
+    return kept
+
+
 def split_frame(
     frame_path: str | Path,
     *,
@@ -2250,6 +2273,7 @@ def split_frame(
     candidates = _suppress_false_elements(
         image, union_mask if union_mask is not None else mask, candidates
     )
+    candidates = _precision_filter(candidates)
     return _dedupe(candidates)
 
 
@@ -3354,10 +3378,18 @@ def cleanup_auto_elements(
             continue
         box = parse_bbox(element.bbox)
         area = _box_area(box)
+        if (
+            element.kind == ElementKind.decoration.value
+            and not settings.element_emit_decoration
+        ):
+            delete_ids.add(element.id)
+            continue
         if element.kind == ElementKind.decoration.value and area > CLEANUP_MAX_DECORATION_AREA:
             delete_ids.add(element.id)
             continue
-        if element.kind == ElementKind.text.value and area < CLEANUP_MIN_TEXT_AREA:
+        if element.kind == ElementKind.text.value and area < float(
+            settings.element_text_min_area
+        ):
             delete_ids.add(element.id)
             continue
         survivors.append(element)

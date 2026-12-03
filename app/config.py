@@ -224,6 +224,12 @@ class Settings(BaseSettings):
     # 产品组件最小前景面积：低于该值不输出产品主体，避免把水花/碎片当产品；
     # 元素页会提示「未识别出产品主体」。按 mask 面积计，不是 bbox 面积。
     element_product_min_area: float = 0.01
+    # 精度优先：自动 OCR 文字块最小 bbox 面积（占画面）。低于该值多为长句
+    # 拆开的碎片/包装小字，17 条代理集上砍掉可显著提精确；人工文字不受影响。
+    element_text_min_area: float = 0.004
+    # 精度优先：自动装饰元素默认不输出（17 条代理集 3 个预测 0 命中）；
+    # 人工添加的装饰元素不受影响，需要召回时可显式打开。
+    element_emit_decoration: bool = False
     # GrabCut 工作分辨率上限；只影响拆分速度，不改变落盘原图
     element_cutout_max_side: int = 640
     element_grabcut_side: int = 512
