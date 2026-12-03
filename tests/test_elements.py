@@ -243,6 +243,45 @@ def test_brush_mask_creates_element_with_transparent_cutout(monkeypatch):
         assert "画笔" in rejected.json()["detail"]
 
 
+def test_brush_small_region_falls_back_to_rect_outline(monkeypatch):
+    """人脸/logo 等小元素低于通用轮廓面积阈值时，画笔仍应保存为矩形轮廓。"""
+    monkeypatch.setattr(settings, "worker_in_app", False)
+    with TestClient(app) as client:
+        uploaded = client.post(
+            "/api/upload",
+            files={"file": ("brush_small.png", SAMPLE_IMAGE.read_bytes(), "image/png")},
+        )
+        assert uploaded.status_code == 200
+        asset_id = uploaded.json()["asset_id"]
+
+        mask = Image.new("RGBA", (640, 360), (0, 0, 0, 0))
+        ImageDraw.Draw(mask).rectangle((300, 40, 323, 63), fill=(29, 78, 216, 115))
+        buffer = BytesIO()
+        mask.save(buffer, format="PNG")
+        mask_data = "data:image/png;base64," + base64.b64encode(
+            buffer.getvalue()
+        ).decode()
+
+        created = client.post(
+            f"/api/assets/{asset_id}/elements/brush",
+            json={"kind": "logo", "mask": mask_data},
+        )
+        assert created.status_code == 200
+        payload = created.json()
+        assert payload["outline"]["method"] == "brush"
+        assert len(payload["outline"]["points"]) == 4
+        parts = [float(value) for value in payload["bbox"].split(",")]
+        assert 0.46 < parts[0] < 0.48
+        assert 0.10 < parts[1] < 0.12
+        assert 0.50 < parts[2] < 0.52
+        assert 0.17 < parts[3] < 0.19
+
+        cutout = client.get(payload["cutout_url"])
+        assert cutout.status_code == 200
+        with Image.open(BytesIO(cutout.content)) as image:
+            assert image.getchannel("A").getextrema()[0] < 255
+
+
 def test_split_frame_separates_multiple_objects(tmp_path, monkeypatch):
     monkeypatch.setattr(settings, "element_emit_decoration", True)
     image = Image.new("RGB", (800, 600), (240, 240, 235))

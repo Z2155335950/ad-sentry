@@ -3728,8 +3728,17 @@ def _brush_geometry(image: Image.Image, binary):
     bbox = (left / width, top / height, right / width, bottom / height)
     points = _mask_to_outline(binary)
     cutout = _masked_cutout(image, binary)
-    if points is None or cutout is None:
-        raise ValueError("画笔区域太小或无法提取轮廓，请画大一点")
+    if cutout is None:
+        raise ValueError("画笔区域无法生成抠图，请重试或画大一点")
+    if points is None:
+        # 人脸/logo/文字等小元素常低于通用轮廓面积阈值（全图 0.3%）；画笔区域
+        # 是人工确认的，退回矩形轮廓，避免小元素永远保存不了
+        points = [
+            (left / width, top / height),
+            (right / width, top / height),
+            (right / width, bottom / height),
+            (left / width, bottom / height),
+        ]
     return bbox, points, cutout
 
 
