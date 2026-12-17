@@ -77,12 +77,16 @@ def notify_job_done(job_id: int) -> None:
             else:
                 base = settings.public_base_url.rstrip("/")
                 urls = {item["id"]: make_review_url_for(base, item["id"]) for item in payload}
-                fallback = (
-                    f"{base}/assets/{job.asset_id}/elements" if summary is not None else None
-                )
+                elements_url = f"{base}/assets/{job.asset_id}/elements"
                 client.send_card(
                     event.chat_id,
-                    build_card(payload, urls, summary=summary, fallback_url=fallback),
+                    build_card(
+                        payload,
+                        urls,
+                        summary=summary,
+                        fallback_url=elements_url,
+                        elements_url=elements_url,
+                    ),
                 )
                 client.append_bitable(
                     {
@@ -93,7 +97,9 @@ def notify_job_done(job_id: int) -> None:
                             or (payload[0]["level"] if payload else "—")
                         ),
                         "信号数": len(payload),
-                        "复核链接": urls.get(payload[0]["id"], "") if payload else fallback or "",
+                        "复核链接": (
+                            urls.get(payload[0]["id"], "") if payload else elements_url
+                        ),
                         "检查时间": utcnow().isoformat(timespec="seconds"),
                     }
                 )

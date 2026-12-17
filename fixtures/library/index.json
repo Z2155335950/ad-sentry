@@ -10,6 +10,33 @@
       "title": "Demo Stock Poster",
       "license": "demo",
       "domain_kind": "stock"
+    },
+    {
+      "id": "lib_002",
+      "path": "images/lib_002_pexels_3769021.jpg",
+      "phash": "a7eed829d9633406",
+      "source_url": "https://www.pexels.com/photo/3769021/",
+      "title": "Pexels 商务人像 3769021",
+      "license": "Pexels License",
+      "domain_kind": "stock"
+    },
+    {
+      "id": "lib_003",
+      "path": "images/lib_003_pexels_590016.jpg",
+      "phash": "876c0e021f3f7c71",
+      "source_url": "https://www.pexels.com/photo/590016/",
+      "title": "Pexels 数据桌面 590016",
+      "license": "Pexels License",
+      "domain_kind": "stock"
+    },
+    {
+      "id": "lib_004",
+      "path": "../media/alamy_stock.jpg",
+      "phash": "e9b1f6c60fa960c8",
+      "source_url": "https://www.alamy.com/stock-photo/racing-bicycle-woman.html?page=3",
+      "title": "Alamy 图库预览图（骑车女性）",
+      "license": "Alamy preview (demo)",
+      "domain_kind": "stock"
     }
   ]
 }

@@ -60,6 +60,7 @@ def build_card(
     review_urls: dict[int, str],
     summary: dict | None = None,
     fallback_url: str | None = None,
+    elements_url: str | None = None,
 ) -> dict:
     ordered = sorted(findings, key=lambda f: LEVEL_ORDER[f["level"]])
     top = ordered[0] if ordered else None
@@ -97,20 +98,27 @@ def build_card(
         target_url = review_urls.get(top["id"]) or ""
     if not target_url:
         target_url = next(iter(review_urls.values()), "") or (fallback_url or "")
-    if target_url:
-        elements.append(
-            {
-                "tag": "action",
-                "actions": [
-                    {
-                        "tag": "button",
-                        "type": "primary",
-                        "text": {"tag": "plain_text", "content": "查看证据链"},
-                        "url": target_url,
-                    }
-                ],
-            }
-        )
+    if target_url or elements_url:
+        actions = []
+        if target_url:
+            actions.append(
+                {
+                    "tag": "button",
+                    "type": "primary",
+                    "text": {"tag": "plain_text", "content": "查看证据链"},
+                    "url": target_url,
+                }
+            )
+        if elements_url and elements_url != target_url:
+            actions.append(
+                {
+                    "tag": "button",
+                    "type": "default",
+                    "text": {"tag": "plain_text", "content": "进网站复核"},
+                    "url": elements_url,
+                }
+            )
+        elements.append({"tag": "action", "actions": actions})
     elements.append({"tag": "note", "elements": [{"tag": "plain_text", "content": DISCLAIMER}]})
 
     if summary is not None:

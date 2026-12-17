@@ -22,7 +22,7 @@ from app.pipeline.ingest import UnsupportedMedia, store_asset
 logger = logging.getLogger(__name__)
 
 SUPPORTED_TYPES = {"image", "file", "media"}
-RECEIPT_TEXT = "已接收，预计 45 秒内返回风险卡片。"
+RECEIPT_TEXT = "已接收，预计 15 秒内返回风险卡片。"
 UNSUPPORTED_TEXT = "目前只支持图片、视频和文件，请重新上传素材。"
 DOWNLOAD_FAILED_TEXT = "素材下载失败，请稍后重试，或改用本地上传页。"
 

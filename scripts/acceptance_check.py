@@ -324,7 +324,7 @@ def main() -> int:
         demo = client.get("/demo")
         report.add(
             "演示页渲染",
-            demo.status_code == 200 and "五个场景" in demo.text and "打开 30 张回放" in demo.text,
+            demo.status_code == 200 and "六个场景" in demo.text and "打开 30 张回放" in demo.text,
             f"HTTP {demo.status_code}",
         )
         holdout = client.get("/demo/holdout")

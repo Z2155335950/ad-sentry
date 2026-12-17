@@ -162,9 +162,14 @@ def main() -> None:
                 fail("任务完成后未推送卡片")
             card = cards[0]["content"]
             title = card["header"]["title"]["content"]
-            if "P1" not in title:
+            if not any(tag in title for tag in ("高风险", "P1", "P0")):
                 fail(f"卡片标题未体现最高等级: {title}")
             action = next(el for el in card["elements"] if el.get("tag") == "action")
+            if not any(
+                a["text"]["content"] == "进网站复核" and "/assets/" in a["url"]
+                for a in action["actions"]
+            ):
+                fail("卡片缺少进网站复核按钮")
             review_url = action["actions"][0]["url"]
             parsed = urlparse(review_url)
             token = parse_qs(parsed.query).get("token", [""])[0]

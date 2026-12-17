@@ -104,3 +104,8 @@ eval_blind_customer_report.json
 .workbuddy/
 designkit-artifacts/
 local-rebuild/
+
+# 本地演示文稿/打包制作产物与随手处理图（非程序内容）
+.build/
+output/
+processed_image_*.png
